@@ -14,9 +14,10 @@ import EXAMS from "./data/exams.js";
 import PACK from "./data/curriculum.js";
 import FUNDING from "./data/funding.js";
 const TODAY = new Date().toISOString().slice(0, 10);
-const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport)/i;
-const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b|\bAI\b|artificial intelligence/i;
-const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "") && (!i.title || (EDUCATION.test(i.title) && !OFFTOPIC.test(i.title)));
+const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
+const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
+const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
+const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "") && (!i.title || ((EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && !OFFTOPIC.test(i.title)));
 const live = { briefing: null, opps: null };
 async function loadLive() {
   for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"]]) {

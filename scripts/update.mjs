@@ -13,18 +13,19 @@ const PLACES = '(Jamaica OR Caribbean OR CARICOM OR Barbados OR Trinidad OR Guya
 
 // Relevance: an item stays in a section only if its headline is really about that topic.
 const RELEVANT = {
-  'Caribbean higher education': /universit|college|tertiary|UWI|UTech|campus|lecturer|degree|graduat|student|academic|higher education|scholarship|research/i,
-  'Caribbean schools': /school|teacher|student|pupil|educat|classroom|exam|curriculum|literacy|numeracy|principal|ministry of education|\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE)\b/i,
+  'Caribbean higher education': /universit|college|tertiary|\bUWI\b|UTech|campus|lecturer|degree|graduat|student|academic|higher education|scholarship|research/i,
+  'Caribbean schools': { test: t => /school|teacher|student|pupil|educat|classroom|exam|curriculum|literacy|numeracy|principal|ministry of education/i.test(t) || /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE)\b/.test(t) },
   'TVET and skills': /TVET|HEART|vocational|skill|apprentic|training|technical|CVQ|NVQ|trade|certif|workforce/i,
   'Global higher education': /universit|college|higher education|tertiary|student|academic|campus|degree|research/i,
-  'AI in education': /\bAI\b|artificial intelligence|ChatGPT|generative|machine learning/i,
+  'AI in education': { test: t => /artificial intelligence|ChatGPT|generative|machine learning/i.test(t) || /\bAI\b/.test(t) },
   'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
   'Funding and grants': /(grant|funding|call for (proposals|applications)|fund\b).*(school|teacher|educat|research|student|universit|scholar|literacy)|(school|teacher|educat|research|student|universit|literacy).*(grant|funding|call for|fund\b)/i
 };
-export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport)/i;
-const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam|\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/i;
+export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
+const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam/i;
+const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/;
 const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed))\b/i;
-export const relevantTo = (name, i) => EDUCATION.test(i.title) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
+export const relevantTo = (name, i) => (EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
   (!['Scholarships', 'Funding and grants'].includes(name) || !NOT_A_CALL.test(i.title));
 
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
