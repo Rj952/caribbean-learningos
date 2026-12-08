@@ -1,0 +1,137 @@
+#!/usr/bin/env node
+// Caribbean LearningOS — 48-hour update (run by GitHub Actions; no dependencies, no paid services).
+// Gathers education news headlines and scholarship/funding calls (title, link, source, date only — never article text),
+// removes anything expired, and writes data/briefing.json, data/opportunities.json and feed.xml (for subscribers).
+// Usage: node scripts/update.mjs
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+
+const now = new Date(), today = now.toISOString().slice(0, 10);
+const daysAgo = d => new Date(now - d * 864e5).toISOString().slice(0, 10);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const UA = { 'User-Agent': 'CaribbeanLearningOS/1.0 (open education project; github.com/Rj952/caribbean-learningos)' };
+const PLACES = '(Jamaica OR Caribbean OR CARICOM OR Barbados OR Trinidad OR Guyana OR Belize OR Bahamas OR "Saint Lucia" OR Grenada OR Dominica OR Antigua OR "St Vincent" OR "St Kitts" OR OECS)';
+
+const NEWS = [
+  ['Caribbean higher education', `(university OR "higher education" OR UWI OR UTech OR "tertiary education" OR "community college") ${PLACES}`],
+  ['Caribbean schools', `(school OR teachers OR "Ministry of Education" OR CXC OR CSEC OR CAPE OR "Primary Exit Profile" OR SEA) ${PLACES}`],
+  ['TVET and skills', `(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "NVQ" OR "skills training") ${PLACES}`],
+  ['Global higher education', '("higher education" OR universities) (domainis:universityworldnews.com OR domainis:timeshighereducation.com OR domainis:insidehighered.com OR domainis:theconversation.com OR domainis:unesco.org)'],
+  ['AI in education', '("artificial intelligence" OR "generative AI" OR ChatGPT) (education OR teachers OR schools OR universities OR students)']
+];
+const OPPS = [
+  ['Scholarships', `(scholarship OR scholarships OR fellowship OR bursary) ${PLACES}`],
+  ['Funding and grants', `(grant OR grants OR "call for proposals" OR funding) (education OR school OR teachers OR research) ${PLACES}`]
+];
+
+async function gdelt(query, timespan) {
+  const url = `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(query + ' sourcelang:english')}&mode=artlist&format=json&maxrecords=60&timespan=${timespan}&sort=datedesc`;
+  try {
+    const r = await fetch(url, { headers: UA });
+    const t = await r.text();
+    const j = t.trim().startsWith('{') ? JSON.parse(t) : { articles: [] };
+    return (j.articles || []).filter(a => /^https:\/\//.test(a.url) && a.title).map(a => ({
+      title: a.title.trim().slice(0, 200), url: a.url, source: a.domain || new URL(a.url).hostname,
+      date: a.seendate ? `${a.seendate.slice(0, 4)}-${a.seendate.slice(4, 6)}-${a.seendate.slice(6, 8)}` : today
+    }));
+  } catch (e) { console.log('GDELT failed:', e.message); return []; } finally { await sleep(6000); }
+}
+
+/* Simple RSS/Atom reader (title, link, date only). */
+async function rss(feed) {
+  try {
+    const r = await fetch(feed.url, { headers: UA, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) return [];
+    const x = await r.text();
+    const items = x.match(/<(item|entry)[\s>][\s\S]*?<\/(item|entry)>/g) || [];
+    const tag = (s, n) => { const m = s.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)<\\/${n}>`)); return m ? m[1].replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').trim() : ''; };
+    return items.slice(0, 40).map(s => {
+      let link = tag(s, 'link'); if (!link) { const m = s.match(/<link[^>]*href="([^"]+)"/); link = m ? m[1] : ''; }
+      const d = new Date(tag(s, 'pubDate') || tag(s, 'updated') || tag(s, 'published') || now);
+      return { title: decode(tag(s, 'title')).slice(0, 200), url: link, source: feed.name, date: isNaN(d) ? today : d.toISOString().slice(0, 10) };
+    }).filter(i => i.title && /^https?:\/\//.test(i.url));
+  } catch (e) { console.log('Feed failed:', feed.name, e.message); return []; }
+}
+const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n));
+
+/* Expiry: drop anything whose stated deadline has passed. */
+const MONTHS = 'january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec';
+export function deadlineOf(text) {
+  const t = String(text).toLowerCase();
+  let m = t.match(new RegExp(`(?:deadline|closes?|closing date|apply by|due)[^0-9a-z]{0,12}(\\d{1,2})(?:st|nd|rd|th)?\\s+(${MONTHS}),?\\s+(20\\d\\d)`));
+  if (m) return iso(m[3], m[2], m[1]);
+  m = t.match(new RegExp(`(?:deadline|closes?|closing date|apply by|due)[^0-9a-z]{0,12}(${MONTHS})\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(20\\d\\d)`));
+  if (m) return iso(m[3], m[1], m[2]);
+  return '';
+}
+function iso(y, mon, d) { const i = MONTHS.split('|').findIndex(x => mon.startsWith(x.slice(0, 3))); return `${y}-${String((i % 12) + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`; }
+export const expired = item => (item.deadline && item.deadline < today) || (item.title && /\b(closed|expired|deadline passed)\b/i.test(item.title));
+
+function categorise(title) {
+  const t = title.toLowerCase();
+  if (/teacher|educator|lecturer|faculty|professional development|in-service/.test(t)) return 'Teacher development';
+  if (/research|phd|postdoc|fellowship/.test(t) && /grant|fund|call/.test(t)) return 'Research funding';
+  if (/school|classroom|community|ngo|project/.test(t) && /grant|fund/.test(t)) return 'Classroom funding';
+  if (/scholarship|bursary|master|degree|undergraduate|postgraduate|study/.test(t)) return 'Student degrees';
+  if (/grant|fund|call for proposals/.test(t)) return 'Research funding';
+  return 'Student degrees';
+}
+
+if (process.argv[1] && process.argv[1].endsWith('update.mjs')) await main();
+
+async function main() {
+const feeds = existsSync('research/funding.json') ? JSON.parse(readFileSync('research/funding.json')).feeds || {} : {};
+const dedupe = list => { const s = new Set(); return list.filter(i => { const k = i.url.replace(/[?#].*$/, '').replace(/\/$/, ''); if (s.has(k)) return false; s.add(k); return true; }); };
+
+// ---- News briefing ----
+const sections = [];
+for (const [name, q] of NEWS) {
+  let items = await gdelt(q, '7d');
+  for (const f of (feeds.news || []).filter(f => f.verified && f.section === name)) items.push(...await rss(f));
+  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  sections.push({ name, items });
+}
+const total = sections.reduce((a, s) => a + s.items.length, 0);
+const briefing = {
+  updated: now.toISOString(), edition: today, nextUpdate: new Date(+now + 2 * 864e5).toISOString().slice(0, 10),
+  digest: [
+    `${total} education stories from the past 10 days across ${sections.filter(s => s.items.length).length} areas.`,
+    ...sections.filter(s => s.items.length).map(s => `${s.name}: ${s.items.length} stories; latest from ${s.items[0].source}.`)
+  ],
+  source: 'Headlines from the GDELT open news index and publishers\' own RSS feeds. Title, source, date and link only; read the full story at the source.',
+  sections
+};
+
+// ---- Opportunities (calls found in the news and opportunity feeds) ----
+let opps = [];
+for (const [, q] of OPPS) opps.push(...await gdelt(q, '14d'));
+for (const f of (feeds.scholarships || []).filter(f => f.verified)) opps.push(...await rss(f));
+opps = dedupe(opps).map(i => ({ ...i, deadline: deadlineOf(i.title), category: categorise(i.title) }))
+  .filter(i => i.date >= daysAgo(30) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 80);
+const opportunities = { updated: now.toISOString(), edition: today, items: opps, note: 'Calls change often. Always confirm eligibility and the current deadline on the official page. Expired calls are removed automatically.' };
+
+// Do not overwrite good data with nothing if every source failed this run.
+const prevB = existsSync('data/briefing.json') ? JSON.parse(readFileSync('data/briefing.json')) : null;
+if (total > 0 || !prevB) writeFileSync('data/briefing.json', JSON.stringify(briefing, null, 1) + '\n');
+else { prevB.sections.forEach(s => { s.items = s.items.filter(i => i.date >= daysAgo(10)); }); writeFileSync('data/briefing.json', JSON.stringify(prevB, null, 1) + '\n'); }
+const prevO = existsSync('data/opportunities.json') ? JSON.parse(readFileSync('data/opportunities.json')) : null;
+if (opps.length || !prevO) writeFileSync('data/opportunities.json', JSON.stringify(opportunities, null, 1) + '\n');
+else { prevO.items = prevO.items.filter(i => !expired(i) && i.date >= daysAgo(30)); writeFileSync('data/opportunities.json', JSON.stringify(prevO, null, 1) + '\n'); }
+
+// ---- RSS feed for subscribers ----
+const SITE = 'https://rj952.github.io/caribbean-learningos/';
+const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const B = JSON.parse(readFileSync('data/briefing.json')), O = JSON.parse(readFileSync('data/opportunities.json'));
+const entries = [
+  ...B.sections.flatMap(s => s.items.slice(0, 6).map(i => ({ ...i, cat: s.name }))),
+  ...O.items.slice(0, 20).map(i => ({ ...i, cat: 'Opportunity: ' + i.category }))
+].sort((a, b) => b.date.localeCompare(a.date));
+writeFileSync('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Caribbean LearningOS — Education Briefing</title><link>${SITE}#/news</link>
+<description>Education news across the Caribbean and the world, plus scholarship and funding calls. Updated every 48 hours.</description>
+<language>en</language><lastBuildDate>${now.toUTCString()}</lastBuildDate>
+${entries.map(i => `<item><title>${x(i.title)}</title><link>${x(i.url)}</link><guid isPermaLink="true">${x(i.url)}</guid><category>${x(i.cat)}</category><source url="${SITE}feed.xml">${x(i.source)}</source><pubDate>${new Date(i.date + 'T12:00:00Z').toUTCString()}</pubDate></item>`).join('\n')}
+</channel></rss>
+`);
+console.log(`Briefing: ${total} stories. Opportunities: ${O.items.length}. Feed: ${entries.length} items.`);
+}

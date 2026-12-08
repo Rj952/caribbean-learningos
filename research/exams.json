@@ -1,0 +1,1862 @@
+{
+ "accessed": "2026-12-08",
+ "copyrightNote": "Past papers, mark schemes and syllabuses are copyright of CXC or the respective ministries. This file records structure, official sources and paraphrased examiner findings only; no questions are reproduced.",
+ "bodies": [
+  {
+   "name": "CXC (Caribbean Examinations Council)",
+   "what": "Regional examining body offering CPEA (primary exit literacies), CCSLC (lower secondary), CSEC (Form 5), CAPE (Sixth Form; CAPE Associate Degrees), and CVQ (competency-based TVET). Runs the CXC Learning Hub (learninghub.cxc.org, single access point to teaching/learning/assessment resources), e-testing (demo e-tests at cxc.org/demo-etests), and is implementing a Reformed SBA Framework from 2026-27.",
+   "pastPapers": "CXC past papers: official e-copies sold via the CXC online store run with Macmillan (launched Nov 2014); free specimen papers are bundled inside many syllabuses on the CXC syllabus download page; free subject reports at cxc.org/subject-reports. Do not copy questions into the app; link out to official sources.",
+   "url": "https://www.cxc.org/",
+   "links": {
+    "downloadMaterials": "https://www.cxc.org/download-materials",
+    "syllabuses": "https://www.cxc.org/syllabus-downloads/",
+    "subjectReports": "https://www.cxc.org/subject-reports/",
+    "learningHub": "https://learninghub.cxc.org/",
+    "demoETests": "https://www.cxc.org/demo-etests/",
+    "studyGuidesOUP": "https://global.oup.com/education/content/secondary/series/cxc-study-guides/?view=ProductList&region=international",
+    "reformedSBAFAQ": "https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+   }
+  },
+  {
+   "name": "Ministry of Education, Skills, Youth and Information (Jamaica) - Student Assessment Unit",
+   "what": "Administers the National Assessment Programme: Grade One Individual Learning Profile, Grade 3 Diagnostic, Grade 4 Literacy and Numeracy, Primary Exit Profile (PEP).",
+   "pastPapers": "Free released PEP performance tasks (2019-2026) and test-preparation booklets at pep.moey.gov.jm/pep-past-papers/; printed prep publications issued to Grade 4-6 students.",
+   "url": "https://pep.moey.gov.jm/"
+  },
+  {
+   "name": "Ministry of Education, Trinidad and Tobago - Examinations Unit / Division of Educational Research and Evaluation",
+   "what": "Administers the Secondary Entrance Assessment (SEA) and national learning assessments (TTNLA).",
+   "pastPapers": "Free SEA past papers (2021-2025), specimen papers and assessment frameworks on the MoE Primary School Resources page.",
+   "url": "https://moe.gov.tt/?p=2433"
+  },
+  {
+   "name": "Ministry of Educational Transformation, Barbados",
+   "what": "Administers the BSSEE (11-Plus), ending after 2027; replacement 50/50 continuous-assessment and standardised-test placement system from 2028.",
+   "pastPapers": "Past papers (2001-2014) and English/Mathematics workbooks sold by the Ministry's Examinations and Assessment Section (copyright protected).",
+   "url": "https://gisbarbados.gov.bb/blog/common-entrance-workbooks-still-available/"
+  }
+ ],
+ "exams": [
+  {
+   "id": "csec-math",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Mathematics",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (1 mark each); modular sittings: 20 items per module",
+     "duration": "1 h 30 min (regular sitting)",
+     "weight": "30%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "9 compulsory structured questions (3 per module)",
+     "duration": "2 h 30 min (regular sitting)",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "One project, report max 1000 words, groups of up to 6, marked out of 30",
+     "weight": "20% per Grid A (syllabus format section states 30% - internal inconsistency)"
+    },
+    {
+     "component": "Paper 032 (alternative to SBA)",
+     "format": "3 optional questions (one per module), answer one, 20 marks",
+     "duration": "1 h"
+    }
+   ],
+   "sba": "One project (report up to 1000 words; groups of no more than 6); teacher-marked, CXC-moderated; submitted online as a single document. Required for the first micro-credential (module) taken.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Mathematics-AmendedOct2025.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Misreading instructions (e.g., giving coordinates when a value was asked, or a number when an equation was required)",
+    "Weak probability and statistics: giving counts instead of probabilities, confusing mode with modal class, not ordering data before finding the median",
+    "Algebraic/procedural slips such as dropping terms, using simple instead of compound interest, missing solutions",
+    "Measuring angles with a protractor instead of constructing them; misapplying circle theorems",
+    "Difficulty with matrix multiplication/inverses and simplifying vector expressions"
+   ],
+   "recommendations": [
+    "Train candidates to read closely and answer exactly what is asked",
+    "Drill core procedures (compound interest, median, cumulative frequency) with step checks",
+    "Practise constructions with correct instruments and stated reasons",
+    "Give regular multi-step practice with matrices, vectors and functions",
+    "Insist on full working to earn method marks and check reasonableness of answers"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Revised modular syllabus effective for examinations from May-June 2027 (replaces CXC 05/O/SYLL 08). The 2025 report describes the pre-2027 format (Paper 032 then had 2 compulsory questions, 40 marks). Syllabus weighting figures are internally inconsistent; confirm with CXC. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-english-a",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "English A",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (20 per module), 60 marks",
+     "duration": "1 h 30 min",
+     "weight": "25%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "Structured and essay questions, 120 marks: each module has a 10-mark summary plus a 30-mark writing task (exposition; short story with choice of two; essay)",
+     "duration": "2 h 45 min",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA) or Paper 032",
+     "format": "60 marks; Paper 032 for private candidates",
+     "duration": "Paper 032: 2 h",
+     "weight": "25%"
+    }
+   ],
+   "sba": "Portfolio on a group-chosen, teacher-approved topic/theme plus an oral presentation; one SBA is credited for both English A and English B; must be done for the first micro-credential taken.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-English-Syllabus-Revised-2025.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Summaries lift text from the passage instead of paraphrasing, or distort main ideas",
+    "Responses exceed word limits and bury main points",
+    "Wrong genre in creative writing (expository instead of narrative); telling rather than showing",
+    "Informal/conversational register in argumentative essays",
+    "Weak grammar and mechanics (agreement, tense, run-ons, punctuation)"
+   ],
+   "recommendations": [
+    "Practise paraphrase and summary regularly, planning and editing to fit word limits",
+    "Teach paragraphing and clear essay structure",
+    "Teach each genre explicitly using a process approach with peer review",
+    "Contrast formal Standard English with colloquial/regional usage; encourage wide reading",
+    "Follow the syllabus and mark scheme closely, especially for SBA"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Revised English syllabus effective for examinations from May-June 2027 (replaces CXC 01/G/SYLL 15). The 2025 report describes the earlier format (Paper 02 in four sections: summary, expository, narrative, argumentative). CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-english-b",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "English B (Literature)",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (20 per module, 10 per stimulus), 60 marks",
+     "duration": "2 h",
+     "weight": "25%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "Essay questions, 120 marks: Drama (choose 1 of 2, 40 marks), Poetry (choose 1 of 2, 40 marks), Prose Fiction (choose 1 of 4, 40 marks)",
+     "duration": "2 h 15 min",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA) or Paper 032",
+     "format": "60 marks; Paper 032 for private candidates",
+     "duration": "Paper 032: 2 h",
+     "weight": "25%"
+    }
+   ],
+   "sba": "Shared English SBA portfolio with oral presentation (credited for both English A and B).",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-English-Syllabus-Revised-2025.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2023CSECMayJuneEnglishBSubjectReport.pdf",
+   "reportYear": "May-June 2023 (latest English B report located)",
+   "weaknesses": [
+    "Not understanding command terms such as main idea, appropriateness, effectiveness, outline",
+    "Naming literary devices without explaining their effect; generic claims without textual support",
+    "Misreading texts (e.g., persona or message of a cartoon)",
+    "Weak paragraphing; SBA reports over word limits or missing required elements",
+    "Off-target answers on oral presentation delivery factors"
+   ],
+   "recommendations": [
+    "Teach key command terms explicitly with model answers",
+    "Explain how each technique creates its effect, with evidence",
+    "Teach basic paragraph construction for prose responses",
+    "Have students define one specific audience and explain its interest",
+    "Follow SBA rubrics and word limits; cite artefacts and sources; keep creative work original"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Prescribed texts change on a cycle; check the current text list in the syllabus/CXC notices. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-pob",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Principles of Business",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "5 compulsory structured-essay questions, 20 marks each, 100 marks (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Single guided research project, 40 marks (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 032 (alternative to SBA)",
+     "format": "Case study, 40 marks (per 2025 subject report)"
+    }
+   ],
+   "sba": "Guided research project for school candidates (per 2025 report).",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJunePrinciplesOfBusinessSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Confusing related terms (public vs private limited companies; functions vs characteristics of money)",
+    "Answers too brief - points named but not developed",
+    "Misreading what is asked (e.g., listing transport types instead of the most suitable mode)",
+    "Weak grasp of insurance and contract principles and span of control",
+    "Defining a term by repeating it"
+   ],
+   "recommendations": [
+    "Use diagrams and graphic organisers for categories",
+    "Use case studies and scenarios to practise application",
+    "Invite resource persons (e.g., insurance agents)",
+    "Practise past papers and sorting/matching activities",
+    "Teach command words (outline, explain, describe) and full-question reading"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Current syllabus PDF URL not located; structure taken from the CXC 2025 subject report (durations and % weights not verified). CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-poa",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Principles of Accounts",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (per 2024 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "Problem solving: 5 compulsory questions, 20 marks each, 100 marks (per 2024 subject report)"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "School-Based Assessment"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Alternative to SBA for private candidates"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2024CSECJunePrinciplesofAccountsSubjectReport.pdf",
+   "reportYear": "May-June 2024",
+   "weaknesses": [
+    "Cash book: missing headings, overdrafts on the wrong side, discounts left as percentages",
+    "Bank reconciliation started from the wrong record; timing differences treated alike",
+    "Reducing-balance depreciation errors that carry into net profit",
+    "Production budgets ignoring closing-inventory policy; opening/closing inventory reversed",
+    "Asset disposals not recorded correctly (book value and profit)"
+   ],
+   "recommendations": [
+    "Always include headings on statements and ledger accounts",
+    "Teach cash book debit/credit sides and overdrafts",
+    "Drill percentage/discount calculations to dollar amounts",
+    "Practise several reconciliation methods, including overdrafts and both timing differences",
+    "Read instructions carefully and tailor answers"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Newer January 2025/2026 reports also exist on cxc.org. Current syllabus PDF URL not located; durations/weights not verified. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-hsb",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Human and Social Biology",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (20 per module), 1 mark each",
+     "duration": "1 h 15 min (regular)",
+     "weight": "30%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 compulsory structured questions (2 per module), 90 raw marks",
+     "duration": "2 h (regular)",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Written case study on a health issue in a named Caribbean territory, 40 raw marks",
+     "duration": "1 h 15 min",
+     "weight": "20%"
+    }
+   ],
+   "sba": "Formative guided research project on a health/environmental issue (data in at least two forms, analysis, recommendations, reflection), marked out of 40; per the amended syllabus it does not count toward the final grade - Paper 032 is the graded component.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Human-and-Social-Biology-Syllabus-Amended-2026.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2026JanuaryHumanAndSocialBiologySubjectReport.pdf",
+   "reportYear": "January 2026",
+   "weaknesses": [
+    "Shaky definitions (genetic engineering, vectors, enzyme action)",
+    "Difficulty reading graphs/case-study data; opinion-based conclusions",
+    "Not linking processes (hormonal control, nephron function, gas exchange)",
+    "Vague, non-specific answers",
+    "Weak research skills in Paper 032: problem statements, aims, sampling, graphs"
+   ],
+   "recommendations": [
+    "Learn precise terminology from syllabus objectives",
+    "Practise interpreting graphs and case data; base conclusions on evidence",
+    "Give specific, detailed answers",
+    "Practise writing problem statements and objectives from everyday settings",
+    "Practise sampling choices and graph construction (scales, labels, titles)"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Amended syllabus (replaces CXC 35/G/SYLL 21); the cover appears to show 'effective for examinations from May-June 2028' - confirm. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-biology",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Biology",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items",
+     "duration": "1 h 15 min",
+     "weight": "60 of 200 raw marks"
+    },
+    {
+     "component": "Paper 02",
+     "format": "1 compulsory data-analysis question, 2 structured questions, 3 extended-response questions",
+     "duration": "2 h 30 min",
+     "weight": "100 of 200 raw marks"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Practical workbook; Experimental Skills and Analysis & Interpretation",
+     "weight": "40 of 200 raw marks"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Alternative to SBA for private candidates",
+     "duration": "2 h 10 min"
+    }
+   ],
+   "sba": "At least 18 practicals over two years (incl. ecology, osmosis/diffusion, photosynthesis/respiration, food tests, genetics); each skill except Drawing assessed at least twice; Year-2 investigative project; marks submitted to CXC by 30 April.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-BIOLOGY-SYLLABUS-Amended-2017.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneBiologySubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Vague explanations and incorrect terminology",
+    "Confusing related terms (bronchiole/bronchus, diffusion/osmosis; turgid/flaccid applied to animal cells)",
+    "Weak genetics: constructing crosses, defining allele and gene",
+    "Poor drawing, labelling, magnification and graph skills",
+    "Misreading questions (aims vs hypotheses; physical vs social effects)"
+   ],
+   "recommendations": [
+    "More formative assessment with students explaining in their own words",
+    "Teach genetics earlier to allow practice time",
+    "More hands-on work: field trips, sampling, dissections, labs",
+    "Practise biological drawings, graphs and spelling of terms",
+    "Use correct scientific terminology"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus effective from May-June 2015 (amended 2017). CXC says the SBA reform for Sciences takes effect May-June 2028; a newer syllabus may be issued. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-chemistry",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Chemistry",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 compulsory multiple-choice items, 60 marks (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 structured/extended-essay questions (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Laboratory-based SBA"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Alternative to SBA, 3 questions (per 2025 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneChemistrySubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Describing taste/pH when formal definitions of acids/alkalis are required",
+    "Observations that do not match the test; confusing solution and precipitate",
+    "Errors in formulae, charges, state symbols and half-equations",
+    "Calculation/unit errors (minutes vs seconds in charge; molar mass; graph scales)",
+    "Misconceptions about bonding and electrode polarity"
+   ],
+   "recommendations": [
+    "Regular practice writing balanced equations and half-equations with state symbols",
+    "Treat negative results as valid observations; use precise terms",
+    "Build graphing skills (scales, best-fit lines)",
+    "More hands-on labs (electrolysis, gas tests, qualitative analysis)",
+    "Use comparison tables to link bonding type to properties"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Current syllabus PDF URL not located; durations/weights not verified. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-physics",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Physics",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "CXC subject page lists five sections: Mechanics; Thermal Physics and Kinetic Theory; Waves and Optics; Electricity and Magnetism; Physics of the Atom (https://www.cxc.org/subject/physics-csec/). Paper structure, syllabus PDF and latest subject report NOT verified in this research pass. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-integrated-science",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Integrated Science",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (20 per module)",
+     "duration": "1 h 15 min (regular)",
+     "weight": "29%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "Up to 6 compulsory structured questions (2 per module: one 20-mark practical/investigative, one 15-mark)",
+     "duration": "2 h 30 min (regular)",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Laboratory/field practicals recorded in a lab notebook, 45 marks (15 per module)",
+     "weight": "21%"
+    },
+    {
+     "component": "Paper 032 (alternative to SBA)",
+     "format": "3 compulsory questions (25-mark practical, 15, 10)",
+     "duration": "2 h 10 min",
+     "weight": "21%"
+    }
+   ],
+   "sba": "Practical lab and field work recorded in a notebook; SBA or Paper 032 must be attempted at the first sitting and is required for the first micro-credential.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Integrated-Science-AmendedOct2025.pdf",
+   "notes": "Amended Oct 2025 syllabus states it is effective for examinations from May-June 2025 (modular). Latest subject report not located in this pass. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ]
+  },
+  {
+   "id": "csec-social-studies",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Social Studies",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "CXC lists a revised CSEC Social Studies syllabus on its syllabus-download page, but the PDF URL and paper structure were not verified in this pass; no recent subject report located. A CXC e-SBA cover sheet (Jan 2025) exists: https://www.cxc.org/wp-content/uploads/2018/11/CSEC_SocStud_CoverSheetForESBA_Fillable_Jan2025.pdf. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-it",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Information Technology",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus PDF, structure and latest CSEC IT subject report not verified in this pass (CAPE IT reports are available on cxc.org). CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-caribbean-history",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Caribbean History",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (20 per module)",
+     "duration": "1 h 15 min (regular)",
+     "weight": "30%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 optional questions, 2 per module, 25 marks each; answer one per module (short-answer, stimulus-based extended essay, extended essay)",
+     "duration": "2 h (regular)",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 032",
+     "format": "5 compulsory short-answer questions based on the candidate's own research, 36 marks; all candidates at first sitting",
+     "duration": "2 h",
+     "weight": "20%"
+    }
+   ],
+   "sba": "Formative research project (topic as a statement, 2-3 research questions, rationale, bibliography; 1000-1200 words), not counted toward the grade under the revised syllabus.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Caribbean-History-Syllabus-Revised-2026.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CaribbeanHistorySubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Underdeveloped answers: points listed but not explained",
+    "Misreading time period, perspective or command word",
+    "Knowledge gaps (e.g., French amelioration, service industries, policy vs programme)",
+    "Weak essay structure and missing topic sentences",
+    "SBA plagiarism and unreferenced AI use; topics too broad or outside syllabus period"
+   ],
+   "recommendations": [
+    "Use maps, timelines and quizzes for names, dates and places",
+    "Plan extended answers (point plus developed support)",
+    "Scaffold list/explain/analyse tasks with stimulus material",
+    "Use wider and primary sources; include French and Dutch perspectives",
+    "Require original, referenced SBA work on narrow, time-bound topics"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Revised syllabus effective for examinations from May-June 2028; the 2025 report describes the earlier format (Paper 02 in sections A-C; Paper 032 with 5 source-based questions). CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-geography",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Geography",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 compulsory multiple-choice items, 60 marks",
+     "duration": "1 h 30 min",
+     "weight": "30%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "4 compulsory constructed-response questions, 25 marks each: map reading, natural systems, human systems, integration",
+     "duration": "2 h 30 min",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Field study report, max 1000 words, 40 marks",
+     "weight": "20%"
+    },
+    {
+     "component": "Paper 032 (alternative to SBA)",
+     "format": "6 compulsory short-answer questions, 40 marks",
+     "duration": "1 h 45 min",
+     "weight": "20%"
+    }
+   ],
+   "sba": "Field study report (max 1000 words excl. strategy sheet, illustrations, tables, appendices), due to CXC by 30 April; teacher-assessed, CXC-moderated.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Geography-Syllabus.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneGeographySubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Weak map reading (key units, six-figure grid references, site)",
+    "Processes listed rather than explained (karst, agricultural degradation)",
+    "Confusing terms (global warming vs greenhouse effect; mode vs median)",
+    "Difficulty with explain how/why questions",
+    "SBA: weak justification of study area, poor graphs, new information in conclusions"
+   ],
+   "recommendations": [
+    "Sustained practice with real printed topographic maps",
+    "Fieldwork, diagrams and student-made notes to link processes to landforms",
+    "Case studies, inquiry tasks and concept maps for higher-order thinking",
+    "Teach students to expand points and use command verbs correctly",
+    "Teach graph conventions (bar vs histogram, line, pie)"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus effective for examinations from May-June 2017 (revised 2015). CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-spanish",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Spanish",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 compulsory multiple-choice items: Listening (Part A) and Reading (Part B) (per 2025 subject report)",
+     "weight": "25% (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "4 compulsory questions, 100 marks: directed situations, letter (130-150 words), contextual dialogue, reading comprehension (per 2025 subject report)",
+     "weight": "42% (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 03 (Oral)",
+     "format": "Responses to English prompts, reading aloud, guided conversation (per 2025 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneSpanishSubjectReport-.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Spelling and accent errors that change meaning",
+    "Verb conjugation, subjunctive, preterite/imperfect, ser/estar and agreement errors",
+    "Over-long answers with preambles that introduce errors",
+    "Omitting required details (reason, time, place)",
+    "Limited vocabulary/idioms and weak reading of English cues"
+   ],
+   "recommendations": [
+    "Practise past CXC papers, identifying the language function each item requires",
+    "Teach grammar within everyday themes",
+    "Targeted spelling/accent drills; build vocabulary and idioms",
+    "Keep answers short and direct",
+    "Use more Spanish in class plus audio/native-speaker exposure"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Current syllabus PDF and SBA details not verified; structure from the CXC 2025 subject report."
+  },
+  {
+   "id": "csec-agri-science",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Agricultural Science (Single and Double Award)",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items, 60 marks (20 per profile); SA and DA (per 2024 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 compulsory structured-essay questions, 10 marks each; SA and DA (per 2024 subject report)"
+    },
+    {
+     "component": "Paper 03",
+     "format": "6 compulsory structured-essay questions on Sections E and F; Double Award only (per 2024 subject report)"
+    },
+    {
+     "component": "SBA",
+     "format": "School-Based Assessment (per 2024 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2024CSECJuneAgriculturalScienceSubjectReport.pdf",
+   "reportYear": "May-June 2024",
+   "weaknesses": [
+    "Confusing related terms (fixed vs variable costs, gross margin vs net profit, genotype vs phenotype)",
+    "Repeating the question stem or vague answers",
+    "Partial answers in genetics",
+    "Weak applied calculations and reasoning",
+    "Poor spelling of agricultural/biological terms"
+   ],
+   "recommendations": [
+    "Teach topics fully and in logical order (e.g., the complete marketing chain)",
+    "Use real examples and case studies (costs, SWOT)",
+    "Start practical crop/livestock work from Form 4",
+    "Plenty of Punnett-square practice",
+    "Emphasise correct spelling and terminology"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Current syllabus PDF, durations and weights not verified; structure from the CXC 2024 subject report."
+  },
+  {
+   "id": "csec-edpm",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Electronic Document Preparation and Management (EDPM)",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items, 60 marks; administered online only",
+     "duration": "1 h 30 min",
+     "weight": "20%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "4 questions (letters, manuscripts, tables, reports, business forms, displays), 120 marks",
+     "duration": "2 h 10 min",
+     "weight": "40%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Research assignment (60 marks) + portfolio of 9 samples (85 marks), 145 marks",
+     "weight": "40%"
+    },
+    {
+     "component": "Paper 032 (alternative to SBA)",
+     "format": "2 scenario-based questions, 95 marks",
+     "duration": "1 h 50 min per Regulations section (Format section says 2 h)"
+    }
+   ],
+   "sba": "Research paper max 1000 words (groups up to 3, with permission letter and data-collection tools) plus presentation; portfolio of nine samples (e.g., ruled tabulation, financial document, display, legal work, presentation, database, mail merge).",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-EDPM-Syllabus-Revised-2024.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEDPMSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Keyboarding speed and accuracy below requirement",
+    "Ignoring paper size, margins, spacing, fonts",
+    "Misreading printer's correction marks and instructions",
+    "Documents not mailable (date formats, footers, subject lines, logos)",
+    "Wrong tool choice (word processor instead of spreadsheet; hand-drawn checkboxes)"
+   ],
+   "recommendations": [
+    "Regular timed typing drills",
+    "Set page layout before keying; use print preview",
+    "Checklists and rubrics for self/peer review",
+    "Model templates and video tutorials",
+    "Read the full question and follow instructions"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus effective for examinations from May-June 2026; Paper 01 is e-tested. CXC Reformed SBA Framework (from 2026-27 academic year): practical subjects keep SBA; non-practical subjects move to an Alternate Paper 032 sat under exam conditions. CSEC transition: May-June 2027 schools choose SBA or Paper 032 for all their subjects; from May-June 2028 each subject is SBA-only or Paper 032-only. Check which group this subject falls in. Source: https://www.cxc.org/wp-content/uploads/2018/11/Understanding-the-Reformed-SBA-Framework-FAQs.pdf"
+  },
+  {
+   "id": "csec-technical-drawing",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Technical Drawing",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "Option A Building Drawing or Option B Mechanical Engineering Drawing: Section I working/assembly drawing; Section II sketch and design (Q2 = 30 marks) (per 2025 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneTechnicalDrawingSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Misreading the task (floor plan instead of foundation plan)",
+    "Confusing sections and elevations; views not aligned orthographically",
+    "Poor line weights, hatching; unreadable CAD output",
+    "Isometric submitted when oblique required",
+    "Missing/incorrect fasteners and parts lists"
+   ],
+   "recommendations": [
+    "Teach accurate question interpretation",
+    "Guided practice on plan types and sections vs elevations",
+    "Reinforce line conventions, hatching, scale",
+    "Teach CAD saving/printing to readable PDF",
+    "More time on sketch-and-design and pictorial drawing"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus PDF, durations, weights and SBA not verified; structure from the 2025 subject report."
+  },
+  {
+   "id": "csec-fnh",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Food, Nutrition and Health",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 01",
+     "format": "60 multiple-choice items, 1 mark each (per 2023 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 compulsory structured-essay questions, 16 marks each (per 2023 subject report)"
+    },
+    {
+     "component": "SBA",
+     "format": "3 practical assignments and a portfolio, 60 marks (per 2023 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2023CSECMayJuneFoodNutritionAndHealthSubjectReport.pdf",
+   "reportYear": "May-June 2023",
+   "weaknesses": [
+    "Misreading scope (individual vs regional impacts)",
+    "Vague definitions missing key terms",
+    "Confusing preservation with cooking methods",
+    "Mixing up related terms (cover vs menu card)",
+    "Gaps in procedures and energy-efficiency practice"
+   ],
+   "recommendations": [
+    "Teach precise definitions",
+    "Train careful question reading",
+    "Use correct names consistently",
+    "Cover all syllabus sections and link theory to practicals",
+    "Reinforce energy conservation in practical work"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus PDF, durations and weights not verified; structure from the 2023 subject report."
+  },
+  {
+   "id": "csec-industrial-technology",
+   "exam": "CSEC",
+   "jurisdiction": "Regional",
+   "subject": "Industrial Technology",
+   "level": "Secondary",
+   "grade": "Form 5 / Grade 11",
+   "structure": [
+    {
+     "component": "Paper 02 (Option B: Mechanical Engineering Technology)",
+     "format": "5 compulsory structured-essay questions from four syllabus sections; one of three papers (per 2022 subject report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/SiteAssets/syllabusses/CSEC/CSECIndustrialTechnologySyllabus.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2022CSECMayJuneIndustrialTechnology-MechanicalEngineeringTechnologySubjectReport.pdf",
+   "reportYear": "May-June 2022 (Mechanical Engineering Technology option)",
+   "weaknesses": [
+    "Cannot identify labelled diagram parts",
+    "Misreading questions (casting vs lathe work)",
+    "Weak stress/strain and Young's modulus calculations",
+    "Confusing conduction and convection",
+    "Weak gear-train/screw-cutting calculations and keys"
+   ],
+   "recommendations": [
+    "Put more emphasis on exam preparation",
+    "Teach topics in greater depth, especially newer topics"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Options include Building, Electrical and Mechanical Engineering Technology. Syllabus link is an older CXC-hosted file; check syllabus-downloads for the current version. Most fields unverified."
+  },
+  {
+   "id": "cape-caribbean-studies",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Caribbean Studies",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth (Grades 12-13)",
+   "structure": [
+    {
+     "component": "Modules",
+     "format": "1 Caribbean Society and Culture; 2 Issues in Caribbean Development; 3 Investigating Issues in the Caribbean (single 1-unit subject)"
+    },
+    {
+     "component": "Paper 01",
+     "format": "45 compulsory multiple-choice items (15 per module)",
+     "duration": "1 h 30 min",
+     "weight": "27%"
+    },
+    {
+     "component": "Paper 02",
+     "format": "4 compulsory essays (Sections A-D; A,B = 20 marks; C,D = 30 marks)",
+     "duration": "3 h",
+     "weight": "33%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Research project, max 1500 words, marked out of 60",
+     "weight": "40%"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Case study (compulsory) + 1 of 2 structured questions, 30 marks each",
+     "duration": "1 h 30 min",
+     "weight": "40%"
+    }
+   ],
+   "sba": "Research report on one syllabus theme (Introduction, Literature Review, Data Collection, Presentation/Analysis, Discussion, Conclusions/Limitations/Recommendations); group work encouraged; teacher-marked, CXC-moderated.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CAPE-Caribbean-Studies-Syllabus-Amended-October-2023.pdf",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CAPEJuneCaribbeanStudiesSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Describing hybridisation without showing how it challenges plural society theory",
+    "Weak economic/trade concepts; confusing CARICOM with CARIFORUM",
+    "Drifting off the question focus (e.g., to anti-poverty measures)",
+    "Discussing development generally instead of the specific social-justice challenges asked",
+    "Ignoring command words (describe vs discuss)"
+   ],
+   "recommendations": [
+    "Learn command words: 20-mark descriptive vs 30-mark two-sided discussion",
+    "Strengthen economic concepts and their application",
+    "Keep answers on the precise angle asked (inferred from examiner commentary)"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Compulsory in all CAPE Associate Degrees. Syllabus CXC A1/U1/12 effective from 2013, amended Oct 2023 (Paper 032 topics added for 2025). Reform group under the Reformed SBA Framework (from May-June 2027) not verified."
+  },
+  {
+   "id": "cape-communication-studies",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Communication Studies",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "structure": [
+    {
+     "component": "Modules",
+     "format": "1 Gathering and Processing of Information; 2 Language and Community; 3 Speaking and Writing"
+    },
+    {
+     "component": "Paper 01",
+     "format": "45 multiple-choice items, first seven are listening comprehension; weighted to 90 (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "3 compulsory essay-type questions, one per module, 25 marks each; weighted to 150 (per 2025 subject report)"
+    },
+    {
+     "component": "Paper 031 / 032",
+     "format": "School-Based Assessment / alternative for private candidates"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CAPEJuneCommunicationStudiesSubjectReport.pdf",
+   "reportYear": "May-June 2025",
+   "weaknesses": [
+    "Too-brief statements of writer's purpose and message",
+    "Vague explanations of how a technique works",
+    "Simplistic credibility judgements (statistics/recency alone)",
+    "Cannot name or exemplify Creole English grammatical features",
+    "Weak promotional strategies and timetables"
+   ],
+   "recommendations": [
+    "Explain purpose/message in full sentences",
+    "Explain precisely how a technique achieves its purpose",
+    "Teach source-based credibility evaluation",
+    "Ground students in Caribbean Creole English syntax with textual examples",
+    "Practise all task types, including timetabling"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Compulsory in all CAPE Associate Degrees. Syllabus PDF and durations/weights not verified."
+  },
+  {
+   "id": "cape-management-of-business",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Management of Business",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "structure": [
+    {
+     "component": "Unit 1 modules",
+     "format": "Business and its Environment; Management of People; Business Finance and Financial Decision-Making"
+    },
+    {
+     "component": "Unit 2 modules",
+     "format": "Production and Operations Management; Fundamentals of Marketing; Small Business Management"
+    },
+    {
+     "component": "Paper 01 (each Unit)",
+     "format": "45 multiple-choice items (15 per module)",
+     "duration": "1 h 15 min",
+     "weight": "30%"
+    },
+    {
+     "component": "Paper 02 (each Unit)",
+     "format": "3 compulsory structured/extended-response questions, 25 marks each",
+     "duration": "2 h 30 min",
+     "weight": "50%"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Quantitative research project up to 1500 words, marked out of 60",
+     "weight": "20%"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Case study, 3 compulsory questions, 20 marks each",
+     "duration": "1 h 30 min",
+     "weight": "20%"
+    }
+   ],
+   "sba": "Individual or group (max 4) quantitative research project using primary/secondary data; electronic submission; APA referencing; score may be transferred between Units and reused within two years.",
+   "syllabusUrl": "https://www.cxc.org/wp-content/uploads/2018/11/CAPE-Management-of-Business-Syllabus-Amended-2024.pdf",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus CXC A24/U2/22 effective from May-June 2024. Latest subject report not reviewed in this pass."
+  },
+  {
+   "id": "cape-accounting",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Accounting",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "structure": [
+    {
+     "component": "Unit 1 modules",
+     "format": "Accounting Theory, Recording and Control Systems; Preparation of Financial Statements; Financial Reporting and Interpretation (per 2025 Unit 1 report)"
+    },
+    {
+     "component": "Paper 01",
+     "format": "45 multiple-choice items (15 per module) (per 2025 report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "3 compulsory questions, one per module, computations and short essays (per 2025 report)"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Teacher-marked, CXC-moderated; max 60 (per 2025 report)"
+    },
+    {
+     "component": "Paper 032",
+     "format": "Alternative to SBA for private candidates"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CAPEJuneAccountingUnit1SubjectReport.pdf",
+   "reportYear": "May-June 2025 (Unit 1)",
+   "weaknesses": [
+    "Mixing up accrual and cash accounting",
+    "Generic answers on user needs; confusing internal and external auditors",
+    "Weak grasp of the accounting cycle order",
+    "Calculation errors in depreciation, prepayments, accruals, working capital; too little working",
+    "Missing capital redemption reserve; mishandled redemption premiums"
+   ],
+   "recommendations": [
+    "Use timelines, flowcharts and scenarios for accruals and the cycle",
+    "Extensive step-by-step practice on adjustments and share capital",
+    "Show detailed working",
+    "Teach from IFRS for SMEs and IESBA framework with current examples",
+    "Prioritise understanding over memorised past-paper answers; timed practice"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "CXC lists CAPE Accounting as revised on its syllabus page; revised syllabus details not verified. For private candidates (from 2023) Paper 032 focuses on financial reporting in partnerships (CXC syllabus updates page)."
+  },
+  {
+   "id": "cape-sociology",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Sociology",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "structure": [
+    {
+     "component": "Paper 01 (Unit 1)",
+     "format": "45 compulsory multiple-choice items, 15 per module, 2 marks each, 90 marks (per 2023 Unit 1 report)",
+     "weight": "30% (per 2023 report)"
+    },
+    {
+     "component": "Paper 02 (Unit 1)",
+     "format": "3 compulsory essays, one per module, 25 marks each (per 2023 report)",
+     "duration": "2 h 30 min (per 2023 report)",
+     "weight": "50% (per 2023 report)"
+    },
+    {
+     "component": "Paper 03 (SBA)",
+     "format": "Research project, teacher-marked, CXC-moderated (per 2023 report)",
+     "weight": "20% (per 2023 report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2023CAPEMayJuneSociologySubjectReportUnit1.pdf",
+   "reportYear": "May-June 2023 (Unit 1)",
+   "weaknesses": [
+    "Textbook answers with little Caribbean application",
+    "Parts of questions left unanswered; weak interactionist perspective",
+    "Caribbean theorists rarely used",
+    "SBA aims/objectives confused or unmeasurable; weak data presentation",
+    "Literature reviews written as annotated bibliographies; poor referencing"
+   ],
+   "recommendations": [
+    "More essay decoding and writing practice",
+    "Use Caribbean theorists, recent regional data and local examples",
+    "Supervise SBA from topic selection to final draft",
+    "Teach CXC/CAPE referencing format",
+    "One general aim and three measurable objectives for SBA"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Structure from 2023 subject report; current syllabus not verified."
+  },
+  {
+   "id": "cape-computer-science",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Computer Science",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "structure": [
+    {
+     "component": "Unit 1 modules",
+     "format": "Computer Architecture; Problem-Solving with Computers; Programming (per 2025 Unit 1 report)"
+    },
+    {
+     "component": "Paper 01",
+     "format": "45 multiple-choice items (15 per module), max 90 (per 2025 report)"
+    },
+    {
+     "component": "Paper 02",
+     "format": "6 compulsory structured questions (2 per module), max 150 (per 2025 report)"
+    },
+    {
+     "component": "Paper 031 (SBA)",
+     "format": "Project, marked out of 60 (per 2025 report)"
+    },
+    {
+     "component": "Paper 032",
+     "format": "7 case-study questions, 60 marks (per 2025 report)"
+    }
+   ],
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "reportUrl": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CAPEJuneComputerScienceUnit1SubjectReport.pdf",
+   "reportYear": "May-June 2025 (Unit 1)",
+   "weaknesses": [
+    "Unclear on command words (justify, select, review)",
+    "Writing Pascal/pseudocode instead of C; missing symbols",
+    "Syntax errors in initialisation, file handling, loops",
+    "Poor flowchart conventions",
+    "Gaps on character sets, primary logic gates, clock speed, assembly operand order"
+   ],
+   "recommendations": [
+    "Teach and practise command words",
+    "Write and test code in the required language",
+    "Practise flowchart conventions",
+    "Show every calculation step",
+    "Reinforce logic gates, assembly order, file handling and loops"
+   ],
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Syllabus PDF, durations and weights not verified."
+  },
+  {
+   "id": "cape-pure-math",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Pure Mathematics",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "structure": [
+    {
+     "component": "Units/modules",
+     "format": "Unit 1 Algebra, Geometry and Calculus (Basic Algebra and Functions; Trigonometry, Geometry and Vectors; Calculus I). Unit 2 Complex Numbers, Analysis and Matrices (Complex Numbers and Calculus II; Sequences, Series and Approximations; Counting, Matrices and Differential Equations). (CXC subject page https://www.cxc.org/subject/pure-mathematics-cape/)"
+    }
+   ],
+   "notes": "Paper structure, syllabus PDF and latest subject report NOT verified in this research pass. Revised syllabus first examined May-June 2023 (CXC syllabus updates page)."
+  },
+  {
+   "id": "cape-biology",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Biology",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Paper structure, syllabus PDF and latest subject report NOT verified in this research pass."
+  },
+  {
+   "id": "cape-entrepreneurship",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Entrepreneurship",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Paper structure, syllabus PDF and latest subject report NOT verified in this research pass. CXC lists CAPE Entrepreneurship as revised; SBA industry list amended from May-June 2023."
+  },
+  {
+   "id": "cape-digital-media",
+   "exam": "CAPE",
+   "jurisdiction": "Regional",
+   "subject": "Digital Media",
+   "level": "Post-secondary / Sixth Form",
+   "grade": "Lower/Upper Sixth",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/",
+   "pastPaperSources": [
+    {
+     "title": "CXC syllabus downloads (syllabuses; many include free specimen papers and mark schemes)",
+     "url": "https://www.cxc.org/syllabus-downloads/",
+     "free": true
+    },
+    {
+     "title": "CXC subject reports (free)",
+     "url": "https://www.cxc.org/subject-reports/",
+     "free": true
+    }
+   ],
+   "notes": "Paper structure, syllabus PDF and latest subject report NOT verified in this research pass."
+  },
+  {
+   "id": "cxc-cpea",
+   "exam": "CPEA",
+   "jurisdiction": "Regional",
+   "subject": "Caribbean Primary Exit Assessment",
+   "level": "Primary",
+   "grade": "End of primary",
+   "notes": "Assesses four literacies rather than subjects: mathematical, language, civic and scientific (https://www.cxc.org/examinations/cpea/). Component weights/structure not verified.",
+   "syllabusUrl": "https://www.cxc.org/examinations/cpea/"
+  },
+  {
+   "id": "cxc-ccslc",
+   "exam": "CCSLC",
+   "jurisdiction": "Regional",
+   "subject": "Caribbean Certificate of Secondary Level Competence",
+   "level": "Lower secondary",
+   "grade": "Forms 1-3 / Grades 7-9 (typical)",
+   "notes": "Offered since 2007. Core subjects: Digital Literacy, English, Integrated Science, Mathematics, Modern Languages, Social Studies; English and Mathematics required plus three others. Grades: Master (75-100), Competent (50-74), Developing Competence (0-49). CXC page gives two inconsistent completion rules (5 subjects within 5 years vs Competent in 5 within 3 years). https://www.cxc.org/examinations/ccslc/",
+   "syllabusUrl": "https://www.cxc.org/syllabus-downloads/"
+  },
+  {
+   "id": "cxc-cvq",
+   "exam": "CVQ",
+   "jurisdiction": "Regional",
+   "subject": "Caribbean Vocational Qualification",
+   "level": "Secondary / TVET",
+   "grade": "Levels 1-2 in schools",
+   "notes": "Competency-based; five-level framework; standards by CANTA approved by CARICOM; awarded by CXC in secondary schools with NTA external verification; a statement is issued if not all units are achieved. https://www.cxc.org/examinations/cvq/"
+  },
+  {
+   "id": "cxc-cape-associate-degree",
+   "exam": "CAPE Associate Degree",
+   "jurisdiction": "Regional",
+   "subject": "CAPE Associate Degrees",
+   "level": "Post-secondary",
+   "grade": "Sixth Form",
+   "notes": "Awarded for Grades I-V in a cluster of ten Units (Caribbean Studies and Communication Studies compulsory) within five years; nine areas incl. Business Studies, Computer Science, Humanities, Natural Sciences; grade points I=4.0 to V=2.0. https://www.cxc.org/examinations/cxc-associate-degrees/"
+  },
+  {
+   "id": "jm-pep-4",
+   "exam": "PEP",
+   "jurisdiction": "JM",
+   "subject": "PEP Grade 4 Literacy and Numeracy Tests",
+   "level": "Primary",
+   "grade": "Grade 4",
+   "structure": [
+    {
+     "component": "Literacy Test",
+     "format": "40 single-select multiple-choice items",
+     "duration": "40 min"
+    },
+    {
+     "component": "Numeracy Test",
+     "format": "40 single-select multiple-choice items",
+     "duration": "40 min"
+    }
+   ],
+   "pastPaperSources": [
+    {
+     "title": "MoEY PEP Past Papers page (released performance tasks 2019-2026 and test-preparation booklets)",
+     "url": "https://pep.moey.gov.jm/pep-past-papers/",
+     "free": true
+    },
+    {
+     "title": "PEP portal and FAQs",
+     "url": "https://pep.moey.gov.jm/FAQs/",
+     "free": true
+    },
+    {
+     "title": "2025 Grade 4 Literacy Test booklet",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/02/2025-Grade-4-Literacy-Test.pdf",
+     "free": true
+    },
+    {
+     "title": "2025 Grade 4 Numeracy Test booklet",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/02/2025-Grade-4-Numeracy-Test1_compressed.pdf",
+     "free": true
+    }
+   ],
+   "notes": "Counts 10% (40 of 400 points) toward Grade 6 placement. 2027 sitting: 2 June 2027 (PEP FAQs). Earlier years (2019-2025) Grade 4 also had Language Arts and Mathematics Performance Tasks, released on the past-papers page; PEP FAQs state Grade 4 performance tasks are not given in 2027."
+  },
+  {
+   "id": "jm-pep-5",
+   "exam": "PEP",
+   "jurisdiction": "JM",
+   "subject": "PEP Grade 5 Performance Tasks",
+   "level": "Primary",
+   "grade": "Grade 5",
+   "structure": [
+    {
+     "component": "Mathematics Performance Task",
+     "format": "4-6 open-ended questions based on a scenario",
+     "duration": "1 h 30 min"
+    },
+    {
+     "component": "Language Arts Performance Task",
+     "format": "4-6 open-ended questions based on a scenario",
+     "duration": "1 h 30 min"
+    }
+   ],
+   "pastPaperSources": [
+    {
+     "title": "MoEY PEP Past Papers page (released performance tasks 2019-2026 and test-preparation booklets)",
+     "url": "https://pep.moey.gov.jm/pep-past-papers/",
+     "free": true
+    },
+    {
+     "title": "PEP portal and FAQs",
+     "url": "https://pep.moey.gov.jm/FAQs/",
+     "free": true
+    },
+    {
+     "title": "2026 PEP 5 Language Arts PT",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/11/2026-PEP-5-Language-Arts-PT-2026.pdf",
+     "free": true
+    },
+    {
+     "title": "2026 PEP 5 Mathematics PT",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/11/2026-PEP-5-Mathematics-PT-2026.pdf",
+     "free": true
+    }
+   ],
+   "notes": "Counts 20% (80 of 400 points). 2027 sitting: 16 June 2027. Science and Social Studies performance tasks (released 2022-2025) are not administered in 2027. 2026 Grade 5 sat only Language Arts and Mathematics performance tasks (completed 10 June 2026) after Hurricane Melissa (Jamaica Observer, 14 Jan 2026)."
+  },
+  {
+   "id": "jm-pep-6",
+   "exam": "PEP",
+   "jurisdiction": "JM",
+   "subject": "PEP Grade 6 Ability Test and Curriculum-Based Tests",
+   "level": "Primary",
+   "grade": "Grade 6",
+   "structure": [
+    {
+     "component": "Ability Test",
+     "format": "40 single-select multiple-choice items (quantitative and verbal reasoning)",
+     "duration": "1 h 15 min"
+    },
+    {
+     "component": "Mathematics Curriculum-Based Test (incl. Numeracy items)",
+     "format": "60 single-select multiple-choice items",
+     "duration": "1 h 50 min"
+    },
+    {
+     "component": "Language Arts Curriculum-Based Test (incl. Literacy items)",
+     "format": "60 single-select multiple-choice items",
+     "duration": "1 h 50 min"
+    }
+   ],
+   "pastPaperSources": [
+    {
+     "title": "MoEY PEP Past Papers page (released performance tasks 2019-2026 and test-preparation booklets)",
+     "url": "https://pep.moey.gov.jm/pep-past-papers/",
+     "free": true
+    },
+    {
+     "title": "PEP portal and FAQs",
+     "url": "https://pep.moey.gov.jm/FAQs/",
+     "free": true
+    },
+    {
+     "title": "Grade 6 Mathematics CBT preparation publication (2026)",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/02/G6-Mathematics-CBT-Publication_Print-Ready_08-01-2026_compressed-1.pdf",
+     "free": true
+    },
+    {
+     "title": "Grade 6 Language Arts CBT preparation publication (2026)",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/02/G6-Language-Arts-CBT-Publication_Print-Ready_12-01-2026_compressed-1.pdf",
+     "free": true
+    }
+   ],
+   "notes": "Counts 70% (280 of 400 points) toward high-school placement. Hurricane Melissa adjustments: 2026 Grade 6 sat Ability Test + Mathematics and Language Arts CBTs only (29-30 April 2026); Science and Social Studies removed; curriculum objectives trimmed (e.g., Grade 6 Language Arts 138 to 90). MoEY continued these adjustments for 2027 (21-22 April 2027). Sources: Jamaica Observer 14 Jan 2026; Gleaner 4 Nov 2026; pep.moey.gov.jm/FAQs."
+  },
+  {
+   "id": "jm-goilp",
+   "exam": "GOILP",
+   "jurisdiction": "JM",
+   "subject": "Grade One Individual Learning Profile (successor to the Grade One Readiness Inventory)",
+   "level": "Primary",
+   "grade": "Grade 1",
+   "notes": "Audits entering Grade 1 students' social, cognitive and interpersonal skills and the learning environment; individual and group administration; data used by teachers to plan for individual and group needs. Not a high-stakes exam. https://moey.gov.jm/grade-one-individual-learning-profile/ . The link to the older 'Readiness Inventory' name is from general knowledge, not confirmed on the MoEY page."
+  },
+  {
+   "id": "tt-sea",
+   "exam": "SEA",
+   "jurisdiction": "TT",
+   "subject": "Secondary Entrance Assessment",
+   "level": "Primary",
+   "grade": "Standard 5",
+   "structure": [
+    {
+     "component": "Mathematics",
+     "format": "40 items, 75 marks (Section I 20 x 1 mark; Section II 16 x 2-3 marks; Section III 4 x 4 marks); strands Number, Geometry, Measurement, Statistics",
+     "duration": "75 min",
+     "weight": "100% (Mathematics score)"
+    },
+    {
+     "component": "English Language Arts",
+     "format": "36 items, 64 marks: spelling, punctuation/capitalisation, grammar; reading of fiction/non-fiction, poetry, graphic text",
+     "duration": "75 min",
+     "weight": "60% of ELA"
+    },
+    {
+     "component": "ELA Writing",
+     "format": "Respond to 1 of 3 prompts (narrative or expository, assigned each year); double-scored; max raw 20",
+     "duration": "50 min",
+     "weight": "40% of ELA"
+    }
+   ],
+   "syllabusUrl": "https://storage.moe.gov.tt/wpdevelopment/2023/10/ASSESSMENT-FRAMEWORK-FOR-SEA-2025-2028.pdf",
+   "pastPaperSources": [
+    {
+     "title": "MoE T&T Primary School Resources: SEA past papers 2021-2025, specimen papers, assessment frameworks",
+     "url": "https://moe.gov.tt/?p=2433",
+     "free": true
+    },
+    {
+     "title": "SEA 2025 Mathematics",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2026/05/SEA-MATHEMATICS-2025.pdf",
+     "free": true
+    },
+    {
+     "title": "SEA 2025 English Language Arts",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2026/05/SEA-ENGLISH-LANGUAGE-ARTS-2025.pdf",
+     "free": true
+    },
+    {
+     "title": "SEA 2025 ELA Writing Paper",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2026/05/SEA-ENGLISH-LANGUAGE-ARTS-WRITING-PAPER-2025.pdf",
+     "free": true
+    }
+   ],
+   "notes": "Format per MoE Assessment Framework for SEA 2025-2028; writing max raw score from MoE SEA Booklet 2024. SEA 2026 was held 26 March 2026 (17,573 candidates). Private candidates register with the Examinations Unit."
+  },
+  {
+   "id": "tt-ncse-nta",
+   "exam": "NCSE / National Tests (replaced by TTNLA)",
+   "jurisdiction": "TT",
+   "subject": "National Certificate of Secondary Education and National Tests",
+   "level": "Primary and lower secondary",
+   "grade": "Standard 1, Standard 3, Form 3",
+   "notes": "In Sept 2022 the MoE announced the Trinidad and Tobago National Learning Assessment (TTNLA) to replace the National Tests and NCSE: Mathematics and ELA only, sampled schools/students in Term III, no individual results issued (Trinidad Guardian, 19 Sept 2022; MoE media release https://storage.moe.gov.tt/corporate/2022/09/Media-Release-Education-Ministry-Reviews-the-format-of-National-Assessments-for-Collecting-Data-on-Student-Performance.pdf). Current (2025-26) TTNLA status not verified."
+  },
+  {
+   "id": "bb-bssee",
+   "exam": "BSSEE",
+   "jurisdiction": "BB",
+   "subject": "Barbados Secondary Schools' Entrance Examination (11-Plus / Common Entrance)",
+   "level": "Primary",
+   "grade": "Class 4",
+   "pastPaperSources": [
+    {
+     "title": "Ministry of Education past papers (2001-2014) and Mathematics/English workbooks for purchase (GIS notice)",
+     "url": "https://gisbarbados.gov.bb/blog/common-entrance-workbooks-still-available/",
+     "free": false
+    }
+   ],
+   "notes": "Reform status: Minister of Educational Transformation Chad Blackman announced the last BSSEE will be written in 2027; from 2028 placement uses a two-year system - 50% teacher-supervised continuous assessment in Classes 3-4 and 50% national standardised tests (English and science end of Class 3; mathematics, social studies and civics end of Class 4); first cohort entered Class 3 in Sept 2026 (Nation News, 23 June 2026; CBC 'Common Entrance exam to end after 2027'). Current BSSEE paper format not verified; ministry workbooks cover Mathematics and English."
+  }
+ ],
+ "prepStrategies": [
+  {
+   "name": "Retrieval practice with past and specimen questions",
+   "how": "Have learners answer exam-style questions from memory (closed book) before re-reading notes; use official specimen papers and released papers, then check against the mark scheme.",
+   "sources": [
+    {
+     "title": "The power of testing memory: Basic research and implications for educational practice",
+     "author": "Roediger, H. L., & Karpicke, J. D.",
+     "year": "2006",
+     "url": "https://doi.org/10.1111/j.1745-6916.2006.00012.x"
+    },
+    {
+     "title": "Rethinking the use of tests: A meta-analysis of practice testing",
+     "author": "Adesope, O. O., Trevisan, D. A., & Sundararajan, N.",
+     "year": "2017",
+     "url": "https://doi.org/10.3102/0034654316689306"
+    },
+    {
+     "title": "Improving students' learning with effective learning techniques",
+     "author": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+     "year": "2013",
+     "url": "https://doi.org/10.1177/1529100612453266"
+    }
+   ]
+  },
+  {
+   "name": "Spaced (distributed) practice",
+   "how": "Spread revision of each syllabus module over weeks and revisit earlier topics on a schedule rather than cramming; a planner can auto-schedule topic reviews back to the exam date.",
+   "sources": [
+    {
+     "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+     "author": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D.",
+     "year": "2006",
+     "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+    },
+    {
+     "title": "Improving students' learning with effective learning techniques",
+     "author": "Dunlosky et al.",
+     "year": "2013",
+     "url": "https://doi.org/10.1177/1529100612453266"
+    }
+   ]
+  },
+  {
+   "name": "Interleaved practice",
+   "how": "Mix question types from different topics in one practice set (as Paper 01 does) so learners must choose the method, not just execute it.",
+   "sources": [
+    {
+     "title": "The shuffling of mathematics problems improves learning",
+     "author": "Rohrer, D., & Taylor, K.",
+     "year": "2007",
+     "url": "https://doi.org/10.1007/s11251-007-9015-8"
+    }
+   ]
+  },
+  {
+   "name": "Mark-scheme and rubric literacy (self- and peer-assessment)",
+   "how": "Teach students to read command words, mark allocations and criteria; have them mark model or peer answers against specimen mark schemes and SBA criteria before writing their own.",
+   "sources": [
+    {
+     "title": "The use of scoring rubrics for formative assessment purposes revisited: A review",
+     "author": "Panadero, E., & Jonsson, A.",
+     "year": "2013",
+     "url": "https://doi.org/10.1016/j.edurev.2013.01.002"
+    },
+    {
+     "title": "Assessment and classroom learning",
+     "author": "Black, P., & Wiliam, D.",
+     "year": "1998",
+     "url": "https://doi.org/10.1080/0969595980050102"
+    }
+   ]
+  },
+  {
+   "name": "Using examiner (subject) reports for targeted feedback",
+   "how": "Turn the 'weaknesses' in the latest CXC subject report into a checklist and short diagnostic quizzes; give task-focused feedback on those specific errors (command words, working shown, terminology).",
+   "sources": [
+    {
+     "title": "The power of feedback",
+     "author": "Hattie, J., & Timperley, H.",
+     "year": "2007",
+     "url": "https://doi.org/10.3102/003465430298487"
+    },
+    {
+     "title": "CXC Subject Reports (repository)",
+     "author": "Caribbean Examinations Council",
+     "year": "2016-2026",
+     "url": "https://www.cxc.org/subject-reports/"
+    }
+   ]
+  }
+ ]
+}

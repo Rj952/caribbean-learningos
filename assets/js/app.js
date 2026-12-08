@@ -11,6 +11,18 @@ import EDUDATA from "./data/edudata.js";
 import * as T from "./tools.js";
 import TVET from "./data/tvet.js";
 import EXAMS from "./data/exams.js";
+import PACK from "./data/curriculum.js";
+import FUNDING from "./data/funding.js";
+const TODAY = new Date().toISOString().slice(0, 10);
+const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "");
+const live = { briefing: null, opps: null };
+async function loadLive() {
+  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"]]) {
+    try { const r = await fetch(f, { cache: "no-cache" }); if (r.ok) live[k] = await r.json(); } catch { /* offline: keep cached */ }
+  }
+}
+const allObjectives = () => [...S.get().objectives, ...PACK];
+const findObj = id => S.get().objectives.find(o => o.id === id) || PACK.find(o => o.id === id);
 
 E.setData({ strategies: STRATEGIES, misconceptions: MISCONCEPTIONS });
 
@@ -21,11 +33,12 @@ const view = () => $("#view");
 /* ---------- Navigation ---------- */
 const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
+  ["news", "Education Briefing", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "My Objectives", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
   ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assess Learning", "Assess"], ["analyse", "Analyse", "Analyse"],
   ["intervene", "Interventions", "Intervene"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
-  ["#System"], ["settings", "Settings", null], ["about", "Platform status", null]
+  ["#System"], ["about", "About", null], ["status", "Platform status", null], ["settings", "Settings", null]
 ];
 
 function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
@@ -54,7 +67,8 @@ const PROV = {
   suggested: ["Pedagogical suggestion", "prov-suggested"],
   check: ["Needs human verification", "prov-check"],
   ai: ["AI draft — review", "prov-ai"],
-  research: ["Research-based — sourced", "prov-research"]
+  research: ["Research-based — sourced", "prov-research"],
+  sourced: ["From official document — check wording", "prov-research"]
 };
 const chip = p => `<span class="prov ${PROV[p]?.[1] || ""}">${esc(PROV[p]?.[0] || p)}</span>`;
 
@@ -75,7 +89,7 @@ const slug = s => String(s || "file").replace(/[^\w\- ]+/g, "").trim().replace(/
 
 function home() {
   const st = S.get(), p = st.profile;
-  const verified = st.objectives.filter(o => o.status === "verified").length;
+  const verified = st.objectives.filter(o => o.status === "verified").length + PACK.length;
   const pending = st.interventions.filter(i => i.status === "awaiting approval").length;
   return `
   <section class="hero">
@@ -93,7 +107,7 @@ function home() {
   </section>
 
   <section class="tiles" aria-label="Your work">
-    ${tile("Curriculum objectives", st.objectives.length, `${verified} verified`, "#/curriculum")}
+    ${tile("Curriculum objectives", st.objectives.length + PACK.length, `${PACK.length} from official documents`, "#/curriculum")}
     ${tile("Lesson plans", st.lessons.length, "saved on this device", "#/plan")}
     ${tile("Assessments", st.assessments.length, `${Object.keys(st.analyses).length} with results`, "#/assess")}
     ${tile("Interventions", st.interventions.length, pending ? `${pending} awaiting your approval` : "none awaiting approval", "#/intervene")}
@@ -104,6 +118,13 @@ function home() {
     <a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based teaching strategies</a>
     <a href="#/library"><span class="n">${LIBRARY.length}</span> attributed Caribbean resources</a>
     <a href="#/about"><span class="n">${MISCONCEPTIONS.length}</span> researched misconceptions used in planning</a>
+  </section>
+
+  <section class="research-band">
+    <a href="#/news"><span class="n">48h</span> Education Briefing: Caribbean and global</a>
+    <a href="#/opportunities"><span class="n">${FUNDING.length || "◆"}</span> scholarships and funding programmes</a>
+    <a href="#/tvet"><span class="n">${(TVET.qualifications || []).length}</span> TVET qualifications</a>
+    <a href="#/exams"><span class="n">${(EXAMS.exams || []).length}</span> Caribbean exams explained</a>
   </section>
 
   <section class="panel two">
@@ -119,23 +140,25 @@ function home() {
     <div class="principle">
       <h2>Founding principle</h2>
       <p>Caribbean LearningOS does not replace teachers, automate educational judgement or reduce learners to numbers. It strengthens the capacity of educators and learners to think, understand, create, evaluate, reflect and decide.</p>
-      <p class="sig">Conceptualised by Dr. Jowallah</p>
+      <p class="sig"><a class="sig-link" href="#/about">Created by Dr. Rohan Jowallah</a></p>
     </div>
   </section>`;
 }
 const tile = (label, n, sub, href) => `<a class="tile" href="${href}"><span class="n">${n}</span><span class="l">${esc(label)}</span><span class="s">${esc(sub)}</span></a>`;
 
 /* ----- Curriculum ----- */
-let curFilter = { j: "", level: "", subject: "", q: "" };
+let curFilter = { j: "", level: "", grade: "", subject: "", q: "" };
 
 function curriculum(param) {
   const st = S.get();
-  if (param === "new" || (param && param.startsWith("edit-"))) return objectiveForm(param === "new" ? null : st.objectives.find(o => o.id === param.slice(5)));
+  if (param === "new" || (param && param.startsWith("edit-"))) return objectiveForm(param === "new" ? null : findObj(param.slice(5)));
   if (param === "import") return importObjectives();
-  const subjects = [...new Set(st.objectives.map(o => o.subject).filter(Boolean))].sort();
+  const all = allObjectives();
+  const subjects = [...new Set(all.map(o => o.subject).filter(Boolean))].sort();
+  const grades = [...new Set(all.filter(o => !curFilter.j || o.jurisdiction === curFilter.j).map(o => o.grade).filter(Boolean))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
   const q = curFilter.q.toLowerCase();
-  const list = st.objectives.filter(o =>
-    (!curFilter.j || o.jurisdiction === curFilter.j) && (!curFilter.level || o.level === curFilter.level) &&
+  const list = all.filter(o =>
+    (!curFilter.j || o.jurisdiction === curFilter.j) && (!curFilter.level || o.level === curFilter.level) && (!curFilter.grade || o.grade === curFilter.grade) &&
     (!curFilter.subject || o.subject === curFilter.subject) &&
     (!q || [o.text, o.code, o.strand, o.grade, o.subject].join(" ").toLowerCase().includes(q)));
   return `
@@ -145,25 +168,28 @@ function curriculum(param) {
   <form class="filters" id="curFilters" role="search">
     <label>Jurisdiction<select name="j"><option value="">All</option>${E.JURISDICTIONS.map(j => opt(j.id, curFilter.j, j.name)).join("")}</select></label>
     <label>Level<select name="level"><option value="">All</option>${E.LEVELS.map(l => opt(l, curFilter.level)).join("")}</select></label>
+    <label>Grade<select name="grade"><option value="">All</option>${grades.map(g => opt(g, curFilter.grade)).join("")}</select></label>
     <label>Subject<select name="subject"><option value="">All</option>${subjects.map(s => opt(s, curFilter.subject)).join("")}</select></label>
     <label class="grow">Search<input name="q" type="search" value="${esc(curFilter.q)}" placeholder="Words, code, strand…"></label>
   </form>
-  <p class="count">${list.length} objective${list.length === 1 ? "" : "s"}</p>
-  <ul class="obj-list">${list.map(objCard).join("") || `<li class="empty">No objectives match. Clear the filters or add one.</li>`}</ul>`;
+  <p class="count">${list.length} objective${list.length === 1 ? "" : "s"}${list.length > curShow ? ` — showing ${curShow}` : ""}</p>
+  <ul class="obj-list">${list.slice(0, curShow).map(objCard).join("") || `<li class="empty">No objectives match. Clear the filters or add one.</li>`}</ul>
+  ${list.length > curShow ? `<div class="actions"><button class="btn" data-act="curMore">Show more</button></div>` : ""}`;
 }
+let curShow = 40;
 
 function objCard(o) {
   return `<li class="card obj">
-    <div class="obj-meta">${chip(o.status === "verified" ? "verified" : "unverified")}${o.starter ? '<span class="prov prov-check">Starter example</span>' : ""}
+    <div class="obj-meta">${chip(o.status === "verified" ? "verified" : o.pack ? "sourced" : "unverified")}${o.starter ? '<span class="prov prov-check">Starter example</span>' : ""}
       <span>${esc(jName(o.jurisdiction))}</span><span>${esc(o.level)}</span><span>${esc(o.grade)}</span><span>${esc(o.subject)}</span>${o.strand ? `<span>${esc(o.strand)}</span>` : ""}</div>
     <p class="obj-text">${o.code ? `<strong>${esc(o.code)}</strong> ` : ""}${esc(o.text)}</p>
-    <p class="src">Source: ${esc(o.source || "not recorded")}${o.page ? ", p. " + esc(o.page) : ""}${o.version ? " · version " + esc(o.version) : ""}${o.reviewer ? " · checked by " + esc(o.reviewer) : ""}</p>
+    <p class="src">Source: ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.source || "document")}</a>` : esc(o.source || "not recorded")}${o.page ? ", p. " + esc(o.page) : ""}${o.version ? " · version " + esc(o.version) : ""}${o.reviewer ? " · checked by " + esc(o.reviewer) : ""}</p>
     <div class="actions small">
       <a class="btn primary" href="#/plan/new?obj=${encodeURIComponent(o.id)}">Plan lesson</a>
       <a class="btn" href="#/assess/new?obj=${encodeURIComponent(o.id)}">Assess</a>
       <a class="btn" href="#/differentiate/${encodeURIComponent(o.id)}">Differentiate</a>
-      <a class="btn ghost" href="#/curriculum/edit-${encodeURIComponent(o.id)}">Edit</a>
-      <button class="btn ghost danger" data-act="delObj" data-id="${esc(o.id)}">Delete</button>
+      ${o.pack ? `<button class="btn ghost" data-act="copyObj" data-id="${esc(o.id)}">Copy to my objectives to verify</button>` : `<a class="btn ghost" href="#/curriculum/edit-${encodeURIComponent(o.id)}">Edit</a>
+      <button class="btn ghost danger" data-act="delObj" data-id="${esc(o.id)}">Delete</button>`}
     </div></li>`;
 }
 
@@ -220,14 +246,16 @@ function plan(param, query) {
 
 function objectiveSelect(selected, name = "objectiveId") {
   const st = S.get();
-  return `<select name="${name}" required><option value="">Choose an objective…</option>${st.objectives.map(o =>
-    opt(o.id, selected, `${o.status === "verified" ? "✓ " : "◌ "}${o.grade || ""} ${o.subject || ""}: ${o.text.slice(0, 80)}`)).join("")}</select>`;
+  const groups = {};
+  for (const o of allObjectives()) { const g = `${o.pack ? "" : "My objectives · "}${jName(o.jurisdiction)} · ${o.grade || ""} · ${o.subject || ""}`; (groups[g] = groups[g] || []).push(o); }
+  return `<select name="${name}" required><option value="">Choose an objective…</option>${Object.entries(groups).map(([g, os]) => `<optgroup label="${esc(g)}">${os.map(o =>
+    opt(o.id, selected, `${o.status === "verified" ? "✓ " : o.pack ? "◆ " : "◌ "}${o.text.slice(0, 90)}`)).join("")}</optgroup>`).join("")}</select>`;
 }
 
 function lessonForm(objId) {
-  const st = S.get(), o = st.objectives.find(x => x.id === objId), p = st.profile;
+  const st = S.get(), o = findObj(objId), p = st.profile;
   return `<header class="page-head"><div><p class="eyebrow">Plan</p><h1>New lesson plan</h1>
-  <p>Fill in what you know; leave the rest blank. ✓ marks verified objectives, ◌ unverified ones.</p></div></header>
+  <p>Fill in what you know; leave the rest blank. ◆ objectives come from official documents, ✓ ones you have verified, ◌ unverified. Tip: start from an objective in <a href="#/curriculum">My Objectives</a> to pre-select it.</p></div></header>
   <form class="card form" id="lessonForm">
     <fieldset><legend>Curriculum</legend>
       <label>Curriculum objective${objectiveSelect(objId)}</label>
@@ -270,9 +298,9 @@ function lessonEditor(l) {
   <button class="btn" data-act="mdLesson" data-id="${esc(l.id)}">Markdown</button>
   <button class="btn ghost" data-act="print">Print / PDF</button></div></header>
   <section class="card curric">
-    <h2>Curriculum requirement ${chip(ov?.status === "verified" ? "verified" : "unverified")}</h2>
+    <h2>Curriculum requirement ${chip(ov?.status === "verified" ? "verified" : ov?.pack ? "sourced" : "unverified")}</h2>
     <p class="obj-text">${ov ? (ov.code ? `<strong>${esc(ov.code)}</strong> ` : "") + esc(ov.text) : "No objective linked."}</p>
-    <p class="src">Source: ${esc(ov?.source || "not recorded")}${ov?.page ? ", p. " + esc(ov.page) : ""}. ${ov?.status === "verified" ? "" : "This objective has not been checked against an official document. Verify it before you rely on it."}</p>
+    <p class="src">Source: ${esc(ov?.source || "not recorded")}${ov?.page ? ", p. " + esc(ov.page) : ""}. ${ov?.status === "verified" ? "" : ov?.pack ? "Taken from the official document named here; check the wording against the printed edition in use at your school." : "This objective has not been checked against an official document. Verify it before you rely on it."}</p>
     <div class="actions small"><a class="btn" href="#/differentiate/${esc(ov?.id || "")}">Differentiated activities</a><a class="btn" href="#/assess/new?obj=${esc(ov?.id || "")}">Create aligned assessment</a></div>
   </section>
   <div class="sections">
@@ -295,12 +323,12 @@ function lessonEditor(l) {
 
 /* ----- Differentiate ----- */
 function differentiate(param) {
-  const st = S.get(), o = st.objectives.find(x => x.id === param);
+  const st = S.get(), o = findObj(param);
   const tiers = o ? E.differentiate(o) : [];
   return `<header class="page-head"><div><p class="eyebrow">Module 5 · Inclusive Education</p><h1>Differentiate</h1>
   <p>Same goal, different routes. Tiers change support, not expectations. LearningOS never infers or diagnoses disability.</p></div></header>
   <form class="card form inline" id="diffForm"><label class="grow">Objective${objectiveSelect(param)}</label><button class="btn primary">Show activities</button></form>
-  ${o ? `<p>${chip(o.status === "verified" ? "verified" : "unverified")} ${esc(o.text)}</p>
+  ${o ? `<p>${chip(o.status === "verified" ? "verified" : o.pack ? "sourced" : "unverified")} ${esc(o.text)}</p>
   <div class="tiers">${tiers.map(t => `<article class="card tier t-${slug(t.tier).toLowerCase()}"><h2>${esc(t.tier)}</h2><p class="src">${esc(t.purpose)}</p>
   <p contenteditable="true" class="editable">${esc(t.task)}</p><p class="udl">${esc(t.udl)}</p>${chip("suggested")}</article>`).join("")}</div>
   ${(() => { const ms = E.matchStrategies(STRATEGIES, { text: o.text, subject: o.subject, level: o.level }, 3, { categories: ["Inclusion & UDL", "Language & culture", "Low-resource & large classes"] });
@@ -337,7 +365,7 @@ function assessForm(objId) {
 
 function assessEditor(a) {
   return `<header class="page-head"><div><p class="eyebrow">Assess · ${esc(a.kind)} · Bloom level: ${esc(E.bloomLevel(a.objective?.text || ""))}</p><h1>${esc(a.title)}</h1>
-  <p>${chip(a.objective?.status === "verified" ? "verified" : "unverified")} ${esc(a.objective?.text || "")}</p></div>
+  <p>${chip(a.objective?.status === "verified" ? "verified" : a.objective?.pack ? "sourced" : "unverified")} ${esc(a.objective?.text || "")}</p></div>
   <div class="actions"><button class="btn" data-act="docxAssess" data-id="${esc(a.id)}">Word (.docx)</button><button class="btn" data-act="docxAssessKey" data-id="${esc(a.id)}">Mark scheme (.docx)</button>
   <a class="btn primary" href="#/analyse/${esc(a.id)}">Analyse results</a></div></header>
   ${(() => { const ms = E.matchMisconceptions(MISCONCEPTIONS, { text: a.objective?.text, subject: a.objective?.subject, level: a.objective?.level }, 3);
@@ -581,7 +609,69 @@ function about() {
   <div class="table-wrap card"><table><thead><tr><th scope="col">Module</th><th scope="col">Status</th><th scope="col">Detail</th></tr></thead><tbody>
   ${STATUS.map(([m, s, d]) => `<tr><th scope="row">${esc(m)}</th><td><span class="pill ${s === "Built" ? "ok" : s === "Partial" ? "" : "warn"}">${s}</span></td><td>${esc(d)}</td></tr>`).join("")}</tbody></table></div>
   <section class="card two"><div><h2>Privacy model</h2><p>No server, no accounts, no tracking. Your work lives in this browser. Optional AI requests go directly from your browser to the provider you choose, with your key, and never include learner names or scores.</p></div>
-  <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.1 · Teacher Edition</p></div></section>`;
+  <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.2 · research edition</p></div></section>`;
+}
+
+/* ----- Education Briefing (refreshed every 48 hours) ----- */
+const fmtDay = d => d ? new Date(d + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
+const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the briefing and new opportunities every 48 hours.</p>
+  <div class="actions"><a class="btn primary" href="feed.xml" target="_blank" rel="noopener">RSS feed</a>
+  <a class="btn" href="https://blogtrottr.com/?subscribe=${encodeURIComponent("https://rj952.github.io/caribbean-learningos/feed.xml")}" target="_blank" rel="noopener noreferrer">Get it by email</a></div>
+  <p class="src">Email delivery uses Blogtrottr, a free outside service that turns the feed into emails; you can unsubscribe from any email. The RSS feed works in any news reader.</p></div>`;
+function newsView() {
+  const b = live.briefing;
+  if (!b) { loadLive().then(() => { if (location.hash.startsWith("#/news")) route(); }); }
+  const secs = (b?.sections || []).map(s => ({ ...s, items: (s.items || []).filter(notExpired) })).filter(s => s.items.length);
+  return `<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 48 hours${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
+    <p>What is happening in education across the Caribbean and the world: higher education, schools, TVET and AI in education. Headlines link to the original publisher.</p></div></header>
+    ${b?.digest?.length && secs.length ? `<section class="card principle"><h2>This edition</h2><ul>${b.digest.map(d => `<li>${esc(d)}</li>`).join("")}</ul>${b.nextUpdate ? `<p class="src">Next update: ${esc(fmtDay(b.nextUpdate))}</p>` : ""}</section>` : ""}
+    ${secs.length ? secs.map(s => `<section class="card news"><h2>${esc(s.name)}</h2><ul class="headlines">${s.items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul></section>`).join("")
+      : `<section class="card"><p>${b ? "The first automated edition is being prepared. It appears here after the next 48-hour update." : "Loading the latest briefing… (needs an internet connection)"}</p></section>`}
+    ${SUBSCRIBE}
+    <p class="src">${esc(b?.source || "Headlines from the GDELT open news index and publishers' RSS feeds: title, source, date and link only.")} Items older than 10 days are removed automatically.</p>`;
+}
+
+/* ----- Scholarships & Funding ----- */
+const OPP_CATS = ["Teacher development", "Student degrees", "Classroom funding", "Research funding"];
+let oppFilter = { cat: "", q: "" };
+function oppsView() {
+  const o = live.opps;
+  if (!o) { loadLive().then(() => { if (location.hash.startsWith("#/opportunities")) route(); }); }
+  const q = oppFilter.q.toLowerCase();
+  const match = i => (!oppFilter.cat || i.category === oppFilter.cat) && (!q || [i.name, i.title, i.org, i.funds, i.who].join(" ").toLowerCase().includes(q));
+  const calls = (o?.items || []).filter(notExpired).filter(match);
+  const progs = FUNDING.filter(notExpired).filter(match);
+  return `<header class="page-head"><div><p class="eyebrow">Scholarships & Funding · calls refreshed every 48 hours · expired items removed</p><h1>Scholarships & Funding</h1>
+    <p>For teachers growing their practice, students seeking degrees, and educators seeking money for classroom projects or research. Always confirm eligibility and the current deadline on the official page.</p></div></header>
+    <div class="cat-tiles">${OPP_CATS.map(c => `<button class="cat ${oppFilter.cat === c ? "on" : ""}" data-act="oppCat" data-cat="${esc(c)}"><strong>${esc(c)}</strong><span>${FUNDING.filter(p => p.category === c).length} programmes</span></button>`).join("")}</div>
+    <form class="filters" id="oppFilters" role="search"><label class="grow">Search<input name="q" type="search" value="${esc(oppFilter.q)}" placeholder="Fulbright, master's, classroom grant…"></label>${oppFilter.cat ? `<button type="button" class="btn ghost" data-act="oppCat" data-cat="">Show all categories</button>` : ""}</form>
+    <section class="card"><h2>Latest calls${o?.edition ? ` <span class="src">(updated ${esc(fmtDay(o.edition))})</span>` : ""}</h2>
+      ${calls.length ? `<ul class="headlines">${calls.slice(0, 30).map(i => `<li><span class="pill">${esc(i.category)}</span> <a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}${i.deadline ? ` · deadline ${esc(fmtDay(i.deadline))}` : ""}</span></li>`).join("")}</ul>` : `<p>${o ? "No current calls match. New calls are gathered every 48 hours." : "Loading current calls… (needs an internet connection)"}</p>`}</section>
+    <section class="card"><h2>Recurring programmes</h2><p class="src">Programmes that open regularly. Each links to the official page; dates change each cycle.</p>
+      <div class="ev-grid">${progs.map(p => `<article class="card ev"><span class="pill">${esc(p.category)}</span><h3><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a></h3><p class="src">${esc(p.org)}</p><p>${esc(p.funds || "")}</p>
+        <p class="src">${p.who ? "For: " + esc([].concat(p.who).join(", ")) + ". " : ""}${p.countries ? "Eligible: " + esc(p.countries) + ". " : ""}${p.cycle ? "Usual cycle: " + esc(p.cycle) + ". " : "Check the current call. "}${p.amount ? "Value: " + esc(p.amount) + "." : ""}</p></article>`).join("") || `<p class="empty">The programme directory is being researched.</p>`}</div></section>
+    ${SUBSCRIBE}`;
+}
+
+/* ----- About ----- */
+function aboutView() {
+  return `<section class="hero about-hero"><div class="hero-text"><p class="eyebrow">About Caribbean LearningOS</p><h1>Created by Dr. Rohan Jowallah</h1>
+    <p class="lede">An educator's gift to Caribbean classrooms: curriculum, research, tools and opportunities in one place, freely shared, so that every learner can reach proficiency and every educator can teach with confidence.</p></div><div class="hero-wave" aria-hidden="true"></div></section>
+  <div class="two"><section class="card"><h2>The creator</h2>
+    <p><strong>Dr. Rohan Jowallah</strong> is an educator, scholar and advocate for inclusive, human-centred uses of artificial intelligence in education. Over more than thirty years he has taught in Jamaica, England and the United States, and he holds a Doctor of Education in Language and Literacy from the University of Sheffield and Fellowship of the Higher Education Academy.</p>
+    <p>His work runs from the word to the algorithm: connecting critical literacy and the dialogue-centred pedagogy of Paulo Freire to the question of how the Caribbean and the Global South can govern and use AI on their own terms.</p>
+    <p>Dr. Jowallah conceptualised Caribbean LearningOS and shares it freely because proficiency should not depend on where a child is born or which school a teacher works in. He dedicates his time to building open resources so that educators, learners and families across the region have what they need to read, reason, create and decide well.</p>
+    <p class="src">Contact: <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a> · Available for keynotes, workshops and professional learning.</p></section>
+  <section class="card principle"><h2>What we believe</h2><ul>
+    <li><strong>Educators decide.</strong> Every suggestion is a draft for professional judgement.</li>
+    <li><strong>Learners are never reduced to numbers.</strong> No risk scores, no permanent labels.</li>
+    <li><strong>Every claim shows its source.</strong> Verified curriculum, research and AI output are always kept apart.</li>
+    <li><strong>Caribbean first.</strong> Built from our curricula, our languages, our histories and our classrooms.</li>
+    <li><strong>Every level counts</strong>, from early childhood to TVET, tertiary, adult and teacher education.</li>
+    <li><strong>Free and private.</strong> No accounts, no tracking; your work stays on your device.</li></ul>
+    <p class="sig">One Caribbean. Every classroom. Every learner.</p></section></div>
+  <section class="research-band"><a href="#/levels"><span class="n">9</span> levels of education</a><a href="#/curriculum"><span class="n">${PACK.length}</span> curriculum objectives from official documents</a><a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based strategies</a><a href="#/tvet"><span class="n">${(TVET.qualifications || []).length}</span> TVET qualifications</a></section>
+  <section class="card"><h2>How it stays current</h2><p>Every 48 hours an automated update gathers education news and scholarship and funding calls, removes anything expired, and republishes the site. Curriculum, research and exam information carry the date they were checked and a link to the source.</p><p><a href="#/status">See what is built and what is coming</a>.</p></section>`;
 }
 
 /* ----- TVET Hub ----- */
@@ -638,12 +728,12 @@ function levels(param) {
   if (!param) return `<header class="page-head"><div><p class="eyebrow">Every learner, every level</p><h1>Levels of education</h1>
     <p>One platform from the first years to adult reskilling. Each level has its own section, drawing on the same curriculum, evidence and tools, so the same promise holds everywhere: educators decide; the platform supports.</p></div></header>
     <div class="level-grid">${E.LEVELS.map(l => { const i = E.LEVEL_INFO[l]; const n = STRATEGIES.filter(s => (s.levels || []).includes(l)).length;
-      return `<a class="card level lv-${i.id}" href="#/${i.id === "tvet" ? "tvet" : "levels/" + i.id}"><h2>${esc(l)}</h2><p>${esc(i.needs)}</p><span class="src">${n} matched strategies · ${st.objectives.filter(o => o.level === l).length} objectives</span></a>`; }).join("")}</div>`;
+      return `<a class="card level lv-${i.id}" href="#/${i.id === "tvet" ? "tvet" : "levels/" + i.id}"><h2>${esc(l)}</h2><p>${esc(i.needs)}</p><span class="src">${n} matched strategies · ${allObjectives().filter(o => o.level === l).length} objectives</span></a>`; }).join("")}</div>`;
   const name = E.LEVELS.find(l => E.LEVEL_INFO[l].id === param); if (!name) return notFound();
   if (param === "tvet") return tvetView();
   const info = E.LEVEL_INFO[name];
   const strats = STRATEGIES.filter(s => (s.levels || []).includes(name));
-  const objs = st.objectives.filter(o => o.level === name);
+  const objs = allObjectives().filter(o => o.level === name);
   const mis = MISCONCEPTIONS.filter(m => (m.levels || []).includes(name));
   const lib = LIBRARY.filter(r => new RegExp(name.split(" ")[0], "i").test(r.levels || ""));
   const exams = (EXAMS.exams || []).filter(x => x.level === name || (name === "Primary" && /PEP|SEA|CPEA|BSSEE|NGSA/.test(x.exam)));
@@ -651,7 +741,7 @@ function levels(param) {
   return `<header class="page-head"><div><p class="eyebrow">Levels of education</p><h1>${esc(name)}</h1><p class="lede-sm">${esc(info.needs)}</p>
     <div class="obj-meta">${info.focus.map(f => `<span>${esc(f)}</span>`).join("")}</div></div>
     <div class="actions"><a class="btn primary" href="#/plan/new">Plan for this level</a><a class="btn ghost" href="#/levels">All levels</a></div></header>
-    <section class="card"><h2>Curriculum</h2><p>${objs.length} objective(s) for this level in My Objectives. ${objs.filter(o => o.status === "verified").length} verified.</p>
+    <section class="card"><h2>Curriculum</h2><p>${objs.length} objective(s) for this level in My Objectives. ${objs.filter(o => o.pack).length} from official documents.</p>
       <div class="actions small"><a class="btn" href="#/curriculum">Browse objectives</a><a class="btn" href="#/atlas">Find official curricula</a></div></section>
     ${exams.length ? `<section class="card"><h2>Examinations at this level</h2><ul class="atlas-list">${exams.slice(0, 12).map(x => `<li><a href="#/exams/${esc(x.id)}">${esc(x.exam)} ${esc(x.subject || "")}</a> <span class="src">${esc(x.jurisdiction)}</span></li>`).join("")}</ul></section>` : ""}
     <section class="card evidence-box"><h2>Research-based strategies for ${esc(name.toLowerCase())}</h2><ul>${strats.slice(0, 12).map(x => `<li><a href="#/evidence/${esc(x.id)}">${esc(x.name)}</a> — ${esc(x.summary)}</li>`).join("") || "<li>See the Evidence Hub.</li>"}</ul></section>
@@ -731,7 +821,7 @@ function toolsView(param) {
 
 async function runTool(id, fd, useAI) {
   const d = Object.fromEntries(fd.entries()), st = S.get();
-  const obj = st.objectives.find(o => o.id === d.objectiveId);
+  const obj = findObj(d.objectiveId);
   let text = "", html = "", ai = false;
   if (id === "exit") {
     text = `Exit ticket${obj ? " — " + obj.text : ""}\n\n` + T.exitTicket(obj?.text, d.style).map((q, i) => `${i + 1}. ${q}\n   ______________________________`).join("\n\n");
@@ -838,7 +928,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { home, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings, about };
+const ROUTES = { home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   const [path, qs] = (location.hash.slice(2) || "home").split("?");
@@ -892,7 +982,7 @@ document.addEventListener("submit", async e => {
   e.preventDefault();
   const fd = new FormData(f), st = S.get(), data = Object.fromEntries(fd.entries());
 
-  if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters"].includes(f.id)) return;
+  if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters"].includes(f.id)) return;
   if (f.id.startsWith("tool-")) {
     const id = f.id.slice(5), useAI = e.submitter?.value === "ai";
     if (useAI) busy(true, "Working with your AI…");
@@ -918,7 +1008,7 @@ document.addEventListener("submit", async e => {
     S.save(); say(`${rows.length} objective(s) imported as unverified.`); location.hash = "#/curriculum"; return;
   }
   if (f.id === "lessonForm") {
-    const o = st.objectives.find(x => x.id === data.objectiveId);
+    const o = findObj(data.objectiveId);
     if (!o) { $("#lessonErr").textContent = "Choose a curriculum objective."; return; }
     const input = { ...data, jurisdictionName: jName(o.jurisdiction), level: o.level };
     let l = E.generateLesson(input, o);
@@ -939,7 +1029,7 @@ document.addEventListener("submit", async e => {
   }
   if (f.id === "diffForm") { location.hash = "#/differentiate/" + data.objectiveId; return; }
   if (f.id === "assessForm") {
-    const o = st.objectives.find(x => x.id === data.objectiveId);
+    const o = findObj(data.objectiveId);
     const types = fd.getAll("types");
     if (!o || !types.length) { $("#assessErr").textContent = "Choose an objective and at least one question type."; return; }
     const a = E.generateAssessment(o, types, { title: data.title, kind: data.kind });
@@ -1051,9 +1141,9 @@ let searchT;
 document.addEventListener("input", e => {
   const t = e.target;
   if (t.form?.id === "curFilters" && t.name === "q") { clearTimeout(searchT); searchT = setTimeout(() => { curFilter.q = t.value; route(); const i = $("#curFilters input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350); }
-  if (["evFilters", "libFilters", "tvetFilters", "exFilters"].includes(t.form?.id) && t.name === "q") {
+  if (["evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters"].includes(t.form?.id) && t.name === "q") {
     clearTimeout(searchT); const fid = t.form.id;
-    searchT = setTimeout(() => { ({ evFilters: evFilter, libFilters: libFilter, tvetFilters: tvetFilter, exFilters: exFilter })[fid].q = t.value; route(); const i = $("#" + fid + " input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350);
+    searchT = setTimeout(() => { ({ evFilters: evFilter, libFilters: libFilter, tvetFilters: tvetFilter, exFilters: exFilter, oppFilters: oppFilter })[fid].q = t.value; route(); const i = $("#" + fid + " input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350);
   }
   if (t.dataset.sec) { // autosave lesson sections
     const l = S.get().lessons.find(x => x.id === t.dataset.id);
@@ -1068,6 +1158,9 @@ document.addEventListener("click", async e => {
   const find = (list) => st[list].find(x => x.id === id);
   switch (act) {
     case "print": window.print(); break;
+    case "copyObj": { const o = findObj(id); const c = { ...o, id: E.uid("obj"), pack: false, status: "unverified" }; S.upsert("objectives", c); say("Copied. Check the wording against the printed document, then mark it verified."); location.hash = "#/curriculum/edit-" + c.id; break; }
+    case "oppCat": oppFilter.cat = b.dataset.cat; route(); break;
+    case "curMore": curShow += 60; route(); break;
     case "toolCopy": navigator.clipboard?.writeText($("#toolText").value).then(() => say("Copied."), () => say("Select the text and copy it.")); break;
     case "toolDocx": { const v = $("#toolText").value; download(slug(b.dataset.name) + ".docx", buildDocx([{ h: 1, text: b.dataset.name }, ...v.split(/\n{2,}/).map(p => ({ p }))])); break; }
     case "delObj": if (confirm("Delete this objective? Lessons that used it keep their own copy.")) { S.remove("objectives", id); route(); say("Objective deleted."); } break;
@@ -1089,7 +1182,7 @@ document.addEventListener("click", async e => {
     case "docxAssess": { const a = find("assessments"); download(slug(a.title) + ".docx", buildDocx(assessBlocks(a, false))); break; }
     case "docxAssessKey": { const a = find("assessments"); download(slug(a.title) + "-mark-scheme.docx", buildDocx(assessBlocks(a, true))); break; }
     case "docxDiff": {
-      const o = st.objectives.find(x => x.id === id);
+      const o = findObj(id);
       const cards = [...document.querySelectorAll(".tier")];
       const blocks = [{ h: 1, text: "Differentiated activities" }, { p: o.text, italic: true }];
       cards.forEach(c => blocks.push({ h: 2, text: c.querySelector("h2").textContent }, { p: c.querySelector(".editable").textContent }, { p: c.querySelector(".udl").textContent, italic: true }));
@@ -1142,4 +1235,5 @@ window.addEventListener("offline", () => renderChrome((location.hash.slice(2) ||
 applyPrefs();
 route.moved = false;
 route();
+loadLive();
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

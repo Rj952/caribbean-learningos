@@ -163,6 +163,19 @@ html[data-theme="dark"] .level { color: var(--text); }
 html[data-theme="dark"] .lv-tvet { background: #0F2F4A; }
 html[data-theme="dark"] .defs dt { color: var(--sun); }
 
+.headlines { list-style: none; padding: 0; margin: 0; }
+.headlines li { padding: .55rem 0; border-bottom: 1px dashed var(--line); display: grid; gap: .1rem; }
+.headlines a { font-weight: 700; }
+.news { border-left-color: var(--sun-deep); }
+.subscribe { border-left-color: var(--teal); }
+.cat-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; margin-bottom: 1rem; }
+.cat { font: inherit; text-align: left; cursor: pointer; background: var(--card); border: 2px solid var(--blue); border-radius: var(--r); padding: .9rem 1rem; display: grid; gap: .2rem; color: var(--ink); min-height: 44px; }
+.cat strong { font-family: var(--head); font-weight: 400; font-size: 1.15rem; color: var(--navy); }
+.cat.on { background: var(--blue); color: #fff; } .cat.on strong { color: var(--sun); }
+.about-hero { background: var(--navy); }
+.sig-link { color: var(--sea); }
+html[data-theme="dark"] .cat { color: var(--text); } html[data-theme="dark"] .cat strong { color: var(--sun); }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }
@@ -250,6 +263,7 @@ meter { width: 100%; height: 1.2rem; }
 
 /* Footer, toasts */
 .foot { background: var(--navy); color: #DDE5FF; padding: 1rem 1.5rem; font-size: .88rem; }
+.foot a { color: var(--sun); }
 .foot .tag { font-family: var(--head); color: var(--sun); font-size: 1.05rem; margin-right: .5rem; }
 .toast { position: fixed; bottom: 1.2rem; right: 1.2rem; background: #0A1B3F; color: #fff; padding: .8rem 1.1rem; border-radius: 10px; border-left: 6px solid var(--sun); max-width: 26rem; z-index: 40; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
 .busy { position: fixed; inset: 0; background: rgba(10, 27, 63, .55); display: grid; place-items: center; z-index: 60; }

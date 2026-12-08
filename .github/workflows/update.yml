@@ -1,0 +1,39 @@
+name: 48-hour update (news briefing, opportunities, feed)
+# Every 48 hours: gather education headlines and scholarship/funding calls, remove anything expired,
+# rebuild the subscriber feed, run the tests, commit and redeploy the site. Free on GitHub; no API keys.
+on:
+  schedule: [{ cron: '23 10 */2 * *' }]   # 05:23 Jamaica time, every second day
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Gather news and opportunities, remove expired items
+        run: node scripts/update.mjs
+        continue-on-error: true
+      - name: Run tests
+        run: node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs
+      - name: Commit if anything changed
+        run: |
+          git config user.name "LearningOS update"
+          git config user.email "actions@users.noreply.github.com"
+          git add data feed.xml
+          git diff --cached --quiet || git commit -m "48-hour update $(date -u +%F): briefing and opportunities"
+          git push
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.deployment.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+      - id: deployment
+        uses: actions/deploy-pages@v4
