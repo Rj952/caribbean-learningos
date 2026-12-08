@@ -1,0 +1,15 @@
+/* Caribbean LearningOS offline cache: the app's own files only. It never sees your saved work (that lives in localStorage). */
+const CACHE = "learningos-v1";
+const FILES = ["./", "index.html", "manifest.webmanifest", "assets/icon.svg", "assets/css/learningos.css",
+  "assets/js/app.js", "assets/js/engine.js", "assets/js/store.js", "assets/js/ai.js", "assets/js/docx.js",
+  "assets/fonts/gloock-400.woff2", "assets/fonts/atkinson-400-normal.woff2", "assets/fonts/atkinson-700-normal.woff2", "assets/fonts/atkinson-400-italic.woff2"];
+self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+/* Network first, so teachers always get the newest version online; cached copy when offline. */
+self.addEventListener("fetch", e => {
+  if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then(res => {
+    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }
+    return res;
+  }).catch(() => caches.match(e.request).then(hit => hit || caches.match("index.html"))));
+});

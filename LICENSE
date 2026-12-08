@@ -1,0 +1,19 @@
+Caribbean LearningOS(TM)
+Copyright (c) 2026 Dr. Rohan Jowallah. All rights reserved.
+
+The source code in this repository is made visible so that educators and
+institutions can evaluate the software and use the hosted pilot at
+https://rj952.github.io/caribbean-learningos/ free of charge.
+
+No licence is granted to copy, modify, redistribute, sublicense, sell or
+create derivative works from this software, its name, branding, prompts,
+educational frameworks or documentation without prior written permission
+from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Third-party components:
+- Fonts in assets/fonts/ (Gloock; Atkinson Hyperlegible) are licensed under
+  the SIL Open Font License 1.1.

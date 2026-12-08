@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-JM">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Caribbean LearningOS</title>
+<meta name="description" content="Caribbean LearningOS — a curriculum-aware teacher workspace for planning, teaching, assessing and intervening. One Caribbean. Every classroom. Every learner.">
+<meta name="theme-color" content="#0E2A7A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/css/learningos.css">
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to main content</a>
+<header class="topbar">
+  <a class="brand" href="#/home" aria-label="Caribbean LearningOS home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1747D1"/><circle cx="32" cy="27" r="12" fill="#FFD23F"/><path d="M6 42c6-5 12-5 18 0s12 5 18 0 12-5 16-1v13a10 10 0 0 1-10 10H16A10 10 0 0 1 6 54z" fill="#0E2A7A"/><path d="M6 47c6-5 12-5 18 0s12 5 18 0 12-5 16-1" stroke="#7FE3D6" stroke-width="3" fill="none"/></svg>
+    <span class="word"><span class="w1">Caribbean</span> <span class="w2">LearningOS</span><sup>™</sup></span>
+  </a>
+  <div class="status"><span id="netState" class="pill">Online</span><span id="aiState" class="pill"></span></div>
+  <button id="menu" class="btn menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<nav aria-label="Improvement cycle" class="cycle-wrap"><ol id="cycle" class="cycle"></ol></nav>
+<div class="layout">
+  <nav id="nav" class="side" aria-label="Main"></nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<footer class="foot">
+  <p><span class="tag">One Caribbean. Every classroom. Every learner.</span> Caribbean LearningOS™ · conceptualised by Dr. Rohan Jowallah · Teacher Edition 0.1 · your work stays on this device</p>
+</footer>
+<div id="busy" class="busy" hidden role="status"><span>Working…</span></div>
+<div id="toast" class="toast" hidden></div>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<noscript><p class="card">Caribbean LearningOS needs JavaScript switched on.</p></noscript>
+</body>
+</html>
