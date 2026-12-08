@@ -16,4 +16,8 @@ t("SEA exam headline kept", () => assert.equal(relevantTo("Caribbean schools", {
 t("award news is not an open call", () => assert.equal(relevantTo("Scholarships", { title: "Sirleyah James Honoured With Vera James Memorial Scholarship" }), false));
 t("business funding is not education funding", () => assert.equal(relevantTo("Funding and grants", { title: "Jamaica uses European funding to bring its small businesses online" }), false));
 t("school grant kept", () => assert.equal(relevantTo("Funding and grants", { title: "New grant opens for primary school literacy projects" }), true));
+t("sport never in briefing", () => assert.equal(relevantTo("Caribbean schools", { title: "Schoolboy football: Kingston College win Manning Cup" }), false));
+t("US politics never in briefing", () => assert.equal(relevantTo("Global higher education", { title: "The Democrats have a chance to rebuild US higher education" }), false));
+t("AI item must be about education", () => assert.equal(relevantTo("AI in education", { title: "AI chip stocks surge" }), false));
+t("AI education item kept", () => assert.equal(relevantTo("AI in education", { title: "Over 64% of teachers use artificial intelligence to support lessons" }), true));
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

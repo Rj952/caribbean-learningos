@@ -21,9 +21,10 @@ const RELEVANT = {
   'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
   'Funding and grants': /(grant|funding|call for (proposals|applications)|fund\b).*(school|teacher|educat|research|student|universit|scholar|literacy)|(school|teacher|educat|research|student|universit|literacy).*(grant|funding|call for|fund\b)/i
 };
-export const OFFTOPIC = /\b(murder|shooting|crash|police|court|election|cricket|football|obituar|military|boat strike|drug|cartel|gunmen|killed)/i;
+export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport)/i;
+const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam|\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/i;
 const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed))\b/i;
-export const relevantTo = (name, i) => (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
+export const relevantTo = (name, i) => EDUCATION.test(i.title) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
   (!['Scholarships', 'Funding and grants'].includes(name) || !NOT_A_CALL.test(i.title));
 
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
