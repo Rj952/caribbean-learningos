@@ -11,4 +11,9 @@ t("'closed' calls removed", () => assert.equal(expired({ title: "Applications cl
 t("off-topic headline rejected", () => assert.equal(relevantTo("Caribbean higher education", { title: "Clear policies needed for police body cameras" }), false));
 t("scholarship headline kept", () => assert.equal(relevantTo("Scholarships", { title: "Nottingham Developing Solutions Master's Scholarships 2027" }), true));
 t("consul honour rejected as scholarship", () => assert.equal(relevantTo("Scholarships", { title: "Honorary Consul of Jamaica receives honor" }), false));
+t("'Caribbean Sea' is not the SEA exam", () => assert.equal(relevantTo("Caribbean schools", { title: "US military launches another boat strike in Caribbean Sea" }), false));
+t("SEA exam headline kept", () => assert.equal(relevantTo("Caribbean schools", { title: "SEA results released for 2026" }), true));
+t("award news is not an open call", () => assert.equal(relevantTo("Scholarships", { title: "Sirleyah James Honoured With Vera James Memorial Scholarship" }), false));
+t("business funding is not education funding", () => assert.equal(relevantTo("Funding and grants", { title: "Jamaica uses European funding to bring its small businesses online" }), false));
+t("school grant kept", () => assert.equal(relevantTo("Funding and grants", { title: "New grant opens for primary school literacy projects" }), true));
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

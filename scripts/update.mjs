@@ -14,14 +14,17 @@ const PLACES = '(Jamaica OR Caribbean OR CARICOM OR Barbados OR Trinidad OR Guya
 // Relevance: an item stays in a section only if its headline is really about that topic.
 const RELEVANT = {
   'Caribbean higher education': /universit|college|tertiary|UWI|UTech|campus|lecturer|degree|graduat|student|academic|higher education|scholarship|research/i,
-  'Caribbean schools': /school|teacher|student|pupil|educat|class|exam|CXC|CSEC|CAPE|PEP|SEA|curriculum|literacy|numeracy|principal|ministry of education/i,
+  'Caribbean schools': /school|teacher|student|pupil|educat|classroom|exam|curriculum|literacy|numeracy|principal|ministry of education|\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE)\b/i,
   'TVET and skills': /TVET|HEART|vocational|skill|apprentic|training|technical|CVQ|NVQ|trade|certif|workforce/i,
   'Global higher education': /universit|college|higher education|tertiary|student|academic|campus|degree|research/i,
   'AI in education': /\bAI\b|artificial intelligence|ChatGPT|generative|machine learning/i,
   'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
-  'Funding and grants': /grant|funding|call for (proposals|applications)|fund\b|financ.*(school|research|education)/i
+  'Funding and grants': /(grant|funding|call for (proposals|applications)|fund\b).*(school|teacher|educat|research|student|universit|scholar|literacy)|(school|teacher|educat|research|student|universit|literacy).*(grant|funding|call for|fund\b)/i
 };
-export const relevantTo = (name, i) => (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !/\b(murder|shooting|crash|police|court|election|cricket|football|obituar)/i.test(i.title);
+export const OFFTOPIC = /\b(murder|shooting|crash|police|court|election|cricket|football|obituar|military|boat strike|drug|cartel|gunmen|killed)/i;
+const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed))\b/i;
+export const relevantTo = (name, i) => (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
+  (!['Scholarships', 'Funding and grants'].includes(name) || !NOT_A_CALL.test(i.title));
 
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
 const C = '(Jamaica OR Trinidad OR Barbados OR Caribbean OR CARICOM OR Guyana OR Bahamas OR OECS)';

@@ -32,3 +32,12 @@ Mapped to the Caribbean LearningOS engineering brief and master directive. Nothi
 - Objective wording was extracted from PDFs; check against the printed edition before marking verified. The 2025–26 Modified NSC appendices were not online; the pack uses the Ministry's Essential Objectives documents with the same titles.
 - Exam structures are as published in the cited syllabus or report; CXC is moving many subjects from SBA to Paper 032 (2027–2028).
 - News and opportunity items are headlines and links; always confirm details at the source.
+
+## Next recommended builds (from the competitive analysis, docs/competitive-analysis.md)
+1. Sure/unsure confidence on each answer (confident errors re-taught first).
+2. Retrieval rhythm: taught objectives return at about 3 and 10 weeks.
+3. Class mastery ledger on the teacher's device (reversible, evidence-backed, no risk scores).
+4. Disruption recovery planner built on the essential objectives.
+5. Offline AI output checker (personal data, reading level, objective fit, non-Caribbean defaults).
+6. Moodle (GIFT) export with misconception feedback.
+7. Multigrade strand weaver; Talk-at-Home cards; community pack exchange.
