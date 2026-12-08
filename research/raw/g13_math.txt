@@ -1,0 +1,69 @@
+1.1.1 | Numbers | 37 | Demonstrate an understanding of groups or sets using actual objects or pictures of objects.
+1.1.2 | Numbers | 37 | Associate number with; the members in a set of objects, representations of objects, and/ or symbols.
+1.1.3 | Numbers | 37 | Read and write number words and numerals using the Hindu-Arabic place value system, and associate both with…
+1.1.4 | Numbers | 37 | Demonstrate an understanding of the magnitude (size) of numbers and use this to compare and to place…
+1.1.5 | Numbers | 37 | Demonstrate an understanding of the use of numbers to tell positions (ordinals), other properties and types of number
+1.1.6 | Numbers | 38 | Understand and use fractional numbers to name equal parts of an object or a set of objects
+1.1.7 | Numbers | 38 | Identify the value of notes and coins in the Jamaican currency and apply these values to the use of money to…
+1.1.8 | Numbers | 38 | Identify simple mathematical symbols and use these symbols to show comparisons and number operations.
+1.1.9 | Numbers | 38 | Compute with whole numbers quickly and accurately; use these skills to find answers or to make decisions in…
+2.1.1 | Numbers | 37 | Demonstrate understanding of groups or sets using actual objects or pictures of objects
+2.1.2 | Numbers | 37 | Associate number with the members in a set of objects, representations of objects, or symbols.
+2.1.3 | Numbers | 37 | Read and write number words and numerals using the Hindu-Arabic place value system, and associate both with…
+2.1.4 | Numbers | 37 | Demonstrate an understanding of the magnitude (size) of (cardinal) numbers, and use this to compare and to place…
+2.1.5 | Numbers | 37 | Demonstrate an understanding of the use of number to tell positions (ordinal), and other properties and types of number.
+2.1.6 | Numbers | 38 | Use fractional numbers to name equal parts of an object or a set of objects
+2.1.7 | Numbers | 38 | Identify the value of notes and coins in the Jamaican currency and apply these values to the use of money to…
+2.1.8 | Numbers | 38 | Identify simple mathematical symbols and use these symbols to show comparisons and number operations.
+2.1.9 | Numbers | 38 | Compute with whole numbers quickly and accurately; use these skills to find answers in realistic (problem) situations.
+3.1.1 | Numbers | 37 | Demonstrate understanding of groups or sets using actual objects or pictures of objects.
+3.1.2 | Numbers | 37 | Associate number with the members in a set of objects, representations of objects or symbols
+3.1.3 | Numbers | 37 | Read and write number words and numerals using the Hindu-Arabic place value system, and associates both with…
+3.1.4 | Numbers | 37 | Demonstrate an understanding of the magnitude (size) of numbers and use this to compare and to place whole…
+3.1.5 | Numbers | 37–38 | Demonstrate an understanding of the use of number to tell positions (ordinals) and other properties and types of number
+3.1.6 | Numbers | 38 | Use fractional numbers to name equal parts of an object or a set of objects
+3.1.7 | Numbers | 38 | Identify the value of notes and coins in the Jamaican currency and apply these values to the use of money to…
+1.2.2 | Measurement | 38 | Estimate and measure time
+1.2.3 | Measurement | 38 | Estimate and measure liquid capacity or volume
+1.2.4 | Measurement | 39 | Estimate and measure mass.
+1.2.5 | Measurement | 39 | Understand the concept, estimate and measure temperature, and use these to solve related everyday problems.
+2.2.1 | Measurement | 38 | Estimate and measure distance , and use these to solve related problems
+2.2.2 | Measurement | 38 | Estimate and measure time, and use these to solve related problems
+2.2.3 | Measurement | 38 | Estimate and measure liquid capacity or volume, and use these to solve related problems
+2.2.4 | Measurement | 39 | Estimate and measure mass, and use these to solve related problems
+2.2.5 | Measurement | 39 | Understand the concept, estimate and measure temperature, and use these to solve related everyday problems
+2.2.6 | Measurement | 39 | Given a situation to measure a quantity (length, mass or capacity) know which units and instruments are best to use.
+3.2.1 | Measurement | 38 | Estimate and measure distance.
+3.2.2 | Measurement | 38 | Estimate and measure time, using standard units.
+3.2.3 | Measurement | 38 | Estimate and measure liquid capacity or volume.
+3.2.4 | Measurement | 39 | Estimate and measure mass, using non-standard and standard metric units.
+3.2.5 | Measurement | 39 | Understand the concept, estimate and measure temperature, using standard metric units.
+3.2.6 | Measurement | 39 | Associate the measurement of a quantity (distance, volume/capacity, mass) with the units and instruments best used.
+3.2.7 | Measurement | 39 | Understand the measure: dozen
+3.2.8 | Measurement | 39 | Understand the concept: area ; use informal units, and a grid to determine the area of objects.
+1.3.1 | Geometry | 39 | Explore ideas of points, paths, lines, and shapes and relate these to objects in the environment.
+1.3.2 | Geometry | 39 | Identify, describe and name shapes seen in the environment
+2.3.1 | Geometry | 39 | Explore ideas of points, paths, lines, and shapes and relate these to objects in the environment.
+2.3.2 | Geometry | 39 | Identify, describe and name shapes seen in the environment.
+3.3.1 | Geometry | 39 | Explore ideas of points, paths, lines, corners, and shapes and relate these to objects in the environment.
+3.3.2 | Geometry | 39 | Identify, describe and name shapes seen in the environment
+3.3.3 | Geometry | 39–40 | Understand the idea of line symmetry.
+1.5.1 | Data Analysis | 40 | Collect, organize, and present data
+1.5.2 | Data Analysis | 40 | Interpret data presented in simple tables, bar graphs, and pictographs
+1.5.3 | Data Analysis | 40 | Understand and apply basic concepts of probability
+2.5.1 | Data Analysis | 40 | Collect, organize, represent and present data.
+2.5.2 | Data Analysis | 40 | Interpret data presented in simple tables, bar graphs, and pictographs
+2.5.3 | Data Analysis | 40 | Understand and apply basic concepts of probability
+3.5.1 | Data Analysis | 40 | Collect, organize, represent and present data.
+3.5.2 | Data Analysis | 40 | Interpret data presented in simple tables, bar graphs, and pictographs
+3.5.3 | Data Analysis | 40 | Understand and apply basic concepts of probability
+1.4.1 | Algebra | 40 | Write simple mathematical sentences with a box, (blank, and a letter of the English alphabet or any other symbol) to…
+1.4.2 | Algebra | 40 | Find the number the symbol represents to make a mathematical sentence true (box, blank, and a letter of the…
+1.4.3 | Algebra | 40–41 | Evaluate a mathematical (number) sentence to tell whether or not it is true.
+2.4.1 | Algebra | 40 | Write simple mathematical expressions and/or sentences with a box, (blank, and a letter of the English…
+2.4.2 | Algebra | 40 | Find the number the symbol (box, blank, and a letter of the English alphabet or any other symbol) represents…
+2.4.3 | Algebra | 40–41 | Evaluate a mathematical (number) sentence to tell whether or not it is true or false.
+3.4.1 | Algebra | 40 | Write simple mathematical sentences with a box, (blank, a letter of the English alphabet or any other symbol) to…
+3.4.2 | Algebra | 40 | Find the number the symbol (box, blank, a letter of the English alphabet or any other symbol) represents…
+3.4.3 | Algebra | 41 | Evaluate a mathematical (number) sentence to tell whether or not it is true or false (not true).
+3.4.4 | Algebra | 41 | Substitute a number for a variable in a simple mathematical sentence.

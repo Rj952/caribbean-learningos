@@ -1,0 +1,3111 @@
+{
+ "accessed": "2026-12-08",
+ "entries": [
+  {
+   "subject": "Mathematics",
+   "topic": "Place value",
+   "keywords": [
+    "place value",
+    "digit",
+    "tens",
+    "ones",
+    "hundreds",
+    "zero"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Reads or writes numbers digit by digit without regard to position, e.g. writes 'three hundred and six' as 3006 or 36.",
+   "why": "Learners write numbers the way they hear them said, and do not yet see that a digit's value depends on its column or that zero holds an empty place.",
+   "diagnose": "Ask pupils to write 'four hundred and seven' and 'two thousand and fifty' as numerals, then to say what the 0 in each is doing.",
+   "address": "Build numbers with bundles of ten and place-value charts, saying each part aloud (400 + 7). Practise composing and partitioning numbers before written methods.",
+   "caribbeanContext": "Count money: three $100 notes and six $1 coins make $306, not $3006. Use a place-value mat with JMD notes.",
+   "sources": [
+    {
+     "title": "Primary Mastery Professional Development: Number, Addition and Subtraction",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/number-addition-and-subtraction"
+    },
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Place value",
+   "keywords": [
+    "place value",
+    "partition",
+    "regroup",
+    "exchange"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Thinks a number can only be partitioned one way (e.g. 52 is only 50 + 2), so cannot regroup it as 40 + 12 when subtracting.",
+   "why": "Partitioning is taught as a single standard split, so flexible regrouping feels like breaking a rule.",
+   "diagnose": "Ask: 'Show 52 in three different ways using tens and ones.' Pupils stuck at one way need more work.",
+   "address": "Use base-ten blocks or bundled sticks to exchange one ten for ten ones, and record several partitions of the same number.",
+   "caribbeanContext": "A vendor with five $10 bundles of mangoes and 2 loose ones can break a bundle open to give change - the total is still 52.",
+   "sources": [
+    {
+     "title": "Primary Mastery Professional Development: Number, Addition and Subtraction",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/number-addition-and-subtraction"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Addition and subtraction",
+   "keywords": [
+    "subtraction",
+    "column method",
+    "smaller from larger",
+    "borrowing"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "In column subtraction always takes the smaller digit from the larger, e.g. 52 - 27 = 35.",
+   "why": "Pupils have learned 'you can't take a bigger number from a smaller one' and apply it column by column instead of regrouping.",
+   "diagnose": "Give 63 - 28 and 41 - 17 and check whether pupils regroup or simply reverse digits.",
+   "address": "Model with base-ten equipment first, then link each step to the written method; ask pupils to check answers with addition.",
+   "caribbeanContext": "Change from a $500 note for a $270 patty-and-drink order: check by adding the change back to $270.",
+   "sources": [
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Number facts and fluency",
+   "keywords": [
+    "number bonds",
+    "times tables",
+    "fluency",
+    "counting on",
+    "recall"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Relies on counting on fingers for simple facts (e.g. 8 + 7) well into upper primary, which overloads working memory in multi-step work.",
+   "why": "Pupils have not secured quick recall of number bonds and times tables, so every step becomes a counting task.",
+   "diagnose": "Time a short set of mixed bonds to 20; note who counts visibly or takes several seconds per fact.",
+   "address": "Teach derived-fact strategies (8 + 7 = 8 + 2 + 5) and give short, frequent, low-stakes retrieval practice until facts are automatic.",
+   "caribbeanContext": "Quick-fire 'domino bonds' games using a local domino set - matching ends that make 10 or 12.",
+   "sources": [
+    {
+     "title": "Research review series: mathematics",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics"
+    },
+    {
+     "title": "Primary Mastery Professional Development: Number, Addition and Subtraction",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/number-addition-and-subtraction"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Multiplication and division",
+   "keywords": [
+    "multiplication",
+    "division",
+    "bigger",
+    "smaller",
+    "decimal multiplier"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes multiplication always makes a number bigger and division always makes it smaller.",
+   "why": "This holds for whole numbers above 1, which is all most pupils meet early on, so it is over-generalised.",
+   "diagnose": "Ask pupils to predict whether 12 x 0.5 and 12 / 0.5 will be bigger or smaller than 12, and explain.",
+   "address": "Show multiplying by fractions or decimals as 'taking a part of' and dividing by a fraction as 'how many fit into', using number lines and arrays.",
+   "caribbeanContext": "Half of a 12-pack of juice boxes is 12 x 0.5 = 6; how many half-litre cups fill from 12 litres? 12 / 0.5 = 24.",
+   "sources": [
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    },
+    {
+     "title": "Primary Mastery Professional Development: Multiplication and Division",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/multiplication-and-division/"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Order of operations",
+   "keywords": [
+    "order of operations",
+    "BODMAS",
+    "BIDMAS",
+    "brackets"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Works strictly left to right, or mishandles the steps after the brackets, e.g. treats 20 - 4 x 3 as 16 x 3.",
+   "why": "Acronyms like BODMAS are memorised as a sequence rather than understood, and calculators/phones are used without checking.",
+   "diagnose": "Ask pupils to evaluate 20 - 4 x 3 and (20 - 4) x 3 and explain why the answers differ.",
+   "address": "Use contexts where the structure matters, and teach that multiplication and division (and addition and subtraction) are done left to right as equal partners.",
+   "caribbeanContext": "A shop receipt: $20 credit minus 4 sweets at $3 each - the cost of the sweets must be worked out first.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "keywords": [
+    "fraction",
+    "numerator",
+    "denominator",
+    "unit fraction",
+    "bigger"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Thinks a fraction with a bigger denominator is bigger, e.g. 1/8 > 1/4.",
+   "why": "Learners apply whole-number thinking: 8 is more than 4, so eighths must be more than quarters.",
+   "diagnose": "Ask: 'Would you rather have 1/4 or 1/8 of the same cake? Why?' and ask them to place both on a number line.",
+   "address": "Use fraction strips and number lines to show that more equal parts means each part is smaller; compare unit fractions before others.",
+   "caribbeanContext": "Sharing one hard-dough bread among 4 friends or among 8 friends - who gets the bigger slice?",
+   "sources": [
+    {
+     "title": "Developing Effective Fractions Instruction for Kindergarten Through 8th Grade (WWC Practice Guide)",
+     "author": "Siegler, R. et al. / Institute of Education Sciences",
+     "year": "2010",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+    },
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "keywords": [
+    "fraction",
+    "add fractions",
+    "common denominator",
+    "equivalent"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Adds fractions by adding tops and bottoms, e.g. 1/2 + 1/3 = 2/5.",
+   "why": "Pupils treat numerator and denominator as two separate whole numbers rather than one quantity.",
+   "diagnose": "Ask: 'Is 1/2 + 1/3 more or less than 1/2?' If they say 2/5, ask whether 2/5 is less than 1/2.",
+   "address": "Use number lines and fraction strips to show equivalent fractions, and estimate before calculating so unreasonable answers are spotted.",
+   "caribbeanContext": "Half a bag of rice plus a third of a bag must be more than half a bag - so 2/5 cannot be right.",
+   "sources": [
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    },
+    {
+     "title": "Developing Effective Fractions Instruction for Kindergarten Through 8th Grade (WWC Practice Guide)",
+     "author": "Siegler, R. et al. / Institute of Education Sciences",
+     "year": "2010",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "keywords": [
+    "fraction",
+    "equal parts",
+    "whole",
+    "shape"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Accepts any division into the right number of pieces as a fraction, even when the parts are not equal.",
+   "why": "Early fraction work often counts pieces without stressing that the parts must be equal.",
+   "diagnose": "Show a shape cut into 4 unequal pieces with one shaded and ask, 'Is this one quarter? Why or why not?'",
+   "address": "Use examples and non-examples, and fold or cut real objects so pupils check that parts are equal in size.",
+   "caribbeanContext": "Cutting a cassava pone or a pizza at a class party - is it fair if one 'quarter' is twice as big?",
+   "sources": [
+    {
+     "title": "Developing Effective Fractions Instruction for Kindergarten Through 8th Grade (WWC Practice Guide)",
+     "author": "Siegler, R. et al. / Institute of Education Sciences",
+     "year": "2010",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "keywords": [
+    "fraction of a quantity",
+    "fraction of",
+    "ratio share"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Takes the wrong portion when finding a fraction of a fraction or of a remaining amount (e.g. finds 1/3 of the whole instead of 1/3 of what is left).",
+   "why": "Pupils lose track of which 'whole' a fraction refers to in multi-step word problems.",
+   "diagnose": "Give: 'Kim spends 1/4 of her pay on rent and 1/3 of the rest on food. What fraction goes on food?'",
+   "address": "Use bar models to show the changing whole at each step, and ask pupils to name the whole before calculating.",
+   "caribbeanContext": "A fisherman sells 1/4 of his catch at the beach and 1/3 of the rest at market - draw the bar.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Decimals",
+   "keywords": [
+    "decimal",
+    "decimal point",
+    "longer is larger",
+    "tenths",
+    "hundredths"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks a decimal with more digits is larger, e.g. 0.125 > 0.5, or treats digits after the point like a whole number.",
+   "why": "Learners carry over whole-number rules (more digits = bigger) and do not see the value of tenths and hundredths.",
+   "diagnose": "Ask pupils to order 0.5, 0.125, 0.45 and 0.05 and explain.",
+   "address": "Link decimals to place value and money, use decimal number lines and hundred squares, and compare by lining up place-value columns.",
+   "caribbeanContext": "Prices: $0.50 is more than $0.125 of a dollar; compare 0.5 kg and 0.45 kg of saltfish at the market.",
+   "sources": [
+    {
+     "title": "Conceptual Bases of Arithmetic Errors: The Case of Decimal Fractions",
+     "author": "Resnick, L. et al. (Journal for Research in Mathematics Education)",
+     "year": "1989",
+     "url": "https://scilit.com/publications/47ce08acc8ed397fa2f0b351db575361"
+    },
+    {
+     "title": "Primary Mastery Professional Development: Number, Addition and Subtraction",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/number-addition-and-subtraction"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Percentages",
+   "keywords": [
+    "percentage",
+    "percent",
+    "discount",
+    "percentage change"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Gives the amount saved or gained in dollars when a percentage is asked for, or calculates percentage change using the new value as the base.",
+   "why": "Pupils confuse 'amount' and 'rate', and are unsure which quantity is the 100%.",
+   "diagnose": "Ask: 'A $2000 phone is reduced to $1500. What is the percentage discount?' Check the base used.",
+   "address": "Always identify the original (100%) first, use a percentage bar model, and check that the answer has the right unit (% or $).",
+   "caribbeanContext": "Back-to-school sales on uniforms and shoes; compare the dollar saving with the percentage saving.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Ratio and proportion",
+   "keywords": [
+    "ratio",
+    "proportion",
+    "scale up",
+    "recipe",
+    "additive reasoning"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Uses addition instead of multiplication when scaling, e.g. a recipe for 4 people is changed for 10 people by adding 6 to every ingredient.",
+   "why": "Additive thinking comes first and feels natural; multiplicative relationships are not yet seen.",
+   "diagnose": "Give a recipe for 4 and ask pupils to adapt it for 10 and for 2. Check whether they add/subtract or multiply.",
+   "address": "Use ratio tables and double number lines so pupils see the multiplier; contrast additive and multiplicative answers and test which makes sense.",
+   "caribbeanContext": "Scaling a rice-and-peas recipe for a family of 4 up to a church harvest lunch for 10.",
+   "sources": [
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    },
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Negative numbers",
+   "keywords": [
+    "negative numbers",
+    "integers",
+    "directed numbers",
+    "below zero"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks -8 is greater than -3 because 8 is greater than 3, or that 'two minuses always make a plus' in any calculation (e.g. -3 - 5 = 8).",
+   "why": "Learners compare digits instead of positions on a number line and over-apply a rule meant only for multiplying and dividing.",
+   "diagnose": "Ask pupils to order -8, -3, 0, 2 and to calculate -3 - 5 and -3 x -5, explaining each.",
+   "address": "Use a vertical number line (like a thermometer or sea level) for comparing and for addition/subtraction; teach sign rules for multiplication separately with patterns.",
+   "caribbeanContext": "Depth below sea level when diving at a reef, or a bank balance that is overdrawn.",
+   "sources": [
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    },
+    {
+     "title": "Secondary Mastery Professional Development materials",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://www.ncetm.org.uk/teaching-for-mastery/mastery-materials/secondary-mastery-professional-development/"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra: equals sign",
+   "keywords": [
+    "equals sign",
+    "equal",
+    "equation",
+    "balance"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Reads '=' as 'now write the answer', so says 8 + 4 = __ + 5 is 12 (or 17).",
+   "why": "Most early sums put the answer after '=', so pupils see it as an instruction to calculate, not a statement that both sides are the same.",
+   "diagnose": "Ask pupils to fill the blank in 8 + 4 = __ + 5 and to say whether 7 = 3 + 4 is true.",
+   "address": "Show equations in many forms (answer on the left, operations on both sides) and use balance-scale pictures to talk about 'the same value as'.",
+   "caribbeanContext": "A market scale: 8 lb of yam + 4 lb balances 7 lb + how many?",
+   "sources": [
+    {
+     "title": "Does Understanding the Equal Sign Matter? Evidence from Solving Equations",
+     "author": "Knuth, E., Stephens, A., McNeil, N. & Alibali, M. (Journal for Research in Mathematics Education 37(4))",
+     "year": "2006",
+     "url": "https://www.nctm.org/Publications/journal-for-research-in-mathematics-education/2006/Vol37/Issue4/Does-Understanding-the-Equal-Sign-Matter_-Evidence-from-Solving-Equations/"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra: variables",
+   "keywords": [
+    "variable",
+    "letter",
+    "algebra",
+    "unknown",
+    "expression"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Treats a letter as an object or label (a = apples) rather than a number, or ignores letters and gives 3a + 2b = 5ab.",
+   "why": "Letters are introduced as abbreviations ('fruit salad algebra'), and pupils use analogies with other symbol systems.",
+   "diagnose": "Ask: 'What can you say about c if c + d = 10 and c < d?' and 'Simplify 3a + 2b.'",
+   "address": "Stress that a letter stands for a number; use substitution and tables of values; avoid letter-as-object examples.",
+   "caribbeanContext": "If p is the price of a patty in dollars, 3p + 2 is the cost of 3 patties and a $2 bag - not '3 patties and 2 bags'.",
+   "sources": [
+    {
+     "title": "Students' Understanding of Algebraic Notation: 11-15",
+     "author": "MacGregor, M. & Stacey, K. (Educational Studies in Mathematics 33)",
+     "year": "1997",
+     "url": "https://doi.org/10.1023/A:1002970913563"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra: expanding and simplifying",
+   "keywords": [
+    "expand",
+    "brackets",
+    "square",
+    "factorise"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Believes (a + b)^2 = a^2 + b^2, and makes sign errors when factorising.",
+   "why": "Pupils over-generalise the distributive law to powers and do not check by substituting numbers.",
+   "diagnose": "Ask pupils to test (3 + 2)^2 and 3^2 + 2^2 with numbers, then expand (x + 4)^2.",
+   "address": "Use area diagrams to show the missing 2ab terms, and get pupils to check algebra by substituting small numbers.",
+   "caribbeanContext": "Tiling a square patio of side (x + 4) metres - draw the four areas.",
+   "sources": [
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    },
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra: equations",
+   "keywords": [
+    "linear equation",
+    "solve",
+    "fraction equation",
+    "inverse operations"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Struggles to solve linear equations that contain fractions, and falls back on trial and error.",
+   "why": "Pupils have learned 'move it to the other side' tricks without the idea of doing the same to both sides.",
+   "diagnose": "Give x/3 + 2 = 5 and (x + 1)/2 = 4 and ask pupils to explain each step.",
+   "address": "Teach solving as keeping balance (inverse operations on both sides), clear fractions by multiplying every term, and check by substitution.",
+   "caribbeanContext": "A taxi fare: a third of the trip distance plus a $2 flag-fall charge equals the fare paid - find the distance.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    },
+    {
+     "title": "Research review series: mathematics",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra: patterns and sequences",
+   "keywords": [
+    "sequence",
+    "pattern",
+    "nth term",
+    "term-to-term"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Only describes the term-to-term rule (add 3 each time) and cannot link term number to term, or confuses counts of different parts of a diagram.",
+   "why": "Pupils focus on how a pattern grows from one step to the next and not on the structure of each figure.",
+   "diagnose": "Show matchstick patterns and ask for the 50th figure and a general rule.",
+   "address": "Use tables with term number and term side by side, and ask pupils to 'see' the structure in each diagram before writing a rule.",
+   "caribbeanContext": "Patterns in fretwork on a Caribbean gingerbread house, or rows of seats at a cricket ground.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    },
+    {
+     "title": "Secondary Mastery Professional Development materials",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://www.ncetm.org.uk/teaching-for-mastery/mastery-materials/secondary-mastery-professional-development/"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Measurement: area and perimeter",
+   "keywords": [
+    "area",
+    "perimeter",
+    "square units",
+    "rectangle"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Confuses area and perimeter, uses the same method for both, or thinks shapes with the same perimeter must have the same area.",
+   "why": "Both are taught as formulas about rectangles, often close together, without the meaning of covering versus going round.",
+   "diagnose": "Give a 6 x 2 and a 4 x 4 rectangle: 'Which has the bigger perimeter? Which has the bigger area?'",
+   "address": "Use real covering (tiles, squares) for area and string or walking the edge for perimeter; compare shapes with equal perimeters but different areas.",
+   "caribbeanContext": "Fencing a backyard garden (perimeter) versus buying grass sod to cover it (area).",
+   "sources": [
+    {
+     "title": "TI-AIE: Using rich tasks: area and perimeter (TESS-India)",
+     "author": "The Open University (OpenLearn Create)",
+     "year": "n.d.",
+     "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=6"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Measurement: composite shapes and circles",
+   "keywords": [
+    "circle",
+    "semicircle",
+    "sector",
+    "composite",
+    "perimeter"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Calculates the full circle when a semicircle is shown, or forgets the straight edge when finding the perimeter of a composite shape.",
+   "why": "Pupils apply formulas mechanically without looking at which parts of the boundary are actually present.",
+   "diagnose": "Ask pupils to trace the boundary of a semicircle-and-rectangle shape with a finger, then calculate its perimeter.",
+   "address": "Have pupils label every edge before using formulas and ask, 'Which parts of the circle are really here?'",
+   "caribbeanContext": "The perimeter of an arched doorway or a semicircular shop window.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Measurement: units and conversion",
+   "keywords": [
+    "units",
+    "conversion",
+    "metres",
+    "centimetres",
+    "litres",
+    "kilograms"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Converts units the wrong way (e.g. divides to change metres to centimetres) or mixes units in one calculation.",
+   "why": "Pupils memorise 'multiply or divide by 100' without picturing whether the number of units should get bigger or smaller.",
+   "diagnose": "Ask: '3.5 m is how many cm? Will the number be bigger or smaller? Why?'",
+   "address": "Use real measuring tools and ask pupils to predict the size of the answer before converting; record units at every step.",
+   "caribbeanContext": "Buying cloth by the metre for a costume, or converting a recipe from cups to millilitres.",
+   "sources": [
+    {
+     "title": "Research review series: mathematics",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Measurement: length",
+   "keywords": [
+    "ruler",
+    "measure",
+    "length",
+    "zero mark"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Starts measuring from the end of the ruler or from 1 instead of from 0, or counts the marks instead of the spaces.",
+   "why": "Pupils see measuring as reading a number, not as counting equal units from a starting point.",
+   "diagnose": "Give a broken ruler (starting at 3 cm) and ask pupils to measure a pencil.",
+   "address": "Teach length as iterating equal units, then link to the ruler's spaces; use broken-ruler tasks.",
+   "caribbeanContext": "Measuring a sugar cane stalk or a school desk with a ruler whose end is worn.",
+   "sources": [
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Measurement: time",
+   "keywords": [
+    "time",
+    "clock",
+    "hours",
+    "minutes",
+    "duration",
+    "24-hour"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Treats time as decimal (e.g. 1 hour 30 minutes = 1.30 hours; adds 9:45 + 30 minutes = 9:75), or mixes up hour and minute hands.",
+   "why": "Time uses base 60, unlike the base-10 system pupils use elsewhere, and calculators make this worse.",
+   "diagnose": "Ask: 'A bus leaves at 9:45 and the trip takes 50 minutes. When does it arrive?'",
+   "address": "Use a time number line that bridges the hour, practise with real timetables, and contrast hours-and-minutes with decimals.",
+   "caribbeanContext": "Reading a minibus or ferry timetable; working out cooking time for a pot of soup.",
+   "sources": [
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    },
+    {
+     "title": "Research review series: mathematics",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Geometry: angles",
+   "keywords": [
+    "angle",
+    "degrees",
+    "protractor",
+    "arms",
+    "turn"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks an angle is bigger when its arms are longer or the gap between the arm ends is wider.",
+   "why": "Pupils judge by what they see (length, space) rather than the amount of turn between the arms.",
+   "diagnose": "Show two equal angles, one with long arms and one with short arms: 'Which angle is bigger?'",
+   "address": "Teach angle as a turn (doors, clock hands, body turns) and compare angles by overlaying them; then measure.",
+   "caribbeanContext": "Opening a louvre window or a door through the same turn, whatever its size.",
+   "sources": [
+    {
+     "title": "Handout 3.5: Misconceptions Related to Angles (4th-grade PD leader guide)",
+     "author": "Cal Poly Pomona & BSCS RESPeCT",
+     "year": "2017",
+     "url": "https://www.cpp.edu/respect/resources/documents_4th/pdlg/3.5-misconceptions-related-to-angles.pdf"
+    },
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Geometry: angles and constructions",
+   "keywords": [
+    "construct",
+    "protractor",
+    "compass",
+    "60 degrees",
+    "bearing"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Measures an angle with a protractor when asked to construct it with ruler and compasses, or uses the wrong angle in the sine or cosine rule.",
+   "why": "Pupils do not distinguish 'construct' from 'draw/measure' and do not label diagrams before choosing a rule.",
+   "diagnose": "Ask pupils to construct a 60 degree angle with compasses only and to explain why it works (equilateral triangle).",
+   "address": "Teach command words explicitly, practise constructions step by step, and insist on labelled diagrams with the angle opposite each side marked.",
+   "caribbeanContext": "Navigation bearings for a boat between two islands, e.g. from Grenada to Carriacou.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Geometry: shapes",
+   "keywords": [
+    "shape",
+    "square",
+    "rhombus",
+    "rectangle",
+    "triangle",
+    "orientation"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Thinks a square turned on its corner is no longer a square ('it's a diamond'), or that a square cannot also be a rectangle or rhombus.",
+   "why": "Pupils have mostly seen shapes in one standard orientation and learn names as separate labels rather than by properties.",
+   "diagnose": "Show a tilted square and ask its name; ask 'Is every square a rectangle? Is every rectangle a square?'",
+   "address": "Show shapes in many orientations, use examples and non-examples, and classify by properties (sides, angles).",
+   "caribbeanContext": "Look at tile patterns, kites at Easter, and window shapes - name them by their properties.",
+   "sources": [
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    },
+    {
+     "title": "Children's Errors in Mathematics (5th ed.)",
+     "author": "Hansen, A. (ed.) (Sage / Learning Matters)",
+     "year": "5th ed.",
+     "url": "https://uk.sagepub.com/en-gb/afr/childrens-errors-in-mathematics/book270784"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Geometry: transformations and coordinates",
+   "keywords": [
+    "transformation",
+    "enlargement",
+    "reflection",
+    "coordinates",
+    "centre"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Gives incomplete descriptions of transformations (e.g. 'enlargement' without scale factor and centre) or reverses coordinates (y, x).",
+   "why": "Pupils name the transformation without realising each needs defining details, and coordinate order is not secure.",
+   "diagnose": "Ask pupils to fully describe a given enlargement and plot (3, -2) and (-2, 3).",
+   "address": "Use a checklist for each transformation (e.g. rotation: angle, direction, centre) and practise 'along the corridor, then up the stairs' for coordinates.",
+   "caribbeanContext": "Enlarging a school logo for a sports-day banner; plotting points on a parish map grid.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Statistics: averages and range",
+   "keywords": [
+    "mean",
+    "median",
+    "mode",
+    "range",
+    "average"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Confuses the mode with its frequency, gives the range as a frequency, or finds the median without ordering the data.",
+   "why": "The three averages are learned as procedures with similar-sounding names, not as different ways to describe data.",
+   "diagnose": "Give a small set of shoe sizes and ask for mode, median and range, explaining each in words.",
+   "address": "Always order data first, describe each measure in plain words (most common, middle, spread), and use real class data.",
+   "caribbeanContext": "Cricket scores from a West Indies batter's last ten innings - find the middle and the spread.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Statistics: grouped data and graphs",
+   "keywords": [
+    "frequency table",
+    "histogram",
+    "bar chart",
+    "grouped data",
+    "mean"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Calculates the mean of grouped data without using class midpoints, divides by the wrong total, or draws a histogram with gaps or as a line graph.",
+   "why": "Pupils carry over bar-chart habits and do not understand what each column of a frequency table represents.",
+   "diagnose": "Give a grouped frequency table and ask pupils to estimate the mean and explain what fx means.",
+   "address": "Add a midpoint column and an fx column explicitly, check the total frequency, and contrast bar charts (categories) with histograms (continuous data).",
+   "caribbeanContext": "Rainfall per month during the rainy season, or the ages of people at a community health fair.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Probability",
+   "keywords": [
+    "probability",
+    "chance",
+    "dice",
+    "likely",
+    "equally likely"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Assumes all outcomes of a random process are equally likely (e.g. a total of 11 and 12 with two dice are equally likely), or gives probabilities greater than 1.",
+   "why": "The 'equiprobability bias': pupils believe randomness means every outcome has the same chance, and they confuse counts with probabilities.",
+   "diagnose": "Ask: 'Two dice are rolled. Is a total of 7 or a total of 12 more likely? Why?' Then ask for each probability as a fraction.",
+   "address": "Let pupils list all outcomes in a sample-space table and run experiments, then compare experimental and theoretical results; stress that probabilities lie between 0 and 1.",
+   "caribbeanContext": "Ludo or dice games at home; drawing coloured marbles from a bag at a fair stall.",
+   "sources": [
+    {
+     "title": "The Equiprobability Bias from a Mathematical and Psychological Perspective",
+     "author": "Gauvrit, N. & Morsanyi, K. (Advances in Cognitive Psychology)",
+     "year": "2014",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4310748/"
+    },
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    },
+    {
+     "title": "Research review series: mathematics",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Money and consumer arithmetic",
+   "keywords": [
+    "money",
+    "interest",
+    "compound interest",
+    "hire purchase",
+    "profit",
+    "loss"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Uses simple interest when compound interest is asked for, or forgets to subtract the principal to get the interest earned.",
+   "why": "Formulas are memorised without understanding that compound interest is earned on the growing amount.",
+   "diagnose": "Ask: '$10 000 is saved at 5% compound interest for 2 years. What is the interest?' Check the final step.",
+   "address": "Build compound interest year by year in a table before using the formula, and read the question for 'amount' versus 'interest'.",
+   "caribbeanContext": "Comparing a credit-union savings account with a partner/sou-sou hand, or hire-purchase on a fridge.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Money and consumer arithmetic",
+   "keywords": [
+    "money",
+    "change",
+    "decimal",
+    "cost",
+    "budget"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Writes money amounts incorrectly (e.g. $3.5 for $3.05) or cannot work out change by counting up.",
+   "why": "Pupils do not link cents to hundredths and see money as two separate whole numbers.",
+   "diagnose": "Ask pupils to write 'three dollars five cents' and to find change from $20 for $13.65.",
+   "address": "Use real or play money, link cents to hundredths on a place-value chart, and teach counting up to find change.",
+   "caribbeanContext": "Buying snacks at the tuck shop, or totalling a small grocery list with ECD, JMD or TTD prices.",
+   "sources": [
+    {
+     "title": "Children's Mathematics 4-15: Learning from Errors and Misconceptions",
+     "author": "Ryan, J. & Williams, J. (Open University Press)",
+     "year": "2007",
+     "url": "https://libcat.library.tamu.edu/Record/in00002338800"
+    },
+    {
+     "title": "Primary Mastery Professional Development: Number, Addition and Subtraction",
+     "author": "NCETM",
+     "year": "n.d.",
+     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/number-addition-and-subtraction"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Functions and graphs",
+   "keywords": [
+    "graph",
+    "roots",
+    "quadratic",
+    "axis of symmetry",
+    "gradient"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Gives coordinates when x-values (roots) are asked for, gives a number instead of an equation for the axis of symmetry, or misreads graph scales.",
+   "why": "Pupils are unclear about what each graph feature represents and what form the answer should take.",
+   "diagnose": "Show a quadratic graph and ask for: the roots, the equation of the axis of symmetry, and the minimum value.",
+   "address": "Teach precise vocabulary (root, turning point, value, equation of a line) and model reading scales carefully before reading values.",
+   "caribbeanContext": "The path of a cricket ball or a fountain jet modelled as a curve.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Graphs: travel graphs",
+   "keywords": [
+    "velocity-time graph",
+    "distance-time",
+    "gradient",
+    "acceleration",
+    "area under graph"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Does not recognise that the area under a velocity-time graph gives distance, or confuses the gradient of distance-time and velocity-time graphs.",
+   "why": "The two graph types look similar and pupils read them as pictures of a journey.",
+   "diagnose": "Give a simple velocity-time graph and ask: 'How far did the car travel in the first 10 seconds?'",
+   "address": "Compare both graph types for the same journey, and link area (speed x time) and gradient (change per second) to units.",
+   "caribbeanContext": "A route taxi accelerating out of a bus park, cruising, then stopping at a stop.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the Caribbean Secondary Education Certificate (CSEC) Examination, May/June 2025: Mathematics",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneMathematicsSubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Phonological awareness",
+   "keywords": [
+    "phonological awareness",
+    "phonemic awareness",
+    "rhyme",
+    "syllables",
+    "sounds"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Teachers or learners treat phonological awareness as letter work; children who cannot hear separate sounds in spoken words are pushed straight into letters.",
+   "why": "Phonological awareness (hearing and handling sounds in speech) is confused with phonics (linking sounds to letters).",
+   "diagnose": "Orally ask: 'Say mat without the /m/.' 'What sounds do you hear in ship?' - no print allowed.",
+   "address": "Do short, daily oral games: rhyming, clapping syllables, then blending and segmenting phonemes, moving to letters once sounds are secure.",
+   "caribbeanContext": "Clap the syllables in local names - Mo-ne-ague, Ca-ri-ac-ou, Ma-ra-cas - and play rhyme games with calypso lines.",
+   "sources": [
+    {
+     "title": "Phonological Awareness: Instructional and Assessment Guidelines",
+     "author": "Chard, D. J. & Dickson, S. V. (Reading Rockets)",
+     "year": "1999",
+     "url": "https://www.readingrockets.org/topics/phonological-and-phonemic-awareness/articles/phonological-awareness-instructional-and"
+    },
+    {
+     "title": "Report of the National Reading Panel: Teaching Children to Read",
+     "author": "National Reading Panel / NICHD",
+     "year": "2000",
+     "url": "https://www.nichd.nih.gov/publications/pubs/nrp/intro"
+    },
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (WWC Practice Guide)",
+     "author": "Foorman, B. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Phonics and decoding",
+   "keywords": [
+    "phonics",
+    "decoding",
+    "guessing",
+    "picture cues",
+    "blending"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Guesses words from the first letter or the picture instead of sounding all the way through the word.",
+   "why": "Children have been encouraged to use pictures and context to 'predict' words, and have not had enough systematic phonics practice.",
+   "diagnose": "Listen to a child read a decodable text with no pictures and note substitutions like 'house' for 'home'.",
+   "address": "Teach systematic phonics daily, model blending all through the word, and give decodable books that match the sounds taught.",
+   "caribbeanContext": "Decodable sentences about local things: 'The red bus is at the shop.'",
+   "sources": [
+    {
+     "title": "Report of the National Reading Panel: Teaching Children to Read",
+     "author": "National Reading Panel / NICHD",
+     "year": "2000",
+     "url": "https://www.nichd.nih.gov/publications/pubs/nrp/intro"
+    },
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (WWC Practice Guide)",
+     "author": "Foorman, B. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Phonics and decoding",
+   "keywords": [
+    "multisyllabic words",
+    "word parts",
+    "morphology",
+    "prefix",
+    "suffix"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Older struggling readers skip or guess long words because they cannot break them into parts.",
+   "why": "Phonics instruction stopped at one-syllable words, and morphology (prefixes, roots, suffixes) was never taught.",
+   "diagnose": "Ask pupils to read words like 'unbelievable', 'information', 'transportation' and to mark the parts.",
+   "address": "Teach syllable division and common prefixes and suffixes explicitly, practising word-part analysis in subject texts.",
+   "caribbeanContext": "Break up words from the news: 'independence', 'constituency', 'agricultural'.",
+   "sources": [
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (WWC Practice Guide)",
+     "author": "Foorman, B. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Fluency",
+   "keywords": [
+    "fluency",
+    "reading speed",
+    "expression",
+    "prosody",
+    "accuracy"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Believes fluent reading means reading as fast as possible.",
+   "why": "Words-correct-per-minute checks and speed drills suggest that speed is the goal.",
+   "diagnose": "Ask a pupil to read a passage aloud and then retell it; fast but flat, error-ridden or meaningless reading shows the problem.",
+   "address": "Use repeated reading, teacher modelling and readers' theatre, focusing on accuracy, sensible phrasing and expression at a natural speaking pace.",
+   "caribbeanContext": "Practise reading a short poem by Louise Bennett or a folk tale aloud for a class performance.",
+   "sources": [
+    {
+     "title": "Oral Reading Fluency Is More than Speed",
+     "author": "Shanahan, T. (Reading Rockets)",
+     "year": "2016",
+     "url": "https://www.readingrockets.org/blogs/shanahan-on-literacy/oral-reading-fluency-more-speed"
+    },
+    {
+     "title": "Report of the National Reading Panel: Teaching Children to Read",
+     "author": "National Reading Panel / NICHD",
+     "year": "2000",
+     "url": "https://www.nichd.nih.gov/publications/pubs/nrp/intro"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Vocabulary",
+   "keywords": [
+    "vocabulary",
+    "word meaning",
+    "context",
+    "tier 2 words"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Assumes vocabulary will simply be 'picked up', or that looking up a dictionary definition is enough to know a word.",
+   "why": "Word learning is treated as incidental; dictionary definitions are short and abstract.",
+   "diagnose": "Ask pupils to use a newly 'learned' word in their own sentence; mis-use shows shallow knowledge.",
+   "address": "Teach useful 'tier 2' words explicitly with child-friendly explanations, examples, morphology and spaced revisiting, and read widely aloud.",
+   "caribbeanContext": "Explore words like 'resilient', 'evacuate', 'sustainable' through hurricane-preparedness texts.",
+   "sources": [
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    },
+    {
+     "title": "Report of the National Reading Panel: Teaching Children to Read",
+     "author": "National Reading Panel / NICHD",
+     "year": "2000",
+     "url": "https://www.nichd.nih.gov/publications/pubs/nrp/intro"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Comprehension: main idea",
+   "keywords": [
+    "main idea",
+    "key idea",
+    "topic",
+    "details"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Picks out the most interesting detail or gives only the topic (one word) when asked for the main idea.",
+   "why": "Vivid details draw attention, and 'main idea' is practised as a one-off skill instead of as part of summarising.",
+   "diagnose": "Give a paragraph and ask for its main idea in one complete sentence; a single word or a striking detail shows the problem.",
+   "address": "Teach main idea within summarising: cross out trivial and repeated details, then state the key point in one sentence, starting with short paragraphs.",
+   "caribbeanContext": "A short news article about a fishing community after a storm - what is it mainly saying?",
+   "sources": [
+    {
+     "title": "How Do I Teach Main Idea?",
+     "author": "Shanahan, T. (Reading Rockets)",
+     "year": "2018",
+     "url": "https://www.readingrockets.org/blogs/shanahan-on-literacy/how-do-i-teach-main-idea"
+    },
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Comprehension: inference",
+   "keywords": [
+    "inference",
+    "infer",
+    "read between the lines",
+    "evidence"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes the answer to every question is written 'right there' in the text, or makes inferences with no textual evidence.",
+   "why": "Pupils have had mostly literal questions and do not know that inference combines clues with what they already know.",
+   "diagnose": "Ask: 'How does the character feel? Which words tell you?' Check for both a reasoned answer and evidence.",
+   "address": "Model 'It says - I know - so' thinking aloud, start with pictures and wordless books, and always ask for the clue behind an inference.",
+   "caribbeanContext": "A picture of people boarding windows and buying water - what is about to happen? How do you know?",
+   "sources": [
+    {
+     "title": "Inferencing (Classroom Strategy Library)",
+     "author": "Reading Rockets",
+     "year": "n.d.",
+     "url": "https://readingrockets.org/strategies/inference"
+    },
+    {
+     "title": "Improving Reading Comprehension in Kindergarten Through 3rd Grade (WWC Practice Guide)",
+     "author": "Shanahan, T. et al. / Institute of Education Sciences",
+     "year": "2010",
+     "url": "https://ies.ed.gov/ncee/wwc/practiceguide/14"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Comprehension: background knowledge",
+   "keywords": [
+    "comprehension",
+    "background knowledge",
+    "strategies",
+    "context"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Teachers assume reading comprehension is a set of general skills that can be practised on any text, ignoring knowledge of the topic.",
+   "why": "Comprehension strategy worksheets are easy to repeat; the role of knowledge and vocabulary is less visible.",
+   "diagnose": "Give two texts of equal difficulty, one on a familiar topic and one on an unfamiliar topic; compare pupils' understanding.",
+   "address": "Teach strategies briefly and explicitly, but invest most in building knowledge and vocabulary through wide reading on connected topics.",
+   "caribbeanContext": "Read a sequence of texts on the sugar industry, then a harder text on emancipation - knowledge carries over.",
+   "sources": [
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    },
+    {
+     "title": "Improving Reading Comprehension in Kindergarten Through 3rd Grade (WWC Practice Guide)",
+     "author": "Shanahan, T. et al. / Institute of Education Sciences",
+     "year": "2010",
+     "url": "https://ies.ed.gov/ncee/wwc/practiceguide/14"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Comprehension: language techniques and audience",
+   "keywords": [
+    "purpose",
+    "audience",
+    "techniques",
+    "tone",
+    "literary devices"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Names a technique (e.g. 'simile') without explaining its effect, or identifies an audience without describing its characteristics.",
+   "why": "Pupils learn labels as a checklist rather than as tools a writer chooses for a purpose.",
+   "diagnose": "Give an advertisement and ask: 'Who is it aimed at? What are they like? Which technique is used and what does it do to the reader?'",
+   "address": "Teach 'technique + example + effect' answer frames and practise linking choices to purpose and audience.",
+   "caribbeanContext": "Analyse a local radio ad for a supermarket sale or a tourism board promotion.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Summary writing",
+   "keywords": [
+    "summary",
+    "paraphrase",
+    "word limit",
+    "main points"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Copies sentences from the passage, misses or distorts main points, and goes over the word limit.",
+   "why": "Pupils are unsure how to paraphrase, cannot separate main points from examples, and fear losing meaning if they change words.",
+   "diagnose": "Give a short passage and ask for a 40-word summary in pupils' own words; check for copying and missing points.",
+   "address": "Teach a routine: find main points, cut examples and repetition, group ideas, then rewrite in own words and count words; practise regularly.",
+   "caribbeanContext": "Summarise a short article on coral-reef protection or a speech at a community meeting.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "How Do I Teach Main Idea?",
+     "author": "Shanahan, T. (Reading Rockets)",
+     "year": "2018",
+     "url": "https://www.readingrockets.org/blogs/shanahan-on-literacy/how-do-i-teach-main-idea"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: sentence boundaries",
+   "keywords": [
+    "run-on sentence",
+    "comma splice",
+    "full stop",
+    "sentence boundaries",
+    "fragments"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Writes run-on sentences or joins clauses with commas, and uses fragments as sentences.",
+   "why": "Pupils write as they speak, where clauses flow together, and have not been taught what a complete sentence is.",
+   "diagnose": "Give an unpunctuated paragraph and ask pupils to add full stops and capitals; check for comma splices.",
+   "address": "Teach sentence construction directly (single clause to multi-clause), use sentence combining, and practise reading work aloud to hear boundaries.",
+   "caribbeanContext": "Punctuate a long breathless account of a Carnival J'Ouvert morning.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    },
+    {
+     "title": "Teaching Secondary Students to Write Effectively (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: paragraphing",
+   "keywords": [
+    "paragraph",
+    "topic sentence",
+    "transitions",
+    "structure"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Writes one long paragraph, or uses headings in place of topic sentences.",
+   "why": "Paragraphing is seen as visual layout rather than organising ideas.",
+   "diagnose": "Give a block of text with three topics mixed and ask pupils to split it into paragraphs with topic sentences.",
+   "address": "Teach topic sentences, linking words and short introductions and conclusions; use graphic organisers and jumbled-paragraph tasks.",
+   "caribbeanContext": "Write three paragraphs on 'Why my community needs a library' - one idea each.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Teaching Elementary School Students to Be Effective Writers (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2012",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/17/Published"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: argument",
+   "keywords": [
+    "argument",
+    "persuasive",
+    "position",
+    "counterargument",
+    "evidence"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Does not take a clear position, gives evidence that contradicts their stance, or writes a story or explanation instead of an argument.",
+   "why": "Pupils have not been taught the structure of argument or how to plan before writing.",
+   "diagnose": "Give a prompt and ask pupils to state their position in one sentence and list two reasons with evidence before writing.",
+   "address": "Teach argument structure explicitly with model texts, planning organisers and strategy instruction (e.g. SRSD), and include addressing the other side.",
+   "caribbeanContext": "Argue for or against banning single-use plastics on beaches.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Teaching Secondary Students to Write Effectively (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: register and genre",
+   "keywords": [
+    "formal",
+    "informal",
+    "register",
+    "slang",
+    "letter format"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Uses conversational forms ('gonna', 'wanna', 'cause') and contractions in formal writing, or mixes letter and memo formats.",
+   "why": "Social media and everyday speech shape writing; the conventions of formal genres have not been explicitly taught.",
+   "diagnose": "Give a text message and ask pupils to rewrite it as a formal letter of apology to a principal.",
+   "address": "Teach each genre explicitly with models, contrast formal and informal versions of the same message, and use peer editing.",
+   "caribbeanContext": "Rewrite a WhatsApp voice note to a friend as a formal letter to the parish council.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Teaching Secondary Students to Write Effectively (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: narrative",
+   "keywords": [
+    "narrative",
+    "story",
+    "show not tell",
+    "plot"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Tells events in a list ('and then... and then') rather than showing them, or writes an essay when a story is asked for.",
+   "why": "Pupils focus on what happened rather than how to build scenes, feelings and tension.",
+   "diagnose": "Give a 'telling' sentence ('She was scared') and ask pupils to show it in three sentences.",
+   "address": "Model scenes using dialogue, sensory detail and action; teach planning of beginning, problem and resolution.",
+   "caribbeanContext": "Write a story about being caught in a sudden downpour on the way home from school.",
+   "sources": [
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Teaching Elementary School Students to Be Effective Writers (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2012",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/17/Published"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Writing: process",
+   "keywords": [
+    "drafting",
+    "revising",
+    "editing",
+    "planning",
+    "writing process"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks the first draft is the final piece, or that revising means just fixing spelling.",
+   "why": "Classroom writing is often done in one sitting, and editing is modelled as correcting surface errors.",
+   "diagnose": "Ask pupils to improve a paragraph; note whether they change only spelling or also ideas and organisation.",
+   "address": "Teach planning, drafting, revising and editing as distinct steps, model revising for meaning, and combine with explicit teaching and peer review.",
+   "caribbeanContext": "Draft, revise and publish a class magazine on local heroes.",
+   "sources": [
+    {
+     "title": "Teaching Elementary School Students to Be Effective Writers (WWC Practice Guide)",
+     "author": "Graham, S. et al. / Institute of Education Sciences",
+     "year": "2012",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/17/Published"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    },
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Grammar: subject-verb agreement (Creole influence)",
+   "keywords": [
+    "subject-verb agreement",
+    "third person singular",
+    "-s",
+    "Creole",
+    "present tense"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Writes 'She walk to school' or 'He have a dog' in formal English.",
+   "why": "In Jamaican Creole and other Caribbean Creoles the present tense verb is not marked for third person singular, so the English -s feels unnecessary; the Creole rule is applied correctly but in the wrong variety.",
+   "diagnose": "Ask pupils to translate short Creole sentences into Standard English and vice versa (e.g. 'Im waak go a school every day').",
+   "address": "Use contrastive analysis: show the Creole and English patterns side by side without judgement, then practise the English rule in writing with targeted feedback.",
+   "caribbeanContext": "Contrast 'Di gyal sing inna choir' with 'The girl sings in the choir.'",
+   "sources": [
+    {
+     "title": "eWAVE datapoint: Jamaican Creole - Invariant present tense (zero 3rd person singular -s)",
+     "author": "Kortmann, B., Lunkenheimer, K. & Ehret, K. (eds.), informant P. Patrick",
+     "year": "2020",
+     "url": "https://ewave-atlas.org/valuesets/27-170"
+    },
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    },
+    {
+     "title": "Trends in Teaching Standard Varieties to Creole and Vernacular Speakers",
+     "author": "Simmons-McDonald, H. (Annual Review of Applied Linguistics 24)",
+     "year": "2004",
+     "url": "https://www.cambridge.org/core/journals/annual-review-of-applied-linguistics/article/9-trends-in-teaching-standard-varieties-to-creole-and-vernacular-speakers/0C46A276AD7BAEC2BC400460950CE68E"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Grammar: plurals (Creole influence)",
+   "keywords": [
+    "plural",
+    "-s",
+    "dem",
+    "noun",
+    "Creole"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Leaves off plural -s ('two book', 'all the mango') in formal writing.",
+   "why": "Jamaican Creole marks plurals optionally, often with 'dem' after the noun (and only for definite nouns), or leaves them unmarked when a number shows plurality.",
+   "diagnose": "Give a Creole sentence 'Di pikni dem nyam three mango' and ask for the Standard English version.",
+   "address": "Explain both systems respectfully, show that English requires -s even after numbers, and practise noticing plurals in pupils' own writing.",
+   "caribbeanContext": "Count items for a market list: 'two breadfruit(s), five plantains, three pumpkins.'",
+   "sources": [
+    {
+     "title": "eWAVE datapoint: Jamaican Creole - Plural marking generally optional (non-human nouns)",
+     "author": "Kortmann, B., Lunkenheimer, K. & Ehret, K. (eds.), informant P. Patrick",
+     "year": "2020",
+     "url": "https://ewave-atlas.org/valuesets/27-58"
+    },
+    {
+     "title": "Linguistics informing education: the case of Jamaica (seminar slides)",
+     "author": "Kennedy, M., Lewis-Fokum, Y. & Kouwenberg, S.",
+     "year": "2023",
+     "url": "https://www.sfl.cnrs.fr/sites/default/files/u%25uid/2023-11-20%20GRGC%20Linguistics%20Informing%20Education%20The%20case%20of%20Jamaica.pdf"
+    },
+    {
+     "title": "Trends in Teaching Standard Varieties to Creole and Vernacular Speakers",
+     "author": "Simmons-McDonald, H. (Annual Review of Applied Linguistics 24)",
+     "year": "2004",
+     "url": "https://www.cambridge.org/core/journals/annual-review-of-applied-linguistics/article/9-trends-in-teaching-standard-varieties-to-creole-and-vernacular-speakers/0C46A276AD7BAEC2BC400460950CE68E"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Grammar: past tense marking (Creole influence)",
+   "keywords": [
+    "past tense",
+    "tense",
+    "verb ending",
+    "-ed",
+    "Creole"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Writes past events without -ed ('Yesterday he walk home') or shifts tense within a piece.",
+   "why": "Jamaican Creole often uses the base verb for past events (context or a marker like 'did/en' shows the time), and no single Creole marker matches the English past ending.",
+   "diagnose": "Ask pupils to retell yesterday's events in writing and highlight every verb; check for -ed and consistency.",
+   "address": "Teach English past tense through contrast with Creole time marking, practise timelines with verbs, and check tense consistency during editing.",
+   "caribbeanContext": "Retell a cricket match: 'He bowled, the batsman hit it, and the crowd cheered.'",
+   "sources": [
+    {
+     "title": "eWAVE datapoint: Jamaican Creole - Zero past tense forms of regular verbs",
+     "author": "Kortmann, B., Lunkenheimer, K. & Ehret, K. (eds.), informant P. Patrick",
+     "year": "2020",
+     "url": "https://ewave-atlas.org/valuesets/27-132"
+    },
+    {
+     "title": "Linguistics informing education: the case of Jamaica (seminar slides)",
+     "author": "Kennedy, M., Lewis-Fokum, Y. & Kouwenberg, S.",
+     "year": "2023",
+     "url": "https://www.sfl.cnrs.fr/sites/default/files/u%25uid/2023-11-20%20GRGC%20Linguistics%20Informing%20Education%20The%20case%20of%20Jamaica.pdf"
+    },
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Grammar: copula 'be' (Creole influence)",
+   "keywords": [
+    "copula",
+    "is",
+    "are",
+    "be",
+    "was",
+    "Creole"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Leaves out 'is/are' before adjectives or -ing verbs ('The man lazy', 'She going to town').",
+   "why": "In Jamaican Creole no copula is used before adjectives, and the auxiliary 'be' is often absent before progressive verbs, so learners transfer that pattern.",
+   "diagnose": "Ask pupils to rewrite 'Di food nice' and 'Mi a go a shop' in Standard English.",
+   "address": "Use contrastive drills and sentence frames showing where English needs 'be', and celebrate both varieties as rule-governed.",
+   "caribbeanContext": "Describe a dish: 'The ackee is ready and the fish is frying.'",
+   "sources": [
+    {
+     "title": "eWAVE datapoint: Jamaican Creole - Deletion of copula be before adjective phrases",
+     "author": "Kortmann, B., Lunkenheimer, K. & Ehret, K. (eds.), informant P. Patrick",
+     "year": "2020",
+     "url": "https://ewave-atlas.org/valuesets/27-177"
+    },
+    {
+     "title": "eWAVE datapoint: Jamaican Creole - Deletion of auxiliary be before progressive",
+     "author": "Kortmann, B., Lunkenheimer, K. & Ehret, K. (eds.), informant P. Patrick",
+     "year": "2020",
+     "url": "https://ewave-atlas.org/valuesets/27-174"
+    },
+    {
+     "title": "Trends in Teaching Standard Varieties to Creole and Vernacular Speakers",
+     "author": "Simmons-McDonald, H. (Annual Review of Applied Linguistics 24)",
+     "year": "2004",
+     "url": "https://www.cambridge.org/core/journals/annual-review-of-applied-linguistics/article/9-trends-in-teaching-standard-varieties-to-creole-and-vernacular-speakers/0C46A276AD7BAEC2BC400460950CE68E"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Language attitudes: Creole as 'bad English'",
+   "keywords": [
+    "Creole",
+    "Patwa",
+    "dialect",
+    "bilingual",
+    "language attitudes"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Teachers and learners treat the Creole as 'broken' or 'bad English', so errors are corrected without explaining the difference between the two languages.",
+   "why": "Long-standing social attitudes; the Creole and English share much vocabulary, which hides their different grammar.",
+   "diagnose": "Ask pupils to explain why 'Mi did a go' and 'I was going' are both correct in their own language.",
+   "address": "Use language-awareness teaching that treats the Creole as a rule-governed language and a resource, and teach English through explicit comparison.",
+   "caribbeanContext": "Compare a Miss Lou poem in Jamaican with a Standard English translation.",
+   "sources": [
+    {
+     "title": "Full Bilingual Education in a Creole Language Situation: The Jamaican Bilingual Primary Education Project",
+     "author": "Devonish, H. & Carpenter, K. (Society for Caribbean Linguistics Occasional Paper 35)",
+     "year": "2007",
+     "url": "https://www.scl-online.net/publications/Abstracts/OP35-2007-DevonishCarpenter.htm"
+    },
+    {
+     "title": "Review of Craig, D. R., Teaching Language and Literacy: Policies and Procedures for Vernacular Situations (1999)",
+     "author": "Pidgins and Creoles in Education (PACE) newsletter, University of Hawai'i",
+     "year": "n.d.",
+     "url": "https://www.hawaii.edu/spcl03/pace/11-book%20review.htm"
+    },
+    {
+     "title": "Linguistics informing education: the case of Jamaica (seminar slides)",
+     "author": "Kennedy, M., Lewis-Fokum, Y. & Kouwenberg, S.",
+     "year": "2023",
+     "url": "https://www.sfl.cnrs.fr/sites/default/files/u%25uid/2023-11-20%20GRGC%20Linguistics%20Informing%20Education%20The%20case%20of%20Jamaica.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Spelling",
+   "keywords": [
+    "spelling",
+    "phonics",
+    "morphology",
+    "word families",
+    "irregular"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes English spelling is random and can only be learned by memorising lists.",
+   "why": "Spelling is often taught as weekly lists unrelated to sound patterns, meaning or word origins.",
+   "diagnose": "Ask pupils to spell related words (sign/signal, nation/national) and explain links.",
+   "address": "Teach spelling explicitly through sound-letter patterns, morphology and word origin, linked to content being studied, with low-stakes tests.",
+   "caribbeanContext": "Word families from local place names and subjects: 'agriculture/agricultural', 'govern/government'.",
+   "sources": [
+    {
+     "title": "How Spelling Supports Reading",
+     "author": "Moats, L. C. (American Educator)",
+     "year": "2005",
+     "url": "https://louisamoats.com/wp-content/uploads/2022/10/How-Spelling-Supports-Reading.pdf"
+    },
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Spelling and pronunciation (Creole influence)",
+   "keywords": [
+    "spelling",
+    "pronunciation",
+    "h-dropping",
+    "final consonants",
+    "Creole"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Spells words as they are said in local speech, e.g. leaving off final consonants ('han' for hand) or writing 't/d' for 'th'.",
+   "why": "When pupils sound words out, their everyday pronunciation carries over into English spelling; studies of Caribbean students' compositions report transfer from Creole into written English.",
+   "diagnose": "Dictate words like 'hand', 'think', 'three', 'test' and look for patterns.",
+   "address": "Teach that English spelling keeps letters we may not pronounce, and practise word families and morphology (hand-handed, test-tested).",
+   "caribbeanContext": "Spell items from a shopping list: 'cold drink', 'bread', 'salt fish'.",
+   "sources": [
+    {
+     "title": "An analysis of errors in the written English compositions of Trinidadian English Creole speakers",
+     "author": "Winer, L. (UWI thesis)",
+     "year": "1982",
+     "url": "https://uwispace.sta.uwi.edu/items/82ce4a83-540d-4f3a-b267-c013799ca158"
+    },
+    {
+     "title": "Report on Candidates' Work in the CSEC Examination, May/June 2025: English A",
+     "author": "Caribbean Examinations Council",
+     "year": "2025",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/RPT2025CSECMayJuneEnglishASubjectReport.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Language Arts",
+   "topic": "Handwriting and transcription",
+   "keywords": [
+    "handwriting",
+    "transcription",
+    "fluency",
+    "typing"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Assumes handwriting fluency does not matter once children can form letters.",
+   "why": "Slow, effortful handwriting uses up working memory needed for ideas and organisation.",
+   "diagnose": "Time pupils copying a familiar sentence; very slow or tiring copying signals a transcription barrier.",
+   "address": "Give short, regular handwriting practice for fluency and keep transcription a focus for those who lack it.",
+   "caribbeanContext": "Copy and illustrate a verse of the national anthem or a school motto.",
+   "sources": [
+    {
+     "title": "Curriculum research review series: English",
+     "author": "Ofsted",
+     "year": "2022",
+     "url": "https://www.gov.uk/government/publications/curriculum-research-review-series-english/curriculum-research-review-series-english"
+    },
+    {
+     "title": "Improving Literacy in Key Stage 2 (Guidance Report)",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks2"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Plants and photosynthesis",
+   "keywords": [
+    "photosynthesis",
+    "plant food",
+    "soil",
+    "glucose",
+    "carbon dioxide"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes plants get their food from the soil (or that fertiliser is 'plant food').",
+   "why": "Children reason from animals, which take in food; shops sell 'plant food', and plants clearly draw water and minerals from soil.",
+   "diagnose": "Ask: 'A tree grows from a tiny seed into a huge trunk. Where does most of its mass come from?'",
+   "address": "Teach that plants make their own sugars from carbon dioxide and water using light energy; distinguish minerals (needed in small amounts) from food.",
+   "caribbeanContext": "A mango tree's wood is built largely from carbon dioxide in the air, not from the soil in the yard.",
+   "sources": [
+    {
+     "title": "TI-AIE: Using local resources: life processes - Resource 2: Understanding plants (TESS-India)",
+     "author": "The Open University (OpenLearn Create)",
+     "year": "n.d.",
+     "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64820&section=9.2"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    },
+    {
+     "title": "Science Continuum: Energy in an ecosystem",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/ecosystem.aspx"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Plants and respiration",
+   "keywords": [
+    "respiration",
+    "photosynthesis",
+    "night",
+    "oxygen",
+    "plants breathe"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks plants photosynthesise in the day and respire only at night, or that plants do not respire.",
+   "why": "Photosynthesis and respiration are taught as opposites and linked to day and night.",
+   "diagnose": "Ask: 'Do plants respire in the daytime? Explain.'",
+   "address": "Show that all living cells respire all the time; at night only respiration happens, so the gas exchange balance changes.",
+   "caribbeanContext": "Sweet potato slips in a jar on the windowsill keep respiring day and night.",
+   "sources": [
+    {
+     "title": "TI-AIE: Using local resources: life processes - Resource 2: Understanding plants (TESS-India)",
+     "author": "The Open University (OpenLearn Create)",
+     "year": "n.d.",
+     "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64820&section=9.2"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Food chains and ecosystems",
+   "keywords": [
+    "food chain",
+    "food web",
+    "arrows",
+    "energy flow",
+    "predator",
+    "prey"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Draws food-chain arrows from eater to eaten ('the hawk eats the lizard, so arrow points at the lizard').",
+   "why": "Arrows feel like 'who eats whom', and pupils read them as flow of matter rather than of energy.",
+   "diagnose": "Ask pupils to draw a food chain for grass, goat and human and explain what the arrows show.",
+   "address": "Teach arrows as 'energy goes to', practise with real local chains, and ask pupils to read chains aloud.",
+   "caribbeanContext": "Seagrass to parrotfish to shark, or bush to goat to people.",
+   "sources": [
+    {
+     "title": "Science Continuum: Energy in an ecosystem",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/ecosystem.aspx"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Food chains and ecosystems",
+   "keywords": [
+    "energy",
+    "food chain",
+    "top predator",
+    "energy pyramid",
+    "recycle"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks energy builds up along a food chain (the top predator has the most) or that energy is recycled like matter.",
+   "why": "Pupils confuse energy with matter and assume the biggest animal holds the most.",
+   "diagnose": "Ask: 'Why are there fewer sharks than small fish in the sea?'",
+   "address": "Use energy pyramids showing energy transferred out (heat, movement, waste) at each level, and contrast with recycling of nutrients.",
+   "caribbeanContext": "Why a reef supports millions of small fish but only a few large groupers.",
+   "sources": [
+    {
+     "title": "Science Continuum: Energy in an ecosystem",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/ecosystem.aspx"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "States of matter",
+   "keywords": [
+    "solid",
+    "liquid",
+    "gas",
+    "particles",
+    "expand"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks particles themselves expand, melt or shrink when a substance is heated or cooled.",
+   "why": "Pupils transfer what they see (the whole object swelling) to the particles.",
+   "diagnose": "Ask: 'When a metal rod is heated it gets longer. What happens to its particles?'",
+   "address": "Teach that particles move more and spread further apart; use particle diagrams and role play, and make the limits of models explicit.",
+   "caribbeanContext": "Why a power line sags more on a hot afternoon than at dawn.",
+   "sources": [
+    {
+     "title": "States of matter (Beyond Appearances)",
+     "author": "Kind, V. (Royal Society of Chemistry)",
+     "year": "2004",
+     "url": "https://edu.rsc.org/resources/states-of-matter-beyond-appearances/4017762.article"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    },
+    {
+     "title": "Salient points from the literature about understanding the water cycle",
+     "author": "NZCER Assessment Resource Banks",
+     "year": "n.d.",
+     "url": "https://arbs.nzcer.org.nz/node/7340"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "States of matter",
+   "keywords": [
+    "gas",
+    "mass",
+    "weight",
+    "air",
+    "matter"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes gases have no mass or weight.",
+   "why": "Air is invisible and we do not feel its weight.",
+   "diagnose": "Ask: 'Does a football weigh more when pumped up? Why?'",
+   "address": "Weigh a deflated and an inflated ball or balloon; discuss that gas particles have mass.",
+   "caribbeanContext": "A pumped-up football compared with a flat one; a full gas cylinder for the stove is heavier than an empty one.",
+   "sources": [
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    },
+    {
+     "title": "Salient points from the literature about understanding the water cycle",
+     "author": "NZCER Assessment Resource Banks",
+     "year": "n.d.",
+     "url": "https://arbs.nzcer.org.nz/node/7340"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Changes of state",
+   "keywords": [
+    "melting",
+    "dissolving",
+    "boiling",
+    "bubbles",
+    "evaporation"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Uses 'melting' and 'dissolving' as the same thing, and thinks bubbles in boiling water are air, heat or oxygen.",
+   "why": "Everyday language (sugar 'melts' in tea) and limited particle ideas.",
+   "diagnose": "Ask: 'What is inside the bubbles in boiling water?' and 'Does sugar melt or dissolve in tea?'",
+   "address": "Distinguish melting (one substance, heated) from dissolving (two substances mixed); teach that bubbles in boiling water are water vapour.",
+   "caribbeanContext": "Making sorrel or bush tea - sugar dissolving and water boiling.",
+   "sources": [
+    {
+     "title": "Students' ideas about changes of state (Beyond Appearances)",
+     "author": "Kind, V. (Royal Society of Chemistry)",
+     "year": "2004",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article"
+    },
+    {
+     "title": "Salient points from the literature about understanding the water cycle",
+     "author": "NZCER Assessment Resource Banks",
+     "year": "n.d.",
+     "url": "https://arbs.nzcer.org.nz/node/7340"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Water cycle and condensation",
+   "keywords": [
+    "condensation",
+    "water cycle",
+    "evaporation",
+    "cold glass"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks water on the outside of a cold glass has leaked through the glass, or that evaporated water has disappeared.",
+   "why": "Water vapour in the air is invisible, so pupils cannot see where the water comes from or goes.",
+   "diagnose": "Show a cold drink can 'sweating' and ask where the water comes from; ask where puddles go after the sun comes out.",
+   "address": "Teach that air contains invisible water vapour that condenses on cold surfaces; use sealed-jar demonstrations to show water is conserved.",
+   "caribbeanContext": "A cold coconut water bottle 'sweating' on a hot day; puddles drying after afternoon showers.",
+   "sources": [
+    {
+     "title": "Salient points from the literature about understanding the water cycle",
+     "author": "NZCER Assessment Resource Banks",
+     "year": "n.d.",
+     "url": "https://arbs.nzcer.org.nz/node/7340"
+    },
+    {
+     "title": "Students' ideas about changes of state (Beyond Appearances)",
+     "author": "Kind, V. (Royal Society of Chemistry)",
+     "year": "2004",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Water cycle and clouds",
+   "keywords": [
+    "clouds",
+    "rain",
+    "water cycle",
+    "water vapour"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Believes clouds are made of water vapour or 'smoke', or that rain falls when clouds bump together.",
+   "why": "Clouds look like steam; story books and diagrams simplify the process.",
+   "diagnose": "Ask pupils to draw and label what a cloud is made of and why it rains.",
+   "address": "Explain clouds as tiny liquid droplets or ice crystals formed when vapour cools, and rain as droplets joining until heavy enough to fall.",
+   "caribbeanContext": "Clouds forming over the Blue Mountains or the Pitons in the afternoon before a shower.",
+   "sources": [
+    {
+     "title": "Salient points from the literature about understanding the water cycle",
+     "author": "NZCER Assessment Resource Banks",
+     "year": "n.d.",
+     "url": "https://arbs.nzcer.org.nz/node/7340"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Forces and motion",
+   "keywords": [
+    "force",
+    "motion",
+    "push",
+    "friction",
+    "Newton"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes a moving object needs a constant force to keep moving, and stops when the force 'runs out'.",
+   "why": "Everyday experience: things slow down unless pushed because of friction, which is not seen as a force.",
+   "diagnose": "Ask: 'A ball rolls along the ground after you kick it. What forces are acting on it now?'",
+   "address": "Teach friction as a force, use low-friction examples (ice, air tracks, space) and show that force changes motion rather than maintains it.",
+   "caribbeanContext": "A cricket ball slowing on long outfield grass versus a fast, dry pitch.",
+   "sources": [
+    {
+     "title": "Science Continuum: Forces - making a change (student misconceptions)",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/makechange.aspx"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Gravity and falling",
+   "keywords": [
+    "gravity",
+    "falling",
+    "heavier",
+    "weight",
+    "mass"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks heavier objects always fall faster, gravity exists only on Earth, or gravity stops when objects land.",
+   "why": "Air resistance makes light things like leaves fall slowly; space images show floating astronauts.",
+   "diagnose": "Drop a crumpled and a flat sheet of paper and ask pupils to predict and explain.",
+   "address": "Show that without significant air resistance objects fall together; teach gravity as a pull between masses acting all the time and everywhere.",
+   "caribbeanContext": "A breadfruit and a mango dropping from the same height land almost together.",
+   "sources": [
+    {
+     "title": "Alternative conceptions about gravity",
+     "author": "Science Learning Hub (NZ)",
+     "year": "2013",
+     "url": "https://www.sciencelearn.org.nz/resources/294-alternative-conceptions-about-gravity"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Electricity",
+   "keywords": [
+    "electricity",
+    "circuit",
+    "current",
+    "battery",
+    "used up"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes current is used up by bulbs, or that a device needs only one wire from the battery.",
+   "why": "Everyday talk about 'using electricity' and single plug cables hides the complete circuit.",
+   "diagnose": "Ask pupils to predict ammeter readings before and after a bulb in a series circuit.",
+   "address": "Use physical models (e.g. a rope loop) to show charge flowing all round the circuit; distinguish current from energy.",
+   "caribbeanContext": "Why one dead bulb in old-style Christmas lights makes the whole string go out.",
+   "sources": [
+    {
+     "title": "TI-AIE: Using physical models: teaching electricity (TESS-India)",
+     "author": "The Open University (OpenLearn Create)",
+     "year": "n.d.",
+     "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64826&section=4"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Light and seeing",
+   "keywords": [
+    "light",
+    "seeing",
+    "shadow",
+    "reflection",
+    "eyes"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks we see because light comes from our eyes, that shadows are reflections, or that dull objects do not reflect light.",
+   "why": "Seeing feels active; light travel is invisible.",
+   "diagnose": "Ask pupils to draw arrows showing how a person sees a book on a table.",
+   "address": "Teach that light travels from a source, reflects off objects into our eyes; use ray diagrams and dark-box investigations.",
+   "caribbeanContext": "Shadows at noon in the Caribbean are short because the sun is high.",
+   "sources": [
+    {
+     "title": "Alternative conceptions about light",
+     "author": "Science Learning Hub (NZ)",
+     "year": "n.d.",
+     "url": "https://www.sciencelearn.org.nz/resources/63-alternative-conceptions-about-light"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Sound",
+   "keywords": [
+    "sound",
+    "vibration",
+    "pitch",
+    "loudness",
+    "medium"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Confuses pitch with loudness, or thinks sound travels only through air.",
+   "why": "Everyday words: 'high' and 'low' are used for volume; we mostly hear through air.",
+   "diagnose": "Ask: 'Can a sound be high-pitched and quiet?' and 'Can you hear through a wall or underwater?'",
+   "address": "Explore vibrations with steelpan, drums and rubber bands; separate pitch (how fast it vibrates) from loudness (how big the vibration).",
+   "caribbeanContext": "A steelpan's tenor pan notes versus the bass pan, played softly and loudly.",
+   "sources": [
+    {
+     "title": "Building science concepts: exploring sound",
+     "author": "Science Learning Hub (NZ)",
+     "year": "n.d.",
+     "url": "https://www.sciencelearn.org.nz/resources/3068-building-science-concepts-exploring-sound"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Energy",
+   "keywords": [
+    "energy",
+    "used up",
+    "transfer",
+    "conservation",
+    "food energy"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks energy gets used up or disappears, or that electricity is the only form of energy.",
+   "why": "Everyday talk ('I've run out of energy', 'the battery is dead').",
+   "diagnose": "Ask: 'Where does the energy go when a car stops?'",
+   "address": "Teach energy transfers and stores, track where energy goes (heat, sound), and stress that the total is conserved though it becomes less useful.",
+   "caribbeanContext": "Solar water heaters on rooftops: energy from sunlight stored as heat in water.",
+   "sources": [
+    {
+     "title": "Alternative conceptions about energy",
+     "author": "Science Learning Hub (NZ)",
+     "year": "n.d.",
+     "url": "https://www.sciencelearn.org.nz/resources/1756-alternative-conceptions-about-energy"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Heat and temperature",
+   "keywords": [
+    "heat",
+    "temperature",
+    "insulation",
+    "cold",
+    "thermal"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Treats heat and temperature as the same thing, thinks 'cold' flows, or believes insulation warms things up.",
+   "why": "Everyday language: 'it's hot' and 'it's heated' are used interchangeably; metal feels colder than wood at the same temperature.",
+   "diagnose": "Ask: 'A metal spoon and a wooden spoon have been in the same room. Which is colder?'",
+   "address": "Distinguish temperature (how hot) from heat (energy transferred), and show insulation slows transfer in both directions.",
+   "caribbeanContext": "A cooler keeps ice cold at a beach lime - but would it also keep a hot pot of food hot?",
+   "sources": [
+    {
+     "title": "TI-AIE: Alternative conceptions: heat and temperature (TESS-India)",
+     "author": "The Open University (OpenLearn Create)",
+     "year": "n.d.",
+     "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=64798&section=5"
+    },
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Human body: circulation",
+   "keywords": [
+    "heart",
+    "blood",
+    "circulation",
+    "arteries",
+    "veins"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks blood simply 'washes' around the body, or that veins carry blue blood.",
+   "why": "Textbooks colour veins blue, and pupils cannot see vessels as a closed system.",
+   "diagnose": "Ask pupils to draw the path of blood from the heart to the toes and back.",
+   "address": "Teach a closed double circulation with one-way flow, use models and pulse-taking, and explain why diagrams use blue.",
+   "caribbeanContext": "Measuring pulse rate before and after a sports-day race.",
+   "sources": [
+    {
+     "title": "Science Continuum: Circulatory system",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/circulatory.aspx"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Human body: digestion",
+   "keywords": [
+    "digestion",
+    "stomach",
+    "intestine",
+    "food",
+    "nutrients"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks food goes into one 'tummy' and comes straight out, or that digestion happens only in the stomach.",
+   "why": "Children's own experience and simplified pictures.",
+   "diagnose": "Ask pupils to draw the path of a piece of bread through the body.",
+   "address": "Teach the gut as a long tube with stages; show absorption in the small intestine and model with stockings or bags.",
+   "caribbeanContext": "Trace a meal of rice and peas and chicken through the digestive system.",
+   "sources": [
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Weather and climate",
+   "keywords": [
+    "weather",
+    "climate",
+    "climate change",
+    "average"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks weather and climate are the same, or that a cold day disproves climate change.",
+   "why": "Both are talked about using the same everyday words.",
+   "diagnose": "Ask: 'Today it is rainy. Does that tell us about the climate of this island?'",
+   "address": "Define weather as day-to-day conditions and climate as long-term averages; use local rainfall and temperature graphs.",
+   "caribbeanContext": "A rainy day in the dry season versus the Caribbean's long-term wet and dry seasons.",
+   "sources": [
+    {
+     "title": "What is the difference between weather and climate?",
+     "author": "NASA Climate Kids",
+     "year": "n.d.",
+     "url": "https://climatekids.nasa.gov/weather-climate"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Earth and space: day and night",
+   "keywords": [
+    "day",
+    "night",
+    "rotation",
+    "sun",
+    "moon"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Believes night happens because the sun goes behind hills or the moon covers it, or that the sun moves around the Earth.",
+   "why": "We see the sun 'moving' across the sky.",
+   "diagnose": "Ask pupils to explain with a torch and a ball why we have night.",
+   "address": "Model Earth's spin with a torch and globe and connect the 24-hour day to one rotation.",
+   "caribbeanContext": "When it is night in Barbados it is daytime in parts of Asia.",
+   "sources": [
+    {
+     "title": "Science Continuum: Day and night",
+     "author": "Victoria State Government, Department of Education",
+     "year": "n.d.",
+     "url": "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/daynight.aspx"
+    },
+    {
+     "title": "Common Misconceptions about Day and Night, Seasons",
+     "author": "Beyond Penguins and Polar Bears, The Ohio State University",
+     "year": "n.d.",
+     "url": "https://beyondpenguins.ehe.osu.edu/?p=524"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Earth and space: seasons",
+   "keywords": [
+    "seasons",
+    "tilt",
+    "distance",
+    "sun"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks seasons are caused by Earth's distance from the sun.",
+   "why": "Being near a fire makes you warmer, so closer to the sun seems to mean summer.",
+   "diagnose": "Ask: 'If distance caused seasons, why is it winter in Australia when it is summer in Canada?'",
+   "address": "Teach that Earth's tilt changes the angle of sunlight and day length; model with globe and torch.",
+   "caribbeanContext": "Why the Caribbean has wet and dry seasons rather than strong winter and summer differences.",
+   "sources": [
+    {
+     "title": "Common Misconceptions about Day and Night, Seasons",
+     "author": "Beyond Penguins and Polar Bears, The Ohio State University",
+     "year": "n.d.",
+     "url": "https://beyondpenguins.ehe.osu.edu/?p=524"
+    },
+    {
+     "title": "Making Sense of Secondary Science: Research into Children's Ideas (2nd ed.)",
+     "author": "Driver, R., Squires, A., Rushworth, P. & Wood-Robinson, V. (Routledge)",
+     "year": "1994; Routledge Education Classic Edition 2015",
+     "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Nature of science: models",
+   "keywords": [
+    "model",
+    "atom",
+    "diagram",
+    "theory"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks a textbook model (e.g. of the atom) shows what it really looks like, or that a scientific theory is just a guess.",
+   "why": "Models and diagrams are presented without discussion of their limits.",
+   "diagnose": "Ask pupils: 'Is the atom really like a mini solar system? How do we know?'",
+   "address": "Make the limits of models explicit and compare several models of the same thing.",
+   "caribbeanContext": "A map of the island is a model - useful but not the real place.",
+   "sources": [
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    },
+    {
+     "title": "Beyond Appearances: Students' Misconceptions about Basic Chemical Ideas",
+     "author": "Kind, V. (Royal Society of Chemistry)",
+     "year": "2004",
+     "url": "https://edu.rsc.org/resources/beyond-appearances/2202.article"
+    }
+   ]
+  },
+  {
+   "subject": "Science",
+   "topic": "Magnetism",
+   "keywords": [
+    "magnet",
+    "metals",
+    "attract",
+    "iron"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Believes all metals are magnetic.",
+   "why": "The first magnet activities often use iron or steel items.",
+   "diagnose": "Give pupils coins, foil, steel paper clips and copper wire and ask which will stick to a magnet.",
+   "address": "Test a range of metals and record which are magnetic; introduce iron, nickel and cobalt.",
+   "caribbeanContext": "Test a soft drink can (aluminium) versus a tin can (steel) at home.",
+   "sources": [
+    {
+     "title": "Research review series: science",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-science/research-review-series-science"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Map skills",
+   "keywords": [
+    "map",
+    "key",
+    "symbols",
+    "direction",
+    "compass"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Thinks maps are pictures and cannot use the key or compass directions to read them.",
+   "why": "Children are unfamiliar with symbols and the bird's-eye view.",
+   "diagnose": "Give pupils a simple map of their school and ask them to find the canteen using the key and directions.",
+   "address": "Teach map reading systematically, practise decoding and making maps, and move from familiar places to wider areas.",
+   "caribbeanContext": "Draw a map of the route from home to the nearest church or market.",
+   "sources": [
+    {
+     "title": "Research review series: geography",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-geography/research-review-series-geography"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Scale",
+   "keywords": [
+    "scale",
+    "distance",
+    "map scale",
+    "ratio"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes a map shows actual sizes, or cannot convert map distance to real distance.",
+   "why": "Scale is an abstract idea linked to ratio, which may not be secure.",
+   "diagnose": "Give a map with a scale and ask how far two towns are apart in kilometres.",
+   "address": "Practise zooming in and out between local and global maps, and link scale to ratio work in mathematics.",
+   "caribbeanContext": "Distance from Kingston to Montego Bay on a map versus driving time.",
+   "sources": [
+    {
+     "title": "Research review series: geography",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-geography/research-review-series-geography"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages Two and Three (Guidance Report)",
+     "author": "Education Endowment Foundation (evidence review by Hodgen, Foster, Marks & Brown)",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Location: latitude and longitude",
+   "keywords": [
+    "latitude",
+    "longitude",
+    "coordinates",
+    "grid reference"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Mixes up latitude and longitude, or the order of grid references.",
+   "why": "Both are lines on a globe and named similarly.",
+   "diagnose": "Ask pupils to give the location of their island using latitude and longitude.",
+   "address": "Use memory aids (latitude like ladder rungs) and practise reading both on maps.",
+   "caribbeanContext": "Locate Caribbean islands on a world map using coordinates.",
+   "sources": [
+    {
+     "title": "Research review series: geography",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-geography/research-review-series-geography"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Hurricanes",
+   "keywords": [
+    "hurricane",
+    "cone",
+    "forecast",
+    "storm"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks the hurricane forecast cone shows the size of the storm, so places outside the cone are safe.",
+   "why": "The cone is a simple picture and people assume what it means.",
+   "diagnose": "Show a forecast cone and ask: 'Is a town just outside the cone safe?'",
+   "address": "Teach that the cone shows where the centre may go and that impacts can extend far beyond it; use official hazard maps.",
+   "caribbeanContext": "Hurricane preparedness drills and following the Met Service.",
+   "sources": [
+    {
+     "title": "The Tropical Cyclone Track Forecast Cone: A conversation with Jamie Rhome",
+     "author": "U.S. National Weather Service",
+     "year": "2022",
+     "url": "https://www.weather.gov/news/101722-jamie-rhome-cone"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Earthquakes",
+   "keywords": [
+    "earthquake",
+    "prediction",
+    "weather",
+    "plates"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Believes earthquakes can be predicted or happen in certain weather.",
+   "why": "Folk beliefs and confusion with weather hazards like hurricanes.",
+   "diagnose": "Ask: 'Can we tell exactly when the next earthquake will happen in the Caribbean?'",
+   "address": "Explain plate movement, that earthquakes cannot be predicted, and why preparation matters.",
+   "caribbeanContext": "Earthquake drills at school; the 1692 Port Royal earthquake as history.",
+   "sources": [
+    {
+     "title": "Is there earthquake weather?",
+     "author": "U.S. Geological Survey",
+     "year": "n.d.",
+     "url": "https://www.usgs.gov/faqs/there-earthquake-weather"
+    },
+    {
+     "title": "Can you predict earthquakes?",
+     "author": "U.S. Geological Survey",
+     "year": "n.d.",
+     "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Hurricanes vs earthquakes",
+   "keywords": [
+    "hazard",
+    "hurricane",
+    "earthquake",
+    "volcano"
+   ],
+   "levels": [
+    "Primary"
+   ],
+   "misconception": "Mixes up hurricanes, earthquakes and volcanoes as the same kind of event.",
+   "why": "All are 'disasters' and are taught together.",
+   "diagnose": "Ask pupils to sort hazards into weather-related and earth-related.",
+   "address": "Teach causes separately (atmosphere vs plate tectonics) and compare warning times and preparation.",
+   "caribbeanContext": "Montserrat's volcano, Haiti's 2010 earthquake and Hurricane Beryl in 2024.",
+   "sources": [
+    {
+     "title": "Research review series: geography",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-geography/research-review-series-geography"
+    },
+    {
+     "title": "Is there earthquake weather?",
+     "author": "U.S. Geological Survey",
+     "year": "n.d.",
+     "url": "https://www.usgs.gov/faqs/there-earthquake-weather"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Weather vs climate",
+   "keywords": [
+    "weather",
+    "climate",
+    "seasons",
+    "rainfall"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Uses weather and climate interchangeably, e.g. describes one rainy week as 'the climate'.",
+   "why": "Both terms describe temperature, rain and wind, and everyday speech does not separate short-term from long-term.",
+   "diagnose": "Ask: 'A sunny week in October - is that the weather or the climate of our island? How would you find out the climate?'",
+   "address": "Teach climate as long-term averages and weather as daily conditions; use local climate graphs.",
+   "caribbeanContext": "Plan a trip using climate data versus checking tomorrow's forecast.",
+   "sources": [
+    {
+     "title": "What is the difference between weather and climate?",
+     "author": "NASA Climate Kids",
+     "year": "n.d.",
+     "url": "https://climatekids.nasa.gov/weather-climate"
+    },
+    {
+     "title": "Research review series: geography",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-geography/research-review-series-geography"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Chronology",
+   "keywords": [
+    "chronology",
+    "timeline",
+    "dates",
+    "periods",
+    "BC",
+    "AD"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Has a weak sense of time order and mixes up periods.",
+   "why": "Pupils learn events in isolation without a mental timeline.",
+   "diagnose": "Ask pupils to order key events in Caribbean history on a timeline.",
+   "address": "Build a class timeline over the year and connect each new topic to it.",
+   "caribbeanContext": "Order the Taino, European arrival, slavery, emancipation, independence.",
+   "sources": [
+    {
+     "title": "Research review series: history",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-history/research-review-series-history"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Cause and consequence",
+   "keywords": [
+    "cause",
+    "consequence",
+    "inevitable",
+    "causation"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks events were inevitable or had one single cause.",
+   "why": "Simplified textbook stories.",
+   "diagnose": "Ask: 'Was emancipation in 1838 bound to happen? What else contributed?'",
+   "address": "Teach several causes, the role of choices, and build secure knowledge before causal arguments.",
+   "caribbeanContext": "Causes of the 1865 Morant Bay Rebellion.",
+   "sources": [
+    {
+     "title": "Research review series: history",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-history/research-review-series-history"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Source reliability",
+   "keywords": [
+    "source",
+    "bias",
+    "evidence",
+    "reliability"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Believes a biased source is useless and should be thrown out.",
+   "why": "Pupils equate bias with lying, and short source snippets with formula questions ('Is it reliable? Yes/No') encourage quick dismissal.",
+   "diagnose": "Give an extract from a planter's journal and ask: 'What could this tell a historian about plantation life? What could it not tell us?'",
+   "address": "Teach that usefulness depends on the question being asked, that a source's point of view can itself be evidence, and use longer, varied extracts.",
+   "caribbeanContext": "Compare a planter's account with an enslaved person's narrative.",
+   "sources": [
+    {
+     "title": "Research review series: history",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-history/research-review-series-history"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Online information and media literacy",
+   "keywords": [
+    "fake news",
+    "online",
+    "credibility",
+    "sponsored"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Judges websites and posts by how professional they look.",
+   "why": "Polished design and numbers of likes look trustworthy.",
+   "diagnose": "Show a sponsored post and a news article and ask which is news.",
+   "address": "Teach lateral reading - check who is behind a source by searching other sites.",
+   "caribbeanContext": "A viral WhatsApp claim about a hurricane - how to check it.",
+   "sources": [
+    {
+     "title": "Stanford researchers find students have trouble judging the credibility of information online",
+     "author": "Stanford Graduate School of Education (Wineburg, Breakstone, McGrew & Ortega study)",
+     "year": "2016",
+     "url": "https://ed.stanford.edu/news/stanford-researchers-find-students-have-trouble-judging-credibility-information-online"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "History as interpretation",
+   "keywords": [
+    "interpretation",
+    "historians",
+    "significance",
+    "facts"
+   ],
+   "levels": [
+    "Secondary"
+   ],
+   "misconception": "Thinks history is a single set of facts.",
+   "why": "Textbooks present one story.",
+   "diagnose": "Ask why two historians might disagree about the same event.",
+   "address": "Show how historians build accounts from evidence and how significance is ascribed.",
+   "caribbeanContext": "Different views on Columbus's arrival.",
+   "sources": [
+    {
+     "title": "Research review series: history",
+     "author": "Ofsted",
+     "year": "2021",
+     "url": "https://www.gov.uk/government/publications/research-review-series-history/research-review-series-history"
+    }
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "topic": "Government and citizenship",
+   "keywords": [
+    "government",
+    "parliament",
+    "prime minister",
+    "governor general",
+    "democracy"
+   ],
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "misconception": "Thinks the Prime Minister is the head of state, or that government means only the politicians.",
+   "why": "Ceremonial roles are less visible than political ones.",
+   "diagnose": "Ask: 'Who is the head of state in Jamaica? Who is head of government?'",
+   "address": "Teach the three branches and the roles of head of state and head of government with local examples.",
+   "caribbeanContext": "Compare Jamaica (King as head of state, represented by a Governor-General; Prime Minister heads the government) with Barbados, now a republic with a President as head of state.",
+   "sources": [
+    {
+     "title": "Politics of Jamaica",
+     "author": "Wikipedia",
+     "year": "accessed 2026",
+     "url": "https://en.wikipedia.org/wiki/Politics_of_Jamaica"
+    },
+    {
+     "title": "Politics of Barbados",
+     "author": "Wikipedia",
+     "year": "accessed 2026",
+     "url": "https://en.wikipedia.org/wiki/Politics_of_Barbados"
+    }
+   ]
+  }
+ ]
+}

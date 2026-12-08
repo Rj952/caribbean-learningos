@@ -1,0 +1,68 @@
+6|Listening and Speaking|Term 1, Unit 1|39|Listen to extract main ideas.
+6|Listening and Speaking|Term 1, Unit 1|39|Comment on phrasing and intonation in speech.
+6|Listening and Speaking|Term 1, Unit 2|39|Formulate oral and written responses evaluating what has been heard or viewed.
+6|Listening and Speaking|Term 1, Unit 2|39|Answer written questions that focus on evaluative level of comprehension.
+6|Listening and Speaking|Term 1, Unit 2|39|Show knowledge of language appropriateness by using SJE and JC in appropriate contexts
+6|Listening and Speaking|Term 2, Unit 1|39|Generate and answer questions from implicit and explicit information viewed.
+6|Listening and Speaking|Term 2, Unit 1|39|Listen to respond to implicit and explicit information.
+6|Listening and Speaking|Term 2, Unit 2|39|Share interpretations of words used in context.
+6|Listening and Speaking|Term 2, Unit 2|39|Select language to suit purpose and audience.
+6|Listening and Speaking|Term 3, Unit 1|40|Demonstrate awareness of active listening while participating in discussions and oral presentations.
+6|Listening and Speaking|Term 3, Unit 1|40|Summarise and synthesize the content of information heard.
+6|Listening and Speaking|Term 3, Unit 1|40|Demonstrate -appropriate use of SJE/JC in persuasive arguments.
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 1, Unit 2|40|Apply word recognition strategies found most helpful before, during and after reading
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 1, Unit 1|40|Use prefixes and suffixes to change word meaning
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 1, Unit 2|40|Apply context clues to determine word meaning
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 2, Unit 1|40|Use mnemonics and other spelling techniques to improve encoding and decoding
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 3, Unit 1|40|Apply strategies to decode and decipher pronunciation and meaning of unknown words
+6|Fluency and Recognition (Word Recognition and Vocabulary Development)|Term 3, Unit 1|40|Examine the connotative and denotative meaning of grade level words
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 1|41|Predict story outcomes before and during the reading task
+6|Reading for Meaning and Enjoyment (Comprehension)|Terms 1 and 2|41|Identify and discuss connections with texts: text-to-self, text-to-text and text-to-world
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 2|41|Compare the experiences of story characters with personal/vicarious experiences
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 2|41|Use text information to confirm or modify predictions made during reading
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 2|41|Identify main idea/important points in text
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 2|41|Summarize main findings of text
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 1, Unit 2|41|Use text main ideas/ important points to identify theme(s)
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 2, Unit 1|41|Compare and contrast setting and plot in different stories read
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 2, Unit 1|41|Set and answer questions before, during and after reading to guide understanding of text information
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 2, Unit 1|41|Interpret messages, moods, feelings and attitudes conveyed in stories, poetry and prose
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 2, Unit 2|41|Distinguish facts from opinions
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 3, Unit 1|41|Use evidence from text to deduce implicit information
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 3, Unit 1|42|Infer writers' perspectives from what is written and what is implied
+6|Reading for Meaning and Enjoyment (Comprehension)|Term 3, Unit 1|42|Identify and comment on the use of elements of poetry – e.g. rhyme, figurative language
+6|Language Structure (Grammar and Conventions)|Term 1, Unit 1|42|Distinguish between abstract and concrete nouns
+6|Language Structure (Grammar and Conventions)|Term 1, Unit 1|42|Extend ideas using subordinate and main clauses
+6|Language Structure (Grammar and Conventions)|Term 1, Unit 2|42|Write and speak in complete, coherent sentences
+6|Language Structure (Grammar and Conventions)|Term 1, Unit 2|42|Use abstract nouns to express ideas orally and in writing
+6|Language Structure (Grammar and Conventions)|Term 1, Unit 2|42|Use connectives to show the relationships between ideas
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|42|Distinguish between declarative, exclamatory, and interrogative sentences.
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|42|Practise using various tenses: present, past, future, continuous, past perfect)
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|42|Use singular and plural nouns in different contexts
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|42|Construct questions using interrogative pronouns within the appropriate context
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|42|Use demonstrative pronouns appropriately in written and oral sentences
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 1|43|Use singular and plural reflexive pronouns appropriately to construct sentences
+6|Language Structure (Grammar and Conventions)|Term 2, Unit 2|43|Rewrite dialogue as reported speech
+6|Language Structure (Grammar and Conventions)|Term 3, Unit 1|43|Use subject verb agreement with collective noun
+6|Language Structure (Grammar and Conventions)|Term 3, Unit 1|43|Use verb tenses correctly in a variety of written form
+6|Language Structure (Grammar and Conventions)|Term 3, Unit 1|43|Apply correct use of semicolon and quotation marks
+6|Communication (Writing)|Term 1, Unit 1|44|Use figurative language effectively
+6|Communication (Writing)|Term 1, Unit 2|44|Use a variety of writing techniques to increase the appeal and impact of their writing
+6|Communication (Writing)|Term 1, Unit 2|44|Sequence content appropriately in writing using suitable formal language (signal words)
+6|Communication (Writing)|Term 1, Unit 2|44|Summarise and appropriately arrange their ideas for writing
+6|Communication (Writing)|Term 1, Unit 2|44|Formulate and deliver clear information, directions and explanations
+6|Communication (Writing)|Term 2, Unit 1|44|Apply stages of the writing process in producing a range of written pieces
+6|Communication (Writing)|Term 2, Unit 1|44|Organize paragraphs to reflect internal text structures/features
+6|Communication (Writing)|Term 2, Unit 1|44|Write with increasing awareness of story elements
+6|Communication (Writing)|Term 2, Unit 1|44|Use persuasive language to convince the reader
+6|Communication (Writing)|Term 2, Unit 2|44|Compose business letters using appropriate layout of text and content
+6|Communication (Writing)|Term 2, Unit 2|45|Use transitional words to write in sequence and order
+6|Communication (Writing)|Term 2, Unit 2|45|Use signal words to write cause and effects sentences
+6|Communication (Writing)|Term 3, Unit 1|45|Identify and use elements of poetry in composing poems, dubs, jingles
+6|Reading for Information (Research and Study Skills)|Term 1, Unit 1|45|Skim different passages for main ideas
+6|Reading for Information (Research and Study Skills)|Term 1, Unit 2|45|Use table of contents and index to locate information in texts
+6|Reading for Information (Research and Study Skills)|Term 1, Unit 2|45|Use graphs, maps and charts with greater efficiency and accuracy
+6|Reading for Information (Research and Study Skills)|Term 1, Unit 2|45|Use a range of non-fiction sources, including online sources, to locate information
+6|Reading for Information (Research and Study Skills)|Term 1, Unit 2|45|Scan for specific information
+6|Reading for Information (Research and Study Skills)|Term 2, Unit 1|45|Organize information located from various sources
+6|Reading for Information (Research and Study Skills)|Term 2, Unit 2|45|Begin to use internal text structures/ features to locate information in different types of texts
+6|Reading for Information (Research and Study Skills)|Term 3, Unit 1|45|Use internal text structures/features to locate information in different types of texts

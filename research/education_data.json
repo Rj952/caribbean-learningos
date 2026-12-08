@@ -1,0 +1,266 @@
+{
+ "accessed": "2026-12-08",
+ "indicators": [
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP Grade 6 Mathematics: proficient or highly proficient",
+   "value": "69% (8% highly proficient, 61% proficient, 30% developing, 1% beginning)",
+   "year": "2026",
+   "source": "Jamaica Information Service, 'Improved Performance in PEP Exam' (23 Jun 2026)",
+   "url": "https://jis.gov.jm/improved-performance-in-pep-exam/",
+   "caveat": "Reported by the Ministry at a press briefing. 2026 sitting followed Hurricane Melissa (Oct 2025); only ability tests were sat and the writing component was not administered, so comparability with earlier years is limited."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP Grade 6 Mathematics: proficient or above, trend",
+   "value": "57% (2023), 60% (2024), 63% (2025), 69% (2026)",
+   "year": "2023-2026",
+   "source": "Jamaica Information Service, 'Improved Performance in PEP Exam' (23 Jun 2026)",
+   "url": "https://jis.gov.jm/improved-performance-in-pep-exam/",
+   "caveat": "Ministry-reported trend; test format changed in 2026 (see above)."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP Grade 6 Language Arts: proficient or highly proficient",
+   "value": "72% (5.5% highly proficient, 66.5% proficient, 27% developing, 1% beginning)",
+   "year": "2026",
+   "source": "Jamaica Information Service, 'Improved Performance in PEP Exam' (23 Jun 2026)",
+   "url": "https://jis.gov.jm/improved-performance-in-pep-exam/",
+   "caveat": "Writing component not administered in 2026 due to hurricane disruption."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP Grade 6 Language Arts: proficient or above, trend",
+   "value": "60% (2023), 67% (2024), 69% (2025), 72% (2026)",
+   "year": "2023-2026",
+   "source": "Jamaica Information Service, 'Improved Performance in PEP Exam' (23 Jun 2026)",
+   "url": "https://jis.gov.jm/improved-performance-in-pep-exam/",
+   "caveat": "Ministry-reported trend."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP 2026 Science and Social Studies",
+   "value": "Not assessed/reported in 2026",
+   "year": "2026",
+   "source": "Jamaica Gleaner, 'PEP stable despite Hurricane Melissa disruption, minister says' (22 Jun 2026)",
+   "url": "https://jamaica-gleaner.com/article/news/20260622/pep-stable-despite-hurricane-melissa-disruption-minister-says",
+   "caveat": "Subjects omitted in 2026 because of Hurricane Melissa disruption; latest available results are 2025 (below)."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP 2026 Grade 6 candidates",
+   "value": "31,868 registered students sat the exam (29-30 April 2026)",
+   "year": "2026",
+   "source": "Jamaica Gleaner, 'PEP stable despite Hurricane Melissa disruption, minister says' (22 Jun 2026)",
+   "url": "https://jamaica-gleaner.com/article/news/20260622/pep-stable-despite-hurricane-melissa-disruption-minister-says",
+   "caveat": "Newspaper report of Ministry figures."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP 2025 proficient or highly proficient, by subject",
+   "value": "Mathematics 63%; Language Arts 69%; Science 70%; Social Studies 72%",
+   "year": "2025",
+   "source": "Jamaica Information Service, 'Jamaica on Course to Meet PEP Proficiency Target for 2030' (Jun 2025)",
+   "url": "https://jis.gov.jm/jamaica-on-course-to-meet-pep-proficiency-target-for-2030/",
+   "caveat": "Last year with all four subjects reported. National target is 85% minimum proficiency by 2030; the article does not say whether it applies per subject."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP 2025 Grade 4 and Grade 5 component results (selected)",
+   "value": "Grade 4 Mathematics: 27% proficient, 25.5% beginning; Grade 4 Language Arts: 34% proficient, ~34% beginning; Grade 5 Language Arts: 56.6% proficient",
+   "year": "2025",
+   "source": "Jamaica Information Service, 'Jamaica on Course to Meet PEP Proficiency Target for 2030' (Jun 2025)",
+   "url": "https://jis.gov.jm/jamaica-on-course-to-meet-pep-proficiency-target-for-2030/",
+   "caveat": "Shows weaker performance at the earlier PEP grades; figures as reported in the article."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PEP Grade 6 literacy and numeracy mastery (first year assessed at Grade 6)",
+   "value": "Literacy: 79% mastery, 17% almost mastery, 4% non-mastery. Numeracy: 75% mastery, 18% almost mastery, 7% non-mastery",
+   "year": "2026",
+   "source": "Jamaica Information Service, '79 Per Cent of PEP Students Master Literacy, 75 Per Cent Numeracy' (23 Jun 2026)",
+   "url": "https://jis.gov.jm/79-per-cent-of-pep-students-master-literacy-75-per-cent-numeracy/",
+   "caveat": "New measure in 2026; no earlier Grade 6 baseline."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Grade 4 (PEP 4) literacy and numeracy mastery",
+   "value": "Literacy 67% mastery; Numeracy 70.4% mastery (of >33,000 students; 475 at non-mastery in literacy)",
+   "year": "2025",
+   "source": "Jamaica Observer, 'Education ministry reports significant gains in PEP 4 literacy, numeracy' (16 Oct 2025)",
+   "url": "https://www.jamaicaobserver.com/2025/10/16/education-ministry-reports-significant-gains-pep-4-literacy-numeracy/",
+   "caveat": "Newspaper report of Ministry figures; earlier-year percentages not given. A separate JIS report gives 69.9% Grade 4 numeracy mastery for the 2026 Grade 6 cohort when it was in Grade 4."
+  },
+  {
+   "jurisdiction": "Regional (CXC)",
+   "indicator": "CSEC Mathematics regional pass rate",
+   "value": "42% (2026); about 38-39% (2025); 36% (2024); 43% (2023)",
+   "year": "2023-2026",
+   "source": "Jamaica Gleaner (18 Aug 2026); Jamaica Information Service (16 Aug 2025); Radio Jamaica News (Aug 2024)",
+   "url": "https://jamaica-gleaner.com/article/news/20260819/regional-csec-mathematics-pass-rate-rises-42-cent-english-holds-80-cent",
+   "caveat": "Media reports of CXC releases. The 2025 figure is 39% in JIS but implied as 38% by the Gleaner's 'up 4 points'. Reports do not always state that 'pass' means Grades I-III; confirm against CXC's official results statement."
+  },
+  {
+   "jurisdiction": "Regional (CXC)",
+   "indicator": "CSEC English A regional pass rate",
+   "value": "80% (2026); 80% (2025); 76% (2024); about 78% (2023)",
+   "year": "2023-2026",
+   "source": "Jamaica Gleaner (18 Aug 2026); Jamaica Information Service (16 Aug 2025); Radio Jamaica News (Aug 2024)",
+   "url": "https://radiojamaicanewsonline.com/local/passes-for-csec-maths-and-english-a-decline-regionally",
+   "caveat": "2023 value derived from a reported 2-point decline to 76% in 2024. Confirm against CXC releases."
+  },
+  {
+   "jurisdiction": "Regional (CXC)",
+   "indicator": "CSEC candidates",
+   "value": "More than 118,000 candidates",
+   "year": "2026",
+   "source": "Jamaica Gleaner, 'Regional CSEC Mathematics pass rate rises to 42 per cent, English holds at 80 per cent' (18 Aug 2026)",
+   "url": "https://jamaica-gleaner.com/article/news/20260819/regional-csec-mathematics-pass-rate-rises-42-cent-english-holds-80-cent",
+   "caveat": "Media report."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "CSEC English A and Mathematics pass rates, Jamaica",
+   "value": "English A 85% (2025) vs 76% (2024); Mathematics 44% (2025) vs 39% (2024); 2019: English A 82.8%, Mathematics about 54%",
+   "year": "2019-2025",
+   "source": "Jamaica Information Service, 'Improved Performance in 2025 CSEC English and Maths' (16 Aug 2025)",
+   "url": "https://jis.gov.jm/improved-performance-in-2025-csec-english-and-maths/",
+   "caveat": "30,514 students registered and 93.9% sat. The article does not say whether this covers public schools only. 2026 Jamaica-specific figures not verified."
+  },
+  {
+   "jurisdiction": "Regional",
+   "indicator": "Share of CSEC students passing five or more subjects including Mathematics and English",
+   "value": "4.9%",
+   "year": "2024",
+   "source": "World Bank blog, L. Burunciuc, 'The Caribbean's education system: What do declining pass rates reveal?' (21 Jan 2025)",
+   "url": "https://blogs.worldbank.org/en/latinamerica/the-caribbean-s-education-system--what-do-declining-pass-rates-r",
+   "caveat": "As summarised in the blog; denominator and definition not checked against CXC data. Same blog reports 36% regional Mathematics pass rate in 2024."
+  },
+  {
+   "jurisdiction": "Regional (CXC)",
+   "indicator": "CAPE overview",
+   "value": "2026: over 26,000 candidates; Caribbean Studies 98% passing; Communication Studies 93% at Grades I-V; other units ranged from 90% (Pure Mathematics Unit 1) to 99% (Information Technology Unit 2). 2024 overall CAPE pass rate 92.19%",
+   "year": "2024-2026",
+   "source": "Jamaica Gleaner (18 Aug 2026); Radio Jamaica News (Aug 2024)",
+   "url": "https://jamaica-gleaner.com/article/news/20260819/regional-csec-mathematics-pass-rate-rises-42-cent-english-holds-80-cent",
+   "caveat": "CAPE pass rates count Grades I-V and are high because CAPE candidates are already selected. Overall 2026 CAPE rate not found."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PISA 2022: share of 15-year-olds at or above minimum proficiency (Level 2)",
+   "value": "Mathematics 26% (OECD 69%); Reading about 50% (OECD 74%); Science about 45% (OECD 76%)",
+   "year": "2022",
+   "source": "OECD, PISA 2022 Results (Volumes I and II) Country Notes: Jamaica",
+   "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/jamaica_d5d0d9e2-en.html",
+   "caveat": "Jamaica's first PISA. Student response rates were well below PISA standards and OECD says results may be biased, most likely upward. Mean scale scores are shown only in a chart and were not verified."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PISA 2022: top performers (Level 5 or 6)",
+   "value": "Mathematics about 0% (OECD 9%); Reading 1% (OECD 7%); Science 1% (OECD 7%)",
+   "year": "2022",
+   "source": "OECD, PISA 2022 Results (Volumes I and II) Country Notes: Jamaica",
+   "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/jamaica_d5d0d9e2-en.html",
+   "caveat": "Same response-rate caveat."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "PISA 2022 sample and coverage",
+   "value": "3,873 students in 147 schools; represents about 25,500 15-year-olds, roughly 58% of the age group",
+   "year": "2022",
+   "source": "OECD, PISA 2022 Results (Volumes I and II) Country Notes: Jamaica",
+   "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/jamaica_d5d0d9e2-en.html",
+   "caveat": "Low coverage: results describe 15-year-olds in school and sampled, not the whole age group."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "SDG 4.1.1 proficiency, end of lower secondary (from PISA 2022)",
+   "value": "Mathematics 26.2%; Reading 50%",
+   "year": "2022",
+   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
+   "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+   "caveat": "Same underlying PISA data and caveats."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Completion rate (SDG 4.1.2, modelled)",
+   "value": "Primary 99.4%; Lower secondary 97.7%; Upper secondary 95.5%",
+   "year": "2024",
+   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
+   "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+   "caveat": "Modelled estimates. Survey-based upper secondary figures for 2021-2022 are lower (about 87-90%)."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Out-of-school rate, administrative data",
+   "value": "Primary 12.4%; Lower secondary 20.7%; Upper secondary 18.7%",
+   "year": "2023",
+   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
+   "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+   "caveat": "Administrative figures differ sharply from 2022 household-survey figures (primary 2.6%, lower secondary 3.4%, upper secondary 10.3%), which suggests data problems such as population estimates. Use with caution."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Participation one year before primary entry (adjusted net enrolment)",
+   "value": "94.7%",
+   "year": "2023",
+   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
+   "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+   "caveat": "Series is unstable (values around 16-24% in some earlier years), so treat trend comparisons with care."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Teachers with minimum required qualifications (SDG 4.c.1)",
+   "value": "Pre-primary 85.5%; Primary 94.8%; Secondary 100%",
+   "year": "2023",
+   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
+   "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+   "caveat": "Measures qualifications, not teacher numbers. Pupil-teacher ratios and total teacher numbers could not be verified in this pass."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Public primary school enrolment and capacity",
+   "value": "384,689 students enrolled in public primary schools, about 85% of 453,590 available places",
+   "year": "2023-24",
+   "source": "Jamaica Gleaner, J. Johnson, 'Empty classrooms' (17 Nov 2024)",
+   "url": "http://past.jamaica-gleaner.com/article/lead-stories/20241117/empty-classrooms",
+   "caveat": "Newspaper report citing Ministry of Education data."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "High-school students not engaging in distance learning: main reasons (COVID-19 closures)",
+   "value": "Among those not engaging: 62% lacked a suitable device; 18% lacked internet access. Engagement: pre/basic 75%, primary/prep 90%, high school 83%",
+   "year": "2020",
+   "source": "UNICEF Jamaica press release, 'UNICEF study reveals impact of COVID-19 challenges on children and families in Jamaica' (8 Sep 2020), with CAPRI",
+   "url": "https://www.unicef.org/jamaica/press-releases/unicef-study-reveals-impact-covid-19-challenges-children-and-families-jamaica",
+   "caveat": "Preliminary findings; survey of just over 500 households, June-August 2020. Not nationally representative of all students."
+  },
+  {
+   "jurisdiction": "JM, TT, BB, AG",
+   "indicator": "Students without home internet / devices during COVID-19",
+   "value": "No home internet: Jamaica 44%, Trinidad and Tobago 14%, Antigua and Barbuda 5%, Barbados 2% (21% overall). No computer/tablet: 17% overall. Difficulty learning from home: Jamaica 43%, T&T 11% (34% overall)",
+   "year": "2020-2021",
+   "source": "CAPRI, 'Insult to Injury: The Impact of C-19 on Vulnerable Communities in the Caribbean', as reported by Jamaica Observer (25 Apr 2021)",
+   "url": "https://www.jamaicaobserver.com/2021/04/25/learning-from-home-hurting-caribbean-students-says-capri/",
+   "caveat": "Secondary report of a CAPRI survey focused on vulnerable communities; figures not checked against the original report."
+  },
+  {
+   "jurisdiction": "OECS",
+   "indicator": "Learning loss from school interruptions (simulation)",
+   "value": "A six-month interruption could cost a Grade 1 student up to 2.2 years of learning by later grades (RISE simulation cited)",
+   "year": "2021",
+   "source": "Haßler et al., 'Academic Recovery Programmes in the Eastern Caribbean: Literature Review', OECS Academic Recovery Programme Report 1 (Open Development and Education for OECS, Feb 2021)",
+   "url": "https://zenodo.org/records/4780577/files/Ha%C3%9Fler%20et%20al.%20-%202021b%20-%20OECS%20Academic%20Recovery%20Programme%20-%20Report%201.pdf",
+   "caveat": "A simulation cited in a literature review, not measured Caribbean learning loss. Measured post-COVID learning-loss estimates for Caribbean countries were not verified."
+  },
+  {
+   "jurisdiction": "JM",
+   "indicator": "Human Capital Index Plus: education pillar",
+   "value": "106 (regional average 109)",
+   "year": "c. 2025-2026",
+   "source": "World Bank, Human Capital Index Plus summary brief: Jamaica",
+   "url": "https://thedocs.worldbank.org/en/doc/50ae1a2fdc979e1bbf0790a28932a3de-0140012026/original/Jamaica.pdf",
+   "caveat": "Brief has no stated date; Harmonized Learning Outcomes named as a main gap but no HLO value given. Jamaica's learning poverty rate was not found."
+  }
+ ]
+}

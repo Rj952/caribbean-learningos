@@ -1,0 +1,199 @@
+1|LS|1 / 1|16|Speak clearly and concisely using vivid descriptions.
+1|LS|2 / 2|16|Listen for and interpret specific information from a variety of sources.
+1|LS|2 / 2|16|Describe incidents and tell stories from their own experiences.
+1|LS|2 / 2|16|Retell stories ordering events using story language.
+1|LS|3 / 1|16|Talk freely about comparisons made between personal experiences and characters in text.
+1|LS|3 / 3|16|Speak clearly and concisely about personal views and factual information.
+1|LS|3 / 1|16|Use appropriate language structures in speaking for a variety of purposes.
+1|LS|3 / 1|16|Speak clearly and concisely using SJE and JC
+1|FR|1 / 1|16|Tell the location/position (i.e. the beginning, middle, or end) of sounds/phonemes in a number of one-syllable words
+1|FR|1 / 1|16|Identify sounds/phonemes in specific locations in one syllable words
+1|FR|1 / 2|17|Learn and practice mouth formations for different sounds of the alphabet
+1|FR|1 / 2|17|Separate individual phonemes in given words
+1|FR|1 / 2|17|Blend phonemes to form words
+1|FR|1 / 2|17|Substitute consonant sounds with similar rimes to derive new words
+1|FR|1 / 2|17|Sequence letters of the alphabet
+1|FR|1 / 2|17|Identify onset and rimes in given words
+1|FR|1 / 2|17|Identify and match initial/final sound with letters
+1|FR|1 / 2|17|Form and pronounce words with different inflectional ending
+1|FR|1 / 2|17|Learn and use basic sight words and vocabulary linked to grade level curriculum
+1|FR|1 / 2|17|Use picture clues to determine vocabulary for particular contexts
+1|FR|2 / 1|17|Practice phonemic awareness skill of segmentation in order to build foundation for phonic development.
+1|FR|2 / 1|17|Use different onsets with given rimes to form new words
+1|FR|2 / 2|17|Arrange letters sequentially
+1|FR|2 / 2|18|Segment words into their constituent phonemes and blend them to read words
+1|FR|2 / 2|18|Make letter sound correspondence
+1|FR|2 / 1|18|Identify monosyllabic words in compound words to aid decoding
+1|FR|2 / 2|18|Recognize the constituent parts of two-syllable and three-syllable words and combine the syllables to aid decoding
+1|FR|2 / 1|18|Build a store of sight words to aid reading
+1|FR|2 / 2|18|Use picture clues to identify sight words
+1|FR|2 / 1|18|Spell words from sight word memory
+1|FR|2 / 1|18|Classify words into categories
+1|FR|2 / 1|18|Categorize items using words/phrases
+1|FR|2 / 2|18|Identify context clues and use them to determine word meaning
+1|FR|3 / 1|18|Apply the long vowel sound to words with an initial or medial 'a' and ending in 'e'
+1|FR|3 / 1|18|Talk about/explain the function of the magic 'e'
+1|FR|3 / 1|18|Apply the long sound of 'a' to words with an initial or medial 'ai' (digraph)
+1|FR|3 / 1|18|Decode words with the intial/medial (ai) digraph
+1|FR|3 / 1|19|Use vocabulary in context to demonstrate understanding of meaning.
+1|RM|1 / 2|19|Identify the main idea in texts
+1|RM|2 / 1|19|Identify story elements such as characters, setting, problem and solution
+1|RM|2 / 1|19|Make simple inferences and reasonable predictions
+1|RM|1 / 1|19|Make predictions and read to confirm or revise them
+1|RM|2 / 1|19|Make connections between the text and personal experiences
+1|RM|1 / 1|19|Explain the use of literary terms such as title, author, and illustrator
+1|RM|2 / 2|19|Recognize and explain the characteristics of prose
+1|RM|3 / 1|19|Interpret the mood of poems
+1|RM|1 / 1|19|Express personal thoughts and feelings about what has been read
+1|RM|2 / 2|19|Distinguish between fiction and nonfiction texts
+1|RM|1 / 2|19|Ask questions to seek clarification/elaboration
+1|RM|1 / 1 & 2|19|Recognize/recall explicit details read in texts
+1|GS|1 / 1|20|Identify age -appropriate nouns in a variety of text
+1|GS|1 / 1|20|Use the present tense forms of the verb 'to be'- am, is, are
+1|GS|1 / 1|20|Differentiate between the use of capital and common letters
+1|GS|1 / 1|20|Describe self and others using appropriate adjectives
+1|GS|1 / 2|20|Identify and categorize common nouns in a variety of text
+1|GS|1 / 2|20|Accurately use full stops in simple sentences.
+1|GS|1 / 2|20|Describe a variety of nouns using appropriate adjectives.
+1|GS|1 / 2|20|Apply appropriately the indefinite articles 'a' and 'an' in sentence construction.
+1|GS|2 / 1|20|Use appropriate nouns to make simple sentences using SJE and JC
+1|GS|2 / 1|20|Make singular nouns plural by adding -s.
+1|GS|2 / 1|21|Use singular subjects with the present continuous tense.
+1|GS|2 / 2|21|Use simple sentences to write about self, to express thoughts and feelings using both SJE and JC
+1|GS|2 / 2|21|Accurately identify action verbs.
+1|GS|2 / 2|21|Use verbs from a variety of reading resources to complete given sentences
+1|GS|2 / 2|21|Apply the add-d rule to verbs ending in '-e' to denote the simple past tense
+1|GS|2 / 2|21|Use plural subjects with the present continuous tense.
+1|GS|2 / 2|21|Pronounce and spell verbs using word family techniques
+1|GS|3 / 1|21|Use simple sentences to write about pictures, experiences, school/home experiences in SJE and JC
+1|GS|3 / 1|21|Use the comma and the full stop in writing simple sentences
+1|GS|3 / 1|21|Use the question mark in simple sentences
+1|GS|3 / 1|21|Distinguish between the use of full stop, comma and question mark in written and oral contexts
+1|GS|3 / 1|21|Identify and capitalize proper nouns from a variety of texts
+1|GS|3 / 1|21|Apply the rules of capitalization to writing proper nouns.
+1|CW|1 / 2|22|Participate in a variety of prewriting activities including drawing, brainstorming, and graphic organizers
+1|CW|1 / 2|22|Write complete sentences to support a main idea or story
+1|CW|1 / 2|22|Modify written pieces to add details
+1|CW|2 / 1|22|Write multiple complete sentences to support a main idea or story
+1|CW|3 / 1|22|Review and edit documents for the trait of quality writing (e.g., sentence fluency and presentation)
+2|LS|1 / 1|24|Listen and follow oral instruction and direction
+2|LS|1 / 1|24|Correctly use SJE in asking and answering questions.
+2|LS|1 / 1|24|Retell personal experiences while observing the sequence of events.
+2|LS|2 / 2|24|Listen to identify the tone used to transmit information.
+2|LS|2 / 2|24|Interpret and discuss a variety of messages conveyed by visual media.
+2|LS|3 / 1|24|Communicate information, feelings and opinions on familiar topics.
+2|LS|3 / 1|24|Report on an incident observed or discussed.
+2|LS|3 / 1|24|Communicate in different contexts by experimenting with new words to build vocabulary.
+2|FR|1 / 1|24|Sequence words in alphabetical order
+2|FR|1 / 1|24|Identify initial/medial/ final letters sounds correspondences to aid in decoding and invented spelling
+2|FR|1 / 2|24|Differentiate and use vowel consonant rule (CVC, CVCe) to identify long and short vowels
+2|FR|1 / 2|25|Apply their phonetic skills to decode unfamiliar words with the hard and soft 'c' and 'g'
+2|FR|2 / 2|25|Identify and correctly pronounce words containing the vowel diphthongs ow, ou, oi and oy.
+2|FR|3 / 1|25|Distinguish those words in which /s/ and /x/ are pronounced as /z/
+2|FR|1 / 1|25|Use knowledge of phonics to accurately spell rhyming words
+2|FR|1 / 2|25|Use context clues to infer meaning of unfamiliar and novel words
+2|FR|3 / 1|25|Explain the meaning of (a) antonyms, (b) synonyms and select the correct responses by using context clues (semantics).
+2|RM|1 / 2|25|Recall elements and details of a story using the 5 W's- who, what, where, when, why
+2|RM|1 / 1|25|Analyze a picture to make predictions and read text to confirm or revise their prediction
+2|RM|2 / 2|25|Distinguish between reality and fantasy
+2|RM|1 / 1|25|Identify basic rhythm and rhyme in poetry
+2|RM|2 / 1|25|Associate words and phrases with particular sensory appeals
+2|RM|2 / 2|25|Draw conclusion about the moral of a story read/heard
+2|RM|2 / 1|25|Analyze and interpret questions at the different levels eg. (literal and inferential)
+2|RM|2 / 2|26|Identify the main Idea and supporting details in a text or story
+2|RM|3 / 1|26|Identify the themes (e.g. friendship, cooperation, and sharing) in selected stories and books
+2|RM|1 / 1|26|Sequence events, pictures and information in stories or other texts
+2|GS|1 / 1|26|Use appropriately personal pronouns in their first and second person points of view - I/me, you/you
+2|GS|1 / 1|26|Apply correct use of third person pronouns (singular) i.e. he/him she/her it/it
+2|GS|1 / 1|26|Make singular nouns plural by adding –es
+2|GS|1 / 1|26|Use appropriate subjects (singular and plural) with the present continuous tense in a range of written work
+2|GS|1 / 1|26|Identify and create sentences/ structures using the present and past tense forms of the verb 'to be'.
+2|GS|1 / 1|27|Use the simple past tense of the verb 'to be' to construct the past continuous tense.
+2|GS|1 / 1|27|Use appropriately the indefinite articles 'a' and 'an'.
+2|GS|1 / 2|27|Identify and apply the correct pronunciation of those word endings realized with the –ed, -t, and –d sounds
+2|GS|1 & 2 / 2 & 1|27|Apply basic rules for use of the comma, full stop and capital letters
+2|GS|2 / 1|27|Substitute nouns with appropriate pronouns
+2|GS|2 / 1|27|Construct simple interrogative sentences with forms of the verbs 'to be', 'to do' and 'to have'
+2|GS|3 / 1|27|Substitute nouns in subject position with personal subject pronouns (plural) we you they
+2|GS|3 / 1|27|Apply correct use of personal pronouns as object (singular and plural).
+2|GS|3 / 1|27|Apply correct use of possessive pronouns as object (singular and plural).
+2|GS|3 / 1|28|Compare two nouns using the phrase 'more...than' accurately
+2|GS|3 / 1|28|Use the conjunction 'and' to create plural subjects in simple sentences.
+2|GS|3 / 1|28|Begin to apply basic subject/ verb agreement rule to create grammatical structures
+2|GS|3 / 1|28|Use appropriate adjectives in descriptions of nouns/ pronouns
+2|CW|1 / 1|28|Write in complete sentences with attention to grammatical conventions subject/verb agreement
+2|CW|1 / 2|28|Use a variety of prewriting strategies including drawing, webbing, listing, note taking and other graphic organizers.
+2|CW|1 / 2|28|Support written content with facts, details, and descriptions
+2|CW|2 / 1|28|Write formal simple invitations using the writing process including prewriting, drafting, revising, editing and publishing
+2|CW|2 / 1|28|Discuss and use the traits of quality writing (e.g., content/idea, organization, word choice and voice) in drafting
+2|CW|2 / 2|28|Create a narrative using a picture as a stimulus
+3|LS|1 / 1|30|Listen and follow instruction accurately.
+3|LS|1 / 2|30|Explain their views/observations to small groups and to the class using SJE.
+3|LS|1 / 2|30|Identify and sequence main ideas in a story.
+3|LS|1 / 2|30|Paraphrase/summarize stories used in Read Aloud activities.
+3|LS|2 / 1|30|Listen to story summaries then respond sharing opinions and interpretations of the same story.
+3|LS|2 / 2|30|Communicate in different contexts for a variety of purposes.
+3|LS|3 / 1|30|Ask and answer questions to clarify information received.
+3|LS|3 / 1|30|Justify response to instruction/information.
+3|LS|3 / 1|30|Practice speaking SJE when asking and responding to questions in class.
+3|FR|1 / 1|30|Identify long vowel sounds and blend these with consonant sounds to read words
+3|FR|1 / 2|30|Blend consonants and vowel sounds to read grade level words
+3|FR|1 / 1|30|Classify words into categories
+3|FR|1 / 2|30|Read words with clusters in the initial and final positions
+3|FR|1 / 2|30|Use context clues, pictures, words, sentences, paragraphs as an aid to gain meaning of unfamiliar words
+3|FR|2 / 1|30|identify and accurately pronounce vowel digraphs and diphthongs in isolation and in context
+3|FR|2 / 1|30|Use reference sources to confirm word meanings and appropriate use of targeted words in context
+3|FR|2 / 2|30|Use knowledge of inflectional ending to read and decipher meaning of unfamiliar words
+3|FR|2 / 2|31|Spell words using their understanding of the relationship between segmenting and blending phonemes and blending graphemes
+3|FR|2 / 2|31|Develop or use existing mnemonics to learn to spell tricky words with irregular graphophonic relationships
+3|FR|2 / 2|31|Substitute words in context to reflect similar and different meanings through practice with synonyms and antonyms
+3|FR|3 / 1|31|Determine the silent letters in targeted words
+3|FR|3 / 1|31|Apply rules of syllabication in order to identify and read multisyllabic words
+3|FR|3 / 1|31|Apply knowledge of inflectional endings for the purposes of encoding, decoding, and deciphering meaning.
+3|FR|3 / 1|31|Use reference sources to aid in distinguishing between the multiple meanings of targeted words
+3|FR|3 / 1|31|Use knowledge of root words and affixes to determine the meaning of words
+3|RM|2 / 1|31|Use main idea and supporting details to summarize text.
+3|RM|1 / 1|31|Use context clues to clarify understanding.
+3|RM|2 / 1|31|Make inferences and reasonable predictions
+3|RM|3 / 1|31|Distinguish between fact and opinion in nonfiction text
+3|RM|3 / 1|31|Make text to text, text to self and text to world connections.
+3|RM|2 / 2|31|Identify elements of poetry to enhance understanding
+3|RM|2 / 2|32|Discuss meaning in poetry
+3|RM|1 / 2|32|Use information in text to form and refine questions and predictions
+3|RM|1 / 1|32|Retell a story giving details about specific elements
+3|GS|1 / 1|32|Identify and use irregular plural nouns
+3|GS|1 / 1|32|Formulate and apply rules for the use of singular and plural demonstrative pronouns
+3|GS|1 / 1|32|Apply appropriate use of capital letters when writing
+3|GS|1 / 1|32|Use adjectives that do not comply with the regular formation rules
+3|GS|1 / 1|32|Use prepositions appropriately and explain their functions in relation to location and directions
+3|GS|1, 2 & 3 / 2, 1 & 1|32|Apply basic past tense rules in speech and written work (add- d and –ed)
+3|GS|1 / 2|32|Apply the concept of the regular form (-ied) of the past tense to build vocabulary and writing skills.
+3|GS|1 / 2|32|Apply knowledge of pronouns (personal, possessive, demonstrative) in a variety of written and oral tasks.
+3|GS|1 / 2|32|Choose appropriate verbs to agree with he/she/it and other singular subjects
+3|GS|1 & 2 / 2 & 1-3|33|Use punctuation marks accurately (full stop, comma, and question sign) to compose simple sentences/ paragraphs.
+3|GS|1 / 2|33|Use adjectives appropriately in written and oral tasks.
+3|GS|1 / 2|33|Identify and use adverbs appropriately when composing sentences.
+3|GS|2 / 1|33|Identify and use common nouns
+3|GS|2 / 1|33|Identify and use proper nouns in a variety of texts
+3|GS|2 / 1|33|Apply the distinction of gender when using nouns
+3|GS|2 / 1|33|Construct sentences (orally or written) demonstrating the use of subject verb agreement
+3|GS|2 & 2 / 1 & 2|33|Show appropriate use of the apostrophe (') when writing singular possessive nouns
+3|GS|2 & 3 / 2 & 1|33|Use the conjunction 'but' to show contrast/differences when constructing simple Sentences
+3|GS|2 / 2|33|Use question marks to construct questions with 'do', 'who', 'where', 'which', 'when'
+3|GS|2 / 2|33|Use comparative adjectives to make unequal comparisons i.e. adjective + '-er' 'than'
+3|GS|2 / 2|33|Compare adjectives using the phrase 'more……. than'
+3|GS|3 / 1|33|Apply the concept of subject verb agreement with we/they and other plural subjects
+3|GS|3 / 1|34|Apply knowledge of the apostrophe (') when writing plural possessive nouns
+3|GS|3 / 1|34|Use speech marks/ quotation marks in simple dialogue
+3|CW|1 / 1|34|Write to compare different ideas/concepts
+3|CW|1 / 1|34|Use story maps to plan story
+3|CW|1 / 2|34|Formulate interview questions using 5Ws - who, what, when, where, why
+3|CW|1 / 2|34|Summarize information or list critical/ essential information
+3|CW|1 / 2|34|Develop headings for sets of simple sentence/ paragraphs
+3|CW|1 / 2|34|Compose draft text using a paragraph frame
+3|CW|1 / 2|34|Extend generated words and phrases into sentences
+3|CW|1 / 2|34|Record details of an event that had or will happen (state event, what happened, to whom, when, where, why/how)
+3|CW|1 / 2|34|Expand writing by adding details, and descriptive words
+3|CW|2 / 2|34|Identify and use parts of a friendly letters to generate ideas for writing
+3|CW|2 / 2|35|Formulate friendly letters to convey ideas related to grade level experiences/ interests
+3|CW|3 / 1|35|Modify written pieces to add details

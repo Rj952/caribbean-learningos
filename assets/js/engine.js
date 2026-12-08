@@ -11,6 +11,18 @@
 
 export const CYCLE = ["Plan", "Teach", "Assess", "Analyse", "Intervene", "Reflect", "Improve"];
 
+export const LEVEL_INFO = {
+  "Early childhood": { id: "early-childhood", needs: "Play-based learning, developmental observation and emergent literacy and numeracy.", focus: ["Play", "Oral language", "Observation", "Home–school partnership"] },
+  "Primary": { id: "primary", needs: "Literacy, numeracy, foundational knowledge and early intervention.", focus: ["Foundational literacy", "Number sense", "PEP / CPEA / SEA readiness", "Early intervention"] },
+  "Secondary": { id: "secondary", needs: "Subject mastery, examinations, inquiry and critical thinking.", focus: ["CSEC readiness", "Inquiry", "Critical thinking", "SBA and Paper 032 integrity"] },
+  "Sixth form": { id: "sixth-form", needs: "Advanced subject knowledge and independent learning.", focus: ["CAPE units", "Independent study", "Research skills", "Internal assessment"] },
+  "Technical and vocational": { id: "tvet", needs: "Competency assessment, workplace simulations and recognised qualifications (NVQ-J, CVQ, TTNVQ, BVQ).", focus: ["Competency-based assessment", "Workplace simulation", "Portfolio evidence", "Prior learning recognition"] },
+  "Tertiary": { id: "tertiary", needs: "Research, academic literacy and professional development.", focus: ["Academic literacy", "Research methods", "Assessment design", "AI and integrity"] },
+  "Special education": { id: "special-education", needs: "Individualised support, accessibility and differentiation — without AI diagnosis or labels.", focus: ["UDL", "Individual plans", "Access arrangements", "Family partnership"] },
+  "Adult education": { id: "adult-education", needs: "Functional literacy, reskilling and lifelong learning.", focus: ["Functional literacy and numeracy", "Reskilling", "Learner dignity", "Flexible pacing"] },
+  "Teacher education": { id: "teacher-education", needs: "Pedagogical development, reflective practice and professional judgement.", focus: ["Reflective practice", "Assessment literacy", "Critical AI literacy", "Action research"] }
+};
+
 export const LEVELS = [
   "Early childhood", "Primary", "Secondary", "Sixth form", "Technical and vocational",
   "Tertiary", "Special education", "Adult education", "Teacher education"
@@ -62,6 +74,10 @@ export const STARTER_OBJECTIVES = [
   source: "Starter example written for this app. Not taken from an official curriculum document.",
   page: "", version: "", published: "", ...o
 }));
+
+/* ---------- Research data (set once by the app; engine still works without it) ---------- */
+export const DATA = { strategies: [], misconceptions: [] };
+export function setData(d) { Object.assign(DATA, d); }
 
 /* ---------- Text helpers ---------- */
 
@@ -128,8 +144,13 @@ export const LESSON_SECTIONS = [
   ["activities", "Learning activities"], ["differentiation", "Differentiation"],
   ["evidence", "Assessment evidence"], ["questions", "Key questions"],
   ["misconceptions", "Possible misconceptions"], ["accessibility", "Accessibility considerations"],
-  ["reflection", "Teacher reflection"], ["followup", "Follow-up activities"]
+  ["reflection", "Teacher reflection"], ["followup", "Follow-up activities"],
+  ["research", "Research basis"]
 ];
+
+function ctxOf(input, objective) {
+  return { text: objective?.text || "", topic: input.topic, strand: objective?.strand, subject: input.subject || objective?.subject, level: input.level || objective?.level, learners: input.learners, accessibility: input.accessibility };
+}
 
 const RESOURCE_LOW = ["chalkboard", "paper", "local materials", "none"];
 
@@ -159,6 +180,7 @@ export function generateSection(key, input, objective, seed = 0) {
       ].map(s => "• " + s).join("\n");
     case "prior": {
       const opts = [
+        `Retrieval starter (5 minutes, no notes): three short questions on what learners already know that leads into this objective${input.priorKnowledge ? ` (${input.priorKnowledge})` : ""}. Mark together; note who needs a recap.`,
         `Quick-write (3 minutes): "What do you already know about ${topic}?" Share two ideas with a partner, then take three ideas from the class.`,
         `Picture or object prompt: show an everyday example connected to ${topic} (for example, ${local}). Ask: "What do you notice? What do you wonder?"`,
         `Five-question warm-up on the knowledge this lesson builds on${input.priorKnowledge ? ` (${input.priorKnowledge})` : ""}. Use thumbs or mini-whiteboards to see who needs a recap.`
@@ -168,15 +190,17 @@ export function generateSection(key, input, objective, seed = 0) {
     case "sequence":
       return timing(input.duration).map(p => `${p.minutes} min — ${p.name}`).join("\n");
     case "activities": {
-      const a = [
-        `1. Model: think aloud as you ${c}, using one worked example tied to ${local}.`,
+      const strats = matchStrategies(DATA.strategies, ctxOf(input, objective), 3);
+      const st = strats.length ? strats[seed % strats.length] : null;
+      const a = st ? [`Evidence-based approach: ${st.name}. ${st.summary}`, ...st.steps.slice(0, 5).map((x, i) => `  ${i + 1}) ${x}`), ""] : [];
+      a.push(
+        `Lesson flow: 1. Model — think aloud as you ${c}, using one worked example tied to ${local}.`,
         `2. Guided practice in ${group}: learners attempt two examples while you circulate and question.`,
         `3. Independent task: each learner completes a short task that asks them to ${c}.`,
-        `4. Share and compare: two or three learners explain their reasoning; the class checks it against the success criteria.`
-      ];
-      if (lowTech) a.push("Low-resource note: every step works with a chalkboard, paper and local objects; no devices are needed.");
+        `4. Share and compare: two or three learners explain their reasoning; the class checks it against the success criteria.`);
+      if (st?.caribbeanExample) a.push("Caribbean example: " + st.caribbeanExample);
+      if (lowTech) a.push("Low-resource note: " + (st?.lowResource || "every step works with a chalkboard, paper and local objects; no devices are needed."));
       else a.push("Technology option: learners can record explanations or use a shared document, with a paper alternative for every step.");
-      if (seed % 2) a.splice(2, 0, `   Variation: use a gallery walk so ${group} rotate and add feedback to each other's work.`);
       return a.join("\n");
     }
     case "differentiation":
@@ -184,7 +208,8 @@ export function generateSection(key, input, objective, seed = 0) {
         `Support: provide a partly completed example, a word bank for ${topic}, and sentence starters ("I think … because …").`,
         `Core: learners ${c} using the main task as planned.`,
         `Extension: learners apply the idea to a new Caribbean context and explain what changes and why.`,
-        "UDL: offer at least two ways to take in the content (spoken, visual, hands-on) and two ways to show learning (written, oral, drawn)."
+        "UDL: offer at least two ways to take in the content (spoken, visual, hands-on) and two ways to show learning (written, oral, drawn).",
+        ...matchStrategies(DATA.strategies, ctxOf(input, objective), 1, { categories: ["Inclusion & UDL", "Language & culture"] }).map(x => `Research-backed support — ${x.name}: ${x.steps?.[0] || x.summary}`)
       ].join("\n");
     case "evidence":
       return [
@@ -200,10 +225,25 @@ export function generateSection(key, input, objective, seed = 0) {
         `Where might someone in the Caribbean need to use this? (e.g., ${local})`,
         pick(["What would change if …?", "What mistake might someone make here, and how would you help them?"], seed)
       ].map(q => "• " + q).join("\n");
-    case "misconceptions":
+    case "misconceptions": {
+      const ms = matchMisconceptions(DATA.misconceptions, ctxOf(input, objective), 3);
+      if (ms.length) {
+        const m = ms.length > 1 ? ms.slice(seed % ms.length).concat(ms.slice(0, seed % ms.length)) : ms;
+        return m.map(e => `• ${e.misconception}\n  Why: ${e.why}\n  Check for it: ${e.diagnose}\n  Teach it: ${e.address}${e.caribbeanContext ? "\n  Caribbean example: " + e.caribbeanContext : ""}`).join("\n\n") +
+          "\n\nCheck these against what you know of your own class.";
+      }
       return "To be confirmed by the teacher: list two or three errors learners commonly make with this objective, and plan a question that brings each one into the open.\n" +
         pick(["Tip: look back at last term's exit tickets or test scripts for recurring wrong answers.",
               "Tip: ask colleagues who taught this objective before which errors they saw most often."], seed);
+    }
+    case "research": {
+      const st = matchStrategies(DATA.strategies, ctxOf(input, objective), 3);
+      const ms = matchMisconceptions(DATA.misconceptions, ctxOf(input, objective), 3);
+      const src = [];
+      st.forEach(x => (x.sources || []).slice(0, 1).forEach(s => src.push(`• ${x.name}: ${cite([s])}${s.url ? " — " + s.url : ""}`)));
+      ms.forEach(x => (x.sources || []).slice(0, 1).forEach(s => src.push(`• Misconception (${x.topic}): ${cite([s])}${s.url ? " — " + s.url : ""}`)));
+      return src.length ? "This plan draws on:\n" + [...new Set(src)].join("\n") + "\nOpen the Evidence Hub for the full strategy notes." : "No matching research entries for this objective yet. Browse the Evidence Hub to choose a strategy.";
+    }
     case "accessibility": {
       const lines = [
         "Give instructions both spoken and written; check understanding with a quick demonstration.",
@@ -233,7 +273,8 @@ export function generateSection(key, input, objective, seed = 0) {
 export function generateLesson(input, objective) {
   const sections = {};
   for (const [key] of LESSON_SECTIONS) sections[key] = { text: generateSection(key, input, objective, 0), prov: "suggested", seed: 0 };
-  sections.misconceptions.prov = "check";
+  sections.misconceptions.prov = matchMisconceptions(DATA.misconceptions, ctxOf(input, objective), 1).length ? "research" : "check";
+  sections.research.prov = "research";
   return {
     id: uid("lesson"),
     title: `${input.subject || "Lesson"}: ${input.topic || shorten(objective?.text || "Untitled", 60)}`,
@@ -250,7 +291,7 @@ export function generateLesson(input, objective) {
 export function regenerate(lesson, key) {
   const cur = lesson.sections[key] || { seed: 0 };
   const seed = (cur.seed || 0) + 1;
-  return { ...lesson, sections: { ...lesson.sections, [key]: { text: generateSection(key, lesson.input, lesson.objective, seed), prov: key === "misconceptions" ? "check" : "suggested", seed } } };
+  return { ...lesson, sections: { ...lesson.sections, [key]: { text: generateSection(key, lesson.input, lesson.objective, seed), prov: key === "research" ? "research" : key === "misconceptions" ? (lesson.sections.misconceptions?.prov || "check") : "suggested", seed } } };
 }
 
 /* Snapshot the lesson into its own version history (kept to the last 25). */
@@ -499,3 +540,58 @@ export const SCENARIOS = [
   { id: "sc4", title: "The quiet learner", level: "Teacher education",
     text: "A learning platform flags one of your Grade 5 learners as 'at risk' because of low quiz scores. You know the child has recently become the main carer for a younger sibling. The principal asks whether the child should be moved to a lower set." }
 ];
+
+/* ---------- Research-driven matching (data comes from assets/js/data/*, researched and sourced) ---------- */
+
+const STOP = new Set("the a an and or of to in on for with by from at as is are be that this these those using use their its into about how what which who learners learner students student will able can".split(" "));
+export function words(text) {
+  return String(text || "").toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));
+}
+function stem(w) { return w.replace(/(ing|ed|es|s)$/, ""); }
+
+/* Score how well a research entry fits the lesson context. */
+function fit(entryText, ctxWords) {
+  const ew = new Set(words(entryText).map(stem));
+  let s = 0;
+  for (const w of ctxWords) if (ew.has(stem(w))) s++;
+  return s;
+}
+
+export function matchMisconceptions(entries = [], ctx = {}, n = 3) {
+  const cw = words([ctx.text, ctx.topic, ctx.strand].join(" "));
+  const subj = String(ctx.subject || "").toLowerCase();
+  return entries.map(e => {
+    let s = fit([e.topic, (e.keywords || []).join(" "), e.misconception].join(" "), cw) * 2;
+    s += fit((e.keywords || []).join(" ") + " " + e.topic, cw) * 3;
+    const tw = words(e.topic).map(stem); if (tw.length && tw.every(w => cw.map(stem).includes(w))) s += 8;
+    if (subj && subjectMatch(subj, e.subject)) s += 2; else if (subj) s -= 4;
+    if (ctx.level && (e.levels || []).includes(ctx.level)) s += 1;
+    return [s, e];
+  }).filter(([s]) => s >= 4).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
+}
+
+function subjectMatch(subj, entrySubject) {
+  const es = String(entrySubject).toLowerCase();
+  const map = { math: "mathematics", maths: "mathematics", english: "language arts", "language arts": "language arts", reading: "language arts", literacy: "language arts", science: "science", biology: "science", physics: "science", chemistry: "science", integrated: "science", "social studies": "social studies", geography: "social studies", history: "social studies", civics: "social studies" };
+  for (const [k, v] of Object.entries(map)) if (subj.includes(k) && es.includes(v.split(" ")[0])) return true;
+  return es.includes(subj) || subj.includes(es);
+}
+
+export function matchStrategies(strategies = [], ctx = {}, n = 3, opts = {}) {
+  const cw = words([ctx.text, ctx.topic, ctx.subject, ctx.learners, ctx.accessibility, ctx.purpose].join(" "));
+  return strategies.map(st => {
+    let s = fit([(st.bestFor || []).join(" "), st.name, st.category].join(" "), cw) * 2 + fit(st.summary, cw) * 0.5;
+    if (ctx.level && (st.levels || []).includes(ctx.level)) s += 2;
+    if (opts.categories && opts.categories.includes(st.category)) s += 3;
+    if (opts.lowResource && /Low-resource/.test(st.category)) s += 1;
+    if (/math/i.test(ctx.subject || "") && st.category === "Numeracy") s += 3;
+    if (!/math|numer/i.test(ctx.subject || "") && (st.category === "Numeracy" || /maths/i.test(st.name))) s -= 6;
+    if (/(english|language|reading|literacy)/i.test(ctx.subject || "") && st.category === "Literacy") s += 3;
+    if (/early/i.test(ctx.level || "") && st.category === "Early childhood") s += 3;
+    return [s, st];
+  }).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
+}
+
+export function cite(sources = []) {
+  return sources.slice(0, 2).map(s => [s.author, s.year && `(${s.year})`, s.title].filter(Boolean).join(" ")).join("; ");
+}

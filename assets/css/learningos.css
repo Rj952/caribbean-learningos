@@ -110,6 +110,59 @@ main { padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 3rem; max-width: 1150px; width: 
 .prov-suggested { background: var(--sky); color: var(--navy); border-color: var(--blue); }
 .prov-ai { background: var(--navy); color: var(--sun); border-color: var(--navy); }
 
+.prov-research { background: #FFFFFF; color: var(--teal); border-color: var(--teal); }
+.prov-research::before { content: "◆ "; }
+
+/* Research surfaces */
+.research-band { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .8rem; margin-bottom: 1.5rem; }
+.research-band a { display: flex; align-items: center; gap: .7rem; background: var(--navy); color: #FFF6D6; text-decoration: none; padding: .9rem 1rem; border-radius: var(--r); font-weight: 700; border-bottom: 5px solid var(--sun); }
+.research-band a:hover { background: var(--blue); }
+.research-band .n { font-family: var(--head); font-size: 2rem; color: var(--sun); line-height: 1; }
+.ev-grid, .lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.ev { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: .3rem; border-left-color: var(--teal); }
+.ev:hover { border-left-color: var(--sun-deep); }
+.ev h2 { font-size: 1.2rem; margin: .2rem 0 0; }
+.ev .pill { align-self: flex-start; }
+.lib h3 { margin: .4rem 0 .2rem; }
+.evidence-box { border-left-color: var(--teal); background: #F1FBF8; }
+.sources { padding-left: 1.2rem; font-size: .92rem; }
+.sources li { margin-bottom: .3rem; }
+.lede-sm { font-size: 1.1rem; }
+.atlas-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.atlas-tabs a { padding: .35rem .8rem; border-radius: 999px; border: 2px solid var(--blue); text-decoration: none; font-weight: 700; background: var(--card); }
+.atlas-tabs a[aria-current="page"] { background: var(--blue); color: #fff; }
+.atlas-list { padding-left: 1.1rem; }
+.atlas-list li { margin-bottom: .8rem; }
+details.card summary { cursor: pointer; font-size: 1.05rem; }
+html[data-theme="dark"] .evidence-box { background: #0F2F4A; }
+html[data-theme="dark"] .ev { color: var(--text); }
+html[data-theme="dark"] .atlas-tabs a { color: #FFF6D6; }
+
+.tool-group { margin-top: 1.4rem; border-bottom: 3px solid var(--sun); display: inline-block; padding-right: 1rem; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.tool { text-decoration: none; color: var(--ink); border-left-color: var(--sun-deep); }
+.tool:hover { border-left-color: var(--blue); background: #FFFDF3; }
+.tool h3 { margin: 0 0 .3rem; }
+.tool-out { border-left-color: var(--teal); }
+.read-card { background: var(--sky); border-radius: 10px; padding: .6rem .9rem; margin-bottom: .7rem; }
+html[data-theme="dark"] .tool { color: var(--text); }
+
+.nav-h { margin: .9rem .8rem .2rem; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sea); font-weight: 700; }
+.nav-h:first-child { margin-top: 0; }
+.level-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.level { text-decoration: none; color: var(--ink); border-left-width: 10px; }
+.level h2 { margin-bottom: .2rem; }
+.lv-early-childhood { border-left-color: #F28C28; } .lv-primary { border-left-color: var(--sun-deep); } .lv-secondary { border-left-color: var(--blue); }
+.lv-sixth-form { border-left-color: var(--navy); } .lv-tvet { border-left-color: var(--teal); background: #EFFAF7; } .lv-tertiary { border-left-color: #5B3FA8; }
+.lv-special-education { border-left-color: #C2185B; } .lv-adult-education { border-left-color: #6D8B12; } .lv-teacher-education { border-left-color: var(--sea); }
+.tvet-hero { background: var(--teal); box-shadow: 0 6px 0 #004A43; }
+.tvet-art { background: repeating-linear-gradient(135deg, var(--sun) 0 18px, var(--navy) 18px 36px); opacity: .9; clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); }
+.defs dt { font-weight: 700; color: var(--navy); margin-top: .6rem; }
+.defs dd { margin: .1rem 0 0 1rem; }
+html[data-theme="dark"] .level { color: var(--text); }
+html[data-theme="dark"] .lv-tvet { background: #0F2F4A; }
+html[data-theme="dark"] .defs dt { color: var(--sun); }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

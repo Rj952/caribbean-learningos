@@ -1,0 +1,1894 @@
+{
+ "accessed": "2026-12-08",
+ "strategies": [
+  {
+   "id": "retrieval-practice",
+   "name": "Retrieval practice",
+   "category": "Memory & practice",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Students pull information out of memory (low-stakes quizzes, brain dumps, flashcards) instead of re-reading it. The act of recalling strengthens memory and shows both teacher and student what has not stuck yet.",
+   "steps": [
+    "Start the lesson with 3-5 short questions on last week's and last month's work, books closed.",
+    "Keep it low-stakes: no marks recorded, students self-check against the answers.",
+    "Mix question types: recall a fact, explain a term, draw a quick diagram.",
+    "Have students mark which items they got wrong and revisit those first.",
+    "Repeat the same key ideas in later quizzes, spaced over weeks."
+   ],
+   "lowResource": "Write questions on the chalkboard before class; students answer in exercise books or on scrap paper, then swap and mark as you read answers aloud. In a class of 50, use choral answers or a quick show of fingers for multiple-choice.",
+   "caribbeanExample": "A Grade 8 social studies teacher in Montego Bay opens each lesson with five board questions on CARICOM member states and their capitals, then students tick their own answers before new content begins.",
+   "evidence": "One of the best-supported learning techniques: Dunlosky et al. (2013) rated practice testing as high utility across ages and subjects, and Weinstein et al. (2018) describe broad support. Caveat: benefits for complex material and transfer are still debated, and quizzes should be pitched so most students succeed.",
+   "bestFor": [
+    "revision",
+    "exam preparation",
+    "memory",
+    "starter",
+    "facts",
+    "vocabulary",
+    "CSEC",
+    "PEP"
+   ],
+   "sources": [
+    {
+     "title": "Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology",
+     "author": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+     "year": "2013",
+     "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    },
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    },
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    }
+   ]
+  },
+  {
+   "id": "spaced-practice",
+   "name": "Spaced practice",
+   "category": "Memory & practice",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Practice on a topic is spread across several sessions over days and weeks instead of crammed into one block. Spacing lets a little forgetting happen, and re-learning after a gap makes memory more durable.",
+   "steps": [
+    "Map the term's key ideas and decide which ones must be revisited.",
+    "Plan short return visits: e.g. next day, next week, a month later.",
+    "Use 5-10 minutes of each lesson for older material, not only the current topic.",
+    "Give homework that mixes this week's work with older topics.",
+    "Tell students why it feels harder than cramming and why that helps."
+   ],
+   "lowResource": "Keep a simple 'review calendar' in the teacher's planbook or on a corner of the chalkboard listing which old topics come back each day.",
+   "caribbeanExample": "A CSEC mathematics teacher in Kingston puts one old-topic question (e.g. sets or consumer arithmetic) into every week's homework sheet from September to May.",
+   "evidence": "Rated high utility by Dunlosky et al. (2013); Weinstein et al. (2018) report strong support, especially for long retention. Caveat: the ideal gap depends on how long the learning must last, so exact timings are hard to prescribe.",
+   "bestFor": [
+    "revision",
+    "long-term memory",
+    "exam preparation",
+    "homework planning",
+    "scheme of work"
+   ],
+   "sources": [
+    {
+     "title": "Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology",
+     "author": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+     "year": "2013",
+     "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    },
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    }
+   ]
+  },
+  {
+   "id": "interleaving",
+   "name": "Interleaved practice",
+   "category": "Memory & practice",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary"
+   ],
+   "summary": "Students practise a mix of related problem types in one set instead of many of the same type in a row. Mixing forces them to decide which method fits each problem, which is the skill exams demand.",
+   "steps": [
+    "Teach each method first with blocked practice until students are accurate.",
+    "Build a mixed set of related problems (e.g. area of triangles, rectangles and circles).",
+    "Ask students to name the method before solving each item.",
+    "Discuss how they recognised which method to use.",
+    "Keep mixed sets in later revision and homework."
+   ],
+   "lowResource": "Write a mixed set of 6-8 problems on the board; students copy and solve in exercise books. No worksheets needed.",
+   "caribbeanExample": "A Grade 6 teacher in Spanish Town preparing for PEP mixes fraction, decimal and percentage word problems about a school tuck-shop in one practice set.",
+   "evidence": "Dunlosky et al. (2013) rated interleaving moderate utility. Weinstein et al. (2018) note it works best with related material; there is no evidence for mixing unrelated subjects.",
+   "bestFor": [
+    "maths problem solving",
+    "exam preparation",
+    "choosing methods",
+    "revision",
+    "science calculations"
+   ],
+   "sources": [
+    {
+     "title": "Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology",
+     "author": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+     "year": "2013",
+     "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    },
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    }
+   ]
+  },
+  {
+   "id": "elaborative-questioning",
+   "name": "Elaboration: asking how and why",
+   "category": "Memory & practice",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Tertiary"
+   ],
+   "summary": "Students explain how and why facts and ideas fit together and connect them to what they already know. Building those links makes ideas easier to understand and to remember.",
+   "steps": [
+    "After presenting a fact, ask 'Why is this true?' or 'How does this connect to...?'",
+    "Model a good explanation aloud first.",
+    "Pairs take turns asking each other how/why questions on the notes.",
+    "Check explanations for accuracy and correct misconceptions quickly.",
+    "Ask students to compare two ideas: how are they alike and different?"
+   ],
+   "lowResource": "Use paired talk with the chalkboard notes as the prompt; circulate and sample pairs rather than marking written work.",
+   "caribbeanExample": "In a Grade 9 geography class in Castries, students ask each other why the windward side of St Lucia gets more rain than the leeward side, using the relief map on the wall.",
+   "evidence": "Dunlosky et al. (2013) rated elaborative interrogation and self-explanation moderate utility. Weinstein et al. (2018) caution that poor or wrong explanations can hurt, and classroom-based evidence is thinner than lab evidence, so teacher checking matters.",
+   "bestFor": [
+    "understanding",
+    "science",
+    "history",
+    "geography",
+    "misconceptions",
+    "connecting ideas"
+   ],
+   "sources": [
+    {
+     "title": "Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology",
+     "author": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+     "year": "2013",
+     "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/"
+    },
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    }
+   ]
+  },
+  {
+   "id": "concrete-examples",
+   "name": "Varied concrete examples",
+   "category": "Memory & practice",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Abstract ideas are taught through several concrete, familiar examples, and students explain what the examples share. Varied examples help students grasp the underlying idea rather than one surface story.",
+   "steps": [
+    "Pick an abstract idea (e.g. interdependence, ratio, metaphor).",
+    "Give two or three different local examples.",
+    "Ask students what the examples have in common.",
+    "Show a non-example and discuss why it does not fit.",
+    "Have students create their own example and check it."
+   ],
+   "lowResource": "Draw examples from daily life and the school compound; no materials needed beyond the board.",
+   "caribbeanExample": "To teach 'supply and demand', a Trinidad business teacher uses mango prices in season vs. out of season, doubles prices on Carnival Monday and the cost of school shoes in August.",
+   "evidence": "Weinstein et al. (2018) summarise support for concrete examples, with the caveat that learners can latch onto surface details; several varied examples are better than one.",
+   "bestFor": [
+    "abstract concepts",
+    "economics",
+    "science",
+    "literary devices",
+    "vocabulary",
+    "transfer"
+   ],
+   "sources": [
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    }
+   ]
+  },
+  {
+   "id": "dual-coding",
+   "name": "Dual coding (words plus visuals)",
+   "category": "Memory & practice",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Teachers and students pair spoken or written words with simple visuals such as diagrams, timelines and flow charts. Two linked forms of the same idea give more routes for understanding and recall.",
+   "steps": [
+    "Choose a visual that matches the structure of the content (timeline, cycle, flow chart, labelled diagram).",
+    "Build the diagram step by step while explaining, instead of showing a busy finished slide.",
+    "Remove decorative pictures that do not carry meaning.",
+    "Ask students to redraw the diagram from memory and explain it to a partner.",
+    "Have students turn a paragraph of text into a diagram and vice versa."
+   ],
+   "lowResource": "Chalkboard diagrams built live work well; students copy and annotate in exercise books.",
+   "caribbeanExample": "A Grade 5 science teacher in Bridgetown draws the water cycle over a sketch of Barbados as she explains it, then students redraw it from memory.",
+   "evidence": "Weinstein et al. (2018) describe support for combining words and visuals but warn that extra visuals can overload or distract, and that dual coding is often misapplied. It is not a 'learning styles' approach, which lacks support.",
+   "bestFor": [
+    "science processes",
+    "history timelines",
+    "note-making",
+    "revision",
+    "EAL and Creole speakers"
+   ],
+   "sources": [
+    {
+     "title": "Teaching the science of learning",
+     "author": "Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (The Learning Scientists)",
+     "year": "2018",
+     "url": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-017-0087-y"
+    }
+   ]
+  },
+  {
+   "id": "small-steps",
+   "name": "Present new material in small steps",
+   "category": "Explicit instruction",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "New content is broken into small chunks, with students practising each before moving on. Working memory is limited, so small steps prevent overload.",
+   "steps": [
+    "Break the skill or topic into 3-5 steps.",
+    "Teach one step with a clear explanation and example.",
+    "Have students practise that step immediately.",
+    "Check understanding before adding the next step.",
+    "Combine steps only once each is secure."
+   ],
+   "lowResource": "Number the steps on the board and leave them up for reference; students practise in exercise books.",
+   "caribbeanExample": "A TVET electrical installation instructor in Kingston teaches wiring a plug as four separate steps, with trainees practising each on a board before assembling the whole.",
+   "evidence": "Rosenshine (2012) principle 2, drawn from cognitive science and research on effective teachers. Widely endorsed; the original studies are largely correlational.",
+   "bestFor": [
+    "new content",
+    "procedures",
+    "TVET skills",
+    "struggling learners",
+    "cognitive load"
+   ],
+   "sources": [
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    }
+   ]
+  },
+  {
+   "id": "modelling-worked-examples",
+   "name": "Modelling and worked examples",
+   "category": "Explicit instruction",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "The teacher shows exactly how to do a task, step by step, often thinking aloud, before students try it. Seeing an expert solution reduces guesswork and lets students focus on the method.",
+   "steps": [
+    "Solve a full example on the board, saying each decision aloud.",
+    "Highlight the key step or common error.",
+    "Show a second example with a small change.",
+    "Give a partly completed example for students to finish.",
+    "Move to independent problems once most students succeed."
+   ],
+   "lowResource": "All you need is the board; keep the worked example visible while students practise.",
+   "caribbeanExample": "A CSEC accounts teacher in Port of Spain models preparing a trial balance for a small Chaguanas grocery, narrating each entry before students try one for a roti shop.",
+   "evidence": "Rosenshine (2012) principle 4 ('provide models'). The EEF SEND guidance report names explicit instruction, including modelling, as one of its five recommended classroom approaches.",
+   "bestFor": [
+    "maths",
+    "accounts",
+    "writing",
+    "procedures",
+    "SEN",
+    "new skills"
+   ],
+   "sources": [
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    },
+    {
+     "title": "EEF blog: 'Five-a-day' to improve SEND outcomes",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/news/eef-blog-five-a-day-to-improve-send-outcomes"
+    }
+   ]
+  },
+  {
+   "id": "guided-practice",
+   "name": "Guided practice to a high success rate",
+   "category": "Explicit instruction",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "After modelling, students practise with the teacher prompting, correcting and checking, aiming for about 80% success before independent work. Early success prevents errors being practised and builds confidence.",
+   "steps": [
+    "Give a few problems similar to the model.",
+    "Circulate, prompt and correct errors early.",
+    "Stop the class to reteach if many students make the same mistake.",
+    "Only release to independent work when most are succeeding.",
+    "Monitor independent work closely at first."
+   ],
+   "lowResource": "Use 'show me' on slates or exercise books held up; walk the rows in a big class and focus on a sample of students.",
+   "caribbeanExample": "A Grade 3 teacher in Belize City works through three subtraction-with-regrouping problems with the class, checking slates after each before pupils try five on their own.",
+   "evidence": "Rosenshine (2012) principles 5, 7 and 9 (guide practice, obtain a high success rate, monitor independent practice). Rests on correlational and process-product research rather than trials of the exact routine.",
+   "bestFor": [
+    "maths",
+    "independent work",
+    "accuracy",
+    "confidence",
+    "procedures"
+   ],
+   "sources": [
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    }
+   ]
+  },
+  {
+   "id": "scaffolding-gradual-release",
+   "name": "Scaffolding and gradual release (I do, we do, you do)",
+   "category": "Explicit instruction",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "Temporary supports (prompts, sentence starters, partial examples, manipulatives) help students do harder tasks, then are removed as they become independent. Responsibility moves from teacher to student in planned stages.",
+   "steps": [
+    "I do: teacher models the full task.",
+    "We do: class completes a task together with teacher support.",
+    "You do together: pairs or groups try with prompts or a checklist.",
+    "You do alone: students work independently.",
+    "Remove supports based on what students can do, not their age."
+   ],
+   "lowResource": "Write prompts or sentence starters on the board and erase them gradually across lessons.",
+   "caribbeanExample": "A Grade 7 English teacher in Kingstown models a persuasive paragraph about banning plastic bags, writes one with the class, then pairs write one using sentence starters before writing alone.",
+   "evidence": "Rosenshine (2012) principle 8 (provide scaffolds for difficult tasks). The EEF reading comprehension strand describes the same pattern of modelling, then collaborative, then independent practice; EEF maths guidance says supports should be withdrawn based on knowledge, not age.",
+   "bestFor": [
+    "writing",
+    "reading comprehension",
+    "complex tasks",
+    "differentiation",
+    "SEN"
+   ],
+   "sources": [
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    },
+    {
+     "title": "Teaching and Learning Toolkit: Reading comprehension strategies",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages 2 and 3 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mastery-learning",
+   "name": "Mastery learning",
+   "category": "Explicit instruction",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Technical and vocational"
+   ],
+   "summary": "Content is taught in units, students must reach a high bar (often 80-90%) on a check before moving on, and those below the bar get extra teaching. The aim is that all students secure foundations before the class moves forward.",
+   "steps": [
+    "Break the course into short units with clear goals.",
+    "Teach the unit, then give a short check.",
+    "Students above the bar do extension tasks; others get reteaching in groups.",
+    "Re-check after reteaching.",
+    "Use group work so students support each other rather than working alone at their own pace."
+   ],
+   "lowResource": "Use a single board quiz as the check; peers above the bar can help reteach in small groups.",
+   "caribbeanExample": "A Grade 5 teacher in Roseau ends each fractions unit with a 10-question check; pupils who score under 8 get a 20-minute reteach while others work on fraction puzzles.",
+   "evidence": "EEF Toolkit: +5 months, very low cost, low evidence strength (80 studies; few recent, many not RCTs). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Larger effects in primary (+8) than secondary (+3); it works much less well when pupils work entirely alone at their own pace.",
+   "bestFor": [
+    "foundations",
+    "maths",
+    "gaps",
+    "catch-up",
+    "unit planning"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Mastery learning",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/mastery-learning"
+    }
+   ]
+  },
+  {
+   "id": "learning-intentions-success-criteria",
+   "name": "Sharing learning intentions and success criteria",
+   "category": "Formative assessment & feedback",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Students are shown what they are learning and what good work looks like, often through examples of work at different levels. When students understand quality, they can aim for it and judge their own progress.",
+   "steps": [
+    "Write a plain-language learning goal for the lesson.",
+    "Show two anonymous samples of work (strong and weaker) and discuss differences.",
+    "Co-create a short checklist of success criteria with the class.",
+    "Students use the checklist while working.",
+    "Return to the goal at the end: how close did we get?"
+   ],
+   "lowResource": "Write samples on the board or read them aloud; the checklist lives on the board.",
+   "caribbeanExample": "Before a CSEC English B essay, a teacher in San Fernando reads out two student paragraphs on a Derek Walcott poem and the class lists what makes the stronger one better.",
+   "evidence": "First of Wiliam's five formative assessment strategies (Leahy et al., 2005). Formative assessment is supported broadly, but the effect of this single technique on its own is not well isolated.",
+   "bestFor": [
+    "writing",
+    "assessment",
+    "self-assessment",
+    "lesson start",
+    "exam technique"
+   ],
+   "sources": [
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    }
+   ]
+  },
+  {
+   "id": "all-student-response",
+   "name": "Questioning everyone: no hands up and all-student response",
+   "category": "Formative assessment & feedback",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Instead of taking answers from volunteers, the teacher asks many questions and gets a response from every student (random name sticks, slates, ABCD cards, fingers). The teacher sees what the whole class understands, not just the confident few.",
+   "steps": [
+    "Plan 2-3 key questions for the lesson, including one 'hinge' question on a likely misconception.",
+    "Use name sticks or a class list to pick students at random.",
+    "For hinge questions, all students show an answer at once (slate, card or fingers 1-4).",
+    "Scan responses and decide: move on, or reteach.",
+    "Give wait time before taking answers."
+   ],
+   "lowResource": "Fingers held up for multiple-choice options cost nothing; slates or cut-up card work in large classes. Write names on lolly sticks or use a numbered register.",
+   "caribbeanExample": "A Grade 9 integrated science teacher in Mandeville asks 'Which uses more energy, a fan or a fridge?' and all 45 students hold up 1 or 2 fingers at once before she explains.",
+   "evidence": "Part of Wiliam's strategy of engineering effective classroom discussion (Leahy et al., 2005) and Rosenshine's (2012) principles 3 and 6 on asking many questions and checking all students' understanding.",
+   "bestFor": [
+    "misconceptions",
+    "large classes",
+    "checking understanding",
+    "engagement",
+    "hinge questions"
+   ],
+   "sources": [
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    },
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    }
+   ]
+  },
+  {
+   "id": "effective-feedback",
+   "name": "Feedback that moves learning forward",
+   "category": "Formative assessment & feedback",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "Feedback tells students specifically what to do next about the task or their strategy, and they get time to act on it. Feedback about the task and process helps; feedback about the person helps least.",
+   "steps": [
+    "Start with strong initial teaching and check understanding before giving feedback.",
+    "Focus comments on the task, the subject or the student's strategy, not on the student.",
+    "Make it specific and actionable (e.g. 'Three of these ten answers are wrong: find and fix them').",
+    "Build in lesson time for students to act on feedback.",
+    "Use verbal and whole-class feedback to reduce marking load."
+   ],
+   "lowResource": "Give whole-class verbal feedback on common errors after a quick scan of books; students correct in a different colour or margin.",
+   "caribbeanExample": "A Grade 11 history teacher in Bridgetown reads ten essays on emancipation, lists three common problems on the board, and students spend 15 minutes improving one paragraph.",
+   "evidence": "EEF Toolkit: +6 months, very low cost, high evidence strength (155 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Verbal feedback showed slightly larger effects than digital. EEF warns some feedback can harm, so it must be clear and considered. The EEF feedback guidance report (2021) stresses good initial teaching, timing, and planning how pupils will use feedback.",
+   "bestFor": [
+    "marking",
+    "writing",
+    "improvement",
+    "workload",
+    "assessment"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Feedback",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback"
+    },
+    {
+     "title": "Teacher Feedback to Improve Pupil Learning (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/news/eef-publishes-new-guidance-report-teacher-feedback-to-improve-pupil-learning"
+    },
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    }
+   ]
+  },
+  {
+   "id": "exit-tickets",
+   "name": "Exit tickets to adapt the next lesson",
+   "category": "Formative assessment & feedback",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "At the end of a lesson, every student answers one or two short questions on the key idea. The teacher sorts responses to decide what to reteach and who needs help next time.",
+   "steps": [
+    "Write one or two questions that test the lesson's main goal.",
+    "Students answer on a slip, the back of a page or in books.",
+    "Sort answers quickly into 'got it', 'nearly', 'not yet'.",
+    "Plan the next lesson's start around the 'not yet' group.",
+    "Share with the class what you learned from the tickets."
+   ],
+   "lowResource": "Use quarter sheets of scrap paper, or have students write in the back of their books and stack them open.",
+   "caribbeanExample": "A Grade 6 teacher in St. George's asks pupils to write one equivalent fraction for 3/4 before break; the twelve who struggle get a quick group reteach next morning.",
+   "evidence": "Appears in Leahy et al. (2005) under using evidence of learning to adapt teaching. Logical and widely used; direct trial evidence for exit tickets alone is limited.",
+   "bestFor": [
+    "checking understanding",
+    "planning",
+    "grouping",
+    "end of lesson",
+    "reteaching"
+   ],
+   "sources": [
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    }
+   ]
+  },
+  {
+   "id": "peer-self-assessment",
+   "name": "Peer and self-assessment",
+   "category": "Formative assessment & feedback",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Students use agreed criteria to check their own and each other's work and suggest improvements. This makes students owners of their learning and a resource for one another.",
+   "steps": [
+    "Agree simple success criteria first.",
+    "Model how to give kind, specific, helpful comments.",
+    "Pairs swap work and give one strength and one next step.",
+    "Students revise their own work using the comment.",
+    "Use traffic-light self-ratings (red/amber/green) to signal who needs help."
+   ],
+   "lowResource": "Use coloured dots drawn in books or red/green sides of a card for traffic-lighting; peer review needs only the work and the criteria on the board.",
+   "caribbeanExample": "Form 3 students in Kingstown swap short stories set during a hurricane and use a three-point board checklist to comment on each other's openings.",
+   "evidence": "Wiliam's strategies 4 and 5: activating students as owners of their learning and as resources for one another (Leahy et al., 2005). Quality depends on training students to use criteria well.",
+   "bestFor": [
+    "writing",
+    "self-regulation",
+    "large classes",
+    "feedback",
+    "independence"
+   ],
+   "sources": [
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    },
+    {
+     "title": "Teaching and Learning Toolkit: Feedback",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback"
+    }
+   ]
+  },
+  {
+   "id": "plan-monitor-evaluate",
+   "name": "Plan, monitor, evaluate (metacognitive strategies)",
+   "category": "Metacognition & self-regulation",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "Students are taught to plan how to tackle a task, monitor how it is going, and evaluate what worked, within normal subject lessons. Students who manage their own learning make more progress, especially when these strategies are taught explicitly.",
+   "steps": [
+    "Before the task: ask 'What is the goal? What do I already know? Which strategy will I use?'",
+    "Model this planning aloud with a real task in your subject.",
+    "During the task: prompt students to pause and check 'Is this working?'",
+    "After the task: students note what worked and what they would change.",
+    "Gradually remove the prompts as students do this independently."
+   ],
+   "lowResource": "Post three question prompts (Plan / Check / Review) on the board or a hand-drawn chart that stays up all term.",
+   "caribbeanExample": "Before a CSEC geography map-reading question, a teacher in Ocho Rios has students jot their plan (scale, grid reference, key) and afterwards rate which step tripped them up.",
+   "evidence": "EEF Toolkit: +8 months, very low cost, high evidence strength (355 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) EEF notes impact can be hard to achieve in practice and that many studies were not independent. The EEF guidance report advises teaching strategies inside subject content rather than as separate thinking-skills lessons.",
+   "bestFor": [
+    "independence",
+    "problem solving",
+    "exam technique",
+    "study skills",
+    "disadvantaged learners"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Metacognition and self-regulation",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation"
+    },
+    {
+     "title": "Metacognition and Self-Regulated Learning (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
+    }
+   ]
+  },
+  {
+   "id": "social-emotional-learning",
+   "name": "Social and emotional learning in routine practice",
+   "category": "Metacognition & self-regulation",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Students are explicitly taught to recognise and manage emotions, work with others and make responsible choices, built into daily routines. Better self-management and relationships support learning and behaviour.",
+   "steps": [
+    "Pick one skill per few weeks (e.g. naming feelings, calming down, resolving conflict).",
+    "Teach it explicitly with a short story or role-play.",
+    "Practise in short sessions, around twice a week.",
+    "Build the skill into everyday routines and group work.",
+    "Praise and name the skill when you see it used."
+   ],
+   "lowResource": "Role-plays and talk circles need no materials; a hand-drawn 'feelings chart' can stay on the wall.",
+   "caribbeanExample": "After a schoolyard dispute in a Grade 4 class in Spanish Town, the teacher uses a short role-play on 'cool down, talk it out' and practises it twice that week.",
+   "evidence": "EEF Toolkit: +3 months on attainment, very low cost, moderate evidence (119 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Larger effects reported in secondary (+5) than primary (+2); impact more likely when embedded in routine practice with trained, committed staff.",
+   "bestFor": [
+    "behaviour",
+    "wellbeing",
+    "conflict",
+    "trauma-aware",
+    "relationships",
+    "group work"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Social and emotional learning",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/social-and-emotional-learning"
+    }
+   ]
+  },
+  {
+   "id": "systematic-phonics",
+   "name": "Systematic phonics and phonemic awareness",
+   "category": "Literacy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Special education"
+   ],
+   "summary": "Children are taught, in a planned order, to hear the sounds in words and link them to letters, then blend sounds to read and segment them to spell. Decoding words accurately is a foundation for reading.",
+   "steps": [
+    "Practise hearing and saying the separate sounds in spoken words.",
+    "Teach letter-sound links in a set sequence, a few each week.",
+    "Model blending sounds to read words, then have children blend.",
+    "Practise segmenting words to spell them.",
+    "Read short decodable sentences that use the sounds taught.",
+    "Check progress often and give extra small-group practice to those behind."
+   ],
+   "lowResource": "Hand-written letter cards, chalkboard sound charts and choral blending work with large classes; children write on slates.",
+   "caribbeanExample": "A Grade 1 teacher in a rural St. Elizabeth school blends /m/ /a/ /n/ /g/ /o/ with the class, then pupils build 'mango' from letter cards in groups.",
+   "evidence": "EEF Toolkit: +5 months, very low cost, high evidence strength (228 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) WWC (2016) rates teaching sound awareness and decoding as strong evidence. Caveat: phonics improves word reading accuracy but comprehension must be taught too. In Creole-speaking settings, teachers should expect some sound differences between home language and English (see Creole-aware strategies).",
+   "bestFor": [
+    "early reading",
+    "decoding",
+    "spelling",
+    "struggling readers",
+    "Grade 1",
+    "Grade 2"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Phonics",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/phonics"
+    },
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    }
+   ]
+  },
+  {
+   "id": "daily-connected-text",
+   "name": "Daily reading of connected text for fluency",
+   "category": "Literacy",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Every student reads real sentences and passages every day, out loud and silently, with feedback. Regular reading of connected text builds accuracy, fluency and comprehension.",
+   "steps": [
+    "Choose texts at a level students can read with support.",
+    "Model fluent reading of the passage first.",
+    "Students reread in pairs (partner reading), taking turns and helping.",
+    "Listen to a few readers each day and correct errors.",
+    "Ask a short comprehension question after each reading."
+   ],
+   "lowResource": "Copy a short passage on the board for choral and paired reading; rotate through readers in a large class over the week.",
+   "caribbeanExample": "Grade 3 pupils in Arima reread a short story about a fishing trip in pairs every morning for a week, with the teacher listening to six pairs a day.",
+   "evidence": "WWC (2016) recommendation 4 (moderate evidence): ensure each student reads connected text every day. EEF KS1 literacy guidance also stresses explicit teaching of reading skills.",
+   "bestFor": [
+    "fluency",
+    "reading",
+    "comprehension",
+    "paired reading",
+    "struggling readers"
+   ],
+   "sources": [
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    },
+    {
+     "title": "Improving Literacy in Key Stage 1 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2020",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks-1"
+    }
+   ]
+  },
+  {
+   "id": "reading-comprehension-strategies",
+   "name": "Teaching reading comprehension strategies",
+   "category": "Literacy",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Special education",
+    "Adult education"
+   ],
+   "summary": "Students are explicitly taught strategies such as predicting, questioning, clarifying, summarising and making inferences, first by modelling then with practice. These strategies help readers actively make meaning from text in any subject.",
+   "steps": [
+    "Pick one strategy and explain why good readers use it.",
+    "Model it aloud on a short text.",
+    "Practise together, then in small groups with roles (predictor, questioner, clarifier, summariser).",
+    "Move to independent use with a prompt card.",
+    "Use texts that are challenging but not overwhelming and that link to prior knowledge."
+   ],
+   "lowResource": "Groups share one copied passage; role cards can be hand-written on scrap card.",
+   "caribbeanExample": "Form 2 students in Kingston read a short article on sargassum seaweed; each group member leads one strategy, and the summariser reports back.",
+   "evidence": "EEF Toolkit: +7 months, very low cost, moderate evidence (184 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Rating reduced because many evaluations were not independent and results vary. Works across primary and secondary and across subjects.",
+   "bestFor": [
+    "comprehension",
+    "inference",
+    "content-area reading",
+    "CSEC English",
+    "group work"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Reading comprehension strategies",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies"
+    }
+   ]
+  },
+  {
+   "id": "oral-language-talk",
+   "name": "Oral language and structured classroom talk",
+   "category": "Literacy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Teachers plan high-quality talk: rich questions, discussion, retelling stories and building on each other's ideas. Spoken language is a foundation for reading, writing and thinking.",
+   "steps": [
+    "Plan open questions and sentence stems for discussion.",
+    "Read a story aloud and pause for talk about meaning and vocabulary.",
+    "Use think-pair-share so every child speaks.",
+    "Model extending answers ('Tell me more...', 'Why do you think...?').",
+    "Link talk directly to the reading or writing task that follows."
+   ],
+   "lowResource": "Think-pair-share works in any size of class; story reading needs one book.",
+   "caribbeanExample": "A kindergarten teacher in Linstead reads an Anansi story, and children retell it in pairs using 'First... then... at the end...' before drawing their favourite part.",
+   "evidence": "EEF Toolkit: +6 months, very low cost, high evidence strength (188 studies; one padlock removed because many studies were not independent). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Strongest when tied to curriculum and story reading; effective for disadvantaged pupils. EEF KS1 literacy guidance puts speaking and listening first.",
+   "bestFor": [
+    "speaking and listening",
+    "vocabulary",
+    "early literacy",
+    "story reading",
+    "EAL",
+    "Creole speakers"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Oral language interventions",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/oral-language-interventions"
+    },
+    {
+     "title": "Improving Literacy in Key Stage 1 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2020",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks-1"
+    }
+   ]
+  },
+  {
+   "id": "academic-vocabulary",
+   "name": "Explicit academic language and vocabulary",
+   "category": "Literacy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational"
+   ],
+   "summary": "Key words and the language of school (e.g. 'compare', 'evidence', 'because') are taught directly, with student-friendly meanings and many chances to use them. Students need this language to understand texts and explain their thinking.",
+   "steps": [
+    "Choose 5-7 words per text or unit that are important and useful across subjects.",
+    "Give a simple meaning and examples in context.",
+    "Have students say, use and act out the word.",
+    "Practise using the words in sentences and discussion.",
+    "Revisit the words over following weeks."
+   ],
+   "lowResource": "Keep a hand-written word wall; students keep a vocabulary page in their books.",
+   "caribbeanExample": "Before a Grade 5 lesson on Tropical Storm warnings in Antigua, the teacher teaches 'evacuate', 'forecast' and 'shelter' with pictures and pupils use them in role-play news reports.",
+   "evidence": "WWC (2016) recommendation 1 on academic language and vocabulary has minimal evidence (supporting studies were few, not that it fails). EEF oral language evidence supports language-rich teaching more broadly.",
+   "bestFor": [
+    "vocabulary",
+    "academic language",
+    "content areas",
+    "EAL",
+    "Creole speakers"
+   ],
+   "sources": [
+    {
+     "title": "Foundational Skills to Support Reading for Understanding in Kindergarten Through 3rd Grade (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2016",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/21"
+    },
+    {
+     "title": "Teaching and Learning Toolkit: Oral language interventions",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/oral-language-interventions"
+    }
+   ]
+  },
+  {
+   "id": "writing-process",
+   "name": "Writing as a process: plan, draft, revise",
+   "category": "Literacy",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational"
+   ],
+   "summary": "Students are taught to plan, draft, revise and edit for a clear purpose and audience, alongside regular practice of handwriting and spelling. Breaking writing into stages makes it manageable and improves quality.",
+   "steps": [
+    "Set a real purpose and audience for the writing.",
+    "Model planning with a simple organiser.",
+    "Students draft, focusing on ideas first.",
+    "Revise with a checklist and peer feedback.",
+    "Edit for spelling and punctuation, then share or publish.",
+    "Keep short daily practice of transcription (handwriting, spelling)."
+   ],
+   "lowResource": "Plans can be drawn as boxes in exercise books; 'publishing' can be reading aloud or a class wall display.",
+   "caribbeanExample": "Grade 4 pupils in Castries write letters to the Ministry asking for a new school garden, planning, drafting and revising over three lessons before reading them at assembly.",
+   "evidence": "EEF Improving Literacy in Key Stage 1 guidance recommends teaching writing as a process with planning, monitoring and purposeful practice of transcription. Evidence in this report is summarised from wider research reviews.",
+   "bestFor": [
+    "writing",
+    "composition",
+    "letters",
+    "creative writing",
+    "revision"
+   ],
+   "sources": [
+    {
+     "title": "Improving Literacy in Key Stage 1 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2020",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks-1"
+    }
+   ]
+  },
+  {
+   "id": "cra-representations",
+   "name": "Concrete, pictorial, abstract (manipulatives and representations)",
+   "category": "Numeracy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Maths ideas are introduced with objects, then pictures or diagrams, then symbols, with clear links between each. Concrete and visual representations help students understand what the symbols mean.",
+   "steps": [
+    "Choose a manipulative or picture with a clear purpose for the concept.",
+    "Let students act out the idea with objects.",
+    "Move to drawings or diagrams of the same idea.",
+    "Connect the drawing to the written symbols.",
+    "Remove the supports when students show understanding, not by age."
+   ],
+   "lowResource": "Use bottle caps, seeds, sticks, stones or folded paper as manipulatives; drawings replace bought kits.",
+   "caribbeanExample": "A Grade 2 teacher in Couva uses bundles of ten bottle caps to show place value, then pupils draw the bundles before writing the numbers.",
+   "evidence": "WWC (2021) rates using a well-chosen set of concrete and semi-concrete representations as strong evidence for struggling students. EEF maths guidance (2017) supports manipulatives and representations but stresses a clear purpose and moving towards abstract forms.",
+   "bestFor": [
+    "place value",
+    "fractions",
+    "early number",
+    "algebra tiles",
+    "struggling learners",
+    "SEN"
+   ],
+   "sources": [
+    {
+     "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2021",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages 2 and 3 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "id": "number-line",
+   "name": "Using the number line",
+   "category": "Numeracy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "The number line is used repeatedly to show order, size, operations, fractions, decimals and negative numbers. It gives a single, consistent picture of how numbers relate.",
+   "steps": [
+    "Draw a large number line on the board or floor.",
+    "Place whole numbers, then fractions and decimals on it.",
+    "Show addition and subtraction as jumps.",
+    "Use it for negative numbers (e.g. temperatures, sea level).",
+    "Ask students to estimate positions and justify them."
+   ],
+   "lowResource": "Chalk a number line on the floor or yard; a string and clothes-pegs line works for fractions.",
+   "caribbeanExample": "Grade 5 pupils in Belmopan place 1/2, 0.75 and 1/4 on a chalk line in the schoolyard and jump between them.",
+   "evidence": "WWC (2021) recommendation 4 (strong evidence). EEF maths guidance (2017) singles out number lines as particularly effective.",
+   "bestFor": [
+    "fractions",
+    "decimals",
+    "negative numbers",
+    "estimation",
+    "number sense"
+   ],
+   "sources": [
+    {
+     "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2021",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages 2 and 3 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "id": "word-problems",
+   "name": "Deliberate teaching of word problems",
+   "category": "Numeracy",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Students are taught to recognise common problem types (e.g. combine, compare, change) and to represent them with diagrams before calculating. This builds understanding instead of guessing which operation to use.",
+   "steps": [
+    "Teach one problem type at a time with a simple diagram.",
+    "Model reading the problem and drawing it.",
+    "Practise identifying the type before solving.",
+    "Mix types once each is secure.",
+    "Use familiar local contexts."
+   ],
+   "lowResource": "Board problems and bar-model sketches in exercise books.",
+   "caribbeanExample": "PEP candidates in May Pen solve 'Tasha has 3 times as many marbles as Kemar' problems by drawing bar models before calculating.",
+   "evidence": "WWC (2021) recommendation 5 (strong evidence) for students struggling with maths. EEF maths guidance (2017) also recommends teaching problem-solving strategies.",
+   "bestFor": [
+    "word problems",
+    "problem solving",
+    "PEP",
+    "bar models",
+    "reasoning"
+   ],
+   "sources": [
+    {
+     "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2021",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26"
+    },
+    {
+     "title": "Improving Mathematics in Key Stages 2 and 3 (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2017",
+     "url": "https://dera.ioe.ac.uk/30457/1/KS2_KS3_Maths_Guidance_2017.pdf"
+    }
+   ]
+  },
+  {
+   "id": "maths-language",
+   "name": "Clear, precise maths language",
+   "category": "Numeracy",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Teachers use and teach precise maths words (e.g. 'denominator', 'equal to', 'digit') and have students use them to explain their thinking. Clear language reduces confusion and helps students reason.",
+   "steps": [
+    "List the key maths terms for the unit.",
+    "Use the precise term consistently, avoiding misleading shortcuts.",
+    "Model explaining a solution in full sentences.",
+    "Give sentence frames ('I know ... because ...').",
+    "Ask students to explain answers to a partner using the terms."
+   ],
+   "lowResource": "Keep a maths word wall and sentence frames on the board.",
+   "caribbeanExample": "A Grade 3 teacher in Roseau insists on 'equals' and 'is the same value as' rather than 'makes', helping pupils see 3 + 4 = 5 + 2 as balanced.",
+   "evidence": "WWC (2021) recommendation 2 (strong evidence).",
+   "bestFor": [
+    "vocabulary",
+    "reasoning",
+    "explaining",
+    "equals sign",
+    "Creole speakers"
+   ],
+   "sources": [
+    {
+     "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2021",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26"
+    }
+   ]
+  },
+  {
+   "id": "maths-fluency",
+   "name": "Short timed fluency practice",
+   "category": "Numeracy",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Brief, regular, low-pressure timed activities build quick recall of number facts. Fluent facts free working memory for problem solving.",
+   "steps": [
+    "Pick facts students understand but are slow at.",
+    "Run 2-3 minute timed practice a few times a week.",
+    "Students track their own improvement, not compare with others.",
+    "Use games and partner quizzes for variety.",
+    "Mix in older facts to keep them fresh."
+   ],
+   "lowResource": "Board fact lists, oral 'mental maths' rounds and partner flash cards made from scrap paper.",
+   "caribbeanExample": "Grade 4 pupils in Kingstown do a 2-minute times-table sprint each Monday and Thursday, graphing their own scores in their books.",
+   "evidence": "WWC (2021) recommendation 6 (strong evidence) for including timed activities to build fluency. Keep it low-stakes to avoid anxiety.",
+   "bestFor": [
+    "number facts",
+    "times tables",
+    "mental maths",
+    "fluency"
+   ],
+   "sources": [
+    {
+     "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2021",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26"
+    }
+   ]
+  },
+  {
+   "id": "early-maths-progression",
+   "name": "Early maths through developmental progressions",
+   "category": "Early childhood",
+   "levels": [
+    "Early childhood",
+    "Primary"
+   ],
+   "summary": "Young children learn number, shape, pattern and measurement in a planned sequence, with daily maths woven into play and routines. Teaching that builds on what each child knows supports later school maths.",
+   "steps": [
+    "Know the usual steps (e.g. counting, one-to-one matching, comparing amounts, adding small sets).",
+    "Check what each child can do with quick play-based tasks.",
+    "Plan activities for the next step.",
+    "Use daily routines for maths talk (counting children, comparing heights, sharing snacks).",
+    "Name shapes, patterns and amounts in the world around them."
+   ],
+   "lowResource": "Use stones, seeds, shells and bottle tops for counting; draw shapes in sand or chalk.",
+   "caribbeanExample": "In a basic school in Clarendon, children count ackee seeds, sort shells by size and clap patterns, while the teacher notes who can count to ten reliably.",
+   "evidence": "WWC (2013): teaching number and operations through a developmental progression has moderate evidence; other recommendations have minimal evidence. EEF Early Years Toolkit: early numeracy approaches +7 months, very low cost, limited evidence (54 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.)",
+   "bestFor": [
+    "early number",
+    "counting",
+    "shapes",
+    "pre-school",
+    "basic school",
+    "play"
+   ],
+   "sources": [
+    {
+     "title": "Teaching Math to Young Children (practice guide)",
+     "author": "What Works Clearinghouse, Institute of Education Sciences",
+     "year": "2013",
+     "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/18"
+    },
+    {
+     "title": "Early Years Toolkit: Early numeracy approaches",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/early-years-toolkit/early-numeracy-approaches"
+    }
+   ]
+  },
+  {
+   "id": "guided-play",
+   "name": "Guided play",
+   "category": "Early childhood",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Special education"
+   ],
+   "summary": "Children play in a planned environment where the adult joins in, asks questions and gently guides toward a learning goal. Play keeps children engaged while the adult's guidance targets language, number and thinking.",
+   "steps": [
+    "Set a learning goal (e.g. comparing sizes, new words).",
+    "Arrange simple materials that invite that learning.",
+    "Let children lead the play first.",
+    "Join in with questions and comments that stretch thinking.",
+    "Balance child-led and structured activities across the day."
+   ],
+   "lowResource": "Use found and recycled materials: boxes, bottles, leaves, sand, cloth.",
+   "caribbeanExample": "In a Tobago early childhood centre, children run a pretend fruit stall with real fruit; the teacher asks 'Which is heavier?' and 'How many more do you need?'",
+   "evidence": "EEF Early Years Toolkit: play-based learning +4 months, very low cost, very low evidence strength (22 studies, 17 on guided play). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Positive effects on early literacy, language and numeracy; evidence on free play is mixed.",
+   "bestFor": [
+    "early childhood",
+    "language",
+    "numeracy",
+    "engagement",
+    "basic school",
+    "kindergarten"
+   ],
+   "sources": [
+    {
+     "title": "Early Years Toolkit: Play-based learning",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/early-years-toolkit/play-based-learning"
+    }
+   ]
+  },
+  {
+   "id": "udl-multiple-means",
+   "name": "Universal Design for Learning (UDL 3.0)",
+   "category": "Inclusion & UDL",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Special education",
+    "Adult education",
+    "Teacher education"
+   ],
+   "summary": "Lessons are designed from the start with flexible ways for students to engage, to take in information and to show what they know. Planning for variety up front reduces barriers for many learners at once.",
+   "steps": [
+    "Identify likely barriers in the lesson (reading load, language, attention, motor skills).",
+    "Offer more than one way to take in content (read, hear, see a diagram).",
+    "Offer choice in how students show learning (write, draw, explain orally).",
+    "Connect the topic to students' interests and identities.",
+    "Build in supports for persistence and strategy (checklists, goal-setting)."
+   ],
+   "lowResource": "Read key text aloud as well as writing it; let students choose to answer in a drawing, oral explanation or writing.",
+   "caribbeanExample": "A Grade 8 teacher in Dangriga lets students show understanding of the Garifuna settlement story through a timeline, a short drama or a paragraph.",
+   "evidence": "CAST released UDL Guidelines 3.0 in July 2024, organised under engagement, representation, and action and expression. The guidelines are a research-informed design framework; evidence on student outcomes of UDL as a whole is still developing.",
+   "bestFor": [
+    "inclusion",
+    "differentiation",
+    "SEN",
+    "lesson design",
+    "choice"
+   ],
+   "sources": [
+    {
+     "title": "Universal Design for Learning Guidelines version 3.0",
+     "author": "CAST",
+     "year": "2024",
+     "url": "https://udlguidelines.cast.org/"
+    }
+   ]
+  },
+  {
+   "id": "adaptive-teaching-send",
+   "name": "Adaptive teaching for students with SEN in mainstream classes",
+   "category": "Inclusion & UDL",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "Strong everyday teaching is adapted for students with special educational needs using a small set of approaches such as explicit instruction, scaffolding and flexible grouping. Good teaching for students with SEN is mostly good teaching for all, adjusted carefully.",
+   "steps": [
+    "Get to know each learner's strengths and barriers, not just a label.",
+    "Use explicit instruction: model, check understanding often, then practise.",
+    "Add scaffolds (visual prompts, checklists, partially completed work) and fade them.",
+    "Use flexible grouping, not fixed ability tables.",
+    "Teach cognitive and metacognitive strategies within lessons."
+   ],
+   "lowResource": "Visual step cards drawn by hand and buddy support from peers; seat students who need help close to the board.",
+   "caribbeanExample": "A Grade 5 teacher in Bridgetown gives a pupil with dyslexia a hand-drawn picture checklist of the steps for long division and checks in with him after each step.",
+   "evidence": "EEF SEND in Mainstream Schools guidance offers five evidence-based recommendations and a 'five-a-day' set of teaching habits, including explicit instruction. Details of the five habits were in an EEF graphic we could not read in full.",
+   "bestFor": [
+    "SEN",
+    "inclusion",
+    "dyslexia",
+    "differentiation",
+    "scaffolding"
+   ],
+   "sources": [
+    {
+     "title": "Special Educational Needs in Mainstream Schools (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2020",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/send"
+    },
+    {
+     "title": "EEF blog: 'Five-a-day' to improve SEND outcomes",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/news/eef-blog-five-a-day-to-improve-send-outcomes"
+    }
+   ]
+  },
+  {
+   "id": "small-group-tuition",
+   "name": "Targeted small-group tuition",
+   "category": "Inclusion & UDL",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Special education"
+   ],
+   "summary": "A teacher or trained adult works intensively with a small group (ideally up to 5 or 6) on a specific gap identified by assessment. Focused, frequent sessions help students catch up.",
+   "steps": [
+    "Use a quick diagnostic check to find who needs what.",
+    "Form groups of up to 5-6 with the same need.",
+    "Run sessions about three times a week, for up to an hour, for around 10 weeks.",
+    "Link sessions to what is taught in class.",
+    "Re-check progress and regroup."
+   ],
+   "lowResource": "Use break-time or the start of the day; trained older students or community volunteers can support under teacher guidance.",
+   "caribbeanExample": "A Grade 4 teacher in Mandeville pulls five pupils who cannot yet read CVC words for 30-minute phonics sessions three mornings a week.",
+   "evidence": "EEF Toolkit: +4 months, low cost, moderate evidence (62 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Larger in primary (+4) than secondary (+2); effectiveness drops above about six or seven pupils; diagnostic targeting increases impact.",
+   "bestFor": [
+    "catch-up",
+    "intervention",
+    "struggling readers",
+    "remediation",
+    "gaps"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Small group tuition",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/small-group-tuition"
+    }
+   ]
+  },
+  {
+   "id": "structured-group-work",
+   "name": "Structured collaborative learning",
+   "category": "Collaboration & talk",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education"
+   ],
+   "summary": "Students work in small groups (3-5) on a shared task with clear roles and a joint outcome. Structured talk and shared goals push students to explain and justify ideas.",
+   "steps": [
+    "Design a task that needs everyone's input.",
+    "Assign roles (reader, recorder, checker, reporter) and rotate them.",
+    "Teach how to discuss: listening, disagreeing politely, giving reasons.",
+    "Monitor groups and step in where one student dominates.",
+    "Hold each student accountable (random reporter, individual check)."
+   ],
+   "lowResource": "Turn benches to form groups; one shared copy of the task per group.",
+   "caribbeanExample": "Form 4 biology students in Port of Spain work in groups of four to design a fair test on which local soil holds most water, each with a role.",
+   "evidence": "EEF Toolkit: +5 months, very low cost, low evidence strength (212 studies; few recent, many provider-run evaluations, wide variation). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Without structure and training, higher attainers may dominate.",
+   "bestFor": [
+    "science",
+    "problem solving",
+    "discussion",
+    "projects",
+    "engagement"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Collaborative learning approaches",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/collaborative-learning-approaches"
+    }
+   ]
+  },
+  {
+   "id": "peer-tutoring",
+   "name": "Peer tutoring",
+   "category": "Collaboration & talk",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Special education"
+   ],
+   "summary": "Students teach one another in pairs, either cross-age or same-age, following a structured routine. Both tutors and tutees gain, especially when the focus is review and consolidation.",
+   "steps": [
+    "Pair students (e.g. older with younger, or within class).",
+    "Train tutors in a simple routine: ask, wait, prompt, praise.",
+    "Use peer tutoring for review, not for introducing new content.",
+    "Run sessions 4-5 times a week for up to 10 weeks.",
+    "Monitor pairs and adjust."
+   ],
+   "lowResource": "Needs only paired students and practice materials already in use; very suited to large classes.",
+   "caribbeanExample": "Grade 6 pupils in a rural Jamaican all-age school tutor Grade 3 pupils in reading for 20 minutes each morning before devotion.",
+   "evidence": "EEF Toolkit: +6 months, very low cost, high evidence strength (145 studies; one padlock removed for non-independent evaluations). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Low attainers and students with SEN appear to gain most; training is essential.",
+   "bestFor": [
+    "review",
+    "large classes",
+    "multigrade",
+    "reading",
+    "maths practice"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Peer tutoring",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/peer-tutoring"
+    }
+   ]
+  },
+  {
+   "id": "teacher-peer-coaching",
+   "name": "Teacher professional learning built on mechanisms (peer coaching)",
+   "category": "Collaboration & talk",
+   "levels": [
+    "Teacher education"
+   ],
+   "summary": "Teacher professional development is designed to build knowledge, motivate, develop techniques and embed practice, for example through modelling, rehearsal, feedback and action planning. PD that includes these mechanisms is more likely to change classroom practice.",
+   "steps": [
+    "Focus on one teaching technique at a time.",
+    "Model the technique (live or video) and explain why it works.",
+    "Rehearse it with colleagues and give feedback.",
+    "Make an action plan for using it in class.",
+    "Observe each other, give prompts and feedback, and repeat in context."
+   ],
+   "lowResource": "Colleagues pair up to observe for 10 minutes during free periods; no outside trainers needed.",
+   "caribbeanExample": "Two Grade 1 teachers in a St. Lucia primary school practise phonics blending routines on each other after school, then observe each other's lesson and give one piece of feedback.",
+   "evidence": "EEF Effective Professional Development guidance (2021) identifies 14 mechanisms in four groups (build knowledge, motivate, develop techniques, embed practice) and recommends PD be designed around them.",
+   "bestFor": [
+    "professional development",
+    "coaching",
+    "teacher training",
+    "school leadership"
+   ],
+   "sources": [
+    {
+     "title": "Effective Professional Development (guidance report)",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://warwick.ac.uk/fac/soc/cte/professionaldevelopment/trn/professionaldevelopment/eef-effective-professional-development-guidance-report_1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "culturally-sustaining-pedagogy",
+   "name": "Culturally relevant and sustaining pedagogy",
+   "category": "Language & culture",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education",
+    "Teacher education"
+   ],
+   "summary": "Teaching holds high academic expectations while drawing on and sustaining students' cultures, languages and histories, and builds critical awareness of inequity. Students learn more when they see their lives and communities as worthy of study.",
+   "steps": [
+    "Learn about students' communities, languages and interests.",
+    "Use local examples, texts, music, history and knowledge in lessons.",
+    "Keep expectations high and give the support to reach them.",
+    "Invite students to question whose voices are in, and missing from, the curriculum.",
+    "Involve families and community members as knowledge holders."
+   ],
+   "lowResource": "Community knowledge (elders, oral histories, local trades) is free; students collect proverbs, songs or stories as data.",
+   "caribbeanExample": "Grade 9 students in Moore Town study Maroon history by interviewing community elders and comparing their accounts with the textbook.",
+   "evidence": "Theory-building and qualitative work: Ladson-Billings (1995) described culturally relevant pedagogy from studies of successful teachers; Gay (2010) sets out culturally responsive teaching; Paris (2012) argues for sustaining heritage languages and cultures. Large controlled trials are scarce, so treat this as a well-argued framework.",
+   "bestFor": [
+    "engagement",
+    "identity",
+    "history",
+    "social studies",
+    "literature",
+    "community"
+   ],
+   "sources": [
+    {
+     "title": "Toward a theory of culturally relevant pedagogy (American Educational Research Journal)",
+     "author": "Ladson-Billings, G.",
+     "year": "1995",
+     "url": "https://edspace.american.edu/deiresources/portfolio-item/toward-a-theory-of-culturally-relevant-pedagogy/"
+    },
+    {
+     "title": "Culturally Responsive Teaching: Theory, Research, and Practice (2nd ed.)",
+     "author": "Gay, G.",
+     "year": "2010",
+     "url": "https://www.uvu.edu/global-intercultural/docs/gi_articles/gay.pdf"
+    },
+    {
+     "title": "Culturally sustaining pedagogy: A needed change in stance, terminology, and practice (Educational Researcher, 41(3), 93-97)",
+     "author": "Paris, D.",
+     "year": "2012",
+     "url": "http://web.stanford.edu/class/linguist159/restricted/readings/Paris2012.pdf"
+    }
+   ]
+  },
+  {
+   "id": "creole-bilingual-literacy",
+   "name": "Using Jamaican/Creole alongside English (bilingual approach)",
+   "category": "Language & culture",
+   "levels": [
+    "Early childhood",
+    "Primary"
+   ],
+   "summary": "The home Creole is used as a recognised language of learning alongside English, with the two kept clear and separate, so children learn content and literacy through a language they already understand. Respecting the home language supports understanding and confidence while building English.",
+   "steps": [
+    "Decide which lessons or parts of lessons use Creole and which use English, and keep them separate.",
+    "Use parallel materials or explanations in both languages.",
+    "Build key subject vocabulary in both languages.",
+    "Let children read and write in both, using a consistent spelling system for Creole.",
+    "Communicate with parents about the aims of the approach."
+   ],
+   "lowResource": "Teachers can write parallel short texts and word lists on the board or chart paper.",
+   "caribbeanExample": "A Grade 2 teacher in a Kingston school explains a science idea in Jamaican, then teaches the same content in English, with a two-column word list on the board.",
+   "evidence": "The UWI Jamaican Language Unit piloted a Bilingual Education Project in Grades 1-4 from 2004-2008, teaching in Jamaican and English separately with translated Ministry materials. Carpenter & Devonish (2010) evaluated it midstream; we could not access the full findings, so no outcome claim is made here. Evidence base is small and local.",
+   "bestFor": [
+    "Creole speakers",
+    "early literacy",
+    "Jamaican",
+    "bilingual",
+    "home language"
+   ],
+   "sources": [
+    {
+     "title": "Swimming against the tide: Jamaican Creole in education (in Migge, Léglise & Bartens, eds., Creoles in Education)",
+     "author": "Carpenter, K., & Devonish, H.",
+     "year": "2010",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1075/cll.36.07car/html"
+    },
+    {
+     "title": "Bilingual Education Project (Jamaican Language Unit, 2004-2008 pilot)",
+     "author": "The University of the West Indies, Mona",
+     "year": "n.d.",
+     "url": "https://www.mona.uwi.edu/cop/node/411"
+    },
+    {
+     "title": "The evolution of the Bilingual Education Project",
+     "author": "Jamaica Observer",
+     "year": "2005",
+     "url": "https://www.jamaicaobserver.com/2005/11/19/the-evolution-of-the-bilingual-education-project"
+    }
+   ]
+  },
+  {
+   "id": "language-awareness-creole",
+   "name": "Language awareness for Creole-influenced learners",
+   "category": "Language & culture",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Technical and vocational",
+    "Adult education",
+    "Teacher education"
+   ],
+   "summary": "Teachers help students notice similarities and differences between their Creole vernacular and Standard English, treating both as rule-governed, and build English through real experience and talk. Awareness of the two systems helps learners add English without devaluing home language.",
+   "steps": [
+    "Collect examples of student speech and the English equivalents.",
+    "Discuss the patterns as different rules, not errors.",
+    "Compare one feature at a time (e.g. plural markers, past tense).",
+    "Use students' own experiences as the basis of shared texts (language experience).",
+    "Practise switching between language forms for different audiences."
+   ],
+   "lowResource": "Uses student talk as material; two-column charts on the board.",
+   "caribbeanExample": "Form 1 students in Georgetown compare 'Mi did go a shop' and 'I went to the shop', noting how each marks the past, then write a class story in English based on a recent trip.",
+   "evidence": "Draws on Dennis Craig's work for vernacular situations (Craig, 1999), which proposes an augmented language experience approach and attention to language awareness. Mostly practice-based guidance from Caribbean scholarship rather than controlled trials.",
+   "bestFor": [
+    "Creole speakers",
+    "grammar",
+    "English",
+    "writing",
+    "code-switching"
+   ],
+   "sources": [
+    {
+     "title": "Review of Craig, D. R. (1999) Teaching Language and Literacy: Policies and Procedures for Vernacular Situations (Georgetown: Education and Development Services)",
+     "author": "Pidgins and Creoles in Education (PACE) Newsletter, University of Hawai'i",
+     "year": "n.d.",
+     "url": "https://www.hawaii.edu/spcl03/pace/11-book%20review.htm"
+    }
+   ]
+  },
+  {
+   "id": "parental-engagement",
+   "name": "Engaging parents with practical home-learning tips",
+   "category": "Language & culture",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Secondary"
+   ],
+   "summary": "Schools share short, specific messages and practical tips that help parents support learning at home, and make sure all families are reached. Targeted messages work better than general requests for help.",
+   "steps": [
+    "Send short, personalised messages about what the child is learning.",
+    "Give one practical tip at a time (e.g. 'ask your child to read this list aloud').",
+    "Offer short, flexible meetings that suit working parents.",
+    "Reach out actively to families who rarely engage.",
+    "Avoid relying on parents to teach difficult homework content."
+   ],
+   "lowResource": "SMS or WhatsApp messages, note in the exercise book, or a short talk at PTA meetings.",
+   "caribbeanExample": "A Grade 1 teacher in Hanover sends a weekly WhatsApp voice note to parents with that week's sounds and a 2-minute game to play at home.",
+   "evidence": "EEF Toolkit: +4 months, very low cost, high evidence strength (97 studies). (EEF Toolkit figures as shown on the EEF strand page when accessed Dec 2026; EEF updates strands, so re-check before quoting.) Attainment effects are mixed; text-message approaches showed small positive effects at very low cost; approaches can widen gaps if only better-off parents engage.",
+   "bestFor": [
+    "home-school",
+    "early literacy",
+    "communication",
+    "families"
+   ],
+   "sources": [
+    {
+     "title": "Teaching and Learning Toolkit: Parental engagement",
+     "author": "Education Endowment Foundation",
+     "year": "2021",
+     "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/parental-engagement"
+    }
+   ]
+  },
+  {
+   "id": "teaching-at-the-right-level",
+   "name": "Teaching at the Right Level (grouping by learning level)",
+   "category": "Low-resource & large classes",
+   "levels": [
+    "Primary",
+    "Secondary"
+   ],
+   "summary": "Students are briefly assessed on basic reading and maths and grouped by current level, not grade, for part of the day, with simple activities for each level. Teaching what students are ready for helps those far behind catch up.",
+   "steps": [
+    "Run a quick one-to-one check of basic reading and number skills.",
+    "Group students by level (e.g. letters, words, paragraph, story).",
+    "Set aside dedicated time each day for level-based teaching.",
+    "Use simple, active activities for each level.",
+    "Reassess every few weeks and move students up."
+   ],
+   "lowResource": "Designed for low-resource settings: needs only a simple assessment sheet, chalk and locally made materials. Works for multigrade classes too.",
+   "caribbeanExample": "A multigrade school in rural Guyana regroups Grades 3-6 for one hour each morning by reading level, with older strong readers helping in the lowest group.",
+   "evidence": "J-PAL reviews 13 randomised evaluations (India, Kenya, Chile, US) showing gains, largest for the lowest performers. Caveat: a version where teachers kept the normal curriculum without dedicated time showed no impact. The World Bank/FCDO 'Smart Buys' panel rates teaching at the right level as a good buy. Not yet tested in the Caribbean.",
+   "bestFor": [
+    "multigrade",
+    "catch-up",
+    "foundational literacy",
+    "foundational numeracy",
+    "large classes",
+    "remediation"
+   ],
+   "sources": [
+    {
+     "title": "Tailoring instruction to students' learning levels to increase learning (Policy Insight)",
+     "author": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+     "year": "2019",
+     "url": "https://povertyactionlab.org/policy-insight/tailoring-instruction-students-learning-levels-increase-learning"
+    },
+    {
+     "title": "Cost-effective approaches to improve global learning: What does recent evidence tell us are 'Smart Buys'?",
+     "author": "Global Education Evidence Advisory Panel (World Bank / FCDO)",
+     "year": "2023",
+     "url": "https://www.worldbank.org/en/topic/teachingandlearning/publication/cost-effective-approaches-to-improve-global-learning"
+    }
+   ]
+  },
+  {
+   "id": "structured-pedagogy",
+   "name": "Structured pedagogy (scripted lesson guides plus materials and coaching)",
+   "category": "Low-resource & large classes",
+   "levels": [
+    "Early childhood",
+    "Primary",
+    "Teacher education"
+   ],
+   "summary": "Teachers receive well-sequenced lesson guides, matching student materials, and ongoing training and coaching to deliver them. This package gives teachers practical support and has improved foundational learning at low cost in many low- and middle-income countries.",
+   "steps": [
+    "Adopt or write a clear scope and sequence for reading or maths.",
+    "Provide daily lesson guides with timing and activities.",
+    "Give each child matching practice materials.",
+    "Train teachers on the guides, then coach in classrooms.",
+    "Track progress and adjust guides."
+   ],
+   "lowResource": "Guides can be printed once and reused; student materials can be low-cost booklets or board-based activities.",
+   "caribbeanExample": "A cluster of rural primary schools in St. Vincent adopts common phonics lesson guides, with a literacy coach visiting each Grade 1 teacher every two weeks.",
+   "evidence": "The Global Education Evidence Advisory Panel 'Smart Buys' report lists structured pedagogy combined with teacher training and materials as a good buy (highly cost-effective). Evidence comes mostly from Africa and Asia; Caribbean evidence is limited.",
+   "bestFor": [
+    "system improvement",
+    "foundational literacy",
+    "early grades",
+    "teacher support",
+    "coaching"
+   ],
+   "sources": [
+    {
+     "title": "Cost-effective approaches to improve global learning: What does recent evidence tell us are 'Smart Buys'?",
+     "author": "Global Education Evidence Advisory Panel (World Bank / FCDO)",
+     "year": "2023",
+     "url": "https://www.worldbank.org/en/topic/teachingandlearning/publication/cost-effective-approaches-to-improve-global-learning"
+    }
+   ]
+  },
+  {
+   "id": "large-class-routines",
+   "name": "All-student routines for large classes",
+   "category": "Low-resource & large classes",
+   "levels": [
+    "Primary",
+    "Secondary",
+    "Technical and vocational"
+   ],
+   "summary": "Simple routines (choral response, slates, fingers, think-pair-share, row checks) let every student practise and show understanding even with 40+ students and no technology. Frequent checking and practice for all, rather than a few, is what good instruction requires.",
+   "steps": [
+    "Teach the signals and routines explicitly in the first weeks.",
+    "Use choral response for short facts and vocabulary.",
+    "Use think-pair-share for discussion so everyone talks.",
+    "Use slates or fingers for whole-class checks.",
+    "Appoint row or table leaders to collect and check work."
+   ],
+   "lowResource": "Built for chalkboard-only rooms; slates can be cut from card or old plastic and wiped clean.",
+   "caribbeanExample": "In a 48-pupil Grade 5 class in Port Antonio, the teacher uses 'Pair, share, show' so every pupil answers each key question on a homemade slate.",
+   "evidence": "Combines Rosenshine's (2012) principles on frequent questioning and checking all students with Wiliam's all-student response techniques (Leahy et al., 2005). These sources were not tested specifically in large Caribbean classes.",
+   "bestFor": [
+    "large classes",
+    "engagement",
+    "checking understanding",
+    "no technology"
+   ],
+   "sources": [
+    {
+     "title": "Principles of Instruction: Research-based strategies that all teachers should know (American Educator, Spring 2012)",
+     "author": "Rosenshine, B.",
+     "year": "2012",
+     "url": "https://www.aft.org/sites/default/files/media/2014/ae_spring2012.pdf"
+    },
+    {
+     "title": "Classroom Assessment: Minute by Minute, Day by Day (Educational Leadership, 63(3))",
+     "author": "Leahy, S., Lyon, C., Thompson, M., & Wiliam, D.",
+     "year": "2005",
+     "url": "https://ascd.org/el/articles/classroom-assessment-minute-by-minute-day-by-day"
+    }
+   ]
+  },
+  {
+   "id": "critical-ai-literacy",
+   "name": "Critical AI literacy for teachers and students",
+   "category": "AI literacy",
+   "levels": [
+    "Secondary",
+    "Sixth form",
+    "Technical and vocational",
+    "Tertiary",
+    "Adult education",
+    "Teacher education"
+   ],
+   "summary": "Teachers and students learn how AI tools work, where they fail, whose data and values they carry, and how to use them ethically and with human judgement. A human-centred, critical stance protects learning and student rights while using AI where it helps.",
+   "steps": [
+    "Start with a human-centred question: what is the learning goal, and does AI help it?",
+    "Explore an AI tool together and test it with local questions (e.g. Caribbean history, Creole words).",
+    "Discuss errors, bias, missing perspectives and data privacy.",
+    "Agree class rules for acceptable AI use and how to declare it.",
+    "Have students verify AI output against trusted sources.",
+    "Teachers build their own skills in stages: learn, deepen, then create."
+   ],
+   "lowResource": "Can be taught with one teacher device projected or read aloud, or through printed examples of AI output for students to critique.",
+   "caribbeanExample": "Form 5 students in Kingston ask a chatbot about the Morant Bay Rebellion, then check its answer against their textbook and the National Library of Jamaica, listing what it got wrong or left out.",
+   "evidence": "UNESCO's AI competency framework for teachers (2024) sets out five dimensions (human-centred mindset, ethics of AI, AI foundations and applications, AI pedagogy, AI for professional learning) across three levels: acquire, deepen, create. This is a policy framework, not an evaluated intervention; outcome evidence is still emerging.",
+   "bestFor": [
+    "AI",
+    "digital literacy",
+    "ethics",
+    "critical thinking",
+    "research skills",
+    "academic integrity"
+   ],
+   "sources": [
+    {
+     "title": "AI competency framework for teachers",
+     "author": "UNESCO",
+     "year": "2024",
+     "url": "https://inee.org/es/node/13027707"
+    },
+    {
+     "title": "UNESCO AI competency framework for teachers (summary)",
+     "author": "Cedefop",
+     "year": "n.d.",
+     "url": "https://www.cedefop.europa.eu/en/node/157947"
+    }
+   ]
+  }
+ ]
+}

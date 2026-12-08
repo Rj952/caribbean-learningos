@@ -3,6 +3,16 @@ import * as E from "./engine.js";
 import * as S from "./store.js";
 import { PROVIDERS, callAI, validateSections, lessonPrompt, sectionPrompt, assessmentPrompt, tutorSystem } from "./ai.js";
 import { buildDocx } from "./docx.js";
+import STRATEGIES, { accessed as accStrat } from "./data/strategies.js";
+import MISCONCEPTIONS from "./data/misconceptions.js";
+import ATLAS from "./data/atlas.js";
+import LIBRARY from "./data/library.js";
+import EDUDATA from "./data/edudata.js";
+import * as T from "./tools.js";
+import TVET from "./data/tvet.js";
+import EXAMS from "./data/exams.js";
+
+E.setData({ strategies: STRATEGIES, misconceptions: MISCONCEPTIONS });
 
 const { esc } = E;
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -10,16 +20,18 @@ const view = () => $("#view");
 
 /* ---------- Navigation ---------- */
 const NAV = [
-  ["home", "Home", null], ["curriculum", "Curriculum", "Plan"], ["plan", "Plan & Teach", "Plan"],
+  ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
+  ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "My Objectives", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
+  ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assess Learning", "Assess"], ["analyse", "Analyse", "Analyse"],
   ["intervene", "Interventions", "Intervene"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
-  ["library", "Caribbean Library", "Improve"], ["settings", "Settings", null], ["about", "Platform status", null]
+  ["#System"], ["settings", "Settings", null], ["about", "Platform status", null]
 ];
 
 function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 
 function renderChrome(route) {
-  $("#nav").innerHTML = NAV.map(([r, label]) =>
+  $("#nav").innerHTML = NAV.map(([r, label]) => r.startsWith("#") ? `<p class="nav-h">${esc(r.slice(1))}</p>` :
     `<a href="#/${r}" ${r === route ? 'aria-current="page"' : ""}>${esc(label)}</a>`).join("");
   const stage = stageFor(route);
   $("#cycle").innerHTML = E.CYCLE.map((s, i) =>
@@ -41,7 +53,8 @@ const PROV = {
   unverified: ["Unverified — check source", "prov-check"],
   suggested: ["Pedagogical suggestion", "prov-suggested"],
   check: ["Needs human verification", "prov-check"],
-  ai: ["AI draft — review", "prov-ai"]
+  ai: ["AI draft — review", "prov-ai"],
+  research: ["Research-based — sourced", "prov-research"]
 };
 const chip = p => `<span class="prov ${PROV[p]?.[1] || ""}">${esc(PROV[p]?.[0] || p)}</span>`;
 
@@ -86,11 +99,18 @@ function home() {
     ${tile("Interventions", st.interventions.length, pending ? `${pending} awaiting your approval` : "none awaiting approval", "#/intervene")}
   </section>
 
+  <section class="research-band" aria-label="Research inside LearningOS">
+    <a href="#/atlas"><span class="n">${(ATLAS.jurisdictions || []).length}</span> Caribbean jurisdictions in the Curriculum Atlas</a>
+    <a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based teaching strategies</a>
+    <a href="#/library"><span class="n">${LIBRARY.length}</span> attributed Caribbean resources</a>
+    <a href="#/about"><span class="n">${MISCONCEPTIONS.length}</span> researched misconceptions used in planning</a>
+  </section>
+
   <section class="panel two">
     <div>
       <h2>Where to start</h2>
       <ol class="steps">
-        <li><strong>Add a verified objective.</strong> The starter objectives are examples only. Replace them with text from your official curriculum, with source and page.</li>
+        <li><strong>Find your curriculum</strong> in the <a href="#/atlas">Curriculum Atlas</a>, then add a verified objective under <a href="#/curriculum">My Objectives</a> with its source and page. The starter objectives are examples only.</li>
         <li><strong>Plan a lesson</strong> from that objective. Edit any section, or regenerate one section without losing the rest.</li>
         <li><strong>Create an aligned assessment</strong>, give it, then paste the scores into <em>Analyse</em>.</li>
         <li><strong>Review the gaps</strong> the analysis finds and approve, change or reject each intervention.</li>
@@ -283,6 +303,8 @@ function differentiate(param) {
   ${o ? `<p>${chip(o.status === "verified" ? "verified" : "unverified")} ${esc(o.text)}</p>
   <div class="tiers">${tiers.map(t => `<article class="card tier t-${slug(t.tier).toLowerCase()}"><h2>${esc(t.tier)}</h2><p class="src">${esc(t.purpose)}</p>
   <p contenteditable="true" class="editable">${esc(t.task)}</p><p class="udl">${esc(t.udl)}</p>${chip("suggested")}</article>`).join("")}</div>
+  ${(() => { const ms = E.matchStrategies(STRATEGIES, { text: o.text, subject: o.subject, level: o.level }, 3, { categories: ["Inclusion & UDL", "Language & culture", "Low-resource & large classes"] });
+    return ms.length ? `<section class="card evidence-box"><h2>Research-backed ways to differentiate this</h2><ul>${ms.map(x => `<li><a href="#/evidence/${esc(x.id)}">${esc(x.name)}</a> — ${esc(x.summary)}</li>`).join("")}</ul></section>` : ""; })()}
   <div class="actions"><button class="btn" data-act="docxDiff" data-id="${esc(o.id)}">Word (.docx)</button><button class="btn ghost" data-act="print">Print / PDF</button></div>` : ""}`;
 }
 
@@ -318,6 +340,8 @@ function assessEditor(a) {
   <p>${chip(a.objective?.status === "verified" ? "verified" : "unverified")} ${esc(a.objective?.text || "")}</p></div>
   <div class="actions"><button class="btn" data-act="docxAssess" data-id="${esc(a.id)}">Word (.docx)</button><button class="btn" data-act="docxAssessKey" data-id="${esc(a.id)}">Mark scheme (.docx)</button>
   <a class="btn primary" href="#/analyse/${esc(a.id)}">Analyse results</a></div></header>
+  ${(() => { const ms = E.matchMisconceptions(MISCONCEPTIONS, { text: a.objective?.text, subject: a.objective?.subject, level: a.objective?.level }, 3);
+    return ms.length ? `<section class="card evidence-box"><h2>Build distractors from known misconceptions</h2><p>Wrong options work best when each one matches a real error. Research on this objective points to:</p><ul>${ms.map(m => `<li><strong>${esc(m.misconception)}</strong><br><span class="src">Diagnostic idea: ${esc(m.diagnose)}</span></li>`).join("")}</ul></section>` : ""; })()}
   <form id="itemsForm" data-id="${esc(a.id)}">
   <label class="card inline">Learning Coach assistance level for this activity <select name="assist">${E.ASSIST_LEVELS.map(x => opt(x.level, a.assist ?? 2, x.level + " — " + x.name)).join("")}</select></label>
   ${a.items.map((it, i) => `<fieldset class="card item"><legend>Item ${i + 1} · ${esc(E.QTYPES[it.type])} ${chip(it.prov === "ai" ? "ai" : "suggested")}</legend>
@@ -466,23 +490,36 @@ function judgement(param) {
 }
 
 /* ----- Caribbean Library ----- */
-const LIB_TYPES = ["Historical evidence", "Scholarly interpretation", "Oral tradition", "Teaching resource", "Data or statistics", "AI-generated (needs review)"];
+const LIB_TYPES = ["Historical evidence", "Scholarly interpretation", "Oral tradition", "Teaching resource", "Data or statistics", "Archive or collection", "AI-generated (needs review)"];
+let libFilter = { q: "", topic: "", type: "" };
+const LIB_TOPICS = ["Caribbean history", "Geography", "Literature", "Languages", "Indigenous peoples", "African heritage", "Migration", "Economics", "Climate change", "Agriculture", "Cultural traditions", "Governance", "Innovation", "Community development", "Science"];
 function library() {
   const st = S.get();
-  return `<header class="page-head"><div><p class="eyebrow">Module 9 · Caribbean Knowledge</p><h1>Caribbean Library</h1>
-  <p>A verified, attributed collection you build with colleagues. Each entry states what kind of knowledge it is, so historical evidence, scholarship, oral tradition and AI output are never mixed up.</p></div></header>
-  <form class="card form" id="libForm"><div class="grid3">
+  const all = [...st.library.map(r => ({ ...r, mine: true })), ...LIBRARY];
+  const q = libFilter.q.toLowerCase();
+  const list = all.filter(r => (!libFilter.topic || r.topic === libFilter.topic) && (!libFilter.type || r.type === libFilter.type) &&
+    (!q || [r.title, r.org, r.source, r.notes, r.topic].join(" ").toLowerCase().includes(q)));
+  const types = [...new Set(all.map(r => r.type).filter(Boolean))].sort();
+  return `<header class="page-head"><div><p class="eyebrow">Module 9 · Caribbean Knowledge · ${LIBRARY.length} researched resources</p><h1>Caribbean Library</h1>
+  <p>Reputable, attributed sources for teaching Caribbean content: archives, official data, scholarship and classroom resources. Each entry says what kind of knowledge it is, so evidence, interpretation, oral tradition and AI output are never mixed up.</p></div></header>
+  <form class="filters" id="libFilters" role="search">
+    <label>Topic<select name="topic"><option value="">All</option>${LIB_TOPICS.map(t => opt(t, libFilter.topic)).join("")}</select></label>
+    <label>Kind of source<select name="type"><option value="">All</option>${types.map(t => opt(t, libFilter.type)).join("")}</select></label>
+    <label class="grow">Search<input name="q" type="search" value="${esc(libFilter.q)}" placeholder="Maroons, hurricanes, mangroves…"></label></form>
+  <p class="count">${list.length} resource${list.length === 1 ? "" : "s"}</p>
+  <ul class="lib-grid">${list.map(r => `<li class="card lib"><div class="obj-meta"><span class="prov ${/AI/.test(r.type) ? "prov-ai" : r.mine && !r.reviewer ? "prov-check" : "prov-verified"}">${esc(r.type)}</span><span>${esc(r.topic)}</span>${r.levels ? `<span>${esc(r.levels)}</span>` : ""}${r.mine ? "<span>added by you</span>" : ""}</div>
+  <h3>${r.url ? `<a href="${esc(r.url)}" rel="noopener noreferrer" target="_blank">${esc(r.title)}</a>` : esc(r.title)}</h3><p class="src">${esc(r.org || r.source || "")}${r.year ? " · " + esc(r.year) : ""}${r.rights ? " · " + esc(r.rights) : ""}</p>${r.notes ? `<p>${esc(r.notes)}</p>` : ""}
+  ${r.mine ? `<button class="btn ghost danger small" data-act="delLib" data-id="${esc(r.id)}">Remove</button>` : ""}</li>`).join("") || `<li class="empty">Nothing matches.</li>`}</ul>
+  <details class="card"><summary><strong>Add a resource you have checked</strong></summary>
+  <form class="form" id="libForm"><div class="grid3">
     <label class="span2">Title<input name="title" required></label>
     <label>Type<select name="type">${LIB_TYPES.map(t => opt(t, "")).join("")}</select></label>
     <label class="span2">Source / attribution<input name="source" required placeholder="author, publisher, year, or community and storyteller (with permission)"></label>
     <label>Link (optional)<input name="url" type="url" placeholder="https://"></label>
-    <label>Topic<select name="topic">${["Caribbean history", "Geography", "Literature", "Languages", "Indigenous peoples", "African heritage", "Migration", "Economics", "Climate change", "Agriculture", "Cultural traditions", "Governance", "Innovation", "Community development"].map(t => opt(t, "")).join("")}</select></label>
+    <label>Topic<select name="topic">${LIB_TOPICS.map(t => opt(t, "")).join("")}</select></label>
     <label>Reviewed by<input name="reviewer"></label><label>Usage rights<input name="rights" placeholder="e.g. CC BY, permission granted"></label></div>
     <label>Notes for teachers<textarea name="notes" rows="2"></textarea></label>
-    <div class="actions"><button class="btn primary">Add to library</button></div></form>
-  <ul class="list">${st.library.map(r => `<li class="card"><div class="obj-meta"><span class="prov ${/AI/.test(r.type) ? "prov-ai" : r.reviewer ? "prov-verified" : "prov-check"}">${esc(r.type)}</span><span>${esc(r.topic)}</span>${r.reviewer ? `<span>reviewed by ${esc(r.reviewer)}</span>` : "<span>not yet reviewed</span>"}</div>
-  <h3>${r.url ? `<a href="${esc(r.url)}" rel="noopener noreferrer" target="_blank">${esc(r.title)}</a>` : esc(r.title)}</h3><p class="src">${esc(r.source)}${r.rights ? " · " + esc(r.rights) : ""}</p>${r.notes ? `<p>${esc(r.notes)}</p>` : ""}
-  <button class="btn ghost danger small" data-act="delLib" data-id="${esc(r.id)}">Remove</button></li>`).join("") || `<li class="empty">The library is empty. Add your first attributed resource above.</li>`}</ul>`;
+    <div class="actions"><button class="btn primary">Add to library</button></div></form></details>`;
 }
 
 /* ----- Settings ----- */
@@ -547,10 +584,261 @@ function about() {
   <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.1 · Teacher Edition</p></div></section>`;
 }
 
+/* ----- TVET Hub ----- */
+function linkOr(title, url) { return url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>` : esc(title); }
+let tvetFilter = { j: "", q: "" };
+function tvetView(param) {
+  const t = TVET || {};
+  const quals = (t.qualifications || []).filter(q => (!tvetFilter.j || String(q.jurisdictions || q.framework).includes(tvetFilter.j)) && (!tvetFilter.q || [q.title, q.sector, q.framework].join(" ").toLowerCase().includes(tvetFilter.q.toLowerCase())));
+  const tvTools = TOOLS.filter(x => x[0] === "TVET");
+  const strats = STRATEGIES.filter(s => (s.levels || []).includes("Technical and vocational"));
+  return `<section class="hero tvet-hero"><div class="hero-text"><p class="eyebrow">TVET Hub · Technical and vocational education and training</p>
+    <h1>Skills that build the Caribbean.</h1><p class="lede">${esc(t.overview || "Competency-based training and assessment, qualifications and workplace learning, all in one place.")}</p>
+    <div class="actions"><a class="btn primary" href="#/tools/cbet">Build an assessment record</a><a class="btn" href="#/tools/simulation">Design a workplace simulation</a></div></div><div class="hero-wave tvet-art" aria-hidden="true"></div></section>
+  <section class="card"><h2>TVET tools</h2><div class="tool-grid">${tvTools.map(x => `<a class="card tool" href="#/tools/${x[1]}"><h3>${esc(x[2])}</h3><p>${esc(x[3])}</p></a>`).join("")}</div></section>
+  ${(t.bodies || []).length ? `<section class="card"><h2>Who does what</h2><div class="table-wrap"><table><thead><tr><th scope="col">Body</th><th scope="col">Where</th><th scope="col">Role</th></tr></thead><tbody>${t.bodies.map(b => `<tr><th scope="row">${linkOr(b.name, b.url)}</th><td>${esc(b.jurisdiction)}</td><td>${esc(b.role)}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  ${(t.levels || []).length ? `<section class="card"><h2>Qualification levels</h2><div class="table-wrap"><table><thead><tr><th scope="col">Framework</th><th scope="col">Level</th><th scope="col">What it means</th></tr></thead><tbody>${t.levels.map(l => `<tr><th scope="row">${esc(l.framework)}</th><td>${esc(l.level)} ${l.title ? "· " + esc(l.title) : ""}</td><td>${esc(l.descriptor)} ${l.url ? `<a class="src" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">source</a>` : ""}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  ${(t.cbet || []).length ? `<section class="card evidence-box"><h2>How competency-based training works</h2><dl class="defs">${t.cbet.map(c => `<dt>${esc(c.term)}</dt><dd>${esc(c.meaning)} ${c.url ? `<a class="src" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.source || "source")}</a>` : ""}</dd>`).join("")}</dl></section>` : ""}
+  ${(t.qualifications || []).length ? `<section class="card"><h2>Qualifications catalogue</h2>
+    <form class="filters" id="tvetFilters" role="search"><label>Jurisdiction<select name="j"><option value="">All</option>${["JM", "TT", "BB", "Regional"].map(j => opt(j, tvetFilter.j)).join("")}</select></label><label class="grow">Search<input name="q" type="search" value="${esc(tvetFilter.q)}" placeholder="cosmetology, solar, welding…"></label></form>
+    <p class="count">${quals.length} qualification(s)</p><div class="table-wrap"><table><thead><tr><th scope="col">Qualification</th><th scope="col">Level</th><th scope="col">Framework</th><th scope="col">Sector</th><th scope="col">Where</th></tr></thead><tbody>${quals.map(q => `<tr><th scope="row">${linkOr(q.title, q.url)}${q.notes ? `<br><span class="src">${esc(q.notes)}</span>` : ""}</th><td>${esc(q.level)}</td><td>${esc(q.framework)}</td><td>${esc(q.sector)}</td><td>${esc(q.jurisdictions)}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  ${(t.evidence || []).length ? `<section class="card evidence-box"><h2>What works in TVET teaching</h2>${t.evidence.map(e => `<h3>${esc(e.practice)}</h3><p>${esc(e.summary)}</p>${srcList(e.sources)}`).join("")}</section>` : ""}
+  ${strats.length ? `<section class="card"><h2>Teaching strategies that suit TVET</h2><ul>${strats.slice(0, 10).map(x => `<li><a href="#/evidence/${esc(x.id)}">${esc(x.name)}</a></li>`).join("")}</ul></section>` : ""}
+  ${(t.data || []).length ? `<section class="card"><h2>TVET data</h2><div class="table-wrap"><table><thead><tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Year</th><th scope="col">Source</th></tr></thead><tbody>${t.data.map(d => `<tr><th scope="row">${esc(d.jurisdiction)} · ${esc(d.indicator)}</th><td>${esc(d.value)}</td><td>${esc(d.year)}</td><td>${linkOr(d.source, d.url)}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  ${(t.resources || []).length ? `<section class="card"><h2>Official standards and resources</h2><ul>${t.resources.map(r => `<li>${linkOr(r.title, r.url)} <span class="src">${esc(r.org || "")}</span>${r.what ? ` — ${esc(r.what)}` : ""}</li>`).join("")}</ul></section>` : ""}
+  ${!(t.qualifications || []).length ? `<p class="card empty">TVET research is being loaded.</p>` : ""}`;
+}
+
+/* ----- Exams Hub ----- */
+let exFilter = { exam: "", q: "" };
+function examsView(param) {
+  const ex = EXAMS.exams || [];
+  if (param) {
+    const x = ex.find(e => e.id === param); if (!x) return notFound();
+    return `<header class="page-head"><div><p class="eyebrow">Exams Hub · ${esc(x.exam)} · ${esc(x.jurisdiction)}</p><h1>${esc(x.exam)} ${esc(x.subject || "")}</h1><p>${esc(x.grade || x.level || "")}</p></div>
+      <div class="actions"><a class="btn ghost" href="#/exams">All exams</a><a class="btn primary" href="#/assess/new">Build practice items</a></div></header>
+      ${(x.structure || []).length ? `<section class="card"><h2>Structure</h2><div class="table-wrap"><table><thead><tr><th scope="col">Component</th><th scope="col">Format</th><th scope="col">Time</th><th scope="col">Weight</th></tr></thead><tbody>${x.structure.map(c => `<tr><th scope="row">${esc(c.component)}</th><td>${esc(c.format)}</td><td>${esc(c.duration || "")}</td><td>${esc(c.weight || "")}</td></tr>`).join("")}</tbody></table></div>${x.sba ? `<p><strong>School-based / internal assessment:</strong> ${esc(x.sba)}</p>` : ""}</section>` : ""}
+      ${(x.weaknesses || []).length ? `<div class="two"><section class="card"><h2>What examiners say candidates find hard</h2><ul>${x.weaknesses.map(w => `<li>${esc(w)}</li>`).join("")}</ul></section><section class="card evidence-box"><h2>Examiners' recommendations</h2><ul>${(x.recommendations || []).map(w => `<li>${esc(w)}</li>`).join("")}</ul>${x.reportUrl ? `<p class="src">From the ${linkOr((x.reportYear || "") + " subject report", x.reportUrl)}</p>` : ""}</section></div>` : ""}
+      <section class="card"><h2>Official papers and syllabus</h2><ul>${x.syllabusUrl ? `<li>${linkOr("Current syllabus", x.syllabusUrl)}</li>` : ""}${(x.pastPaperSources || []).map(p => `<li>${linkOr(p.title, p.url)}${p.free === false ? " (paid)" : p.free ? " (free)" : ""}</li>`).join("")}</ul>
+      <p class="src">Past papers and mark schemes belong to the exam body. LearningOS links to official sources and never copies their questions; use them with your class as the body's terms allow.</p>${x.notes ? `<p>${esc(x.notes)}</p>` : ""}</section>`;
+  }
+  const kinds = [...new Set(ex.map(e => e.exam))];
+  const list = ex.filter(e => (!exFilter.exam || e.exam === exFilter.exam) && (!exFilter.q || [e.subject, e.exam, e.jurisdiction].join(" ").toLowerCase().includes(exFilter.q.toLowerCase())));
+  return `<header class="page-head"><div><p class="eyebrow">Exams Hub · CXC, CAPE and national examinations</p><h1>Exams Hub</h1>
+    <p>Exam structures, what examiners report about common weaknesses, and where to get official past papers legally, from PEP, SEA and CPEA to CSEC, CAPE and CVQ.</p></div></header>
+    ${(EXAMS.bodies || []).length ? `<section class="card"><h2>Where past papers come from</h2><ul>${EXAMS.bodies.map(b => `<li><strong>${linkOr(b.name, b.url)}</strong> — ${esc(b.pastPapers || b.what || "")}</li>`).join("")}</ul></section>` : ""}
+    <form class="filters" id="exFilters" role="search"><label>Exam<select name="exam"><option value="">All</option>${kinds.map(k => opt(k, exFilter.exam)).join("")}</select></label><label class="grow">Search<input name="q" type="search" value="${esc(exFilter.q)}" placeholder="Mathematics, accounts, Caribbean Studies…"></label></form>
+    <div class="ev-grid">${list.map(e => `<a class="card ev" href="#/exams/${esc(e.id)}"><span class="pill">${esc(e.exam)} · ${esc(e.jurisdiction)}</span><h2>${esc(e.subject || e.exam)}</h2><p>${esc((e.structure || []).map(c => c.component).join(" · "))}</p></a>`).join("") || `<p class="empty">Exam research is being loaded.</p>`}</div>
+    ${(EXAMS.prepStrategies || []).length ? `<section class="card evidence-box"><h2>Preparing well: what the research says</h2>${EXAMS.prepStrategies.map(p => `<h3>${esc(p.name)}</h3><p>${esc(p.how)}</p>${srcList(p.sources)}`).join("")}</section>` : ""}`;
+}
+
+/* ----- Levels of education ----- */
+function levels(param) {
+  const st = S.get();
+  if (!param) return `<header class="page-head"><div><p class="eyebrow">Every learner, every level</p><h1>Levels of education</h1>
+    <p>One platform from the first years to adult reskilling. Each level has its own section, drawing on the same curriculum, evidence and tools, so the same promise holds everywhere: educators decide; the platform supports.</p></div></header>
+    <div class="level-grid">${E.LEVELS.map(l => { const i = E.LEVEL_INFO[l]; const n = STRATEGIES.filter(s => (s.levels || []).includes(l)).length;
+      return `<a class="card level lv-${i.id}" href="#/${i.id === "tvet" ? "tvet" : "levels/" + i.id}"><h2>${esc(l)}</h2><p>${esc(i.needs)}</p><span class="src">${n} matched strategies · ${st.objectives.filter(o => o.level === l).length} objectives</span></a>`; }).join("")}</div>`;
+  const name = E.LEVELS.find(l => E.LEVEL_INFO[l].id === param); if (!name) return notFound();
+  if (param === "tvet") return tvetView();
+  const info = E.LEVEL_INFO[name];
+  const strats = STRATEGIES.filter(s => (s.levels || []).includes(name));
+  const objs = st.objectives.filter(o => o.level === name);
+  const mis = MISCONCEPTIONS.filter(m => (m.levels || []).includes(name));
+  const lib = LIBRARY.filter(r => new RegExp(name.split(" ")[0], "i").test(r.levels || ""));
+  const exams = (EXAMS.exams || []).filter(x => x.level === name || (name === "Primary" && /PEP|SEA|CPEA|BSSEE|NGSA/.test(x.exam)));
+  const tools = { "Early childhood": ["family", "tarl", "exit"], "Primary": ["tarl", "questions", "vocab", "exit"], "Secondary": ["questions", "rubric", "sba", "leveller"], "Sixth form": ["rubric", "sba", "questions"], "Tertiary": ["rubric", "leveller", "sba"], "Special education": ["leveller", "family", "tarl"], "Adult education": ["leveller", "vocab", "tarl"], "Teacher education": ["rubric", "comments", "questions"] }[name] || [];
+  return `<header class="page-head"><div><p class="eyebrow">Levels of education</p><h1>${esc(name)}</h1><p class="lede-sm">${esc(info.needs)}</p>
+    <div class="obj-meta">${info.focus.map(f => `<span>${esc(f)}</span>`).join("")}</div></div>
+    <div class="actions"><a class="btn primary" href="#/plan/new">Plan for this level</a><a class="btn ghost" href="#/levels">All levels</a></div></header>
+    <section class="card"><h2>Curriculum</h2><p>${objs.length} objective(s) for this level in My Objectives. ${objs.filter(o => o.status === "verified").length} verified.</p>
+      <div class="actions small"><a class="btn" href="#/curriculum">Browse objectives</a><a class="btn" href="#/atlas">Find official curricula</a></div></section>
+    ${exams.length ? `<section class="card"><h2>Examinations at this level</h2><ul class="atlas-list">${exams.slice(0, 12).map(x => `<li><a href="#/exams/${esc(x.id)}">${esc(x.exam)} ${esc(x.subject || "")}</a> <span class="src">${esc(x.jurisdiction)}</span></li>`).join("")}</ul></section>` : ""}
+    <section class="card evidence-box"><h2>Research-based strategies for ${esc(name.toLowerCase())}</h2><ul>${strats.slice(0, 12).map(x => `<li><a href="#/evidence/${esc(x.id)}">${esc(x.name)}</a> — ${esc(x.summary)}</li>`).join("") || "<li>See the Evidence Hub.</li>"}</ul></section>
+    ${mis.length ? `<section class="card"><h2>Misconceptions to watch for</h2><ul>${mis.slice(0, 8).map(m => `<li><strong>${esc(m.subject)} · ${esc(m.topic)}:</strong> ${esc(m.misconception)}</li>`).join("")}</ul></section>` : ""}
+    <section class="card"><h2>Useful tools</h2><div class="actions">${tools.map(t => { const x = TOOLS.find(y => y[1] === t); return x ? `<a class="btn" href="#/tools/${t}">${esc(x[2])}</a>` : ""; }).join("")}</div></section>
+    ${lib.length ? `<section class="card"><h2>Caribbean resources for this level</h2><ul>${lib.slice(0, 8).map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a> <span class="src">${esc(r.org || "")}</span></li>`).join("")}</ul></section>` : ""}`;
+}
+
+/* ----- Teacher Tools ----- */
+const TOOLS = [
+  ["Plan", "planner", "Lesson planner", "Curriculum-aligned plan with researched strategies and misconceptions.", "#/plan/new"],
+  ["Plan", "exit", "Exit ticket & starter maker", "Quick checks for the start or end of a lesson: 3-2-1, confidence, muddiest point, hinge question."],
+  ["Create", "questions", "Questions from a text", "Paste a passage or transcript; get gap-fill, literal, inference, vocabulary and evaluation questions."],
+  ["Create", "vocab", "Vocabulary list builder", "Pull key words from a text, with word parts, example sentence frames and a Creole–English bridge prompt."],
+  ["Differentiate", "leveller", "Text leveller & readability check", "Measure a text's reading level, find long sentences and hard words; rewrite to a target level with your AI."],
+  ["Differentiate", "diff", "Differentiation tiers", "Support, core, extension and access arrangements for any objective.", "#/differentiate"],
+  ["Assess", "rubric", "Rubric builder", "Turn your criteria into a rubric with clear level descriptors; export to Word."],
+  ["Assess", "assessment", "Assessment builder", "Aligned items with misconception-based distractors.", "#/assess/new"],
+  ["Assess", "analysis", "Item analysis", "Difficulty, discrimination, reliability and mastery from your scores.", "#/analyse"],
+  ["Support", "tarl", "Teaching at the Right Level groups", "Record each child's reading or number level; get groups by level (not grade) and activity cards."],
+  ["Support", "intervene", "Intervention tracker", "Evidence → recommendation → your approval → progress.", "#/intervene"],
+  ["Support", "coach", "Learning Coach", "Student practice with teacher-set help levels 0–5.", "#/coach"],
+  ["Communicate", "comments", "Report comment writer", "Strength and next-step comments from levels; bulk mode for a whole class."],
+  ["Communicate", "family", "Family letter", "A warm, plain-language letter with home-learning ideas and a readability check."],
+  ["TVET", "cbet", "Competency assessment record", "Turn a unit of competency into an assessor checklist (competent / not yet competent) with evidence columns."],
+  ["TVET", "portfolio", "Evidence portfolio log", "A log for collecting valid, sufficient, current and authentic evidence against each element."],
+  ["TVET", "simulation", "Workplace simulation builder", "A realistic job brief with safety checks, assessor focus points and debrief questions."],
+  ["TVET", "rpl", "Prior learning self-check", "Help experienced workers map what they already do to a unit of competency."],
+  ["Communicate", "sba", "CXC SBA AI-use kit", "AI-use declaration, drafts log and a conversation guide in line with CXC's position on AI in SBAs."]
+];
+let toolOut = { id: "", text: "", html: "" };
+
+function toolsView(param) {
+  if (!param) {
+    const groups = [...new Set(TOOLS.map(t => t[0]))];
+    return `<header class="page-head"><div><p class="eyebrow">Teacher Tools · ${TOOLS.length} tools · all work offline, AI optional</p><h1>Teacher Tools</h1>
+    <p>Everyday jobs, done faster. Every tool works without AI; where your own AI is connected, some can go further.</p></div></header>
+    ${groups.map(g => `<h2 class="tool-group">${esc(g)}</h2><div class="tool-grid">${TOOLS.filter(t => t[0] === g).map(t => `<a class="card tool" href="${t[4] || "#/tools/" + t[1]}"><h3>${esc(t[2])}</h3><p>${esc(t[3])}</p></a>`).join("")}</div>`).join("")}`;
+  }
+  const t = TOOLS.find(x => x[1] === param); if (!t) return notFound();
+  const out = toolOut.id === param ? `<section class="card tool-out" id="toolOut"><div class="sec-head"><h2>Result</h2>${chip(toolOut.ai ? "ai" : "suggested")}</div>
+    ${toolOut.html || ""}${toolOut.text ? `<label class="sr-only" for="toolText">Result text</label><textarea id="toolText" rows="${Math.min(24, toolOut.text.split("\n").length + 2)}">${esc(toolOut.text)}</textarea>
+    <div class="actions"><button class="btn" data-act="toolCopy">Copy</button><button class="btn" data-act="toolDocx" data-name="${esc(t[2])}">Word (.docx)</button><button class="btn ghost" data-act="print">Print</button></div>` : ""}</section>` : "";
+  const objSel = `<label>Objective (optional)${objectiveSelect("").replace(" required", "")}</label>`;
+  const ai = S.getAI();
+  const forms = {
+    exit: `${objSel}<label>Style<select name="style">${["3-2-1", "Confidence check", "Muddiest point", "Hinge question"].map(x => opt(x, "3-2-1")).join("")}</select></label>`,
+    questions: `<label>Text or transcript<textarea name="text" rows="10" required placeholder="Paste a passage, article or video transcript…"></textarea></label><label>How many questions<input type="number" name="n" min="3" max="15" value="8"></label>`,
+    vocab: `<label>Text<textarea name="text" rows="8" required></textarea></label><label>Number of words<input type="number" name="n" min="4" max="25" value="10"></label>`,
+    leveller: `<label>Text<textarea name="text" rows="10" required></textarea></label><label>Target level<select name="target">${["Grades 1–2", "Grades 3–4", "Grades 5–6", "Grades 7–9 (lower secondary)", "Grades 10–11 (CSEC level)"].map(x => opt(x, "Grades 5–6")).join("")}</select></label>`,
+    rubric: `<label>Task title<input name="title" placeholder="e.g. Persuasive letter to the parish council"></label><label>Criteria (one per line)<textarea name="criteria" rows="5" required placeholder="Clear position\nUse of evidence\nOrganisation\nLanguage and mechanics"></textarea></label><label>Levels<select name="levels">${Object.keys(T.LEVEL_SETS).map(x => opt(x, "")).join("")}</select></label>`,
+    tarl: `<label>Domain<select name="domain">${opt("reading", "reading", "Reading")}${opt("maths", "", "Mathematics")}</select></label><p class="src">One learner per line: code or initials, then level (name or number 0–4). Reading: ${T.TARL.reading.join(", ")}. Maths: ${T.TARL.maths.join(", ")}.</p><label>Learners and levels<textarea name="rows" rows="10" required placeholder="AB, Word\nCD, 3\nEF, Letter"></textarea></label>`,
+    comments: `<p class="src">One learner per line: name or initials, area, level (0 = beginning, 1 = developing, 2 = secure, 3 = extending), optional effort note.</p><label>Learners<textarea name="rows" rows="8" required placeholder="Kemar, fractions, 2, works well with a partner\nAaliyah, persuasive writing, 3"></textarea></label><label>Tone<select name="tone">${opt("warm", "warm", "Warm")}${opt("formal", "", "Formal")}</select></label>`,
+    family: `${objSel}<div class="grid3"><label>Topic<input name="topic"></label><label>Your name<input name="teacher" value="${esc(S.get().profile.name || "")}"></label><label>School<input name="school" value="${esc(S.get().profile.school || "")}"></label></div><label>Home activities (one per line, optional)<textarea name="acts" rows="3"></textarea></label><label>Home language to welcome (optional)<input name="language" placeholder="Jamaican Creole, Spanish…"></label>`,
+    cbet: `<div class="grid3"><label class="span2">Unit of competency<input name="unit" placeholder="e.g. Install wiring systems"></label><label>Qualification / level<input name="qualification" placeholder="e.g. NVQ-J / CVQ Level 2 Electrical Installation"></label></div>
+      <label>Elements and performance criteria<textarea name="elements" rows="8" placeholder="Element 1: Prepare for installation\n- Work instructions are obtained and understood\n- Safety requirements are identified\nElement 2: Install wiring\n- Cables are installed to specification"></textarea></label>
+      <p class="src">Copy elements and criteria from the official occupational standard (HEART/NSTA, NTA, TVET Council or CXC CVQ). Lines starting with "-" are criteria.</p>` + `<div class="grid3"><label>Candidate<input name="candidate"></label><label>Assessor<input name="assessor"></label></div><fieldset><legend>Methods</legend><div class="checks">${["Direct observation", "Oral questioning", "Written test", "Product inspection", "Portfolio", "Third-party / supervisor report", "Simulation"].map(m => `<label class="check"><input type="checkbox" name="methods" value="${m}"> ${m}</label>`).join("")}</div></fieldset>`,
+    portfolio: `<div class="grid3"><label class="span2">Unit<input name="unit"></label><label>Candidate<input name="candidate"></label></div><label>Rows<input type="number" name="rows" min="4" max="30" value="10"></label>`,
+    simulation: `<div class="grid3"><label>Occupation<input name="occupation" placeholder="Commercial food preparation cook"></label><label>Minutes<input type="number" name="minutes" value="60"></label><label>Hazards<input name="hazards" placeholder="hot surfaces, knives"></label></div><label>Task<textarea name="task" rows="3" placeholder="A hotel needs a three-course Jamaican lunch for 12 guests…"></textarea></label><label>Setting<input name="setting"></label>`,
+    rpl: `<div class="grid3"><label class="span2">Unit of competency<input name="unit" placeholder="e.g. Install wiring systems"></label><label>Qualification / level<input name="qualification" placeholder="e.g. NVQ-J / CVQ Level 2 Electrical Installation"></label></div>
+      <label>Elements and performance criteria<textarea name="elements" rows="8" placeholder="Element 1: Prepare for installation\n- Work instructions are obtained and understood\n- Safety requirements are identified\nElement 2: Install wiring\n- Cables are installed to specification"></textarea></label>
+      <p class="src">Copy elements and criteria from the official occupational standard (HEART/NSTA, NTA, TVET Council or CXC CVQ). Lines starting with "-" are criteria.</p>`,
+    sba: `<div class="grid3"><label>Candidate<input name="student"></label><label>Subject<input name="subject"></label><label>SBA task<input name="task"></label><label class="span2">AI tool(s) used<input name="tools" placeholder="None, or name the tool"></label></div>
+      <fieldset><legend>What AI was used for</legend><div class="checks">${["Brainstorming ideas", "Finding or explaining sources", "Checking grammar and spelling", "Translating", "Generating text that I then edited", "Data analysis or charts"].map(u => `<label class="check"><input type="checkbox" name="uses" value="${esc(u)}"> ${esc(u)}</label>`).join("")}</div></fieldset>
+      <label>Key prompts<textarea name="prompts" rows="2"></textarea></label><label>What I changed or wrote myself<textarea name="edits" rows="2"></textarea></label>`
+  };
+  const aiBtn = ai && ["leveller", "vocab", "questions"].includes(param) ? `<button class="btn" name="engine" value="ai">Use my AI</button>` : "";
+  const sbaGuide = param === "sba" ? `<section class="card evidence-box"><h2>Conversation guide for teachers</h2><ul>
+    <li>Start from curiosity, not accusation: "Walk me through how you built this section."</li><li>Ask the candidate to explain a key idea or calculation in their own words, and to show drafts or notes.</li>
+    <li>Treat an AI-detector score as one input, never the verdict. CXC's stated position is that AI must be acknowledged and that detection results are not proof on their own.</li>
+    <li>Agree a next step: revise with acknowledgement, add the disclosure, or follow school procedure.</li></ul>
+    <p class="src">Sources: <a href="https://www.cxc.org/download-materials" target="_blank" rel="noopener noreferrer">CXC download materials (SBA AI Disclosure Form, AI FAQs)</a>; <a href="https://www.jamaicaobserver.com/2026/05/11/cxc-reaffirms-stance-responsible-use-ai-school-based-assessments/" target="_blank" rel="noopener noreferrer">Jamaica Observer, 11 May 2026</a>. Always use the official CXC form.</p></section>` : "";
+  const tarlNote = param === "tarl" ? `<section class="card evidence-box"><h2>Why group by level?</h2><p>Teaching at the Right Level (Pratham / J-PAL) assesses each child with a simple oral check, then teaches in groups by learning level rather than grade for part of the day, re-checking every few weeks. Randomised evaluations in several countries found large gains in foundational reading and maths when the approach had clear goals, data use and mentoring.</p><p class="src">Sources: <a href="https://www.povertyactionlab.org/tarl" target="_blank" rel="noopener noreferrer">J-PAL: Teaching at the Right Level</a>; <a href="https://www.teachingattherightlevel.org/" target="_blank" rel="noopener noreferrer">TaRL Africa</a>; <a href="https://pep.moey.gov.jm/wp-content/uploads/2024/08/Multigrade-Manual-Sept2020-3.pdf" target="_blank" rel="noopener noreferrer">MoEY Multigrade Manual</a>.</p></section>` : "";
+  return `<header class="page-head"><div><p class="eyebrow">Teacher Tools · ${esc(t[0])}</p><h1>${esc(t[2])}</h1><p>${esc(t[3])}</p></div><div class="actions"><a class="btn ghost" href="#/tools">All tools</a></div></header>
+  ${tarlNote}<form class="card form" id="tool-${param}">${forms[param] || ""}<p class="note" id="toolErr" role="alert"></p><div class="actions"><button class="btn primary" name="engine" value="local">Create</button>${aiBtn}</div></form>${out}${sbaGuide}`;
+}
+
+async function runTool(id, fd, useAI) {
+  const d = Object.fromEntries(fd.entries()), st = S.get();
+  const obj = st.objectives.find(o => o.id === d.objectiveId);
+  let text = "", html = "", ai = false;
+  if (id === "exit") {
+    text = `Exit ticket${obj ? " — " + obj.text : ""}\n\n` + T.exitTicket(obj?.text, d.style).map((q, i) => `${i + 1}. ${q}\n   ______________________________`).join("\n\n");
+  }
+  if (id === "questions") {
+    if (useAI) { ai = true; text = await callAI(S.getAI(), "You write reading-comprehension questions for Caribbean classrooms. Mix literal, inferential, vocabulary and evaluative questions; include an answer key. Plain text.", `Write ${d.n} questions with answers for this text:\n${d.text}`, { maxTokens: 1500 }); }
+    else text = T.questionsFromText(d.text, Number(d.n)).map((q, i) => `${i + 1}. [${q.type}] ${q.q}\n   Answer: ${q.answer}`).join("\n\n");
+  }
+  if (id === "vocab") {
+    const terms = T.keyTerms(d.text, Number(d.n));
+    if (useAI) { ai = true; text = await callAI(S.getAI(), "You build vocabulary lists for Caribbean learners: child-friendly definition, an example sentence set in the Caribbean, word parts, and where useful a note comparing Jamaican Creole and Standard English usage. Plain text.", `Words: ${terms.join(", ")}\nFrom this text:\n${d.text.slice(0, 3000)}`, { maxTokens: 1800 }); }
+    else text = terms.map((w, i) => `${i + 1}. ${w}\n   Meaning (in our words): ______________\n   In the text: "${(T.sentences(d.text).find(s => s.toLowerCase().includes(w)) || "").slice(0, 160)}"\n   Word parts: ${T.wordParts(w) || "—"}\n   My sentence about home or my community: ______________\n   Creole–English bridge: How would we say this at home? How is it said in Standard English?`).join("\n\n");
+  }
+  if (id === "leveller") {
+    const r = T.readability(d.text); if (!r) throw new Error("Paste a few sentences of text.");
+    html = readabilityCard(r, "Original text");
+    if (useAI) {
+      ai = true;
+      text = await callAI(S.getAI(), "You rewrite texts for Caribbean learners at a target reading level. Keep all key facts and the meaning; use shorter sentences and common words; keep Caribbean names and places. Return only the rewritten text.", `Target: ${d.target}.\nText:\n${d.text}`, { maxTokens: 1800 });
+      const r2 = T.readability(text); if (r2) html += readabilityCard(r2, "Rewritten text") + (r2.band === d.target ? `<p class="verdict">The rewrite measures at the target band.</p>` : `<p class="verdict">The rewrite measures at ${esc(r2.band)}, not ${esc(d.target)}. Edit it further or try again.</p>`);
+    } else {
+      text = "How to bring this text to " + d.target + ":\n" + [r.longSentences.length ? `• Split these ${r.longSentences.length} long sentence(s):\n` + r.longSentences.map(s => "   – " + s).join("\n") : "• Sentence length is fine.", r.hardWords.length ? "• Replace or pre-teach these harder words: " + r.hardWords.join(", ") : "• No long words flagged.", "• Keep one idea per sentence; put key words in bold; add a picture or diagram where possible."].join("\n");
+    }
+  }
+  if (id === "rubric") {
+    const rb = T.buildRubric(d.criteria.split("\n").map(x => x.trim()), T.LEVEL_SETS[d.levels] || Object.values(T.LEVEL_SETS)[0]);
+    html = `<div class="table-wrap"><table><thead><tr><th scope="col">Criterion</th>${rb[0].levels.map(l => `<th scope="col">${esc(l.level)}</th>`).join("")}</tr></thead><tbody>${rb.map(r => `<tr><th scope="row">${esc(r.criterion)}</th>${r.levels.map(l => `<td>${esc(l.descriptor)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    text = (d.title ? d.title + "\n\n" : "") + rb.map(r => r.criterion + "\n" + r.levels.map(l => `  ${l.level}: ${l.descriptor}`).join("\n")).join("\n\n");
+  }
+  if (id === "tarl") {
+    const g = T.tarlGroups(T.parseTarl(d.rows, d.domain), d.domain);
+    html = `<div class="tiers">${g.map(x => `<article class="card tier"><h3>${esc(x.level)}</h3><p><strong>${x.learners.length}</strong> learner(s): ${esc(x.learners.join(", ") || "—")}</p><ul>${x.activities.map(a => `<li>${esc(a)}</li>`).join("")}</ul></article>`).join("")}</div><p class="src">Re-check every 2–4 weeks and move children up as soon as they are ready.</p>`;
+    text = g.map(x => `${x.level} (${x.learners.length}): ${x.learners.join(", ") || "—"}\n` + x.activities.map(a => "  • " + a).join("\n")).join("\n\n");
+  }
+  if (id === "comments") {
+    text = d.rows.split(/\r?\n/).filter(l => l.trim()).map(l => { const [name, area, level, ...rest] = l.split(",").map(x => x.trim()); return `${name}: ${T.reportComment({ name, area, level: Number(level) || 0, effort: rest.join(", "), tone: d.tone })}`; }).join("\n\n");
+  }
+  if (id === "family") {
+    text = T.familyLetter({ teacher: d.teacher, school: d.school, topic: d.topic || obj?.strand || "", objective: obj?.text || "", activities: (d.acts || "").split("\n").map(x => x.trim()).filter(Boolean), language: d.language });
+    const r = T.readability(text); if (r) html = readabilityCard(r, "Letter readability");
+  }
+  if (id === "cbet") text = T.assessorChecklist({ ...d, elements: T.parseUnit(d.elements), methods: fd.getAll("methods") });
+  if (id === "portfolio") text = T.portfolioLog({ candidate: d.candidate, unit: d.unit, rows: Number(d.rows) || 10 });
+  if (id === "simulation") text = T.workplaceSimulation({ ...d, minutes: Number(d.minutes) || 60 });
+  if (id === "rpl") text = (d.unit ? d.unit + "\n" : "") + T.rplSelfCheck(T.parseUnit(d.elements));
+  if (id === "sba") {
+    text = T.aiDisclosure({ ...d, uses: fd.getAll("uses") }) + "\n\n— DRAFTS AND PROCESS LOG —\nDate | What I worked on | Sources / AI used | Teacher initials\n" + Array(6).fill("_____ | ______________________ | ______________ | ____").join("\n");
+  }
+  toolOut = { id, text, html, ai };
+}
+
+function readabilityCard(r, label) {
+  return `<div class="read-card"><h3>${esc(label)}</h3><p><strong>${esc(r.band)}</strong> · Flesch–Kincaid grade ${r.grade} · reading ease ${r.ease} · ${r.words} words · ${r.wordsPerSentence} words per sentence</p>${r.hardWords.length ? `<p class="src">Harder words: ${esc(r.hardWords.slice(0, 20).join(", "))}</p>` : ""}</div>`;
+}
+
+/* ----- Evidence Hub ----- */
+let evFilter = { q: "", cat: "", level: "" };
+function srcList(sources = []) {
+  return `<ul class="sources">${sources.map(x => `<li>${esc([x.author, x.year && "(" + x.year + ")"].filter(Boolean).join(" "))} ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>` : esc(x.title)}</li>`).join("")}</ul>`;
+}
+function evidence(param) {
+  if (param) {
+    const st = STRATEGIES.find(x => x.id === param); if (!st) return notFound();
+    return `<header class="page-head"><div><p class="eyebrow">Evidence Hub · ${esc(st.category)}</p><h1>${esc(st.name)}</h1><p class="lede-sm">${esc(st.summary)}</p>
+    <div class="obj-meta">${(st.levels || []).map(l => `<span>${esc(l)}</span>`).join("")}</div></div>
+    <div class="actions"><a class="btn ghost" href="#/evidence">All strategies</a></div></header>
+    <div class="two"><section class="card"><h2>How to do it</h2><ol>${(st.steps || []).map(x => `<li>${esc(x)}</li>`).join("")}</ol></section>
+    <section class="card"><h2>With few resources or a large class</h2><p>${esc(st.lowResource || "")}</p><h2>In a Caribbean classroom</h2><p>${esc(st.caribbeanExample || "")}</p></section></div>
+    <section class="card evidence-box"><h2>What the evidence says</h2><p>${esc(st.evidence || "")}</p><h3>Sources</h3>${srcList(st.sources)}</section>`;
+  }
+  const q = evFilter.q.toLowerCase();
+  const cats = [...new Set(STRATEGIES.map(s => s.category))].sort();
+  const list = STRATEGIES.filter(s => (!evFilter.cat || s.category === evFilter.cat) && (!evFilter.level || (s.levels || []).includes(evFilter.level)) &&
+    (!q || [s.name, s.summary, (s.bestFor || []).join(" "), s.category].join(" ").toLowerCase().includes(q)));
+  return `<header class="page-head"><div><p class="eyebrow">Evidence Hub · ${STRATEGIES.length} research-based strategies · checked ${esc(accStrat)}</p><h1>Evidence Hub</h1>
+  <p>Teaching strategies with step-by-step classroom moves, low-resource versions, Caribbean examples and the evidence behind them. The lesson planner draws on these automatically.</p></div></header>
+  <form class="filters" id="evFilters" role="search">
+    <label>Category<select name="cat"><option value="">All</option>${cats.map(c => opt(c, evFilter.cat)).join("")}</select></label>
+    <label>Level<select name="level"><option value="">All</option>${E.LEVELS.map(l => opt(l, evFilter.level)).join("")}</select></label>
+    <label class="grow">Search<input name="q" type="search" value="${esc(evFilter.q)}" placeholder="feedback, fractions, vocabulary…"></label></form>
+  <p class="count">${list.length} strateg${list.length === 1 ? "y" : "ies"}</p>
+  <div class="ev-grid">${list.map(s => `<a class="card ev" href="#/evidence/${esc(s.id)}"><span class="pill">${esc(s.category)}</span><h2>${esc(s.name)}</h2><p>${esc(s.summary)}</p><span class="src">${esc(E.cite(s.sources))}</span></a>`).join("") || `<p class="empty">No strategies match.</p>`}</div>`;
+}
+
+/* ----- Curriculum Atlas ----- */
+function atlas(param) {
+  const js = ATLAS.jurisdictions || [];
+  if (!js.length) return `<section class="card"><h1>Curriculum Atlas</h1><p>The atlas has not been loaded.</p></section>`;
+  const cur = js.find(j => j.id === param) || js.find(j => j.id === "JM") || js[0];
+  const data = EDUDATA.filter(d => d.jurisdiction === cur.id || (cur.id === "CXC" && /regional|caribbean|cxc/i.test(d.jurisdiction)));
+  const item = x => `<li><strong>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name || x.what)}</a>` : esc(x.name || x.what)}</strong>${x.grade ? ` · ${esc(x.grade)}` : ""}${x.levels ? ` · ${esc(x.levels)}` : ""}${x.year ? ` · ${esc(x.year)}` : ""}<br>${esc(x.what && x.name ? x.what : x.notes || x.subjects || "")}${x.notes && x.subjects ? `<br><span class="src">Subjects: ${esc(x.subjects)}</span>` : ""}${x.source ? `<br><span class="src">Source: ${esc(x.source)}</span>` : ""}</li>`;
+  return `<header class="page-head"><div><p class="eyebrow">Curriculum Atlas · researched ${esc(ATLAS.accessed || "")}</p><h1>${esc(cur.name)}</h1>
+  <p>Official frameworks, national assessments and recent reforms, with links to the source documents. Use these to find and verify the objectives you add to <a href="#/curriculum">My Objectives</a>.</p></div></header>
+  <nav class="atlas-tabs" aria-label="Jurisdictions">${js.map(j => `<a href="#/atlas/${esc(j.id)}" ${j.id === cur.id ? 'aria-current="page"' : ""}>${esc(j.name)}</a>`).join("")}</nav>
+  <div class="two"><section class="card"><h2>School system</h2><p>${esc(cur.structure || "")}</p>${cur.ministry?.name ? `<p>Ministry: ${cur.ministry.url ? `<a href="${esc(cur.ministry.url)}" target="_blank" rel="noopener noreferrer">${esc(cur.ministry.name)}</a>` : esc(cur.ministry.name)}</p>` : ""}${cur.languages ? `<h3>Language</h3><p>${esc(cur.languages)}</p>` : ""}</section>
+  <section class="card principle"><h2>Using LearningOS here</h2><ul>${(cur.teacherTips || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul></section></div>
+  ${cur.frameworks?.length ? `<section class="card"><h2>Curriculum frameworks</h2><ul class="atlas-list">${cur.frameworks.map(item).join("")}</ul></section>` : ""}
+  ${cur.assessments?.length ? `<section class="card"><h2>National and regional assessments</h2><ul class="atlas-list">${cur.assessments.map(item).join("")}</ul></section>` : ""}
+  ${cur.reforms?.length ? `<section class="card"><h2>Recent reforms and policy</h2><ul class="atlas-list">${cur.reforms.map(item).join("")}</ul></section>` : ""}
+  ${data.length ? `<section class="card"><h2>Education data snapshot</h2><div class="table-wrap"><table><thead><tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Year</th><th scope="col">Source</th></tr></thead><tbody>${data.map(d => `<tr><th scope="row">${esc(d.indicator)}</th><td>${esc(d.value)}</td><td>${esc(d.year)}</td><td>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.source)}</a>` : esc(d.source)}${d.caveat ? `<br><span class="src">${esc(d.caveat)}</span>` : ""}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  ${cur.id === "CXC" || !ATLAS.regional?.length ? "" : `<section class="card"><h2>Regional examinations (CXC)</h2><ul class="atlas-list">${ATLAS.regional.map(item).join("")}</ul></section>`}`;
+}
+
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { home, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings, about };
+const ROUTES = { home, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings, about };
 
 function route() {
   const [path, qs] = (location.hash.slice(2) || "home").split("?");
@@ -604,7 +892,14 @@ document.addEventListener("submit", async e => {
   e.preventDefault();
   const fd = new FormData(f), st = S.get(), data = Object.fromEntries(fd.entries());
 
-  if (f.id === "curFilters") return;
+  if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters"].includes(f.id)) return;
+  if (f.id.startsWith("tool-")) {
+    const id = f.id.slice(5), useAI = e.submitter?.value === "ai";
+    if (useAI) busy(true, "Working with your AI…");
+    try { await runTool(id, fd, useAI); route(); $("#toolOut")?.scrollIntoView({ behavior: "smooth" }); say("Done. Review and edit before use."); }
+    catch (err) { const el = $("#toolErr"); if (el) el.textContent = err.message; }
+    busy(false); return;
+  }
   if (f.id === "objForm") {
     if (data.status === "verified" && (!data.source.trim() || !data.page.trim() || !data.reviewer.trim())) {
       $("#objErr").textContent = "To mark this verified, record the source document, page and who checked it."; return;
@@ -743,6 +1038,10 @@ function busy(on, msg) { const b = $("#busy"); b.hidden = !on; if (on) b.querySe
 document.addEventListener("change", e => {
   const f = e.target.form;
   if (f?.id === "curFilters") { curFilter = Object.fromEntries(new FormData(f).entries()); route(); }
+  if (f?.id === "evFilters" && e.target.name !== "q") { evFilter = { ...evFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
+  if (f?.id === "tvetFilters" && e.target.name !== "q") { tvetFilter = { ...tvetFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
+  if (f?.id === "exFilters" && e.target.name !== "q") { exFilter = { ...exFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
+  if (f?.id === "libFilters" && e.target.name !== "q") { libFilter = { ...libFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
   if (e.target.id === "restoreFile" && e.target.files[0]) {
     e.target.files[0].text().then(t => { try { S.importAll(t); applyPrefs(); say("Backup restored."); route(); } catch (err) { say("Could not restore: " + err.message); } });
   }
@@ -752,6 +1051,10 @@ let searchT;
 document.addEventListener("input", e => {
   const t = e.target;
   if (t.form?.id === "curFilters" && t.name === "q") { clearTimeout(searchT); searchT = setTimeout(() => { curFilter.q = t.value; route(); const i = $("#curFilters input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350); }
+  if (["evFilters", "libFilters", "tvetFilters", "exFilters"].includes(t.form?.id) && t.name === "q") {
+    clearTimeout(searchT); const fid = t.form.id;
+    searchT = setTimeout(() => { ({ evFilters: evFilter, libFilters: libFilter, tvetFilters: tvetFilter, exFilters: exFilter })[fid].q = t.value; route(); const i = $("#" + fid + " input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350);
+  }
   if (t.dataset.sec) { // autosave lesson sections
     const l = S.get().lessons.find(x => x.id === t.dataset.id);
     if (l) { l.sections[t.dataset.sec].text = t.value; l.updated = new Date().toISOString(); S.save(); }
@@ -765,6 +1068,8 @@ document.addEventListener("click", async e => {
   const find = (list) => st[list].find(x => x.id === id);
   switch (act) {
     case "print": window.print(); break;
+    case "toolCopy": navigator.clipboard?.writeText($("#toolText").value).then(() => say("Copied."), () => say("Select the text and copy it.")); break;
+    case "toolDocx": { const v = $("#toolText").value; download(slug(b.dataset.name) + ".docx", buildDocx([{ h: 1, text: b.dataset.name }, ...v.split(/\n{2,}/).map(p => ({ p }))])); break; }
     case "delObj": if (confirm("Delete this objective? Lessons that used it keep their own copy.")) { S.remove("objectives", id); route(); say("Objective deleted."); } break;
     case "delLesson": if (confirm("Delete this lesson plan and all its versions?")) { S.remove("lessons", id); route(); say("Lesson deleted."); } break;
     case "delAssess": if (confirm("Delete this assessment and its results?")) { S.remove("assessments", id); delete st.analyses[id]; S.save(); route(); } break;
