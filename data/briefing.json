@@ -1,6 +1,399 @@
 {
- "updated": "",
- "edition": "",
- "sections": [],
- "digest": []
+ "updated": "2026-12-08T12:36:51.873Z",
+ "edition": "2026-12-08",
+ "nextUpdate": "2026-12-10",
+ "digest": [
+  "60 education stories from the past 10 days across 4 areas.",
+  "Caribbean higher education: 15 stories; latest from Jamaica Gleaner.",
+  "Caribbean schools: 15 stories; latest from Jamaica Gleaner.",
+  "TVET and skills: 15 stories; latest from Guyana Chronicle.",
+  "Global higher education: 15 stories; latest from Times Higher Education."
+ ],
+ "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
+ "sections": [
+  {
+   "name": "Caribbean higher education",
+   "items": [
+    {
+     "title": "Clear policies needed for police body cameras, say experts",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSm14S1VuS1EwbnZQOERxTFhPVm5scUk4NUd3V2xrc3lEMk1KMkJrazJXZTJGaGZXYWxIWHU4d0VBVW01WnZnNzZHWUZ6OUhGTlpGVTgtWlVrdVlPemZBX0lNeEZsdDN1WFpjRHpQYmRJVndJNUJBRDFxa09VamVBOGVqRkhqTFhDVlkwNWUxQmEyR3BNWWVadnlxdnBKTkx6dFdFNQ?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Higher education enrolment in Latin America and the Caribbean more than doubled in 20 years, but graduation gaps and inequalities remain",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHZOdmU2Vk13RzVSbUFYTTl6WDJFREpIeHhGeGJ6UVVnOG9Eb291WXEweDZxSUxqeXBOZkZMY0NTRS1uRC1mbFVaWGFVdHk5cndIWjhGakY1ZXhNMldWcmRvN2J0cDl3OEFjVUxmeUt0M2x3SEtEQ3BadFhfVUxPM0RaVmhBaGNTSk1USUFOajBLYVpQUEN5VklHUkJoR21fQVBjY1hrbG1STThvZ2MtR3p6YTFPRVc5MWhVa29lSkgzRWhWdUtkOTVnWlhZbnV4Y2sxdw?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "US and Trinidad strengthen cybersecurity cooperation through military exchange",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbG9ubnNHd1RUS2xrSnU4LTgwTTRvZTlFR2tMTjg0Mk5hRkI4RTdEdV9hSTRXSDJLT3VSWnZaZXUtd21hWl9zSGszSEJRYWVlS2tsWTRWemhIY182S1NVa1JHQzRXTG9NaDVycFZxanBUYU04UFBaaDg2LWxpZ0ZuSks3TTc4Z0tFTndNOGRoRi0tVlprdkNDeE9JZ0Z5VUZUUHJVZ0cwVS1kRmo2THJKQU96cmtoRl92azhFNnNfQjZSdw?oc=5",
+     "source": "Caribbean National Weekly",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Fraser-Pryce and Farah named ambassadors for Beijing 2027",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZMlZXUlA4UU5iczk1WlJqTjhzaFBRX3lvajlPZUE2WUx0TXZVN0t0UXZscllRWERZSXFDOGdoTUhaX1M5NkNyMm1KbkRsRWZ5OURZa2Z1Wko1RHhibmRRN2tHNUFqb2kwT2FTSlZGLTE2VENOZENqRVlOMmFiTGM?oc=5",
+     "source": "Caribbean Life News",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Honey smuggling sparks fears for Jamaica’s bee industry",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODFuQjhnS0toTmZkLXVGZjdVR3FJZGRNRFJIZjdnWEdER3VUM3pCUmQzeDI0WGJGNDJSWGdWZ1I2LVhoUGI0ZktHMjdHeVVFZVlZREFVYjNRRU5kUUN2QVUzbjc2VHlSV1BBNzExTzVhR0ZBd0loYXhzem9SZ21ZVDhpaFBkMzM0bUNaelM1XzM2SU1uLUVRSGJ4bmVXVGRT?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Are universities ready for the age of artificial intelligence?",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "UWI student takes boys’ education plan to Caribbean ministers",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzZRZ1dVRGR0TnZ1LV9RTDBleHdTVFJDaGxIU3dvdC1HTlB1WGtzOGl6T3RYWmxyb2tvNVAyNnJCRm53ZEdVOGVaYzVsbDBIaVhoV1pIRGZhMm1wSFJnYzhTcGdYUnlwSFVKX2FEZDd6Y0U0V3VGRTZxeWtxakRtQmkxcUg1LTRkZGNmTVN4Z0ZsVFJlNWUxRF94ZnhsUXJUc2Jud3BFOVFodw?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Beaubrun urges support for UWI Mona’s restoration",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazlCZzh1OTVCX1hEZnhkc1lzcjVxbF9ZMC1iX1Q1NmVNS3VBTlRaTGpEdW91am93T3ZhQXBSOGNld3RhU1NudW5TdF8wUzBlcENJTnZVVFYtS0R5MUdyUlFIbnpFMTJwei03Q0FkaUVlMzN6T0V2dlJyNU9CQWJ5RURVMngtQzFLMjJWMGE5NlBsUQ?oc=5",
+     "source": "Jamaica Observer",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "UTech president urges Jamaica to invest in homegrown scientific talent",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmExVXRNYmVhUlNPczRKNzZhenc3VDdDb1BadXhYSnlMTUJxY21ycnFQYUlheFRnVTBHczB5YjBiVVNzQ1JQSU9Ba3hjT2pZcERETVVKV0V4UHl6OURwLS05c0tfUGU0cjAzTUhsT1ZrZGFEVzZ3VWpjM2l4alFSM1lMemctMWhET25OcEIwbG5FX3JjLTBPbkowNXhNM0FJNU5PZ09fb0gzZDBVTGUySlZ5Yw?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Revamped UWI inspired for JWPL challenge",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmJRYzVHVzZSYkxCQ0E0OEU2UmtlUHBONUVSTXJ6STEweE1uNjI2UmI4SFFPcVNNSTJ1V0M0aHpQT2ZNWGhHQ2pXcElkX0h2ZS1VbkJfOWtQWlIzSWMyQkZjRlRWVmZCR1FvWDh5aTgtTTNDMWFYRVRWUXp3ZHFrS01sdElzWG1oYUllWF9UWnQ?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Caribbean ministers sign declaration on boys’ education",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZF9wMUlUTjBBMktfY1BlZklHSjVPTm9ma19VUDJ6NWNHNEpMNlZjci1ZeVIwXy10WjFzdVZkdThQenlMWGlteU96dzJCaW5fVWd0UGNZV2dzUjNsejZ6d09MRTdnVHV4bW9Idk14NXJxM1N3SWU5RTRDdzVwbExRdzA4N2p5RGhfZlhQVXZLMjdJQUZ5Y2J3dnFYcENQVWVuMmc?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "UWI warns public of unauthorised website replicating official platform",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1ZnenJHcHdJTlBHWHN0SjNMTTcycm5raGRHWjdyY0NfTklVclJ3XzdMcENMamFIdmxyT3R4RzhWcEQzOWI4QXVlaENHVWNXcGVXdms1SzZLNUk2ZWYxQ1JqUnNrNHpzR0w0WmxfT0k4UFJmN1l6WmVLNnAyei1lVG1lakF0Qy1OYnNnelI3QU1kbkkyRmFmZDRPMUJybkpYcWkwZFFUZnVRVXJ2elhEb3lGWi1ORXM?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "New public hospital opens in major triumph over violent gangs",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1pXUXlVWGlYNEp6dDNXdXZYMlZzWkN5T0twVnQxdkNGcERSSkFFcXBsa2FUelFsdl9nMkROaFV5cFR4dEx4S25OVjVIbWdNVm8xVWhBcmo0Uml2eTRzTThoS1Q2U0U5VDZ1Ul81UE83cVFXVWhpN0RNYWVLSG5KSFpySVJOSlVpaVlQd3pPNWxNRjktMzQ5cHhsYUMwMG1QMF9RZ183OUhxcVBN?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Government to investigate declining male enrolment in tertiary education",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTdVZHNkUjZHRXNfSUZfQlZGRldyNnk2Vl95MExlUTFUV1ktbnhEODhRN29zOG0xV2dEUFhqaGhuUVB4aFpXcEh3YndReDZFY2szTnN1c0JfZlB2ZzluMjJhaU03MXc3MjI2TnF6M2JEeTBrN0NMX3paQ0FXdmJFZ0pKRVJfYzVldkZDM3J4MERHTGRFalduT0V1NVJXTUNZSUlmZkRoekxyaGhvTHU3T21WcS0wUTQ3bVRTdFNaMHRWbExW?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Line-ups Jamaica vs Canada: team news and injuries | Women's WCQ CONCACAF",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FMGpTODlPREV2RHM1cmQ0OXdqYW5wRnhjN2Ezek52cTJTeDZ0b2g4cmVObGZ1NHlfNHdlNnhIdmxiQU4zdURwWGhLdzJQc3BoSWQ5Zlh3?oc=5",
+     "source": "懂球帝",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "name": "Caribbean schools",
+   "items": [
+    {
+     "title": "PALS showcases peace-building initiative",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHowaWViZ0gwVW9jb2FqbTNKYjJxUldkQTNiNXJsWGNvVjhGdHI1SzFrU0t5SDR5Z3BKb0I4empIdzhRRV9PSkUtWGtOOE9JeU5jM0hTa0RpVURqbncwYXZyaVFSMTh6ZkZWdlhqU240Z3dOYThLV3BGVGhFYVRmLWcwQ3NuWjNhbENfT3pKeHljUk0?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Ruthlyn James | A dollar for my rights",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczR1SlhHSEhaTWo2YkphUFlXU3BrVGtKUUZuRlZQWlJtTTR5X0NjTHdFN2xSVFpPbmxtQl95WFpGdUpZZjVOSS1ZeWlZR3JzeEpBM2FHb19sRUNneG1SbXRUUUNlLVRzNDhXbFRYT055RDJVT29zVkI2T1pFdmJqM2Q0X1ZBbmhXM0JNNVZB?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "NPSC exceeds parent-engagement target",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjRiUFFOVmhhdUNzaURBQ0U0LUR2cXo2QlBHbHJVWnllbEUtTHduQnNvVFhBVVoyeGNiWE5Tek9iVEhEbWlhcExVeThSbmlMZ3lTWFZybDJ0clZ6dXdJWnNuOG8yYTF5b1JqaXItVTYzWHlzUDJJem1KSklmZnhsQ3FaNFNqeXJuX2p4ZkNtaw?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "US military launches another boat strike in Caribbean Sea, killing two",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVDVm12Nmwta0hvXzJGSE80dVJXTVVnLTY3dkRGbE1Ra25kWE1TdXdTeUdRVWdPRGdqZm1NcENiSGVWUGpydU9kUG95V2RmY0FsRHcyQVNsYy1naVRpNFRkRkl1VmhKZlRiRVRKbDFMTU52amVTdzVBc0tLWXA1WVlhVXVGN1dzb2x6WEVHSi04VWtEU3ZJakR3UW9HSWNBVF9LSEZmQzlHNlY3VGFJ0gG0AUFVX3lxTE5WcExaalVwcHc0dmtLNzdZT3pMN0pHREFVLXRzYUVhQzNXRGtOUmQ5TlU2VGc0NUR3aWVJaUxGSklseFJMRW9pUXRqZlh3Nk5xRE9pWTFDakxXYWdIdjZoM3BiUHhFTFRROGtBcGhyNWVCMXZlaEcwbGs5WFRUbS1BSUk1N3NrMFVRS1dyX3lqMVFBZlBDTWt3bFZVcFNRRU40YkVnNjF5MDlpRDh4RUQ3WkdGNw?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "U.S. military destroys alleged drug boat in Caribbean Sea, killing 2 people",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlNnaXN1ZEhnaXBsSWZ5TFJuZ2k2Ni1NVzBjWWs3RTRRRXF5UHp4T29OSzQzWENEY3FaU2hsdE1wa0xVWmV3QVNKZkNFOUJUa3AyeU9iWC03ZnFiNUNRTWNiQ2NZZ05rTlhvTzlBOVBPYk9EaUZEWmtYeDBrUXZmbzNYeFZ0UHlJYzREMkljWmtPZFQtU3JkOFpR?oc=5",
+     "source": "CBS News",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "US military kills 2 in strike on alleged drug smuggling boat in Caribbean",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObmJ4N3RQay1famlsV0VFR2hCcWZzdUpqZVdGeGFDQ2s2NUgtVGhxa3VjaHd1MlRxVWFITE5KQjFxU0l5QmU0dVhKaUVrTHBrUXdaWXphYmZQOFhlR3FrOEdmVW0wNEYzR0EtSG90b1U0T1A3SGExOVFMOFp2Z2JleENTONIBgwFBVV95cUxQdUhuLU5FWERpUkhaTGhqZXhIajB0R2U4N1o0ZnBrRW96U2U1RDR2NzczRWtlRmZ5aHV0bFhSNUxLUm9rb3VPYTJRTTMxOU5tU3VoV3lDSlh6dUdYcVlfbC1tR3l2WmNkUFlxTFVuMjdGOHh2M1J1UTQ4Vm1qNnZWcFhsdw?oc=5",
+     "source": "DW.com",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Trinidad considers placing underperforming schools under religious management",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjdPTkdCTlVvbVNGLVpZQm9HNFA1UzFKazU4Wjk0U2JaWGtRQnhpMlVvMDZXQVZrTVJCNDRjRk1ISlRadGhZTXhhSndGTW8xLW8xRDkwZzlOZ0FHeUpwaXoxZXRzYTY5bEYySTZxaVhXbDA3VmhoeUtKZ3pMUW9IM2kzWnpuNkNWS0pKNlIwekR4cjd5UzVIelI5MkZIWFNobmNlYklNNUI4TFlWX2VpeW9QTXRwalBvY2lDeWhRcVk?oc=5",
+     "source": "Caribbean National Weekly",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGljSnMycnN2aURPWVZjZnJjYXNIOEI5eDFuc3ZFckdMLVdodHpyY2ZJRTFqaXkyeVhVYldjQkxmb3d0SG1WM1poYU92OGxVREZNVE11bVAtdUt2R21Sc0tmQVFvX2RwY3FuSlVsR3NnRmlvQ1JfTFFEUXpsbjI4bzVLUmdOV1l3WWJ6V25oVlRsb2Z4RHdRQlB1djlveVlYM20yZnY3enJDYk9EUHZSZEUxT2YtQdIBtgFBVV95cUxOaUpYbS1IUzZMbndEem1FSjdGTTdEUXJ2SlJEQzZtV3JIdG9XbnVkTEtFZkQyMlNJelRUelBZdm1uLVI2QWF5dFRHX094RTFPc2lBRzE3OWg3VzEzbjNPaktHbGJkOVZZT1UzV0ttV25SYlo4bElfQzFuNE1mSE5SOGlMMUpLanFpSkdORGZrNHNBR3lmeVBiZEdRNzVPM1hURjF5b1NHMWRXVl9hdlhvRzc1OTVtZw?oc=5",
+     "source": "South China Morning Post",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "US strike on boat in Caribbean Sea kills two, military says",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92clNGOUxBRWlLZEZNWXhNTDBNVGRzZ3daWG1Ed3doWWQtUzZSTjIzTTlPVW1VNXlLTzNxanBfWjFCZ0pqMWpWcEZjRXdOVlY0QlRF?oc=5",
+     "source": "سانا",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "We Asked 4 Travel Pros for the Best Caribbean Cruise—and One Cruise Line Kept Coming Up",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHB5TTZkUFZVek9KckJINWZxejVzWmdOeUJhQll6c2JILVlJdzlWVEI5NWNnQVpwN05QQTJjQ0RqZnhLbG9aRWZrcVlHWHF4NE9ZeHBjNnJpWWluNEY3Wk0ySEZWXzJ0dlIxUTRRM05rWGtTOGJiODBtb0dRNlQ1MDVJUldoanp2RXhfY1BWQXZpbmlOUHFjV0N6UWo?oc=5",
+     "source": "Travel + Leisure",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Two Jamaicans charged following drug bust at sea in Cayman Islands",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnNGSWZzWnVHSDBpNElweFVDZjd1cVBTM1U0d3ZkVG5rQVRlV0dhY2FYUXFDcmM0OVBXVzh6NHRTRWEyMGJQSVN5dHlIaHJaN29sN3FtN2lzaGJDUGc4aTljRkJBc3IwTVBBX2tiaHl6V2IyWGhpSHVTcjBodThHWUtOc2tpYVl3ZTlBeDZwb3otbXhfMWlEX0hJQ2Y4TkJxZ0llbWstdGpLZDhfY09UQ0F3?oc=5",
+     "source": "Caribbean National Weekly",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Margaritaville at Sea to offer limited-edition Caribbean-inspired Teeling Whiskey across fleet",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVJSc29LOFVtRHFHVG5KWmZ2a0MxNXBSaldkMDF2WWlGclFVbEE1ZE9SbzJERlhXMDRvMGVreUNheVcwbThjTzJuRXpIdTNwcU9qYlI5UXllREkwMTc3MHRVWlhXdER0LWN2YklnRmNkQUlzQkVQSGVGbHN3WHJfNFpLV01MZVpXcDhHbmRYU1BTd0hzU2xKTmlaWVpJUXBJOVNOcUtoLTJGdGdXVzFkUWh1czVvM2dsMnZ6eFVmTXhwcWpJNjdWLXMxX1dvZEU?oc=5",
+     "source": "Cruise & Ferry Review",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "US reports two killed in Caribbean Sea boat strike — The Independent",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVZmdjBPblh4QU5fUFBPclRETnh1MWlNb3FTdGMxZlEtdlJPOWFnZXhySlh3ZzlNbkNIRzRMR2VqOTNFRFNuc29Wb191UTdiaWplRWpEN2tGRnpaT3l5aFpJTzZGd190N1ZReldzOEZZY2FNWUlVWFU2TGJUUmJrc0pyMWhua0R6R2dsN1RFbXFDcElLbldJSDhkWk9ubHlrMVdKYWs4czh5cnM3TkR1TFdpQVhzTHBRQnc?oc=5",
+     "source": "UA.NEWS",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "U.S. military strike kills 2 'narco-terrorists' in Caribbean Sea",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVY5OC1ocTlYZENKSzNnZF81Y3VxYUMwd1Y3bzREWm80WXpEWUJIVmtzOTRoeEtTeEVNUmYxamR3MV9QcHZJUEFrODh5dnhubWRHRDY3Zlp2M0FLOF9UVVVKNGdFR211blE4QXRYbFJHUnRUYnRfSk90bU0teV95UVBRTnM1U3VELWNCZ0Z4Ylk4MnBqcmFPYVFoaHJpVmJQaGhhc1JISmI1QXRzc29IVE9n0gG3AUFVX3lxTFBnSTNldUQwWVpGMVktMTlSQk94TWsyZ1JvcnFUU0VWR29CM1VIUTQ1VzVRemlaUnNacnFKSy1wZUhpSE9OSUg2NWJpeFBQQ1hUNUQ1dkZwYkR3Y2pydFJFTUM5OF9xT3lDMUNyUnczRU1hRTFtb3RYdDNZbE1zZ0tHM2JiaHF2TmYtMHhkS2lmbjN2d04zWXluVU9lSDN5NnZRTHNHREVJNDFpN3dXZGpnUS1kY0FNUQ?oc=5",
+     "source": "upi",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkZaa19JXzlnckQ2TXpWa2RyYUtuQXJMQVA5MEFmZHFseUk1NzJ0VXVKMmlfZkdqenk3N29LR01ya0dnWkQ3Z0VER2hZWjZlYVNhbzVZeFpWOGRUZmNQckQtZGxyX3dyWjN1SHp4aThla1JCZkhXc0FIX0JpNXVFelpTVDZKZG1jNXJKeGxqMDI3NVBjWlE0NFZOU0RwQ3BhOS04enRZR095YWlwTXNYUkx3?oc=5",
+     "source": "NBC News",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "name": "TVET and skills",
+   "items": [
+    {
+     "title": "Bina Hill Institute promotes tourism opportunities for hinterland youth",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVNMLUQzalozZzBXZlREV3NjbDdLT2hES2Z0SUx2d29oNFl2SGZURDVRNDZMbWhaYmJaUURiQUR6OVVKelpyTFEtb0ZmNGdpWGluaFIweFV2b0dxb0tnbDFGcG5JY0c1YTUzSi16eWw2N3JqeklHRlktdEQtek83S28yd2I0clNXZVlCdXBxdGh6STU3bExJU0RoUWx6X1kycDJ2eWk4cGFVOTBZSTMxbg?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Banking on our youth",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMDhOaERtRC1NSDVpOFhmaEdxLWota1U2em9MLXhBdE9Cb3R1ZGo0ZlhGX1VQN3dWQ3pRRHY0TUN3bGNubi1SSUNUTGxmb1hKRlRmY0lraXdGbUg3LUE3YnZCVFFNZzZCRXVfSVRnalEzc3g0cTlabGFiTW1QY2FueFYwZw?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "AI opens door for Jamaica to compete for higher-value jobs, forum hears",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3lfa1pYX2djcm40d01GVURjcHIxelNMMmdjbHhqOVMyamVJUGctM2NKUTNBS0R4LS1IZ3pvdmpRcW5SWmVMVFFOUjNtMlNqbGJ0OTJPU0xMOGFRbHpfVGhXN0pWU0U0UVltRUh3U1Vqd3A4ZzB3M1NyR1VOdV9NS2dSYm9keVlvRW85bGFQWnFKSkQ0Qk9JWVBfUjVNN0ZiTDNUVDdJUktndm51?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "President Ali launches scout group to build discipline, leadership among young people",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTk1uSzdkcXJuUXdpRUdnclNPOFp1ekJ3aUp6YlZ2SWlmVENybTgyQldEeUx2QlNublNCYWZweWRxQnRRRmUyMGNpemE4U3pSWFdCX1pLOG1kdmV2VVFvUTNyaFNXX085M1ctYmZON0RDTVdpc19EQW9yZGZCWERrcS1rd1FtazJUUzI2QzRyeXFXXzlNb2M5YnctWm1JTVlsUWpDX0ZNMlZQak9lRlZ3ZlhvRFVMc1FSQmdfbTdOOXlkQQ?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Jamaica – Cuthbert-Flynn Calls for Earlier Intervention In Caribbean Crime Fight",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHl1bnR0S3MwUFg3NkkxcFFPUms3VTltWXphRnVISFRlLWJ3S1FTSXctM2dOYlNoUWdLaDd0ZDU3VFN0REZ6Qng2bHBldzk3VGY3cFlzS0FwckhrS1QwdnRXUFo4emdxUTFDNWJvZVNzRDJXdnhKNXRJWmpoRDJ3SlBtcThGeGdLbUhuSl8xS3hVdk1PT2VuSGQ4NU5OdnlVR2tKZWpR?oc=5",
+     "source": "NY Carib News",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "ITA Urges Driving Schools, Instructors To Include Training For Motorcyclists",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjlIY0RNSFFIeWIxSEF1YmZEblc5dHhmT3l4a3VPTVFCZ3FxaVByVEVicG5yLXFtaHI5aV9MZ0dPc05TTkUwMXRxY0ZMWXZYeUcwR3UxM2VEMndiRmpvNExheFBhcDJsaHJGR0RnR2NvR2c0RmRxbkVNNE0yQ2FJdUs4d2FoOUpqa213bkRIeEljdDVHU3N1MV9ESGFuOHhKSTNZblF3U1hMNlhVb3BjcG1BbVlNZzA?oc=5",
+     "source": "Radio Jamaica News Online",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Jamaica to open first performing arts high school next September",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmJtMHk3UncySzc3Q3hSXzdWZ3VBZzl4Z0J5VlJzUEVTMF82R3BJcEFMd3JNRk15M3lNRUxWNjJqVkM1NVhmbDB3VXFPSmNXcTZBaHdOclNvNG0zd0JXVUs4bm5uT0VrTnRTTGhNeHhIcG40bUgtYkxheGlGOTVKZV8wdmhHSjRMRmpKNmNKUWMzMVJMcEJjd1lqTQ?oc=5",
+     "source": "nationwideradiojm.com",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Heerah warns against leaving youth development gap",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTh6OG5aY1Vtc2ZRckpEZ1pyWDVPNlQtYmhRVEp6dHk3eXNyd0J4eWVFSTBLXzFMNVpzWk1fRXNEUXRlejIxdHQ0b3FqeUFEWERhMllCdHZjZENyV3d6VmRHTWtVRFhvTEh5SlA3emJIMjZ1LVV4VHR4NDRiZFc2VFRKSkwzM1l4NkpIV1k1QzA5V0dFbVZhTERMQ3MzQnVUYUFlOGRNcHRDX1V5ZmtoWHJ6VGd1aXB3RE5sOXNoQW1QWFBvTWQ5VEdLa3hyNHZyQmJKN2JmeHhacjjSAdsBQVVfeXFMTTk4ejhuWmNVbXNmUXJKRGdaclg1TzZULWJoUVRKenR5N3lzcndCeHllRUkwS18xTDVac1pNX0VzRFF0ZXoyMXR0NG9xanlBRFhEYTJZQnR2Y2RDcld3elZkR01rVURYb0xIeUpQN3piSDI2dS1VeFR0eDQ0YmRXNlRUSkpMMzNZeDZKSFdZNUMwOVdHRW1WYUxETENzM0J1VGFBZThkTXB0Q19VeWZraFhyelRndWlwd0RObDlzaEFtUFhQb01kOVRHS2t4cjR2ckJiSjdiZnh4WnI4?oc=5",
+     "source": "Trinidad Express Newspapers",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Sturge confirms closure of MiLAT, CCC and MyPart in current form",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFZndFJ2amR6NlY3Y2dsUmRaLVB2bFE3cnM0UTVHcFBkTTkxRzJRbU9EUDk0V3NZUFcwTmUyQVR2M2NFWFVYZEhTS0dPR29pZkZEbTlWYTc5NGprb1F3WFJ5VElVU2R3N3ZmWkJpaTR5NnRBc0czSVprVTBrLTYwQjVzX0owT0ZfT3JLcGRNNHQzblZ1TzYxbW04TEllajBFZWl3eGJ1ZldlUlB6MkVxamRYZm9aSUc5?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Government to investigate declining male enrolment in tertiary education",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTdVZHNkUjZHRXNfSUZfQlZGRldyNnk2Vl95MExlUTFUV1ktbnhEODhRN29zOG0xV2dEUFhqaGhuUVB4aFpXcEh3YndReDZFY2szTnN1c0JfZlB2ZzluMjJhaU03MXc3MjI2TnF6M2JEeTBrN0NMX3paQ0FXdmJFZ0pKRVJfYzVldkZDM3J4MERHTGRFalduT0V1NVJXTUNZSUlmZkRoekxyaGhvTHU3T21WcS0wUTQ3bVRTdFNaMHRWbExW?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Jamaica To Open First Performing Arts High School By September 2027",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY1FqNGo0QldPTjZHa2E5TVNWQVRMbVBjaDZoY0F1WkJONU1oYl9KUUlDaldva3pkYXBTeDRtSU43Vk9zZFl0MjdnOGJyT2tZRVM2Q3F5Ul9GRENkN3dmd25zeGNweFloRUZGM3pXWDdLbmVlRFpIV2hPNXFvRjhJTi11R25EMWVyc2F3Y1paeHdFc2xHYlFycS1sc0QwQWpJTjdvR1B1YkVSUVR4?oc=5",
+     "source": "Radio Jamaica News Online",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Gov’t Investing $400M in Technical High School Labs",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROU5HalZqY1ZEOGhoREZnVnhXUm9MSkNVb3VjU0NIUUR6aTl0RkJLeHAwOEhpSWN6SEI3bTNWSDlGZlRxcF9DUmt3OXhIc0FCV1UzS0RDeXZzNjE4SnhJNTBDMEtuQl9hWUdYd05xTDY3aThVWjc5ZA?oc=5",
+     "source": "Jamaica Information Service",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Mentally ill inmates being transferred to Tamarind Farm for specialised care",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjMxNTh2S083djVNeDZCb01rZUdMX0s4NzZ5ekFLZVZYbVRhSmRzTUx3MnM1NlprVFZPQ20tWjBTdWIxRldXd2hBU01LenhsWVkyUkVlRjFWS3dtRFZUOUZmX2pDWGJxOFpvMFpwYVFjalhsQ1FRdUFyM1FXQ05IT19PMEhBRVZad3Q2Q19QX3Zjd01mWl8yVjFrU21fc1ZlajZCWF9mNFBURHdvVjJ3VnpPQTVodnptU0E?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Scotiabank invests $6.4M to expand STEM education for youths in five regions",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmNaaWRDNmRHQlJVR1psLVdEeFpFYkFUclQwTGdrNzlTSkhBc2YzVF96YjFHclRKbUkzanRsaHpldlR2d240Vm1EOUNrNFY0Qm1HanBVZFFOMklaQ3NTSEZ2X08tMi1Na2s5MFFnT1BRSE11NERteVpjYUp5Qk9jWUhhMnNRVXhVaVBLbDJ1NEM4RzNVa3N5SzNoRV9mbG41a1JPUnVHZ0p2X3ZvWS1meWxJcVMtZw?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Govt axes 3 youth programmes",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnF2VXVyOXlOdmZtNTg2Q3NQeXFXRG9WS084VElTSlBvOXM4bWxvWjJFdlZ4ZnotZmpOZ0Y5U3BjMk4yM2lnVVgzREc4a0VTRXE0SWJUVUtMaFo4dDBBaWlVYzdla3FZQ3Btc09FNFByQW5WQ3g0UW5CXzVSTXVPMC1jQXBGN1pwN0NRSG4wVC1hVFdDbUtVTGt0WGVTM1ZGRGo1Ql96VWd1M2c1M0I2OGxfeVRtanRI0gG-AUFVX3lxTE1ValVEbXE4Y1NQTkRsVWRQV21mbHZkN2tjZ1FnNE5sMjlBMXYyVUFEU0hVVjIxNjRZSkVYV0N1bTN0WWhDWEs1QjdyV2kwT2VCeUJobWlTNmNtQ2lFdm9zeXJaUi1YLWxFWmVqQkxNbTZyOENuRXlwUTRzU2JTei1IcUhVb0FfZ1RDX2hJck1hN21lSlh4dkx2ZWNCdnc5VXpNNV95UjJFYTdZa3pxSFZpUWs3TEJRNW90aDg1MWc?oc=5",
+     "source": "Trinidad Express Newspapers",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "name": "Global higher education",
+   "items": [
+    {
+     "title": "HE changed my life. All refugees deserve the same chance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkhoa253VDNwZ3p4eF9rbGx3MXdycGUxUDN2dDJoVnNZMVd3QnlDT2U3UmpPSDNMZHdKdXlFU0dmZXBKMV9IdkR0WnJ6Y0x4NDVJaVlFdzhibENucHFkbzI1WVBtdUVScjI2RVVBWFFJd09Od1VUN200N2Nkb19PVjB1bUwtMjJXZUlWUUVraTAyY1JtQTRpbi16Nlo?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Islamic University of Madinah Achieves Largest Jump Among Saudi Universities in Times Higher Education World University Rankings 2027",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWkR6RTJOU3pLY3hPT1ZySUJSVEo4NFN2LVRYMGR2WG5GRWgtWHVBNGVrTS1jSml3Y3lfb2J4bzBvTmhUaHR6Wk1RRUxWVkJIWFRMSnRiV2RLa0kwRzhuZ2JyQ3A5OHdYeFZyNHc0bnl3dzlJOGU3Sk1LR2UxYVQwQ1BOTF9aakkxOEQ2WHl0VFhhZWhJQTBydk5oZUdTQ2doSUNmeHpUbEhuZ0RURmRpRW1HY1FaS0V6VDIzeGxVY3JNZ1NDYy1KamtlRDRINkdOQzd5QXBoZy1JT3BqbUNzLUlhakZUZTBtQlNMUXZoSjh0NVFjVmpmdmhtWjlpb1lrMHBxdVhwUVkzTk9YUDlHYWVkSktRNmV4dFoxNnNPNA?oc=5",
+     "source": "Morningstar",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "The Democrats have a chance to rebuild US higher education",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXNXUlItd1NZZllLQ3ZVRlNMaGcwLU1KNDlRLTBZcDVqX0JqcF82N2dvSmJNZ0tZNzZiTUxsZHBCNnFBVEJMV3QwM3BtX1FvbTJ2X1BVamwyRF8zMlJLNzJMM2RnOE5oR0toQlBhMFZYZW1MNEowRTFDLVdQc0tFMjlWaUM4ZTdBZzlDN1dmOXB4c0pEblBmZnB3R056cnFGN25Jc3VB0gGrAUFVX3lxTE5ZWXdHQS1rcTdpazZlTnJ2YXRlZXZlanA0aVB5a2RwQ3NBbG42WGc1RElsNmM2RGJDTDJoR0V6RDBteDBxMENlb2ktM1VFbVdFcllReHk2WWh1dkxRMTNHdkVHekJCbnN2d3phcjhnZEdlSVNVM2NvZnpoeGNGVmRPQWZyNFV1QzA4SWV0ZWhsSTBxaFFmM0VoUzFHdzlOS3hNUDhFcEZGbHJzVQ?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Houston: AAUP and AFT No Political Interference in Higher Education Rally - Texas AFL-CIO",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkwtSVNBUTlpQjdmbm54Yk1ZMzVKWUNxNVZMVGVhVEtxX0NDeE5hMzZ2Tl9sc2gzdFIwc2RVcUozRlVTblpuTnpfUEdRenV2TjZ1RE5obUZWSTczM0dnMDJ5TDAxNTZ2SU5KODVhZkF4ZUF2SGhTdE4xOE9PSDFQMk80QWFGamlJRXoxM0lPT1RFaHk1TkUxS0trcDhNS2p1TGc?oc=5",
+     "source": "Google News",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Stronger Together: Three Resolutions for the Future of Higher Education",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1M2NVdZQ1doZjVGSG9TTzNvS2hBaXpGajV4OTZtSEg5VjEyaWh3c2VjMEdPZkJ5Z21VbDQ0N1NLakIzYlZ4UjVCejl6ZjV0a1pTcldPRTcwY3ZsY0ZnektRTDV2aGF4a25HTFRyN05PbVlNRzZrR0ppLVdtVzhKdUk2ZzQ5UjNubmpYNXpvUUxFUUE3VDY3NmxheWZRajlHVU1yTWRGNmtxbmlPZzVnenNoR1lpTWFNYW5LTU5DYzY3Y1BkaG9EcGxRY0lxZ1ZLYXgtZg?oc=5",
+     "source": "RealClearEducation",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Trump Administration Presses Universities to Protect Research from “Foreign Interference”",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNG1ad05sYjdSV296clJ4NW1JS2FJaTByRXZwS1lwVHFWcXQ3NDFtbUlvSTRVdjM3dWoxSjBscHZwVS1sTmJRLUVLWkY1U2JaVDdoTkJ3eEpwUFRMSklQWlhHVnk3blZ2ampCZXNVWkVieDQwYkkxeXRmaEExRW1ZSm1laER2V3Bib3U5eHM1aTNNcXNRWWdkZ2o3OVhuYTd2VVZpWWF5ai1CRjZMb1hzdjJJa3FBYnRYSTl5MTc1eXpvS3F1WkJWSW5CY1RvSXdUVk1zM1hRMnY3M0FyWDVzdnBXbEZQTjA4R0pVX19GUU5iU0FTUld6WEpLOUJ4Wlp5YWU2WUJQeWRsN19aX0NtN0gySWw0N1B4N3I1UGx3?oc=5",
+     "source": "Foley Hoag",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "‘Nearly £30m at stake’ for universities with most EU students",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWhlZHh4dEFJaExIX3FlaTA4WUlzNE5UVjRjWmlfeVNmU0hMaGNyN3R2cGV2bkN4MDZFMzVVY2NqUkFjWkhsV0xVbk1OWmJEdGdoS2VxbzFndHlSNV90ZFlrMGtUdmdvUEp1OVFxU3pFZVJ6cUs5OUdQZEYyZXgyWW9zMjY5SU1YbWhWcDViTllqM291?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Higher education enrolment in Latin America and the Caribbean more than doubled in 20 years, but graduation gaps and inequalities remain",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHZOdmU2Vk13RzVSbUFYTTl6WDJFREpIeHhGeGJ6UVVnOG9Eb291WXEweDZxSUxqeXBOZkZMY0NTRS1uRC1mbFVaWGFVdHk5cndIWjhGakY1ZXhNMldWcmRvN2J0cDl3OEFjVUxmeUt0M2x3SEtEQ3BadFhfVUxPM0RaVmhBaGNTSk1USUFOajBLYVpQUEN5VklHUkJoR21fQVBjY1hrbG1STThvZ2MtR3p6YTFPRVc5MWhVa29lSkgzRWhWdUtkOTVnWlhZbnV4Y2sxdw?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Give students a career ladder with networks that open doors",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTdreXVYbVdNeWl0VTB2QkxEWTI5RVd5YVFmTkQwNWNkMFktaVdqUGNVWmxUaFdkandUYnVrSW1wMmxrNzNqa3JDWUJqbGRDdDNSQmlJSjVpOWhOZElKLVdZZGZnN0ZZeW8za3RoOVpwcnNFOWJ4aWF2NmFnazdpNHRTM2kxVlNONjVxTEZHQnl0a2lUcHc?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "The Future of Adventist Higher Education: A Conversation with Walla Walla University President Alex Bryan - North American Division of Seventh-day Adventists",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDhnOVphck5CMWxaMXlCRjAzNWh0ZFVLd2NkVThSSWtKUGNDNzRsQ0F3Z1JiNEprRzVCS3lxSVBzM0NuQjlreVE4Tm56WlU5cFNEMXJyYVNFZGh4WGwzN2VOVWtOdUJuakxwdi1jOVA5ZndLa3FQMnV3SEVpQ2hMVEt4NEN2V0tVWmthY0pDejZnc0FFcEl5anUyYWh6MDZXS1ZmOE0wc3J3WnZDa25uWXB1YVZRS1hVZEdNTFhZVi1GMC1MRkNPWGNUTFY4amlOcV81aHRB?oc=5",
+     "source": "Google News",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Oregon's higher education system is under strain",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1BhMThlcFN3TU1fTHZGaHJMakZLcjhDSGxSZE9CZER3UFU4YXVkWlEtRUVRU0tmYTE5RjY4UkJ1S1AyMG5tT1VTSE1SQzlHZDJNSG9Ja2NzR2xyQ25IRVVqSmVjc2ZxMWdpeHlHRTZjQ1h6ZkdMaGowX2l2MVM5WmJHQnp1X0NBSjZBYXVkbGhWdlhGYm1kUHJxTnMxaGJWblRQa1VkbmR4UQ?oc=5",
+     "source": "Axios",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Commentary: What happens after West Virginia students file for college aid",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjF2VTNMdW1aaEhCVElNbDZvLXhNa3oxUFA0QU5YM0pXWVR6UmVxM1RYLVR6RVY2eEJiMGR0WkxiMThsUTBFVnBGNk9LVEMzNjVrLXAzT2hhcWI1WE9VdHEyUnpXTWVuRkotc0xXZjcwU3pZSE93MWU1VGplZlEzcHpYNjhkeFI1bjB3eVNKcmhuTGxENThGX2drNC1HV1VXaDVWUkhyUQ?oc=5",
+     "source": "West Virginia Watch",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Senate Committee Advances Measures to Address Sexual Assault on College Campuses",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRMFhsOFhGaDRGeS1XRE1UMUYxcWo2MnRBbVZVYnp3QXoyUGl2eUV3YnYwd3Qtdk9MRUhJRndVTE10R1Rtb3R3YUtZcjRkb1VkWW9ldHZrbVBMY29OU2ctVWUyNA?oc=5",
+     "source": "NJ Senate Democrats",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Are universities ready for the age of artificial intelligence?",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "How can we frontline HE in the global education goal?",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TFNBbWRCVGY5WFhZQWNDSmRadHgwVldEYnJJenR3dTFZd3dWdjJ4bm41aW5iRGVGWE9oUHdKakdCTFZlS2FWWG14dklwSV9wYWxJbmpsdlB5c25lMDhXT1JaT3lKVWhwSklVd1pnVlRaemh1WUlB?oc=5",
+     "source": "University World News",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "name": "AI in education",
+   "items": []
+  }
+ ]
 }
