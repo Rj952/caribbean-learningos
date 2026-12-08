@@ -1,36 +1,34 @@
-# Platform status register (Teacher Edition 0.1)
+# Platform status register
 
-Mapped to the Caribbean LearningOS engineering brief. Nothing marked Built is a mock-up; nothing on the Roadmap is simulated.
+Mapped to the Caribbean LearningOS engineering brief and master directive. Nothing marked Built is a mock-up; nothing on the Roadmap is simulated.
 
 | Module | Status | Detail |
 |---|---|---|
-| Curriculum Intelligence Engine | Built | Versioned objectives with source, page, reviewer and verified/unverified status; CSV import; search. Not yet: document ingestion (RAG) from curriculum PDFs. |
-| Intelligent Teacher Workspace | Built | Lesson planning with all inputs and outputs, regenerate-one-section, version history, Word/Markdown/PDF export. |
-| Inclusive Education Engine | Partial | Differentiation tiers, UDL prompts, display settings (size, contrast, motion, spacing, dark). Not yet: text-to-speech, individual learning plans. |
-| Assessment Intelligence Engine | Built | Eight item types, rubrics, mark schemes, item difficulty, discrimination, item–total correlation, Cronbach's alpha, mastery by objective, small-sample warnings. |
-| Early Intervention Engine | Built | Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress, with no risk scores or labels. |
-| Student Adaptive Learning Engine | Partial | Learning Coach with teacher-set assistance levels 0–5 enforced in code; optional AI chat. Not yet: student accounts, adaptive pathways, mastery tracking per learner. |
-| JudgementLab | Partial | Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab product is developed separately. |
-| Caribbean Knowledge & Cultural Intelligence | Partial | Attributed library that separates evidence, scholarship, oral tradition and AI output. Content is added by educators; none is pre-loaded or invented. |
-| AI provider independence | Built | Anthropic, OpenAI or Gemini with your own key, model choice, structured-output validation and template fallback. |
-| Offline and low-bandwidth | Built | Installable app; works offline after first visit; text-first; AI clearly shown as needing internet. |
-| Literacy & Numeracy Intelligence | Roadmap | Phase 3. |
-| Parent & Community Engagement | Roadmap | Phase 3; needs accounts and a secure server. |
-| Leadership & Analytics dashboards | Roadmap | Phase 3; needs multi-user data and disclosure controls. |
-| Multimedia Resource Studio | Roadmap | Phase 4. |
-| Educational Research Laboratory | Roadmap | Phase 4. |
-| Professional Development Academy | Roadmap | Phase 4 (to host Leading with CARE). |
-| Accounts, roles, multi-tenancy, billing | Roadmap | Needs a server and database. Deliberately not faked in this free edition. |
+| Curriculum Intelligence | Built | Curriculum Explorer with objectives from official Jamaican documents (Grades 1–9, source and page for each), plus your own verified objectives; Curriculum Atlas for 14 jurisdictions. Next: Trinidad and Tobago and Barbados packs, early childhood, CSEC/CAPE objectives. |
+| Intelligent Teacher Workspace | Built | Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools. |
+| Assessment Intelligence | Built | Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal. |
+| Early Intervention | Built | Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels. |
+| Inclusive Education | Partial | Differentiation tiers, UDL strategies, text leveller with readability check, display settings. Not yet: text-to-speech, individual learning plans. |
+| Literacy & Numeracy | Partial | Teaching at the Right Level grouping, 95 researched misconceptions, literacy and numeracy strategies. Not yet: per-learner foundational tracking. |
+| TVET Hub | Built | Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check. |
+| Exams Hub | Built | 41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only). |
+| Education Briefing | Built | Caribbean and global education news, refreshed every 48 hours; RSS and email subscription; items older than 10 days removed. |
+| Scholarships & Funding | Built | Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls removed. |
+| Student Learning | Partial | Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking. |
+| JudgementLab | Partial | Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately. |
+| Caribbean Knowledge | Built | 77 attributed resources sorted by kind of source; educators can add their own. |
+| Hurricane continuity | Built | Offline use after first visit; printable take-home learning packs from any lesson. |
+| AI provider independence | Built | Works with no AI. Optional teacher-supplied Anthropic, OpenAI or Gemini key with validation and template fallback. |
+| Accounts, classes, parent portal, leadership dashboards, billing | Roadmap | Need a secure server and database. Deliberately not faked in this free edition. |
+| Multimedia Studio, Research Laboratory, PD Academy | Roadmap | Planned for a later phase. |
 | LMS integrations (LTI, OneRoster, QTI) | Roadmap | Not claimed until built and tested. |
 
-## Known limitations
-- Single-user, single-device. Accounts, role-based access, multi-tenancy, parent access, billing and leadership dashboards need a secure server and database (Phase 1 of the brief's backend work).
-- No curriculum documents are bundled. Verified objectives must be entered or imported by a curriculum specialist with source and page.
-- Template drafts are generic by design; subject-specific content comes from the teacher or an AI provider the teacher connects.
-- AI model names change; the model field in Settings can be updated without a code change.
-- Accessibility has been built to WCAG 2.2 AA practice but has not had independent assistive-technology testing.
+## How content stays current
+- Every 48 hours (`.github/workflows/update.yml`): news briefing, scholarship and funding calls, subscriber feed; expired and off-topic items removed; tests run; site redeployed.
+- Researched content (`research/*.json`) carries its access date and a source link for every item. Re-run the research and `python3 tools/build_data.py research` to refresh it.
 
-## Next steps toward the full platform
-1. Pilot with a small group of Jamaican teachers; collect usability and pedagogical feedback.
-2. Load verified Jamaica NSC objectives (with Ministry permission) for one grade band.
-3. Add a backend (e.g. Supabase free tier or institution hosting) for accounts, roles, sync and school dashboards, only once the pilot shows the workflow is valued.
+## Known limitations
+- Single-user, single-device storage. Accounts, classes, parents and dashboards need a backend.
+- Objective wording was extracted from PDFs; check against the printed edition before marking verified. The 2025–26 Modified NSC appendices were not online; the pack uses the Ministry's Essential Objectives documents with the same titles.
+- Exam structures are as published in the cited syllabus or report; CXC is moving many subjects from SBA to Paper 032 (2027–2028).
+- News and opportunity items are headlines and links; always confirm details at the source.

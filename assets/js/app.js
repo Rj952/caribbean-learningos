@@ -34,10 +34,10 @@ const view = () => $("#view");
 const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
   ["news", "Education Briefing", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
-  ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "My Objectives", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
+  ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
   ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
-  ["differentiate", "Differentiate", "Teach"], ["assess", "Assess Learning", "Assess"], ["analyse", "Analyse", "Analyse"],
-  ["intervene", "Interventions", "Intervene"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
+  ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
+  ["intervene", "Intervention Centre", "Reassess"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
   ["#System"], ["about", "About", null], ["status", "Platform status", null], ["settings", "Settings", null]
 ];
 
@@ -357,7 +357,7 @@ function assessForm(objId) {
     <div class="grid3"><label>Title<input name="title" placeholder="Exit ticket: fractions"></label>
     <label>Purpose<select name="kind">${["Diagnostic", "Formative", "Summative", "Performance-based", "Self-assessment", "Peer assessment", "Project-based"].map(k => opt(k, "Formative")).join("")}</select></label>
     <label>Learning Coach assistance level<select name="assist">${E.ASSIST_LEVELS.map(a => opt(a.level, 2, a.level + " — " + a.name)).join("")}</select></label></div>
-    <fieldset><legend>Question types</legend><div class="checks">${Object.entries(E.QTYPES).map(([k, v]) => `<label class="check"><input type="checkbox" name="types" value="${k}" ${["mcq", "short", "extended"].includes(k) ? "checked" : ""}> ${esc(v)}</label>`).join("")}</div></fieldset>
+    <fieldset><legend>Question types</legend><div class="checks">${Object.entries(E.QTYPES).map(([k, v]) => `<label class="check"><input type="checkbox" name="types" value="${k}" ${["diag", "mcq", "short", "extended"].includes(k) ? "checked" : ""}> ${esc(v)}</label>`).join("")}</div></fieldset>
     <p class="note" id="assessErr" role="alert"></p>
     <div class="actions"><button class="btn primary" name="engine" value="template">Create item frames</button>${S.getAI() ? `<button class="btn" name="engine" value="ai">Draft full items with AI</button>` : ""}</div>
   </form>`;
@@ -375,6 +375,7 @@ function assessEditor(a) {
   ${a.items.map((it, i) => `<fieldset class="card item"><legend>Item ${i + 1} · ${esc(E.QTYPES[it.type])} ${chip(it.prov === "ai" ? "ai" : "suggested")}</legend>
     <label>Question<textarea name="stem-${i}" rows="2">${esc(it.stem)}</textarea></label>
     ${it.options ? `<label>Options (one per line)<textarea name="options-${i}" rows="${it.options.length}">${esc(it.options.join("\n"))}</textarea></label>` : ""}
+    ${it.optionNotes ? `<p class="src">What each option diagnoses: ${it.optionNotes.map((n, k) => `<strong>${String.fromCharCode(65 + k)}</strong> ${esc(n)}`).join(" · ")}</p>` : ""}
     <div class="grid3"><label>Answer / key points<input name="answer-${i}" value="${esc(it.answer)}"></label>
     <label>Marks<input type="number" min="0" max="50" name="marks-${i}" value="${esc(it.marks)}"></label>
     <label>Hint (Learning Coach)<input name="hint-${i}" value="${esc(it.hint)}"></label></div>
@@ -397,7 +398,7 @@ function analyse(param) {
   return `<header class="page-head"><div><p class="eyebrow">Analyse · ${esc(a.title)}</p><h1>Assessment analytics</h1>
   <p>Every figure is calculated from the scores you enter. Use learner initials or codes rather than full names.</p></div></header>
   <form class="card form" id="scoreForm" data-id="${esc(a.id)}">
-    <label><span>Scores (CSV or pasted from a spreadsheet). First row: headers. Optional second row starting <code>MAX</code> gives the marks for each item.</span>
+    <label><span>Scores (CSV or pasted from a spreadsheet). First row: headers. Optional second row starting <code>MAX</code> gives the marks for each item. For multiple-choice items you can enter the letter each learner chose (A–D): LearningOS marks it against your key and shows which misconceptions the wrong answers point to.</span>
     <textarea name="csv" rows="8">${esc(saved?.csv || header + "\n")}</textarea></label>
     <label>Mastery threshold for possible gaps<select name="threshold">${[50, 60, 70, 80].map(t => opt(t, saved?.threshold || 60, t + "%")).join("")}</select></label>
     <p class="note" id="scoreErr" role="alert"></p>
@@ -415,6 +416,8 @@ function analysisView(a, saved) {
   ${r.reliability !== null ? `<p>Internal consistency (Cronbach's alpha): <strong>${r.reliability}</strong>${r.reliability < 0.6 ? " — low; the items may not be measuring one thing consistently." : ""}</p>` : ""}</section>
   <section class="card"><h2>Item analysis</h2><div class="table-wrap"><table><thead><tr><th scope="col">Item</th><th scope="col">Max</th><th scope="col">Mean</th><th scope="col">Difficulty p</th><th scope="col">Discrimination D</th><th scope="col">Item–total r</th><th scope="col">Missing</th><th scope="col">Note</th></tr></thead>
   <tbody>${r.items.map(i => `<tr><th scope="row">Q${i.item}</th><td>${i.max}</td><td>${i.mean}</td><td>${i.p}</td><td>${i.D ?? "—"}</td><td>${i.rpb ?? "—"}</td><td>${i.missing}</td><td>${esc(i.flag)}</td></tr>`).join("")}</tbody></table></div></section>
+  ${saved.distractors?.length ? `<section class="card evidence-box"><h2>What the wrong answers reveal</h2><p>For multiple-choice items entered as letters (A–D), here is how learners answered. Where a wrong option is linked to a known misconception, it tells you what to re-teach.</p>
+  ${saved.distractors.map(d => `<h3>Q${d.item} <span class="src">(${d.n} responses, key ${esc(d.key)})</span></h3><ul class="dist">${d.options.map(o => `<li class="${o.letter === d.key ? "key" : ""}"><span class="bar"><meter min="0" max="100" value="${o.share}"></meter></span><strong>${o.letter}: ${o.share}%</strong> ${o.note ? `— ${esc(o.note)}` : ""}${o.letter !== d.key && o.share >= 25 && o.note ? ` <span class="pill warn">re-teach</span>` : ""}</li>`).join("")}</ul>`).join("")}</section>` : ""}
   <section class="card"><h2>Distribution of total scores</h2>${histogram(r.learners)}</section>
   <section class="card"><h2>Possible learning gaps</h2>
   ${gaps.length ? `<p>These objectives fell below ${saved.threshold || 60}%. Each is a <em>possible</em> gap for you to judge, not a label on any learner.</p>
@@ -587,25 +590,28 @@ function settings() {
 
 /* ----- About / status register ----- */
 const STATUS = [
-  ["Curriculum Intelligence Engine", "Built", "Versioned objectives with source, page, reviewer and verified/unverified status; CSV import; search. Not yet: document ingestion (RAG) from curriculum PDFs."],
-  ["Intelligent Teacher Workspace", "Built", "Lesson planning with all inputs and outputs, regenerate-one-section, version history, Word/Markdown/PDF export."],
-  ["Inclusive Education Engine", "Partial", "Differentiation tiers, UDL prompts, display settings (size, contrast, motion, spacing, dark). Not yet: text-to-speech, individual learning plans."],
-  ["Assessment Intelligence Engine", "Built", "Eight item types, rubrics, mark schemes, item difficulty, discrimination, item–total correlation, Cronbach's alpha, mastery by objective, small-sample warnings."],
-  ["Early Intervention Engine", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress, with no risk scores or labels."],
-  ["Student Adaptive Learning Engine", "Partial", "Learning Coach with teacher-set assistance levels 0–5 enforced in code; optional AI chat. Not yet: student accounts, adaptive pathways, mastery tracking per learner."],
-  ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab product is developed separately."],
-  ["Caribbean Knowledge & Cultural Intelligence", "Partial", "Attributed library that separates evidence, scholarship, oral tradition and AI output. Content is added by educators; none is pre-loaded or invented."],
-  ["AI provider independence", "Built", "Anthropic, OpenAI or Gemini with your own key, model choice, structured-output validation and template fallback."],
-  ["Offline and low-bandwidth", "Built", "Installable app; works offline after first visit; text-first; AI clearly shown as needing internet."],
-  ["Literacy & Numeracy Intelligence", "Roadmap", "Phase 3."], ["Parent & Community Engagement", "Roadmap", "Phase 3; needs accounts and a secure server."],
-  ["Leadership & Analytics dashboards", "Roadmap", "Phase 3; needs multi-user data and disclosure controls."], ["Multimedia Resource Studio", "Roadmap", "Phase 4."],
-  ["Educational Research Laboratory", "Roadmap", "Phase 4."], ["Professional Development Academy", "Roadmap", "Phase 4 (to host Leading with CARE)."],
-  ["Accounts, roles, multi-tenancy, billing", "Roadmap", "Needs a server and database. Deliberately not faked in this free edition."],
+  ["Curriculum Intelligence", "Built", "Curriculum Explorer with objectives from official Jamaican documents (Grades 1–9, source and page for each), plus your own verified objectives; Curriculum Atlas for 14 jurisdictions. Next: Trinidad and Tobago and Barbados packs, early childhood, CSEC/CAPE objectives."],
+  ["Intelligent Teacher Workspace", "Built", "Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools."],
+  ["Assessment Intelligence", "Built", "Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal."],
+  ["Early Intervention", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels."],
+  ["Inclusive Education", "Partial", "Differentiation tiers, UDL strategies, text leveller with readability check, display settings. Not yet: text-to-speech, individual learning plans."],
+  ["Literacy & Numeracy", "Partial", "Teaching at the Right Level grouping, 95 researched misconceptions, literacy and numeracy strategies. Not yet: per-learner foundational tracking."],
+  ["TVET Hub", "Built", "Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check."],
+  ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
+  ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 48 hours; RSS and email subscription; items older than 10 days removed."],
+  ["Scholarships & Funding", "Built", "Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls removed."],
+  ["Student Learning", "Partial", "Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking."],
+  ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately."],
+  ["Caribbean Knowledge", "Built", "77 attributed resources sorted by kind of source; educators can add their own."],
+  ["Hurricane continuity", "Built", "Offline use after first visit; printable take-home learning packs from any lesson."],
+  ["AI provider independence", "Built", "Works with no AI. Optional teacher-supplied Anthropic, OpenAI or Gemini key with validation and template fallback."],
+  ["Accounts, classes, parent portal, leadership dashboards, billing", "Roadmap", "Need a secure server and database. Deliberately not faked in this free edition."],
+  ["Multimedia Studio, Research Laboratory, PD Academy", "Roadmap", "Planned for a later phase."],
   ["LMS integrations (LTI, OneRoster, QTI)", "Roadmap", "Not claimed until built and tested."]
 ];
 function about() {
   return `<header class="page-head"><div><p class="eyebrow">Platform status</p><h1>What is built, and what is not yet</h1>
-  <p>This is the <strong>Teacher Edition (free pilot)</strong> of Caribbean LearningOS: a working, private, offline-capable workspace. Nothing listed as built is a mock-up. Items on the roadmap are not simulated.</p></div></header>
+  <p>This is the free <strong>research edition</strong> of Caribbean LearningOS: a working, private, offline-capable platform. Nothing listed as built is a mock-up. Items on the roadmap are not simulated. See also the <a href="https://github.com/Rj952/caribbean-learningos/blob/main/docs/IP-REGISTER.md" target="_blank" rel="noopener noreferrer">sources and licences register</a>.</p></div></header>
   <div class="table-wrap card"><table><thead><tr><th scope="col">Module</th><th scope="col">Status</th><th scope="col">Detail</th></tr></thead><tbody>
   ${STATUS.map(([m, s, d]) => `<tr><th scope="row">${esc(m)}</th><td><span class="pill ${s === "Built" ? "ok" : s === "Partial" ? "" : "warn"}">${s}</span></td><td>${esc(d)}</td></tr>`).join("")}</tbody></table></div>
   <section class="card two"><div><h2>Privacy model</h2><p>No server, no accounts, no tracking. Your work lives in this browser. Optional AI requests go directly from your browser to the provider you choose, with your key, and never include learner names or scores.</p></div>
@@ -765,6 +771,7 @@ const TOOLS = [
   ["Support", "intervene", "Intervention tracker", "Evidence → recommendation → your approval → progress.", "#/intervene"],
   ["Support", "coach", "Learning Coach", "Student practice with teacher-set help levels 0–5.", "#/coach"],
   ["Communicate", "comments", "Report comment writer", "Strength and next-step comments from levels; bulk mode for a whole class."],
+  ["Support", "continuity", "Hurricane learning-continuity pack", "Turn a lesson into a printable take-home pack (activities, questions, family letter) for when schools close after storms or other disruptions."],
   ["Communicate", "family", "Family letter", "A warm, plain-language letter with home-learning ideas and a readability check."],
   ["TVET", "cbet", "Competency assessment record", "Turn a unit of competency into an assessor checklist (competent / not yet competent) with evidence columns."],
   ["TVET", "portfolio", "Evidence portfolio log", "A log for collecting valid, sufficient, current and authentic evidence against each element."],
@@ -799,6 +806,7 @@ function toolsView(param) {
     cbet: `<div class="grid3"><label class="span2">Unit of competency<input name="unit" placeholder="e.g. Install wiring systems"></label><label>Qualification / level<input name="qualification" placeholder="e.g. NVQ-J / CVQ Level 2 Electrical Installation"></label></div>
       <label>Elements and performance criteria<textarea name="elements" rows="8" placeholder="Element 1: Prepare for installation\n- Work instructions are obtained and understood\n- Safety requirements are identified\nElement 2: Install wiring\n- Cables are installed to specification"></textarea></label>
       <p class="src">Copy elements and criteria from the official occupational standard (HEART/NSTA, NTA, TVET Council or CXC CVQ). Lines starting with "-" are criteria.</p>` + `<div class="grid3"><label>Candidate<input name="candidate"></label><label>Assessor<input name="assessor"></label></div><fieldset><legend>Methods</legend><div class="checks">${["Direct observation", "Oral questioning", "Written test", "Product inspection", "Portfolio", "Third-party / supervisor report", "Simulation"].map(m => `<label class="check"><input type="checkbox" name="methods" value="${m}"> ${m}</label>`).join("")}</div></fieldset>`,
+    continuity: `<label>Lesson plan<select name="lessonId" required><option value="">Choose one of your saved lessons…</option>${S.get().lessons.map(l => opt(l.id, "", l.title)).join("")}</select></label><div class="grid3"><label>Days the pack should cover<input type="number" name="days" min="1" max="10" value="5"></label><label>Your name<input name="teacher" value="${esc(S.get().profile.name || "")}"></label><label>School<input name="school" value="${esc(S.get().profile.school || "")}"></label></div><p class="src">Designed for no electricity or internet: paper, pencil and things found at home.</p>`,
     portfolio: `<div class="grid3"><label class="span2">Unit<input name="unit"></label><label>Candidate<input name="candidate"></label></div><label>Rows<input type="number" name="rows" min="4" max="30" value="10"></label>`,
     simulation: `<div class="grid3"><label>Occupation<input name="occupation" placeholder="Commercial food preparation cook"></label><label>Minutes<input type="number" name="minutes" value="60"></label><label>Hazards<input name="hazards" placeholder="hot surfaces, knives"></label></div><label>Task<textarea name="task" rows="3" placeholder="A hotel needs a three-course Jamaican lunch for 12 guests…"></textarea></label><label>Setting<input name="setting"></label>`,
     rpl: `<div class="grid3"><label class="span2">Unit of competency<input name="unit" placeholder="e.g. Install wiring systems"></label><label>Qualification / level<input name="qualification" placeholder="e.g. NVQ-J / CVQ Level 2 Electrical Installation"></label></div>
@@ -864,6 +872,18 @@ async function runTool(id, fd, useAI) {
     const r = T.readability(text); if (r) html = readabilityCard(r, "Letter readability");
   }
   if (id === "cbet") text = T.assessorChecklist({ ...d, elements: T.parseUnit(d.elements), methods: fd.getAll("methods") });
+  if (id === "continuity") {
+    const l = st.lessons.find(x => x.id === d.lessonId); if (!l) throw new Error("Choose a saved lesson first (plan one in Plan & Teach).");
+    const days = Math.max(1, Math.min(10, Number(d.days) || 5)), obj = l.objective?.text || l.title;
+    const qs = T.exitTicket(obj, "3-2-1");
+    const acts = ["Read your notes or the page below aloud to someone at home.", "Do the practice task; show every step.", "Find an example of today's learning at home or in your community and draw it.", "Teach what you learned to a family member, then write what they asked you.", "Answer the review questions without looking, then check."];
+    text = [`TAKE-HOME LEARNING PACK — ${l.title}`, `${d.school || ""}  ·  Teacher: ${d.teacher || ""}`, "", `What we are learning: ${obj}`, "",
+      "WHAT TO KNOW", (l.sections.outcomes?.text || "").split("\n")[0], "", "KEY QUESTIONS", l.sections.questions?.text || "", "",
+      ...Array.from({ length: days }, (_, i) => [`DAY ${i + 1} (about 30–45 minutes)`, "• " + acts[i % acts.length], i === days - 1 ? qs.map((q, k) => `  ${k + 1}. ${q}\n     ______________________________`).join("\n") : "  ______________________________\n  ______________________________", ""].join("\n")),
+      "WATCH OUT FOR THESE MISTAKES", (l.sections.misconceptions?.text || "").split("\n\n").slice(0, 2).map(x => x.split("\n")[0]).join("\n"), "",
+      "FOR FAMILIES", T.familyLetter({ teacher: d.teacher, school: d.school, topic: l.input?.topic || l.title, objective: obj }), "",
+      "Keep this pack and bring it back when school reopens. Safety first: only do schoolwork when you and your family are safe."].join("\n");
+  }
   if (id === "portfolio") text = T.portfolioLog({ candidate: d.candidate, unit: d.unit, rows: Number(d.rows) || 10 });
   if (id === "simulation") text = T.workplaceSimulation({ ...d, minutes: Number(d.minutes) || 60 });
   if (id === "rpl") text = (d.unit ? d.unit + "\n" : "") + T.rplSelfCheck(T.parseUnit(d.elements));
@@ -1063,11 +1083,11 @@ document.addEventListener("submit", async e => {
   if (f.id === "scoreForm") {
     const a = st.assessments.find(x => x.id === f.dataset.id);
     try {
-      const parsed = E.parseScoresCSV(data.csv);
+      const parsed = E.parseScoresCSV(data.csv, { keys: a.items.map(it => it.options ? String(it.answer || "").trim().toUpperCase().slice(0, 1) : "") });
       if (parsed.items.length !== a.items.length) throw new Error(`This assessment has ${a.items.length} items but the data has ${parsed.items.length} columns.`);
       const objOf = a.items.map(it => it.objectiveText || "(no objective linked)");
       const result = E.itemAnalysis(parsed.scores, parsed.maxes, objOf);
-      st.analyses[a.id] = { csv: data.csv, threshold: Number(data.threshold), result, at: new Date().toISOString() };
+      st.analyses[a.id] = { csv: data.csv, threshold: Number(data.threshold), result, distractors: E.distractorAnalysis(parsed.choices, a.items), at: new Date().toISOString() };
       S.save(); route(); say("Analysis complete.");
     } catch (err) { $("#scoreErr").textContent = err.message; }
     return;

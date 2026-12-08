@@ -176,6 +176,10 @@ html[data-theme="dark"] .defs dt { color: var(--sun); }
 .sig-link { color: var(--sea); }
 html[data-theme="dark"] .cat { color: var(--text); } html[data-theme="dark"] .cat strong { color: var(--sun); }
 
+.dist { list-style: none; padding: 0; } .dist li { display: grid; grid-template-columns: 140px 1fr; gap: .2rem .8rem; align-items: center; padding: .25rem 0; }
+.dist li .bar { grid-row: span 1; } .dist li.key strong { color: var(--teal); }
+@media (max-width: 860px) { .dist li { grid-template-columns: 1fr; } }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

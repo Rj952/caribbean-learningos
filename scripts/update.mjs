@@ -11,6 +11,18 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const UA = { 'User-Agent': 'CaribbeanLearningOS/1.0 (open education project; github.com/Rj952/caribbean-learningos)' };
 const PLACES = '(Jamaica OR Caribbean OR CARICOM OR Barbados OR Trinidad OR Guyana OR Belize OR Bahamas OR "Saint Lucia" OR Grenada OR Dominica OR Antigua OR "St Vincent" OR "St Kitts" OR OECS)';
 
+// Relevance: an item stays in a section only if its headline is really about that topic.
+const RELEVANT = {
+  'Caribbean higher education': /universit|college|tertiary|UWI|UTech|campus|lecturer|degree|graduat|student|academic|higher education|scholarship|research/i,
+  'Caribbean schools': /school|teacher|student|pupil|educat|class|exam|CXC|CSEC|CAPE|PEP|SEA|curriculum|literacy|numeracy|principal|ministry of education/i,
+  'TVET and skills': /TVET|HEART|vocational|skill|apprentic|training|technical|CVQ|NVQ|trade|certif|workforce/i,
+  'Global higher education': /universit|college|higher education|tertiary|student|academic|campus|degree|research/i,
+  'AI in education': /\bAI\b|artificial intelligence|ChatGPT|generative|machine learning/i,
+  'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
+  'Funding and grants': /grant|funding|call for (proposals|applications)|fund\b|financ.*(school|research|education)/i
+};
+export const relevantTo = (name, i) => (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !/\b(murder|shooting|crash|police|court|election|cricket|football|obituar)/i.test(i.title);
+
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
 const C = '(Jamaica OR Trinidad OR Barbados OR Caribbean OR CARICOM OR Guyana OR Bahamas OR OECS)';
 const GNEWS = {
@@ -18,7 +30,7 @@ const GNEWS = {
   'Caribbean schools': [`(schools OR teachers OR "Ministry of Education" OR CXC OR CSEC OR PEP OR SEA) ${C}`],
   'TVET and skills': [`(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "skills training") ${C}`],
   'Global higher education': ['"higher education" (policy OR universities OR students) -sports'],
-  'AI in education': ['("artificial intelligence" OR "generative AI") (education OR teachers OR schools OR universities)'],
+  'AI in education': ['"AI" education teachers', '"artificial intelligence" schools students', 'AI Caribbean education'],
   'Scholarships': [`(scholarship OR scholarships OR fellowship) ${C}`, '(scholarship OR fellowship) (Caribbean OR CARICOM OR "small island") students'],
   'Funding and grants': [`(grant OR "call for proposals" OR funding) (school OR teachers OR education OR research) ${C}`]
 };
@@ -107,7 +119,7 @@ for (const [name, q] of NEWS) {
   for (const gq of GNEWS[name] || []) items.push(...await gnews(gq, 10));
   items.push(...await gdelt(q, '7d'));
   for (const f of (feeds.news || []).filter(f => f.verified && f.section === name)) items.push(...await rss(f));
-  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i) && relevantTo(name, i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
   console.log(`${name}: ${items.length} items`);
   sections.push({ name, items });
 }
@@ -124,8 +136,8 @@ const briefing = {
 
 // ---- Opportunities (calls found in the news and opportunity feeds) ----
 let opps = [];
-for (const [name, q] of OPPS) { for (const gq of GNEWS[name] || []) opps.push(...await gnews(gq, 30)); opps.push(...await gdelt(q, '14d')); }
-for (const f of (feeds.scholarships || []).filter(f => f.verified)) opps.push(...await rss(f));
+for (const [name, q] of OPPS) { const got = []; for (const gq of GNEWS[name] || []) got.push(...await gnews(gq, 30)); got.push(...await gdelt(q, '14d')); opps.push(...got.filter(i => relevantTo(name, i))); }
+for (const f of (feeds.scholarships || []).filter(f => f.verified)) opps.push(...(await rss(f)).filter(i => relevantTo('Scholarships', i) || relevantTo('Funding and grants', i)));
 opps = dedupe(opps).map(i => ({ ...i, deadline: deadlineOf(i.title), category: categorise(i.title) }))
   .filter(i => i.date >= daysAgo(30) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 80);
 const opportunities = { updated: now.toISOString(), edition: today, items: opps, note: 'Calls change often. Always confirm eligibility and the current deadline on the official page. Expired calls are removed automatically.' };

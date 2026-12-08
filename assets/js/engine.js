@@ -9,7 +9,7 @@
  * The engine never invents curriculum codes. An objective without a verified source is labelled unverified.
  */
 
-export const CYCLE = ["Plan", "Teach", "Assess", "Analyse", "Intervene", "Reflect", "Improve"];
+export const CYCLE = ["Plan", "Teach", "Assess", "Analyse", "Intervene", "Reassess", "Reflect", "Improve"];
 
 export const LEVEL_INFO = {
   "Early childhood": { id: "early-childhood", needs: "Play-based learning, developmental observation and emergent literacy and numeracy.", focus: ["Play", "Oral language", "Observation", "Home–school partnership"] },
@@ -51,7 +51,7 @@ export const ASSIST_LEVELS = [
 
 export const QTYPES = {
   mcq: "Multiple choice", multi: "Multiple response", tf: "True or false", match: "Matching",
-  order: "Ordering", short: "Short answer", extended: "Extended response", scenario: "Scenario-based"
+  diag: "Diagnostic (misconception-linked)", order: "Ordering", short: "Short answer", extended: "Extended response", scenario: "Scenario-based"
 };
 
 /* Starter objectives: clearly NOT from official documents. They exist so a new user can try the
@@ -331,6 +331,13 @@ export function differentiate(objective, input = {}) {
 /* ---------- Assessment item frames ---------- */
 
 const FRAMES = {
+  diag: (c, o) => {
+    const ms = matchMisconceptions(DATA.misconceptions, { text: o?.text, subject: o?.subject, level: o?.level, strand: o?.strand }, 3);
+    const opts = ["[correct answer]", ...ms.map(m => `[answer a learner would give if: ${m.misconception}]`)];
+    while (opts.length < 4) opts.push("[plausible distractor]");
+    return { stem: ms[0]?.diagnose ? `${ms[0].diagnose}` : `Which answer shows that you can ${c}?`, options: opts.slice(0, 4), answer: "A",
+      optionNotes: ["Correct", ...ms.map(m => m.misconception)].slice(0, 4), diagnostic: true };
+  },
   mcq: (c) => ({ stem: `Which of the following best shows that a learner can ${c}?`, options: ["[correct answer]", "[plausible distractor based on a common error]", "[plausible distractor]", "[plausible distractor]"], answer: "A" }),
   multi: (c) => ({ stem: `Select ALL statements that are correct about how to ${c}.`, options: ["[correct]", "[correct]", "[incorrect — common error]", "[incorrect]"], answer: "A, B" }),
   tf: (c) => ({ stem: `True or false: [a statement about the objective "${c}"]. Explain your choice.`, answer: "[True/False + reason]" }),
@@ -345,8 +352,8 @@ export function generateAssessment(objective, types = ["mcq", "short", "extended
   const c = clause(objective?.text || "meet the objective");
   const items = types.map((t, i) => ({
     id: uid("item"), n: i + 1, type: t, objectiveId: objective?.id || "", objectiveText: objective?.text || "",
-    marks: t === "extended" ? 6 : t === "short" || t === "scenario" ? 3 : 1,
-    hint: "", worked: "", prov: "suggested", ...FRAMES[t](c)
+    marks: t === "diag" ? 1 : t === "extended" ? 6 : t === "short" || t === "scenario" ? 3 : 1,
+    hint: "", worked: "", prov: "suggested", ...FRAMES[t](c, objective)
   }));
   return {
     id: uid("assess"),
@@ -443,7 +450,7 @@ export function cronbachAlpha(matrix) {
 }
 
 /* Parse pasted CSV: first row = headers (Learner, Q1, Q2 ...); optional second row starting "MAX". */
-export function parseScoresCSV(text) {
+export function parseScoresCSV(text, opts = {}) {
   const rows = String(text).trim().split(/\r?\n/).map(l => l.split(/,|\t/).map(c => c.trim())).filter(r => r.some(c => c !== ""));
   if (rows.length < 2) throw new Error("Paste a header row and at least one learner row.");
   const header = rows[0];
@@ -451,10 +458,12 @@ export function parseScoresCSV(text) {
   if (k < 1) throw new Error("Need at least one item column after the learner column.");
   let maxes = Array(k).fill(null), start = 1;
   if (/^max/i.test(rows[1][0])) { maxes = rows[1].slice(1).map(Number); start = 2; }
-  const scores = rows.slice(start).map(r => ({ learner: r[0] || "Learner", values: header.slice(1).map((_, j) => r[j + 1] === undefined || r[j + 1] === "" ? null : Number(r[j + 1])) }));
-  scores.forEach(s => s.values.forEach(v => { if (v !== null && Number.isNaN(v)) throw new Error("All scores must be numbers (leave a cell blank if missing)."); }));
+  const choices = [];
+  const scores = rows.slice(start).map(r => { const raw = header.slice(1).map((_, j) => (r[j + 1] ?? "").trim()); choices.push(raw.map(v => /^[A-Ea-e]$/.test(v) ? v.toUpperCase() : null));
+    return { learner: r[0] || "Learner", values: raw.map((v, j) => v === "" ? null : /^[A-Ea-e]$/.test(v) ? (opts.keys?.[j] ? (v.toUpperCase() === opts.keys[j] ? (Number(maxes[j]) || 1) : 0) : NaN) : Number(v)) }; });
+  scores.forEach(s => s.values.forEach(v => { if (v !== null && Number.isNaN(v)) throw new Error("Scores must be numbers, or letters A–E for multiple-choice items that have an answer key (leave blank if missing)."); }));
   maxes = maxes.map((m, j) => m || Math.max(1, ...scores.map(s => Number(s.values[j]) || 0)));
-  return { items: header.slice(1), maxes, scores };
+  return { items: header.slice(1), maxes, scores, choices };
 }
 
 /* ---------- Early intervention (evidence -> recommendation -> teacher approval) ---------- */
@@ -594,4 +603,15 @@ export function matchStrategies(strategies = [], ctx = {}, n = 3, opts = {}) {
 
 export function cite(sources = []) {
   return sources.slice(0, 2).map(s => [s.author, s.year && `(${s.year})`, s.title].filter(Boolean).join(" ")).join("; ");
+}
+
+/* Distractor analysis: share of learners choosing each option, with the misconception each wrong option signals. */
+export function distractorAnalysis(choices, items) {
+  return items.map((it, j) => {
+    if (!it.options) return null;
+    const col = choices.map(r => r[j]).filter(Boolean);
+    if (!col.length) return null;
+    return { item: j + 1, n: col.length, key: it.answer, options: it.options.map((o, k) => { const L = String.fromCharCode(65 + k); const c = col.filter(x => x === L).length;
+      return { letter: L, share: Math.round(c / col.length * 100), note: it.optionNotes?.[k] || (L === it.answer ? "Correct" : "") }; }) };
+  }).filter(Boolean);
 }

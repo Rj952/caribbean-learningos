@@ -2,48 +2,32 @@
 
 **One Caribbean. Every classroom. Every learner.**
 
-Caribbean LearningOS is a curriculum-aware workspace for Caribbean educators. It supports the full improvement cycle: **Plan → Teach → Assess → Analyse → Intervene → Reflect → Improve**. Artificial intelligence supports, and never replaces, professional judgement.
+A free, research-based education platform for the Caribbean, from early childhood to TVET, tertiary, adult and teacher education. Educators decide; the platform supports. Created by **Dr. Rohan Jowallah**.
 
-Conceptualised by **Dr. Rohan Jowallah**.
+**Use it:** https://rj952.github.io/caribbean-learningos/
 
-**Use it now:** https://rj952.github.io/caribbean-learningos/
+## What's inside
+- **Levels of education**: a section for each of nine levels, linking curriculum, exams, strategies, misconceptions, tools and resources.
+- **Curriculum Explorer and Atlas**: 955 objectives from Jamaica's official Essential Objectives documents (Grades 1–9), each with source and page; your own verified objectives; official frameworks, assessments and reforms for 14 jurisdictions.
+- **Plan & Teach**: lesson plans that draw on researched strategies and misconceptions and cite their sources.
+- **Assessment Centre**: nine item types including misconception-linked diagnostic questions; item and distractor analysis.
+- **Intervention Centre**: evidence → recommendation → teacher approval → reassessment.
+- **TVET Hub**: qualification frameworks (NVQ-J, CVQ, TTNVQ, BVQ), 70 qualifications, competency-based assessment tools.
+- **Exams Hub**: PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ structures, examiner findings and official past-paper sources (links only).
+- **Evidence Hub, Caribbean Library, Teacher Tools** (20 tools, all usable offline).
+- **Education Briefing** and **Scholarships & Funding**: refreshed every 48 hours, with expired items removed; RSS and email subscription.
 
-This is the **Teacher Edition 0.1 (free pilot)**. It is a working app, not a mock-up: every feature listed as built saves real data, runs real calculations and exports real files.
-
-## What it does
-
-| Module | In this edition |
-|---|---|
-| Curriculum Intelligence | Objectives with jurisdiction, level, grade, subject, strand, code, source document, page, version, date and reviewer. Only objectives checked against a named source are marked **verified**. CSV import. The app never invents objective codes; the six starter objectives are clearly marked as examples. |
-| Teacher Workspace | Lesson planning with all 14 inputs and 12 outputs from the brief. Regenerate one section without touching the rest. Autosave, version history with restore, export to Word (.docx), Markdown and Print/PDF. |
-| Differentiation | Support, core, extension and access-arrangement tiers with UDL prompts. No disability inference or diagnosis. |
-| Assessment Intelligence | Eight question types, rubric, mark scheme. Paste scores to get item difficulty, upper–lower discrimination, item–total correlation, Cronbach's alpha, mastery by objective and a score distribution, with honest small-sample warnings. |
-| Early Intervention | Evidence → possible gap → recommendation → **teacher approval** → sessions and observations → reassessment → progress verdict. No risk scores, no permanent labels. |
-| Learning Coach | Student practice with teacher-set assistance levels 0–5, enforced in code (hints before solutions; answers only at level 5). |
-| JudgementLab | Four Caribbean dilemmas, nine-step reasoning, rubric on reasoning quality, not agreement. |
-| Caribbean Library | Attributed resources tagged as historical evidence, scholarship, oral tradition, teaching resource, data, or AI-generated. |
-| AI provider independence | Works with **no AI at all** (free template engine). Optionally connect your own Anthropic, OpenAI or Gemini key; outputs are validated and labelled, with template fallback. |
-| Offline | Installable; works offline after the first visit. AI is shown as needing internet. |
-| Accessibility | Text size, high contrast, dark theme, reduced motion, wider spacing, keyboard navigation, skip link, visible focus, screen-reader labels. Target: WCAG 2.2 AA (independent testing still required). |
-
-See **Platform status** inside the app (or [STATUS.md](STATUS.md)) for the full built / partial / roadmap register against the engineering brief.
-
-## Privacy and cost model
-
-- **No server, no accounts, no tracking, no running cost.** GitHub Pages only delivers the files.
-- All work stays in the teacher's own browser (localStorage). Back up with *Settings → Download backup*.
-- Optional AI: the teacher's own key, kept in their browser, sent only to the chosen provider. Learner names and scores are never put in a prompt. A Content-Security-Policy blocks every other outside connection.
-- Use learner initials or codes in score data.
+## Principles
+No accounts, no tracking, no cost. Work stays on the teacher's device. Optional AI uses the teacher's own key and never receives learner names or scores. Every claim shows its source; nothing expired is shown.
 
 ## Develop
-
 ```bash
-node tests/engine.test.mjs        # 25 engine tests, no dependencies
-python3 -m http.server 8000       # preview at http://localhost:8000
+node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs
+python3 tools/build_data.py research   # rebuild data modules from research JSON
+node scripts/update.mjs                # news, opportunities, feed (runs every 48 h on GitHub)
+python3 -m http.server 8000
 ```
-
-Code: `assets/js/engine.js` (pure logic, tested), `store.js` (device storage), `ai.js` (provider layer), `docx.js` (Word export), `app.js` (interface). Styles: `assets/css/learningos.css`.
+See [STATUS.md](STATUS.md), [docs/IP-REGISTER.md](docs/IP-REGISTER.md) and [SECURITY.md](SECURITY.md).
 
 ## Licence
-
-© 2026 Dr. Rohan Jowallah. All rights reserved. The source is visible for evaluation; see [LICENSE](LICENSE). Fonts (Gloock, Atkinson Hyperlegible) are under the SIL Open Font License 1.1.
+© 2026 Dr. Rohan Jowallah. All rights reserved; source visible for evaluation. See [LICENSE](LICENSE).
