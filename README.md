@@ -8,7 +8,7 @@ A free, research-based education platform for the Caribbean, from early childhoo
 
 ## What's inside
 - **Levels of education**: a section for each of nine levels, linking curriculum, exams, strategies, misconceptions, tools and resources.
-- **Curriculum Explorer and Atlas**: 955 objectives from Jamaica's official Essential Objectives documents (Grades 1–9), each with source and page; your own verified objectives; official frameworks, assessments and reforms for 14 jurisdictions.
+- **Curriculum Explorer and Atlas**: 1,318 objectives from official documents (Jamaica early childhood and Grades 1–9; Trinidad and Tobago early childhood to lower secondary; CSEC and CAPE samples), each with source and page; your own verified objectives; official frameworks, assessments and reforms for 14 jurisdictions.
 - **Plan & Teach**: lesson plans that draw on researched strategies and misconceptions and cite their sources.
 - **Assessment Centre**: nine item types including misconception-linked diagnostic questions; item and distractor analysis.
 - **Intervention Centre**: evidence → recommendation → teacher approval → reassessment.

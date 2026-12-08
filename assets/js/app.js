@@ -593,7 +593,7 @@ function settings() {
 
 /* ----- About / status register ----- */
 const STATUS = [
-  ["Curriculum Intelligence", "Built", "Curriculum Explorer with objectives from official Jamaican documents (Grades 1–9, source and page for each), plus your own verified objectives; Curriculum Atlas for 14 jurisdictions. Next: Trinidad and Tobago and Barbados packs, early childhood, CSEC/CAPE objectives."],
+  ["Curriculum Intelligence", "Built", "Curriculum Explorer with 1,318 objectives from official documents, each with source and page: Jamaica early childhood and Grades 1–9; Trinidad and Tobago early childhood, primary and lower secondary; CSEC Mathematics and English A; CAPE Caribbean Studies and Communication Studies. Plus your own verified objectives and a Curriculum Atlas for 14 jurisdictions. Next: Barbados, more CSEC/CAPE subjects."],
   ["Intelligent Teacher Workspace", "Built", "Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools."],
   ["Assessment Intelligence", "Built", "Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal."],
   ["Early Intervention", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels."],
@@ -602,7 +602,7 @@ const STATUS = [
   ["TVET Hub", "Built", "Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check."],
   ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
   ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 48 hours; RSS and email subscription; items older than 10 days removed."],
-  ["Scholarships & Funding", "Built", "Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls removed."],
+  ["Scholarships & Funding", "Partial", "Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
   ["Student Learning", "Partial", "Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking."],
   ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately."],
   ["Caribbean Knowledge", "Built", "77 attributed resources sorted by kind of source; educators can add their own."],
