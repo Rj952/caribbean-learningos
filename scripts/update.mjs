@@ -11,6 +11,23 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const UA = { 'User-Agent': 'CaribbeanLearningOS/1.0 (open education project; github.com/Rj952/caribbean-learningos)' };
 const PLACES = '(Jamaica OR Caribbean OR CARICOM OR Barbados OR Trinidad OR Guyana OR Belize OR Bahamas OR "Saint Lucia" OR Grenada OR Dominica OR Antigua OR "St Vincent" OR "St Kitts" OR OECS)';
 
+// Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
+const C = '(Jamaica OR Trinidad OR Barbados OR Caribbean OR CARICOM OR Guyana OR Bahamas OR OECS)';
+const GNEWS = {
+  'Caribbean higher education': [`(university OR "higher education" OR UWI OR UTech OR "tertiary education") ${C}`],
+  'Caribbean schools': [`(schools OR teachers OR "Ministry of Education" OR CXC OR CSEC OR PEP OR SEA) ${C}`],
+  'TVET and skills': [`(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "skills training") ${C}`],
+  'Global higher education': ['"higher education" (policy OR universities OR students) -sports'],
+  'AI in education': ['("artificial intelligence" OR "generative AI") (education OR teachers OR schools OR universities)'],
+  'Scholarships': [`(scholarship OR scholarships OR fellowship) ${C}`, '(scholarship OR fellowship) (Caribbean OR CARICOM OR "small island") students'],
+  'Funding and grants': [`(grant OR "call for proposals" OR funding) (school OR teachers OR education OR research) ${C}`]
+};
+async function gnews(q, days) {
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:' + days + 'd')}&hl=en-JM&gl=JM&ceid=JM:en`;
+  const items = await rss({ name: 'Google News', url });
+  return items.map(i => { const m = i.title.match(/^(.*) - ([^-]{2,60})$/); return m ? { ...i, title: m[1].trim(), source: m[2].trim() } : i; });
+}
+
 const NEWS = [
   ['Caribbean higher education', `(university OR "higher education" OR UWI OR UTech OR "tertiary education" OR "community college") ${PLACES}`],
   ['Caribbean schools', `(school OR teachers OR "Ministry of Education" OR CXC OR CSEC OR CAPE OR "Primary Exit Profile" OR SEA) ${PLACES}`],
@@ -28,6 +45,7 @@ async function gdelt(query, timespan) {
   try {
     const r = await fetch(url, { headers: UA });
     const t = await r.text();
+    if (!t.trim().startsWith('{')) console.log('GDELT said:', t.slice(0, 160));
     const j = t.trim().startsWith('{') ? JSON.parse(t) : { articles: [] };
     return (j.articles || []).filter(a => /^https:\/\//.test(a.url) && a.title).map(a => ({
       title: a.title.trim().slice(0, 200), url: a.url, source: a.domain || new URL(a.url).hostname,
@@ -40,7 +58,7 @@ async function gdelt(query, timespan) {
 async function rss(feed) {
   try {
     const r = await fetch(feed.url, { headers: UA, signal: AbortSignal.timeout(20000) });
-    if (!r.ok) return [];
+    if (!r.ok) { console.log('Feed HTTP', r.status, feed.name); return []; }
     const x = await r.text();
     const items = x.match(/<(item|entry)[\s>][\s\S]*?<\/(item|entry)>/g) || [];
     const tag = (s, n) => { const m = s.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)<\\/${n}>`)); return m ? m[1].replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').trim() : ''; };
@@ -85,9 +103,12 @@ const dedupe = list => { const s = new Set(); return list.filter(i => { const k 
 // ---- News briefing ----
 const sections = [];
 for (const [name, q] of NEWS) {
-  let items = await gdelt(q, '7d');
+  let items = [];
+  for (const gq of GNEWS[name] || []) items.push(...await gnews(gq, 10));
+  items.push(...await gdelt(q, '7d'));
   for (const f of (feeds.news || []).filter(f => f.verified && f.section === name)) items.push(...await rss(f));
   items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  console.log(`${name}: ${items.length} items`);
   sections.push({ name, items });
 }
 const total = sections.reduce((a, s) => a + s.items.length, 0);
@@ -103,7 +124,7 @@ const briefing = {
 
 // ---- Opportunities (calls found in the news and opportunity feeds) ----
 let opps = [];
-for (const [, q] of OPPS) opps.push(...await gdelt(q, '14d'));
+for (const [name, q] of OPPS) { for (const gq of GNEWS[name] || []) opps.push(...await gnews(gq, 30)); opps.push(...await gdelt(q, '14d')); }
 for (const f of (feeds.scholarships || []).filter(f => f.verified)) opps.push(...await rss(f));
 opps = dedupe(opps).map(i => ({ ...i, deadline: deadlineOf(i.title), category: categorise(i.title) }))
   .filter(i => i.date >= daysAgo(30) && !expired(i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 80);
