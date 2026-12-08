@@ -3,12 +3,12 @@
  "edition": "2026-12-08",
  "nextUpdate": "2026-12-10",
  "digest": [
-  "54 education stories from the past 10 days across 5 areas.",
+  "32 education stories from the past 10 days across 5 areas.",
   "Caribbean higher education: 13 stories; latest from UNESCO.",
   "Caribbean schools: 6 stories; latest from Caribbean National Weekly.",
-  "TVET and skills: 9 stories; latest from Radio Jamaica News Online.",
-  "Global higher education: 12 stories; latest from Morningstar.",
-  "AI in education: 14 stories; latest from Vietnam.vn."
+  "TVET and skills: 8 stories; latest from Jamaica Information Service.",
+  "Global higher education: 2 stories; latest from Times Higher Education.",
+  "AI in education: 3 stories; latest from EdTech Innovation Hub."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
  "sections": [
@@ -140,12 +140,6 @@
    "name": "TVET and skills",
    "items": [
     {
-     "title": "ITA Urges Driving Schools, Instructors To Include Training For Motorcyclists",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjlIY0RNSFFIeWIxSEF1YmZEblc5dHhmT3l4a3VPTVFCZ3FxaVByVEVicG5yLXFtaHI5aV9MZ0dPc05TTkUwMXRxY0ZMWXZYeUcwR3UxM2VEMndiRmpvNExheFBhcDJsaHJGR0RnR2NvR2c0RmRxbkVNNE0yQ2FJdUs4d2FoOUpqa213bkRIeEljdDVHU3N1MV9ESGFuOHhKSTNZblF3U1hMNlhVb3BjcG1BbVlNZzA?oc=5",
-     "source": "Radio Jamaica News Online",
-     "date": "2026-12-04"
-    },
-    {
      "title": "Gov’t Investing $400M in Technical High School Labs",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROU5HalZqY1ZEOGhoREZnVnhXUm9MSkNVb3VjU0NIUUR6aTl0RkJLeHAwOEhpSWN6SEI3bTNWSDlGZlRxcF9DUmt3OXhIc0FCV1UzS0RDeXZzNjE4SnhJNTBDMEtuQl9hWUdYd05xTDY3aThVWjc5ZA?oc=5",
      "source": "Jamaica Information Service",
@@ -199,33 +193,9 @@
    "name": "Global higher education",
    "items": [
     {
-     "title": "Islamic University of Madinah Achieves Largest Jump Among Saudi Universities in Times Higher Education World University Rankings 2027",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWkR6RTJOU3pLY3hPT1ZySUJSVEo4NFN2LVRYMGR2WG5GRWgtWHVBNGVrTS1jSml3Y3lfb2J4bzBvTmhUaHR6Wk1RRUxWVkJIWFRMSnRiV2RLa0kwRzhuZ2JyQ3A5OHdYeFZyNHc0bnl3dzlJOGU3Sk1LR2UxYVQwQ1BOTF9aakkxOEQ2WHl0VFhhZWhJQTBydk5oZUdTQ2doSUNmeHpUbEhuZ0RURmRpRW1HY1FaS0V6VDIzeGxVY3JNZ1NDYy1KamtlRDRINkdOQzd5QXBoZy1JT3BqbUNzLUlhakZUZTBtQlNMUXZoSjh0NVFjVmpmdmhtWjlpb1lrMHBxdVhwUVkzTk9YUDlHYWVkSktRNmV4dFoxNnNPNA?oc=5",
-     "source": "Morningstar",
-     "date": "2026-12-08"
-    },
-    {
-     "title": "Houston: AAUP and AFT No Political Interference in Higher Education Rally - Texas AFL-CIO",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkwtSVNBUTlpQjdmbm54Yk1ZMzVKWUNxNVZMVGVhVEtxX0NDeE5hMzZ2Tl9sc2gzdFIwc2RVcUozRlVTblpuTnpfUEdRenV2TjZ1RE5obUZWSTczM0dnMDJ5TDAxNTZ2SU5KODVhZkF4ZUF2SGhTdE4xOE9PSDFQMk80QWFGamlJRXoxM0lPT1RFaHk1TkUxS0trcDhNS2p1TGc?oc=5",
-     "source": "Google News",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Stronger Together: Three Resolutions for the Future of Higher Education",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1M2NVdZQ1doZjVGSG9TTzNvS2hBaXpGajV4OTZtSEg5VjEyaWh3c2VjMEdPZkJ5Z21VbDQ0N1NLakIzYlZ4UjVCejl6ZjV0a1pTcldPRTcwY3ZsY0ZnektRTDV2aGF4a25HTFRyN05PbVlNRzZrR0ppLVdtVzhKdUk2ZzQ5UjNubmpYNXpvUUxFUUE3VDY3NmxheWZRajlHVU1yTWRGNmtxbmlPZzVnenNoR1lpTWFNYW5LTU5DYzY3Y1BkaG9EcGxRY0lxZ1ZLYXgtZg?oc=5",
-     "source": "RealClearEducation",
-     "date": "2026-12-07"
-    },
-    {
      "title": "‘Nearly £30m at stake’ for universities with most EU students",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWhlZHh4dEFJaExIX3FlaTA4WUlzNE5UVjRjWmlfeVNmU0hMaGNyN3R2cGV2bkN4MDZFMzVVY2NqUkFjWkhsV0xVbk1OWmJEdGdoS2VxbzFndHlSNV90ZFlrMGtUdmdvUEp1OVFxU3pFZVJ6cUs5OUdQZEYyZXgyWW9zMjY5SU1YbWhWcDViTllqM291?oc=5",
      "source": "Times Higher Education",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Higher education enrolment in Latin America and the Caribbean more than doubled in 20 years, but graduation gaps and inequalities remain",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHZOdmU2Vk13RzVSbUFYTTl6WDJFREpIeHhGeGJ6UVVnOG9Eb291WXEweDZxSUxqeXBOZkZMY0NTRS1uRC1mbFVaWGFVdHk5cndIWjhGakY1ZXhNMldWcmRvN2J0cDl3OEFjVUxmeUt0M2x3SEtEQ3BadFhfVUxPM0RaVmhBaGNTSk1USUFOajBLYVpQUEN5VklHUkJoR21fQVBjY1hrbG1STThvZ2MtR3p6YTFPRVc5MWhVa29lSkgzRWhWdUtkOTVnWlhZbnV4Y2sxdw?oc=5",
-     "source": "UNESCO",
      "date": "2026-12-07"
     },
     {
@@ -233,42 +203,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTdreXVYbVdNeWl0VTB2QkxEWTI5RVd5YVFmTkQwNWNkMFktaVdqUGNVWmxUaFdkandUYnVrSW1wMmxrNzNqa3JDWUJqbGRDdDNSQmlJSjVpOWhOZElKLVdZZGZnN0ZZeW8za3RoOVpwcnNFOWJ4aWF2NmFnazdpNHRTM2kxVlNONjVxTEZHQnl0a2lUcHc?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-07"
-    },
-    {
-     "title": "The Future of Adventist Higher Education: A Conversation with Walla Walla University President Alex Bryan - North American Division of Seventh-day Adventists",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDhnOVphck5CMWxaMXlCRjAzNWh0ZFVLd2NkVThSSWtKUGNDNzRsQ0F3Z1JiNEprRzVCS3lxSVBzM0NuQjlreVE4Tm56WlU5cFNEMXJyYVNFZGh4WGwzN2VOVWtOdUJuakxwdi1jOVA5ZndLa3FQMnV3SEVpQ2hMVEt4NEN2V0tVWmthY0pDejZnc0FFcEl5anUyYWh6MDZXS1ZmOE0wc3J3WnZDa25uWXB1YVZRS1hVZEdNTFhZVi1GMC1MRkNPWGNUTFY4amlOcV81aHRB?oc=5",
-     "source": "Google News",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Oregon's higher education system is under strain",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1BhMThlcFN3TU1fTHZGaHJMakZLcjhDSGxSZE9CZER3UFU4YXVkWlEtRUVRU0tmYTE5RjY4UkJ1S1AyMG5tT1VTSE1SQzlHZDJNSG9Ja2NzR2xyQ25IRVVqSmVjc2ZxMWdpeHlHRTZjQ1h6ZkdMaGowX2l2MVM5WmJHQnp1X0NBSjZBYXVkbGhWdlhGYm1kUHJxTnMxaGJWblRQa1VkbmR4UQ?oc=5",
-     "source": "Axios",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Commentary: What happens after West Virginia students file for college aid",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjF2VTNMdW1aaEhCVElNbDZvLXhNa3oxUFA0QU5YM0pXWVR6UmVxM1RYLVR6RVY2eEJiMGR0WkxiMThsUTBFVnBGNk9LVEMzNjVrLXAzT2hhcWI1WE9VdHEyUnpXTWVuRkotc0xXZjcwU3pZSE93MWU1VGplZlEzcHpYNjhkeFI1bjB3eVNKcmhuTGxENThGX2drNC1HV1VXaDVWUkhyUQ?oc=5",
-     "source": "West Virginia Watch",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Are universities ready for the age of artificial intelligence?",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
-     "source": "UNESCO",
-     "date": "2026-12-06"
-    },
-    {
-     "title": "The Chronicle of Higher Education Is Sold to Millpond, a Private-Equity Firm",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSk5JV2NmZW5vZUVzQWZ6UWZyQ3ZIWU9YaDc5elZKeHc2MmJSQzRvQXc2dXV3US1DVFRRZVlPR1RDMTktWXZtN1B0QXQxRG93ZzVyWUdtWV9rT2NlM3dzTzRTNkpHQlY5M2l2b1dwV0hxcDA2WHBlZVRKQWI4elo5eE41UmF6Rk1wZTAtc0ZsOTRNUF9QRjBzTGdwSFhFdmJUaWJZVUlaSnpsWUtQMUE?oc=5",
-     "source": "The Chronicle of Higher Education",
-     "date": "2026-12-05"
-    },
-    {
-     "title": "ACE, Higher Education Groups File Brief Opposing Disclosure of Foreign Donor Identities",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnQ0OGtDRy10UlhVTTVmd2tJS1NmQk5kYXN6ZVpiX2tabVdxaWx4UldsTkhmLWZDUUY3OEdGYWVkVEdPbkkyN3lkbURDaUtjU3ctNGhGZDE1eDlmUVlfeEk2aWgwcUVsZi1FSjN1M2hHdFR4ek1wR2NPUG9DdVZYc0FRUnlUeUVKNld3aFphTVdCSUpEZE5uUThFVy16WjIwYmJsS3ZZcw?oc=5",
-     "source": "American Council on Education",
-     "date": "2026-12-05"
     }
    ]
   },
@@ -276,75 +210,9 @@
    "name": "AI in education",
    "items": [
     {
-     "title": "Over 64% of teachers use artificial intelligence to support teaching.",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXhRQnl6Ym5QOGttdXhVdWo4V01MVEEtd2pIbTRHQkplVmZNbFZ3bjlHM2Q5Z19sN016OTk1T25NSVBJcjVneVRDMnpyc0tRSU92blJGd29pbUhWSFZySFpWS01sTmtMalF4YS12SGgwUFE5bmdZajRScGR3MzhuM19Qa2FQX21NMnc?oc=5",
-     "source": "Vietnam.vn",
-     "date": "2026-12-08"
-    },
-    {
-     "title": "Monroe Elementary Students Take Part in Hour of AI",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4anV5Z1VtbGFUZ3BiZXdaYWxBTHpvQ19pMjhNaXZvSUM5dm40Z2QwZ0Rma081U080UXl2by1uZFBic0lIM1dGUllfdExUWksyNENNVmE4X1R1b2RLMUY4bUM0S0xIc0Fpb1djSXZ0M0NUNHFWN1lUOF9aa1hQQQ?oc=5",
-     "source": "Wisevoter",
-     "date": "2026-12-08"
-    },
-    {
-     "title": "Imagining the Future of Education in the Age of AI - Teachers College",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVVaTlctZGItYW13WVF0ZXJMWEdBNmZoRm9lNndRVDU1b3BDU0VMN2lkUVUxYkp5eHlwbmlmWTgzLU9scVY4MnhsOGx0QmtEQ3I2RnR4VXNROXAtR0J3eGFoTWhYdno2cnoyNDJleFF1a282ODhEazlpak1YdzhHa2s3TzN4S0tNR3pkdkRlTFNTRWNUX3hhVlNTSnFKMW5sd2FXQQ?oc=5",
-     "source": "Columbia University",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Nearly all Virginia school divisions allow teachers, students to use AI, survey shows",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm8yUVNSQzRPbmRSS1BVZnlEdjltbmtSeUxGMHVyQ09RU0czSHV1dW04cEJfWFptQ01ZczliWHN4dHNuMmhPc2YwNV9SRFNjTmVrUWhnN0tIcmRLVGo4cjNkUHVsVnBocXZBclBITzN3ZjJQRFNXVnM5ZHBmWU5acXFCUExfWkNRak5jakkwbzhhRWI3blU3dDNpamVXOGdlY0NUZUF5eko?oc=5",
-     "source": "The Daily Progress",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Teachers unions partner with Anthropic to integrate AI into classrooms",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnV6MUJKQnY1NlRuQkhfaWJwcmVXYnJ5eEl1cWprTFFiS05lcWtHOTA2MGRWc1VQOTJ0N0tpdnNYRDJrcl8tSENjb29KVEROUFp6SDE2Nm1JRFJwSUoyS0pKbkhwUHFDeWJVNEd5YldPTUlkUXRYMG0xVVJKX2lrTVhPa2ZYb25rZmlMbFFDUmNhb1lacG90RFhtYmpvbVVoSkE?oc=5",
-     "source": "Washington Examiner",
-     "date": "2026-12-07"
-    },
-    {
      "title": "Micro:bit launches free AI literacy lessons as England plans curriculum changes",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUdnYkdTcThXaDBqTHg2M05SR3JQX2dwZENzNUx2Z1QwY2EzWXVSUndqMkVFdG95VTVadG84M3lfMnN3cmZ1WWVfeGZMM2VoSzI4eWJ0eU5KQm5ndnRFRnhXY0xnQTZuYkxKRF9FQmhQajQ0OGFuSVN3ckxrVUxELXNsNG1TczlsVGJTckppWnRFemxhdWI1bEI1S1RhMjRSUHIxZ0gzSld6S0wxX1dkRlkwMDJ5QmNqbmdB?oc=5",
      "source": "EdTech Innovation Hub",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Naver backs AI education for disabled students",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80aTZ2NnNSWTlQWmwyTF9UamZSd0dyamhLSWlNLUxTaHpjR1VuWTBGUFFqQTcxZHRvYjlpZDdpLVlyalFwbTNuMDdOSklJbXBfM1RvSUVlSDJwdzg?oc=5",
-     "source": "Aju Press",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Artificial Intelligence comes to Onamia Schools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXdVMzRra1ZqVER0SGNaZ1hvRGN5ci1sUElYSDMzZTBuUGZtMk1rc0dkUGc3RHdfVEhjOHRUcWlFNEJEdlkyRlVtWVhKelRqeUwwMmZtRlNPRUVWVjRiU2Rla0JlOFdJTjNKS2tvTkVVaGtMQVIxZ09KYjlIQjliclZvUWpZcVIxRXZJV2NzNmlabEJ1a1E3dnpjQ2FScjRLdHpLWkZHQ3FpdkZrRzJEbGx1RHFzb21OcjZmTVJJbVZTbTR4a2stMGd3SmJydjF1?oc=5",
-     "source": "MessageMedia.co",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "How Tempe high school students and educators navigate AI in classrooms",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzNtOHFGLVhrZGNaazF6eXFtRUpManhZZW1EM2JDSDZWU3hTSk93NmNSaHpHTkNlOEE4RDRCM1RwVXYwcmhrWC1JYTRKR011cUhpS2s5NDRvRGdneF9Yb0tfZVd1MHpzMXA3U3pfaEg2OE8tTGRBZmhIOG02NDUzZlJkQUliYWROU21PWGdWcW4wbS1jb2dlZ3VaOWRyd9IBowFBVV95cUxOT2lEQmNLa1Z3blZuMWRReHVHZHRvZkNxemRDbmZZLTlRNlpqY2RMS1FEQWt0V3IzZFFVU1Q5aWNBdWNpYmVHdFpjQldLNHJWaVRRQmlWWjZIUFgyUFI2Wk9MSjBZX19fSDZacXNFTVZKaTZnWTh4NmpORG9CTERKdHIwUU5fbTQ0aHA4aGJMS2k0UGZYLVVCeHkzY014c3I1UkVB?oc=5",
-     "source": "FOX 10 Phoenix",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Tumwater School District outlines policy on artificial intelligence usage",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamRFM0cwXzJfdzVMc25ZaUp3bVFReVBRcG1kdTdSOUh1MnNCbXFHckFUbzlTQUI1S3lhNGpmTGpsbmE0Q0wxQ2pJWkxVMTdSenlYZ3Z0dS11WHBPQ1p6N0J0S3Vpd2k3VHVPZzFuZ3FQdlJCV0JkSlRzLTJjcDVnZmN6X1R0VjVkMFdSNHNTbnVtZ1JNZE80QW1BeUFoYTZrSkt0anRzTHhmMW56ZDQxaVhIUzZ4UQ?oc=5",
-     "source": "The Jolt News",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Japan to overhaul school curricula for AI era",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR3VnOGRtSHVRVjJRNVlBeEtfRFBLUE1IT0ZJZTVmX0hVY2szVF9JeVpkcEt4MjBYX0tqM1pUYTkyVVQ2cXpUamliTUszNVJnejZOXzhCWS15dm5LSFhWaDMxU2FTUUhfVnc1RHc0WjJnR0ZiXzh0V0YweEtvWW9tYVhBNkhLUdIBhgFBVV95cUxNR3VnOGRtSHVRVjJRNVlBeEtfRFBLUE1IT0ZJZTVmX0hVY2szVF9JeVpkcEt4MjBYX0tqM1pUYTkyVVQ2cXpUamliTUszNVJnejZOXzhCWS15dm5LSFhWaDMxU2FTUUhfVnc1RHc0WjJnR0ZiXzh0V0YweEtvWW9tYVhBNkhLUQ?oc=5",
-     "source": "Qazinform",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "About 50,000 students participate in Project Praveen AI Olympiad; top 30 to train at IIIT Prayagraj",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVHhYWGRFZmRVN25lUm5JZzg2Z1VFWG4xVklmVDZHTEhLZXVhNW1QNzRzY3ZWci0xNWRIQjNNREhkLTZ4RWlUcm1QcE5fX2tMTU1SZ3hCaDVoRmRQUERqWXVlNHBTSUQwNFpmVHNrdTV6N1l3WC00NXk3bTJzcnBxQU9jZTBHLWxiMVdFazFzWHQ3RTVtak5SSTJ5ME5pSlNXN1VhSkhDTkJqdExtMHktc0xFTkV3MHhBNjRCWjVDRlJ0dlJMcDYtS3REMldVdw?oc=5",
-     "source": "Cityairnews",
      "date": "2026-12-07"
     },
     {

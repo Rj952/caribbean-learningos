@@ -25,7 +25,9 @@ export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/;
 const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed))\b/i;
-export const relevantTo = (name, i) => (EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
+const US_STATES = /\b(Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|Wisconsin|Wyoming|Houston|Chicago|Phoenix|Tempe|AAUP|AFT|school district|school board)\b/;
+const INTERNATIONAL_SOURCES = /UNESCO|UNICEF|Times Higher Education|University World News|OECD|World Bank|Conversation|Brookings|Commonwealth|IDB|ILO|Devdiscourse|EdTech|Caribbean|Jamaica|Gleaner|Observer|Trinidad|Barbados|Guyana|Bahamas|Belize|Lucia|Grenada|Dominica|Antigua|Kitts|Vincent|CARICOM|OECS|UWI|Global Partnership|GPE|Education International|Times Educational|Guardian|BBC|Reuters|Al Jazeera|Africa|Ghana|Nigeria|Kenya|India|Asia|Europe/i;
+export const relevantTo = (name, i) => (!['Global higher education', 'AI in education'].includes(name) || (INTERNATIONAL_SOURCES.test(i.source || '') && !US_STATES.test(i.title) && !/^US |U\.S\. /.test(i.title))) && (EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
   (!['Scholarships', 'Funding and grants'].includes(name) || !NOT_A_CALL.test(i.title));
 
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
@@ -34,8 +36,8 @@ const GNEWS = {
   'Caribbean higher education': [`(university OR "higher education" OR UWI OR UTech OR "tertiary education") ${C}`],
   'Caribbean schools': [`(schools OR teachers OR "Ministry of Education" OR CXC OR CSEC OR PEP OR SEA) ${C}`],
   'TVET and skills': [`(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "skills training") ${C}`],
-  'Global higher education': ['"higher education" (policy OR universities OR students) -sports'],
-  'AI in education': ['"AI" education teachers', '"artificial intelligence" schools students', 'AI Caribbean education'],
+  'Global higher education': ['"higher education" (UNESCO OR OECD OR "World Bank" OR international OR global OR Commonwealth)', 'universities international students policy -sports', 'site:universityworldnews.com higher education', 'site:timeshighereducation.com universities'],
+  'AI in education': ['AI Caribbean education', '"artificial intelligence" education UNESCO OR OECD OR "World Bank"', '"AI literacy" schools curriculum', 'generative AI universities international'],
   'Scholarships': [`(scholarship OR scholarships OR fellowship) ${C}`, '(scholarship OR fellowship) (Caribbean OR CARICOM OR "small island") students'],
   'Funding and grants': [`(grant OR "call for proposals" OR funding) (school OR teachers OR education OR research) ${C}`]
 };
@@ -118,13 +120,14 @@ const feeds = existsSync('research/funding.json') ? JSON.parse(readFileSync('res
 const dedupe = list => { const s = new Set(); return list.filter(i => { const k = i.url.replace(/[?#].*$/, '').replace(/\/$/, ''); if (s.has(k)) return false; s.add(k); return true; }); };
 
 // ---- News briefing ----
-const sections = [];
+const sections = []; const used = new Set();
 for (const [name, q] of NEWS) {
   let items = [];
   for (const gq of GNEWS[name] || []) items.push(...await gnews(gq, 10));
   items.push(...await gdelt(q, '7d'));
   for (const f of (feeds.news || []).filter(f => f.verified && f.section === name)) items.push(...await rss(f));
-  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i) && relevantTo(name, i)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i) && relevantTo(name, i) && !used.has(i.title.toLowerCase())).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  items.forEach(i => used.add(i.title.toLowerCase()));
   console.log(`${name}: ${items.length} items`);
   sections.push({ name, items });
 }
