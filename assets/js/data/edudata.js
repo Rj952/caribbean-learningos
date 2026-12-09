@@ -177,7 +177,7 @@ export default [
   "value": "Mathematics 26.2%; Reading 50%",
   "year": "2022",
   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
-  "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+  "url": "https://databrowser.uis.unesco.org/resources",
   "caveat": "Same underlying PISA data and caveats."
  },
  {
@@ -186,7 +186,7 @@ export default [
   "value": "Primary 99.4%; Lower secondary 97.7%; Upper secondary 95.5%",
   "year": "2024",
   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
-  "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+  "url": "https://databrowser.uis.unesco.org/resources",
   "caveat": "Modelled estimates. Survey-based upper secondary figures for 2021-2022 are lower (about 87-90%)."
  },
  {
@@ -195,7 +195,7 @@ export default [
   "value": "Primary 12.4%; Lower secondary 20.7%; Upper secondary 18.7%",
   "year": "2023",
   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
-  "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+  "url": "https://databrowser.uis.unesco.org/resources",
   "caveat": "Administrative figures differ sharply from 2022 household-survey figures (primary 2.6%, lower secondary 3.4%, upper secondary 10.3%), which suggests data problems such as population estimates. Use with caution."
  },
  {
@@ -204,7 +204,7 @@ export default [
   "value": "94.7%",
   "year": "2023",
   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
-  "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+  "url": "https://databrowser.uis.unesco.org/resources",
   "caveat": "Series is unstable (values around 16-24% in some earlier years), so treat trend comparisons with care."
  },
  {
@@ -213,7 +213,7 @@ export default [
   "value": "Pre-primary 85.5%; Primary 94.8%; Secondary 100%",
   "year": "2023",
   "source": "UNESCO Institute for Statistics, SDG 4 Country Profile: Jamaica (generated Jun 2025)",
-  "url": "https://uis.unesco.org/sites/default/files/country-profile/SDG4-Profile-Jamaica.pdf",
+  "url": "https://databrowser.uis.unesco.org/resources",
   "caveat": "Measures qualifications, not teacher numbers. Pupil-teacher ratios and total teacher numbers could not be verified in this pass."
  },
  {

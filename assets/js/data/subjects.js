@@ -27,7 +27,7 @@ export default [
   "subject": "Integrated early childhood curriculum",
   "exam": "",
   "documentTitle": "The Jamaica Early Childhood Curriculum Guide: Four and Five Getting Ready for Life",
-  "url": "https://ecc.gov.jm/?p=1149",
+  "url": "https://archive.ecc.gov.jm/curricula",
   "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided). ECC page for the guide; ECC curricula index: https://ecc.gov.jm/curricula"
  },
  {
@@ -47,7 +47,7 @@ export default [
   "subject": "Integrated early childhood curriculum (resource book)",
   "exam": "",
   "documentTitle": "The Jamaica Early Childhood Curriculum Resource Book: Birth to Five Years Old",
-  "url": "https://ecc.gov.jm/?p=1151",
+  "url": "https://archive.ecc.gov.jm/ECCDocs/The%20Jamaica%20Early%20Childhood%20Curriculum%20Resource%20Book.pdf",
   "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided)."
  },
  {

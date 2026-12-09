@@ -631,7 +631,7 @@ export default [
   "title": "Caribbean Community Climate Change Centre - Regional Clearinghouse",
   "org": "Caribbean Community Climate Change Centre (CCCCC/5Cs)",
   "year": "",
-  "url": "https://www.caribbeanclimate.bz/caribbean-climate-chage-tools/?p=5827",
+  "url": "https://www.caribbeanclimate.bz/",
   "type": "Archive or collection",
   "topic": "Climate change",
   "levels": "Secondary, Tertiary",

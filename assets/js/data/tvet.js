@@ -25,7 +25,7 @@ export default {
    "jurisdiction": "JM",
    "name": "Jamaica Tertiary Education Commission (J-TEC)",
    "role": "Leads development, governance and implementation of the National Qualifications Framework of Jamaica (NQFJ/JNQF) and maintains the national Register of qualifications from primary to tertiary, including NCTVET's NVQ-J listings.",
-   "url": "https://jtec.gov.jm/?p=598"
+   "url": "https://jtec.gov.jm/?p=2619"
   },
   {
    "jurisdiction": "JM",
@@ -347,7 +347,7 @@ export default {
    "level": "Access I to Level 8 (Doctoral)",
    "title": "National Qualifications Framework of Jamaica",
    "descriptor": "Managed by J-TEC; the public register filters qualifications from Access I up to Level 8 (Doctoral). Official level descriptors were not retrieved in this research pass.",
-   "url": "https://jtec.gov.jm/?p=598"
+   "url": "https://jtec.gov.jm/?p=2619"
   },
   {
    "framework": "CCSLC",
