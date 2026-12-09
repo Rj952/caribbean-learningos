@@ -19,9 +19,9 @@ const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|electio
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
 const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "") && (!i.title || ((EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && !OFFTOPIC.test(i.title)));
-const live = { briefing: null, opps: null };
+const live = { briefing: null, opps: null, videos: null };
 async function loadLive() {
-  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"]]) {
+  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"], ["videos", "data/videos.json"]]) {
     try { const r = await fetch(f, { cache: "no-cache" }); if (r.ok) live[k] = await r.json(); } catch { /* offline: keep cached */ }
   }
 }
@@ -680,6 +680,15 @@ function about() {
   <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.2 · research edition</p></div></section>`;
 }
 
+/* ----- Video guides from Dr. Jowallah (shown only when a YouTube link is set in data/videos.json) ----- */
+const ytId = u => { const m = String(u || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || String(u || "").match(/^([\w-]{11})$/); return m ? m[1] : ""; };
+function videosFor(page) {
+  const v = live.videos; if (!v) return "";
+  const clips = Object.entries(v).filter(([k, c]) => k !== "_how" && ytId(c.youtube) && (c.pages || []).includes(page));
+  return clips.map(([k, c]) => { const id = ytId(c.youtube); return `<section class="card video-card"><div class="video-box" data-yt="${esc(id)}"><button class="video-play" data-act="playVideo" data-yt="${esc(id)}" aria-label="Play video: ${esc(c.title)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy"><span class="play-icon" aria-hidden="true">▶</span></button></div>
+    <div class="video-meta"><p class="eyebrow">Video guide</p><h2>${esc(c.title)}</h2><p class="src">Plays only when you tap it. Uses mobile data.</p>${c.transcript ? `<details><summary>Read the transcript</summary><p>${esc(c.transcript).replace(/\n/g, "<br>")}</p></details>` : ""}</div></section>`; }).join("");
+}
+
 /* ----- Site-wide search ----- */
 function searchView(_, query) {
   const q = (query.get("q") || "").trim(), terms = q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -1040,6 +1049,8 @@ function route() {
   const fn = ROUTES[name] || home;
   renderChrome(ROUTES[name] ? name : "home");
   view().innerHTML = fn(param ? decodeURIComponent(param) : "", new URLSearchParams(qs || ""));
+  const vids = !param ? videosFor(ROUTES[name] ? name : "home") : "";
+  if (vids) { const head = view().querySelector(".page-head, .hero"); head ? head.insertAdjacentHTML("afterend", vids) : view().insertAdjacentHTML("afterbegin", vids); }
   document.title = (($("h1", view())?.textContent || "Home").trim()) + " · Caribbean LearningOS";
   if (route.moved) { view().focus({ preventScroll: true }); window.scrollTo(0, 0); }
   route.moved = true;
@@ -1263,6 +1274,7 @@ document.addEventListener("click", async e => {
   const find = (list) => st[list].find(x => x.id === id);
   switch (act) {
     case "print": window.print(); break;
+    case "playVideo": { const box = b.closest(".video-box"); box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0" title="Video guide" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; break; }
     case "copyObj": { const o = findObj(id); const c = { ...o, id: E.uid("obj"), pack: false, status: "unverified" }; S.upsert("objectives", c); say("Copied. Check the wording against the printed document, then mark it verified."); location.hash = "#/curriculum/edit-" + c.id; break; }
     case "oppCat": oppFilter.cat = b.dataset.cat; route(); break;
     case "pickSubject": curFilter = { ...curFilter, j: b.dataset.j, subject: b.dataset.s, grade: "", q: b.dataset.s }; curShow = 40; if (location.hash.startsWith("#/curriculum")) route(); else location.hash = "#/curriculum"; break;
@@ -1352,5 +1364,5 @@ window.addEventListener("offline", () => renderChrome((location.hash.slice(2) ||
 applyPrefs();
 route.moved = false;
 route();
-loadLive();
+loadLive().then(() => { if (live.videos && Object.values(live.videos).some(c => c && ytId(c.youtube))) route(); });
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

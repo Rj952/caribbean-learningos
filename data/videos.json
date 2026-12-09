@@ -1,0 +1,12 @@
+{
+ "_how": "Paste each clip's YouTube link (unlisted is fine) into 'youtube' and its transcript into 'transcript'. Empty slots stay hidden on the site.",
+ "welcome": { "title": "Welcome from Dr. Jowallah", "youtube": "", "transcript": "", "pages": ["home", "about"] },
+ "start": { "title": "Getting started", "youtube": "", "transcript": "", "pages": ["home"] },
+ "curriculum": { "title": "The Curriculum Explorer in one minute", "youtube": "", "transcript": "", "pages": ["curriculum", "atlas"] },
+ "plan": { "title": "Planning and teacher tools", "youtube": "", "transcript": "", "pages": ["plan", "tools"] },
+ "assess": { "title": "Assess, analyse and intervene", "youtube": "", "transcript": "", "pages": ["assess", "analyse", "intervene"] },
+ "tvet": { "title": "The TVET Hub", "youtube": "", "transcript": "", "pages": ["tvet"] },
+ "exams": { "title": "The Exams Hub", "youtube": "", "transcript": "", "pages": ["exams"] },
+ "briefing": { "title": "Briefing, scholarships and funding", "youtube": "", "transcript": "", "pages": ["news", "opportunities"] },
+ "closing": { "title": "An invitation from Dr. Jowallah", "youtube": "", "transcript": "", "pages": ["about"] }
+}
