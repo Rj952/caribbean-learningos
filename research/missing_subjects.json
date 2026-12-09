@@ -81,46 +81,6 @@
  },
  {
   "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 4",
-  "subject": "Religious Education",
-  "exam": "",
-  "documentTitle": "Grade 4 – Enrichment Window – Physical Education/Religious Education (NSC)",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2019/03/Grade-4-Enrichment-Window-FINAL-2018.10.11.pdf",
-  "notes": "Enrichment Window."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 5",
-  "subject": "Religious Education",
-  "exam": "",
-  "documentTitle": "Grade 5 – Enrichment Window – Physical Education/Religious Education (NSC)",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2019/02/NSC-Grades-5-Enrichment-Window-FINAL-2018.10.26.pdf",
-  "notes": "Enrichment Window."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 6",
-  "subject": "Religious Education",
-  "exam": "",
-  "documentTitle": "Grade 6 – Enrichment Window – Physical Education/Religious Education (NSC)",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2019/02/Grade-6-Enrichment-Window-2018.10.18-V_4.pdf",
-  "notes": "Enrichment Window."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grades 4–6",
-  "subject": "Civics",
-  "exam": "",
-  "documentTitle": "Grade 4-6 Civics Unit – August 2022",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2022/12/V10-PRINT-READY-Grade-4-6-Civics-Unit-August-2022-1-1.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
   "level": "Secondary",
   "grades": "Grades 7–9",
   "subject": "English Language",
@@ -173,30 +133,10 @@
   "jurisdiction": "JM",
   "level": "Secondary",
   "grades": "Grades 7–9",
-  "subject": "Religious Education",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Religious Education – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/NSC_Religious-Education-Grade-7-9-APSE-I-Jan-2020.pdf",
-  "notes": "File name indicates APSE I."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
   "subject": "Information Technology / ICT",
   "exam": "",
   "documentTitle": "Grade 7–9 – Information Technology – NSC",
   "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "Civics",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Civics National Standards Curriculum Units (Aug 2022)",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2022/12/PRINT-READY-Grade-7-9-Civics-National-Standards-Curriculum-Units-August-2022-V.9-2.pdf",
   "notes": ""
  },
  {
@@ -251,106 +191,6 @@
  },
  {
   "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Agricultural Science",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Agricultural Science (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/1-CURRICULUM-GUIDES-AGRICULTURAL-SCIENCE.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Physical Education",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Physical Education (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/4-CURRICULUM-GUIDES-PHYS-ED.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Spanish",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Spanish (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/7-CURRICULUM-GUIDES-SPANISH.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Visual and Performing Arts (VAPA)",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Visual and Performing Arts (VAPA) (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/8-CURRICULUM-GUIDES-VAPA.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Values, Character and Citizenship Education (VCCE)",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Values, Character and Citizenship Education (VCCE) (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/9-CURRICULUM-GUIDES-VCCE.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Primary",
-  "grades": "Infants 1 – Standard 5",
-  "subject": "Health and Family Life Education (HFLE)",
-  "exam": "",
-  "documentTitle": "Primary School Curriculum – Curriculum Guides: Health and Family Life Education (HFLE) (2013 curriculum)",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/06/Primary-HFLE-Curriculum.pdf",
-  "notes": "From MoE Primary School Curriculum Guides page https://www.moe.gov.tt/curriculum-guides/ (files hosted on MoE Azure blob storage)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Information and Communication Technology (ICT)",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY ICT Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/2-SCR-ICT-Curriculum-Guide-1.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's Guide: https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-ICT-Teachers-Guide.pdf"
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Spanish",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Spanish Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/6-SCR-Spanish-Curriculum-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's Guide: https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Spanish-Teachers-Guide.pdf"
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Technology Education",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Tech Ed Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/7-SCR-Tech-Ed-Curriculum-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's Guide: https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Teachers-Guide-Tech.-Ed-62c31ecd3c9fb.pdf"
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Integrated Science",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY (NCSE) Integrated Science Curriculum Guide",
-  "url": "https://storage.moe.gov.tt/wpdevelopment/2024/02/National-Ceritficate-of-Secondry-Education-NCSE-Integrated-Science.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's Guide: https://storage.moe.gov.tt/wpdevelopment/2024/02/NCSE-Integrated-Science-Teachers-Guide.pdf; older Science Teacher's Guide: https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Science-Teachers-Guide.pdf"
- },
- {
-  "jurisdiction": "TT",
   "level": "Secondary",
   "grades": "Forms 1–3",
   "subject": "Social Studies / Social Sciences",
@@ -358,16 +198,6 @@
   "documentTitle": "NATIONAL LOWER SECONDARY Social Sciences guide",
   "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/Social-Sciences-Curriculum-Guide.pdf",
   "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Link text says Teacher's Guide; file name says Curriculum Guide."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Visual and Performing Arts (VAPA)",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY VAPA Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/8-SCR-VAPA-Curriculum-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Covers Visual Arts, Dance, Drama, Music."
  },
  {
   "jurisdiction": "TT",
@@ -408,26 +238,6 @@
   "documentTitle": "NATIONAL LOWER SECONDARY Music Teacher's Guide",
   "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Music-Teachers-Guide.pdf",
   "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's guide under VAPA."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Physical Education",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Phys Ed Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/4-SCR-Phys-Ed-Curriculum-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's Guide: https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Physical-Education-Teachers-Guide.pdf"
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Health and Family Life Education (HFLE)",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY HFLE Curriculum Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-HFLE-Curriculum-26.11.18-2-1-1.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. "
  },
  {
   "jurisdiction": "TT",
