@@ -29,7 +29,7 @@ Mapped to the Caribbean LearningOS engineering brief and master directive. Nothi
 
 ## Known limitations
 - Single-user, single-device storage. Accounts, classes, parents and dashboards need a backend.
-- Objective wording was extracted from PDFs; check against the printed edition before marking verified. The 2025–26 Modified NSC appendices were not online; the pack uses the Ministry's Essential Objectives documents with the same titles.
+- Objective wording was extracted from PDFs; check against the printed edition before marking verified. Jamaican objectives come from the Ministry's published Essential Objectives documents (2020–2021 editions).
 - Exam structures are as published in the cited syllabus or report; CXC is moving many subjects from SBA to Paper 032 (2027–2028).
 - News and opportunity items are headlines and links; always confirm details at the source.
 

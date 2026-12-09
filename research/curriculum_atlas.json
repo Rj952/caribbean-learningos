@@ -61,14 +61,6 @@
      "source": "MoEYI Curriculum Unit, 2020 (1st ed.), Sept 2021 (2nd ed.)"
     },
     {
-     "name": "Modified National Standards Curriculum 2025-2026 (Bulletin 141/2025)",
-     "levels": "Grades 1-9 (three documents: 1-3, 4-6, 7-9)",
-     "subjects": "All NSC subjects, cut down to essential objectives",
-     "notes": "Required for the rest of 2025-2026 after Hurricane Melissa. National assessments for the year are aligned to it. Printed copies went to schools in late November 2025. In January 2026 the Ministry reported that Grade 6 Language Arts objectives were cut from 138 to 90 and Grade 4 Mathematics objectives from 124 to 48.",
-     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/GENERAL-BULLETIN-141-2025-THE-USE-OF-MODIFIED-NATIONAL-STANDARDS-CURRICULUM-FOR-THE-2025-2026-ACADEMIC-YEAR-GRADES-1-–-9.pdf",
-     "source": "MoESYI General Bulletin 141/2025, 21 Nov 2025; Jamaica Observer, 14 Jan 2026"
-    },
-    {
      "name": "The Jamaica Early Childhood Curriculum for Children Birth to Five Years",
      "levels": "Birth to 3 ('Birth to Three is Key') and ages 4-5 ('Four and Five: Getting Ready for Life'), plus a conceptual framework, scope and sequence documents, and a resource book",
      "subjects": "Integrated, play-based themes. Six learning outcomes: Wellness; Communication; Valuing Culture; Intellectual Empowerment; Respect for Self, Others and the Environment; Resilience. Domains: affective, creative, cognitive (including language), psychomotor.",
@@ -112,7 +104,7 @@
     {
      "name": "Grade 2 Diagnostic Test",
      "grade": "End of Grade 2",
-     "what": "Suspended for 2025-2026 after Hurricane Melissa. Teachers get a diagnostic tool to use as a school-based assessment at the end of Grade 2 instead.",
+     "what": "Was suspended for the 2025–26 school year after Hurricane Melissa (a school-based diagnostic tool was used instead). Check the Ministry for the current year.",
      "url": "https://www.jamaicaobserver.com/2026/01/07/education-ministry-announces-several-changes-cxc-national-exams/",
      "source": "Jamaica Observer, 7 Jan 2026"
     },
@@ -154,7 +146,7 @@
     {
      "name": "Grade Nine Achievement Test (GNAT)",
      "grade": "Grade 9",
-     "what": "Suspended for 2026. Grade 9 students placed by a new mechanism, with regional officers overseeing reintegration.",
+     "what": "Was suspended for 2026 after Hurricane Melissa. Check the Ministry for the current arrangements.",
      "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/PRIORITY-BULLETIN-04-2026-UPDATES-TO-ADMINSTRATION-OF-NATIONAL-EXAMINATIONS-FOR-2025-2026-2.pdf",
      "source": "MoESYI Priority Bulletin 04/2026, 7 Jan 2026"
     },
@@ -167,6 +159,12 @@
     }
    ],
    "reforms": [
+    {
+     "year": "2025–26 (past school year)",
+     "what": "Modified National Standards Curriculum (Bulletin 141/2025): after Hurricane Melissa, schools used a condensed set of essential objectives for Grades 1–9 for the 2025–26 school year. Check the Ministry for the curriculum in force this year.",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/GENERAL-BULLETIN-141-2025-THE-USE-OF-MODIFIED-NATIONAL-STANDARDS-CURRICULUM-FOR-THE-2025-2026-ACADEMIC-YEAR-GRADES-1-–-9.pdf",
+     "source": "MoESYI General Bulletin 141/2025, 21 Nov 2025; Jamaica Observer, 14 Jan 2026"
+    },
     {
      "year": "2016",
      "what": "National Standards Curriculum phased in (full implementation in Grades 1-9 from Sept 2016). APSE set a maximum seven-year secondary period (Grades 7-13).",
@@ -220,23 +218,80 @@
   {
    "id": "TT",
    "name": "Trinidad and Tobago",
-   "ministry": {"name": "Ministry of Education (tertiary education is under a separate Ministry of Tertiary Education and Skills Training, per Wikipedia)", "url": "https://www.moe.gov.tt/"},
+   "ministry": {
+    "name": "Ministry of Education (tertiary education is under a separate Ministry of Tertiary Education and Skills Training, per Wikipedia)",
+    "url": "https://www.moe.gov.tt/"
+   },
    "structure": "Pre-school from about age 2.5 (optional). Primary starts at age 5 and lasts seven years (Infants 1 and 2, then Standards 1-5). The Secondary Entrance Assessment (SEA) is taken in Standard 5 and decides secondary placement. Secondary lasts at least five years (Forms 1-5) to CSEC, then an optional two-year sixth form to CAPE. Schooling is compulsory from age 5 to 16. From September 2025 the school year has 39 instructional weeks in terms of 14, 12 and 13 weeks.",
    "languages": "English is the official language and the language of instruction. Spanish is one of the nine subjects in the 2013 primary curriculum. A specific policy on Trinidad English Creole was not found (unverified).",
    "frameworks": [
-    {"name": "National Primary School Curriculum (revised 2013)", "levels": "Infants 1 to Standard 5", "subjects": "Nine subjects, including English Language Arts, Mathematics, Science, Social Studies, Spanish, and Visual and Performing Arts (full list not verified)", "notes": "Fully revised in 2013 by a team of 80 and fully implemented by 2017. The SEA English assessment framework draws on the Standards 3-5 curriculum, and SEA Mathematics on the 2013 Mathematics guide.", "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf", "source": "Ministry of Education, Education Policy 2023-2027 (via UNESCO IIEP Planipolis)"},
-    {"name": "Education Policy 2023-2027", "levels": "ECCE to post-secondary", "subjects": "Cross-sector", "notes": "Eight strategic goals, including curriculum reform, TVET revitalisation, digital transformation, amending the Education Act, and a proposed phased terminal assessment for primary schools plus more e-testing.", "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf", "source": "Ministry of Education, 2023"},
-    {"name": "Ministry of Education Strategic Plan 2025-2030", "levels": "All levels", "subjects": "Cross-sector", "notes": "Projects include Curriculum and Assessment Modernisation, SEA continuous-assessment reform, a National Student Assessment and Diagnostics framework, universal early screening, a National AI in Education Policy, AI teacher training, and TVET expansion in secondary schools.", "url": "https://storage.moe.gov.tt/wpdevelopment/2026/07/National-Strategic-Plan-Ministry-of-Education-2025-2023.pdf", "source": "Ministry of Education, uploaded July 2026"}
+    {
+     "name": "National Primary School Curriculum (revised 2013)",
+     "levels": "Infants 1 to Standard 5",
+     "subjects": "Nine subjects, including English Language Arts, Mathematics, Science, Social Studies, Spanish, and Visual and Performing Arts (full list not verified)",
+     "notes": "Fully revised in 2013 by a team of 80 and fully implemented by 2017. The SEA English assessment framework draws on the Standards 3-5 curriculum, and SEA Mathematics on the 2013 Mathematics guide.",
+     "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf",
+     "source": "Ministry of Education, Education Policy 2023-2027 (via UNESCO IIEP Planipolis)"
+    },
+    {
+     "name": "Education Policy 2023-2027",
+     "levels": "ECCE to post-secondary",
+     "subjects": "Cross-sector",
+     "notes": "Eight strategic goals, including curriculum reform, TVET revitalisation, digital transformation, amending the Education Act, and a proposed phased terminal assessment for primary schools plus more e-testing.",
+     "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf",
+     "source": "Ministry of Education, 2023"
+    },
+    {
+     "name": "Ministry of Education Strategic Plan 2025-2030",
+     "levels": "All levels",
+     "subjects": "Cross-sector",
+     "notes": "Projects include Curriculum and Assessment Modernisation, SEA continuous-assessment reform, a National Student Assessment and Diagnostics framework, universal early screening, a National AI in Education Policy, AI teacher training, and TVET expansion in secondary schools.",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2026/07/National-Strategic-Plan-Ministry-of-Education-2025-2023.pdf",
+     "source": "Ministry of Education, uploaded July 2026"
+    }
    ],
    "assessments": [
-    {"name": "Secondary Entrance Assessment (SEA)", "grade": "Standard 5 (end of primary)", "what": "Three papers: Mathematics (45 items, weight 100), English Language Arts (43 items, weight 60) and ELA Writing (narrative/expository, weight 40). Used for secondary placement. In 2025 Mathematics was 52.1% and English 66.7% (strategic plan figures).", "url": "https://storage.moe.gov.tt/corporate/2022/09/ASSESSMENT-FRAMEWORK-FOR-SEA-2019_2023.pdf", "source": "Ministry of Education, Assessment Framework for SEA 2019-2023 (Sept 2017)"},
-    {"name": "SEA 2026 coordination", "grade": "Standard 5", "what": "Ministry release on system-wide support for SEA 2026 (full text in a linked PDF that was not read).", "url": "https://www.moe.gov.tt/?p=13294", "source": "Ministry of Education media release, 13 Mar 2026"},
-    {"name": "CSEC and CAPE", "grade": "Form 5 and Form 6", "what": "CXC regional examinations. See the CXC entry.", "url": "https://www.cxc.org/about/about-cxc", "source": "CXC"}
+    {
+     "name": "Secondary Entrance Assessment (SEA)",
+     "grade": "Standard 5 (end of primary)",
+     "what": "Three papers: Mathematics (45 items, weight 100), English Language Arts (43 items, weight 60) and ELA Writing (narrative/expository, weight 40). Used for secondary placement. In 2025 Mathematics was 52.1% and English 66.7% (strategic plan figures).",
+     "url": "https://storage.moe.gov.tt/corporate/2022/09/ASSESSMENT-FRAMEWORK-FOR-SEA-2019_2023.pdf",
+     "source": "Ministry of Education, Assessment Framework for SEA 2019-2023 (Sept 2017)"
+    },
+    {
+     "name": "SEA 2026 coordination",
+     "grade": "Standard 5",
+     "what": "Ministry release on system-wide support for SEA 2026 (full text in a linked PDF that was not read).",
+     "url": "https://www.moe.gov.tt/?p=13294",
+     "source": "Ministry of Education media release, 13 Mar 2026"
+    },
+    {
+     "name": "CSEC and CAPE",
+     "grade": "Form 5 and Form 6",
+     "what": "CXC regional examinations. See the CXC entry.",
+     "url": "https://www.cxc.org/about/about-cxc",
+     "source": "CXC"
+    }
    ],
    "reforms": [
-    {"year": "2023", "what": "Education Policy 2023-2027 approved, covering curriculum reform, TVET revitalisation and digital transformation.", "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf", "source": "Ministry of Education"},
-    {"year": "2025", "what": "School calendar changed: an eight-week summer break with the same 39 instructional weeks, from Sept 2025.", "url": "https://storage.moe.gov.tt/wpdevelopment/2025/08/Change-in-Academic-Year-2025-2026.pdf", "source": "Ministry of Education, 11 Aug 2025"},
-    {"year": "2025-2030", "what": "Strategic Plan 2025-2030: AI in Education policy, SEA continuous-assessment reform, laptop for every child, curriculum and assessment modernisation.", "url": "https://storage.moe.gov.tt/wpdevelopment/2026/07/National-Strategic-Plan-Ministry-of-Education-2025-2023.pdf", "source": "Ministry of Education"}
+    {
+     "year": "2023",
+     "what": "Education Policy 2023-2027 approved, covering curriculum reform, TVET revitalisation and digital transformation.",
+     "url": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad-tobago_Education-Policy-2023-2027.pdf",
+     "source": "Ministry of Education"
+    },
+    {
+     "year": "2025",
+     "what": "School calendar changed: an eight-week summer break with the same 39 instructional weeks, from Sept 2025.",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2025/08/Change-in-Academic-Year-2025-2026.pdf",
+     "source": "Ministry of Education, 11 Aug 2025"
+    },
+    {
+     "year": "2025-2030",
+     "what": "Strategic Plan 2025-2030: AI in Education policy, SEA continuous-assessment reform, laptop for every child, curriculum and assessment modernisation.",
+     "url": "https://storage.moe.gov.tt/wpdevelopment/2026/07/National-Strategic-Plan-Ministry-of-Education-2025-2023.pdf",
+     "source": "Ministry of Education"
+    }
    ],
    "teacherTips": [
     "Tag primary lessons to the 2013 National Primary School Curriculum. SEA English draws on Standards 3-5 and SEA Mathematics on the 2013 Mathematics guide.",
@@ -247,20 +302,59 @@
   {
    "id": "BB",
    "name": "Barbados",
-   "ministry": {"name": "Ministry of Educational Transformation (MEDT). The ministry website remains at mes.gov.bb.", "url": "https://www.gov.bb/Ministries/education"},
+   "ministry": {
+    "name": "Ministry of Educational Transformation (MEDT). The ministry website remains at mes.gov.bb.",
+    "url": "https://www.gov.bb/Ministries/education"
+   },
    "structure": "Nursery and pre-school from about age 3. Primary from age 5 to 11 (Infants, then Classes 1-4). The Barbados Secondary Schools Entrance Examination (BSSEE, the Common Entrance) is taken at about age 11. Secondary runs from age 11 to 16 (to CSEC), with sixth form to about 18 (CAPE). Schooling is compulsory from age 5 to 16. (Structure as described by UNESCO-IBE, 2010/11.)",
    "languages": "English is the core language subject. Conversational Spanish is taught in primary. Spanish or French is offered as a modern language in secondary (UNESCO-IBE, 2010/11). A policy on Bajan Creole was not found (unverified).",
    "frameworks": [
-    {"name": "National curriculum (outcomes-based)", "levels": "Primary and secondary", "subjects": "Primary: language arts, mathematics, science, social studies, PE, music, moral and religious education, visual arts, HFLE, conversational Spanish. Secondary core: communication, mathematics, natural sciences, social studies, modern languages, PE, moral and religious education.", "notes": "Built on the 1995-2000 reform (constructivist, child-centred), with attainment targets for each subject. Describes the system as of 2010; current documents were not found online.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf", "source": "UNESCO-IBE World Data on Education, 7th ed., 2010/11"},
-    {"name": "N/CVQ qualification framework (TVET Council)", "levels": "Levels 1 (entry) to 5 (professional)", "subjects": "Occupational standards", "notes": "The TVET Council awards N/CVQs in the workplace. CXC awards CVQ Level 1 in secondary schools.", "url": "https://www.tvetcouncil.com.bb/qualification-framework", "source": "Barbados TVET Council; GIS Barbados (https://gisbarbados.gov.bb/blog/cvq-programme-new-phase-in-certification/)"}
+    {
+     "name": "National curriculum (outcomes-based)",
+     "levels": "Primary and secondary",
+     "subjects": "Primary: language arts, mathematics, science, social studies, PE, music, moral and religious education, visual arts, HFLE, conversational Spanish. Secondary core: communication, mathematics, natural sciences, social studies, modern languages, PE, moral and religious education.",
+     "notes": "Built on the 1995-2000 reform (constructivist, child-centred), with attainment targets for each subject. Describes the system as of 2010; current documents were not found online.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf",
+     "source": "UNESCO-IBE World Data on Education, 7th ed., 2010/11"
+    },
+    {
+     "name": "N/CVQ qualification framework (TVET Council)",
+     "levels": "Levels 1 (entry) to 5 (professional)",
+     "subjects": "Occupational standards",
+     "notes": "The TVET Council awards N/CVQs in the workplace. CXC awards CVQ Level 1 in secondary schools.",
+     "url": "https://www.tvetcouncil.com.bb/qualification-framework",
+     "source": "Barbados TVET Council; GIS Barbados (https://gisbarbados.gov.bb/blog/cvq-programme-new-phase-in-certification/)"
+    }
    ],
    "assessments": [
-    {"name": "Barbados Secondary Schools Entrance Examination (BSSEE / Common Entrance)", "grade": "Age 11 (end of Class 4)", "what": "Used to allocate secondary places. By 2010, school-based assessment from Classes 1-4 made up 40% of transfer marks. Current status of planned changes to the BSSEE: unverified.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf", "source": "UNESCO-IBE, 2010/11"},
-    {"name": "CSEC, CAPE and CVQ", "grade": "Secondary", "what": "CXC regional examinations. CVQ Level 1 is offered in secondary schools.", "url": "https://gisbarbados.gov.bb/blog/cvq-programme-new-phase-in-certification/", "source": "GIS Barbados (undated)"}
+    {
+     "name": "Barbados Secondary Schools Entrance Examination (BSSEE / Common Entrance)",
+     "grade": "Age 11 (end of Class 4)",
+     "what": "Used to allocate secondary places. By 2010, school-based assessment from Classes 1-4 made up 40% of transfer marks. Current status of planned changes to the BSSEE: unverified.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf",
+     "source": "UNESCO-IBE, 2010/11"
+    },
+    {
+     "name": "CSEC, CAPE and CVQ",
+     "grade": "Secondary",
+     "what": "CXC regional examinations. CVQ Level 1 is offered in secondary schools.",
+     "url": "https://gisbarbados.gov.bb/blog/cvq-programme-new-phase-in-certification/",
+     "source": "GIS Barbados (undated)"
+    }
    ],
    "reforms": [
-    {"year": "1995-2000", "what": "Curriculum reform toward a constructivist, outcomes-based national curriculum with attainment targets.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf", "source": "UNESCO-IBE, 2010/11"},
-    {"year": "unverified (2020s)", "what": "Ministry renamed the Ministry of Educational Transformation. Details and dates of the wider transformation agenda (for example changes to the 11-plus) could not be verified in this session.", "url": "https://www.gov.bb/Ministries/education", "source": "Government of Barbados ministry page"}
+    {
+     "year": "1995-2000",
+     "what": "Curriculum reform toward a constructivist, outcomes-based national curriculum with attainment targets.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf",
+     "source": "UNESCO-IBE, 2010/11"
+    },
+    {
+     "year": "unverified (2020s)",
+     "what": "Ministry renamed the Ministry of Educational Transformation. Details and dates of the wider transformation agenda (for example changes to the 11-plus) could not be verified in this session.",
+     "url": "https://www.gov.bb/Ministries/education",
+     "source": "Government of Barbados ministry page"
+    }
    ],
    "teacherTips": [
     "Current Barbados curriculum documents are hard to find online. Check with the Ministry of Educational Transformation's curriculum officers and mark LearningOS objectives as provisional until you can.",
@@ -271,22 +365,72 @@
   {
    "id": "GY",
    "name": "Guyana",
-   "ministry": {"name": "Ministry of Education, Co-operative Republic of Guyana (Minister: Sonia Parag, per the Ministry, Sept 2026)", "url": "https://en.education.gov.gy/"},
+   "ministry": {
+    "name": "Ministry of Education, Co-operative Republic of Guyana (Minister: Sonia Parag, per the Ministry, Sept 2026)",
+    "url": "https://en.education.gov.gy/"
+   },
    "structure": "Nursery from about 3 years 9 months (not compulsory). Primary is Grades 1-6 (compulsory) and ends with the National Grade Six Assessment (NGSA). Secondary is Grades 7-11 to CSEC, with Grade 12 onward for CAPE. Community high schools and secondary departments historically ran Grades 7-10. Compulsory schooling runs to 16. The Ministry said universal secondary access would be achieved by the end of 2026.",
    "languages": "English is the official language and language of instruction. Guyanese Creole and Indigenous (Amerindian) languages are widely spoken (Wikipedia). A national language-in-education policy for Creole was not verified.",
    "frameworks": [
-    {"name": "NCERD curriculum guides and syllabuses (Resource Center)", "levels": "Nursery, primary (Grades 1-6), secondary (Grades 7-9 and beyond)", "subjects": "Core primary subjects: English/language arts, mathematics, science, social studies. Secondary guides include TVET and arts (e.g. Technical Drawing, Agricultural Science, Visual Arts). The site lists 181 guides.", "notes": "The National Centre for Educational Resource Development (NCERD) designs and trials curriculum guides, manuals and textbooks.", "url": "https://en.education.gov.gy/resource-center/students-resources?type=curriculum-guide&scope=section", "source": "Ministry of Education Guyana Resource Center (accessed 2026); UNESCO-IBE 2010/11"},
-    {"name": "Revised Grade 5 Curriculum", "levels": "Grade 5", "subjects": "Four core subject areas", "notes": "NCERD trained Region One Grade 5 teachers to implement the revised curriculum in October 2026.", "url": "https://en.education.gov.gy/news/ministry-of-education-trains-grade-five-teachers-across-region-one-in-revised-curriculum-implementation", "source": "Ministry of Education, 23 Oct 2026"}
+    {
+     "name": "NCERD curriculum guides and syllabuses (Resource Center)",
+     "levels": "Nursery, primary (Grades 1-6), secondary (Grades 7-9 and beyond)",
+     "subjects": "Core primary subjects: English/language arts, mathematics, science, social studies. Secondary guides include TVET and arts (e.g. Technical Drawing, Agricultural Science, Visual Arts). The site lists 181 guides.",
+     "notes": "The National Centre for Educational Resource Development (NCERD) designs and trials curriculum guides, manuals and textbooks.",
+     "url": "https://en.education.gov.gy/resource-center/students-resources?type=curriculum-guide&scope=section",
+     "source": "Ministry of Education Guyana Resource Center (accessed 2026); UNESCO-IBE 2010/11"
+    },
+    {
+     "name": "Revised Grade 5 Curriculum",
+     "levels": "Grade 5",
+     "subjects": "Four core subject areas",
+     "notes": "NCERD trained Region One Grade 5 teachers to implement the revised curriculum in October 2026.",
+     "url": "https://en.education.gov.gy/news/ministry-of-education-trains-grade-five-teachers-across-region-one-in-revised-curriculum-implementation",
+     "source": "Ministry of Education, 23 Oct 2026"
+    }
    ],
    "assessments": [
-    {"name": "National Grade Six Assessment (NGSA)", "grade": "Grade 6", "what": "Covers English Language, Mathematics, Science and Social Studies, and is used for secondary placement. The Ministry reported improved pass rates in all four subjects in 2026.", "url": "https://en.education.gov.gy/news/ngsa-pass-rates-improve-across-all-four-subject-areas", "source": "Ministry of Education, 10 July 2026"},
-    {"name": "Grades 2 and 4 literacy and numeracy assessments", "grade": "Grades 2 and 4", "what": "National literacy and numeracy assessments cited by the Ministry as part of its reform agenda.", "url": "https://en.education.gov.gy/news/universal-secondary-access-advances-min-parag", "source": "Ministry of Education, 17 Sept 2026"},
-    {"name": "CSEC and CAPE", "grade": "Grade 11 and Grade 12+", "what": "CXC examinations. Guyana is a CXC participating country.", "url": "https://www.cxc.org/about/about-cxc", "source": "CXC"}
+    {
+     "name": "National Grade Six Assessment (NGSA)",
+     "grade": "Grade 6",
+     "what": "Covers English Language, Mathematics, Science and Social Studies, and is used for secondary placement. The Ministry reported improved pass rates in all four subjects in 2026.",
+     "url": "https://en.education.gov.gy/news/ngsa-pass-rates-improve-across-all-four-subject-areas",
+     "source": "Ministry of Education, 10 July 2026"
+    },
+    {
+     "name": "Grades 2 and 4 literacy and numeracy assessments",
+     "grade": "Grades 2 and 4",
+     "what": "National literacy and numeracy assessments cited by the Ministry as part of its reform agenda.",
+     "url": "https://en.education.gov.gy/news/universal-secondary-access-advances-min-parag",
+     "source": "Ministry of Education, 17 Sept 2026"
+    },
+    {
+     "name": "CSEC and CAPE",
+     "grade": "Grade 11 and Grade 12+",
+     "what": "CXC examinations. Guyana is a CXC participating country.",
+     "url": "https://www.cxc.org/about/about-cxc",
+     "source": "CXC"
+    }
    ],
    "reforms": [
-    {"year": "2026", "what": "Universal secondary access to be achieved with new secondary schools completed by the end of 2026, alongside STEM investment and teacher training.", "url": "https://en.education.gov.gy/news/universal-secondary-access-advances-min-parag", "source": "Ministry of Education, 17 Sept 2026"},
-    {"year": "2026", "what": "National Mathematics Initiative ('Math Tents') for NGSA and CSEC learners ran for 11 weeks from 19 Sept 2026.", "url": "https://en.education.gov.gy/news/cpce-s-93rd-graduation-exercise-celebrating-our-newly-trained-teachers", "source": "Ministry of Education, 7 Dec 2026"},
-    {"year": "2026", "what": "Revised Grade 5 curriculum rolled out with NCERD teacher training.", "url": "https://en.education.gov.gy/news/ministry-of-education-trains-grade-five-teachers-across-region-one-in-revised-curriculum-implementation", "source": "Ministry of Education, 23 Oct 2026"}
+    {
+     "year": "2026",
+     "what": "Universal secondary access to be achieved with new secondary schools completed by the end of 2026, alongside STEM investment and teacher training.",
+     "url": "https://en.education.gov.gy/news/universal-secondary-access-advances-min-parag",
+     "source": "Ministry of Education, 17 Sept 2026"
+    },
+    {
+     "year": "2026",
+     "what": "National Mathematics Initiative ('Math Tents') for NGSA and CSEC learners ran for 11 weeks from 19 Sept 2026.",
+     "url": "https://en.education.gov.gy/news/cpce-s-93rd-graduation-exercise-celebrating-our-newly-trained-teachers",
+     "source": "Ministry of Education, 7 Dec 2026"
+    },
+    {
+     "year": "2026",
+     "what": "Revised Grade 5 curriculum rolled out with NCERD teacher training.",
+     "url": "https://en.education.gov.gy/news/ministry-of-education-trains-grade-five-teachers-across-region-one-in-revised-curriculum-implementation",
+     "source": "Ministry of Education, 23 Oct 2026"
+    }
    ],
    "teacherTips": [
     "Download official NCERD curriculum guides and syllabuses from the Ministry Resource Center (filter by curriculum guide or syllabus) and use their objectives in LearningOS.",
@@ -297,20 +441,59 @@
   {
    "id": "BZ",
    "name": "Belize",
-   "ministry": {"name": "Ministry of Education, Culture, Science and Technology (MoECST)", "url": "https://www.moecst.gov.bz/"},
+   "ministry": {
+    "name": "Ministry of Education, Culture, Science and Technology (MoECST)",
+    "url": "https://www.moecst.gov.bz/"
+   },
    "structure": "Six curriculum levels (Belize National Curriculum Framework 2022): L1 Pre-school (ages 3-4), L2 Lower Primary (Infants I-II, Standard I), L3 Middle Primary (Standards II-IV), L4 Upper Primary (Standards V-VI), L5 Lower Secondary (Forms I-II), L6 Upper Secondary (Forms III-IV). Primary is eight years (Infant I at about age 5, Standard VI at about 12). Sixth form is a two-year post-secondary course. The Primary School Examination (PSE) is taken at Standard VI.",
    "languages": "English is the language of instruction. The National Curriculum Framework's Language learning area covers English and Spanish and notes that Belize is multilingual. UNESCO-IBE (2010/11) reported partial mother-tongue use in some Maya villages in the early years and a proposed policy for English and Spanish competence plus literacy in one mother tongue, not fully implemented. Status for Kriol and Garifuna: unverified.",
    "frameworks": [
-    {"name": "Belize National Curriculum Framework (competency-based)", "levels": "Pre-school to Upper Secondary (L1-L6)", "subjects": "Seven Key Learning Areas: Language (English and Spanish), Mathematics, Expressive Arts, Physical Education and Wellness, Science and Technology, Civic Education and History, Religion or Personal Leadership. Also four cross-curriculum areas.", "notes": "Seven core competencies (e.g. critical and innovative thinking, collaboration, multicultural appreciation, digital literacy). Subject frameworks give 'general learning outcomes' and syllabi give 'specific learning outcomes'. Unit plans for each teaching cycle are on 501 Academy.", "url": "http://www.moecst.gov.bz/wp-content/uploads/2023/07/National-Curriculum-Framework-1_230705_151333.pdf", "source": "MoECST, July 2022"},
-    {"name": "National Curriculum Transformation and 501 Academy", "levels": "Pre-school, primary, lower secondary", "subjects": "All", "notes": "Timeline: 2022/23 develop and pilot; 2023/24 primary implementation and secondary pilot; lower secondary implementation expected 2024/25. Preschool Competency-Based Curriculum Framework launched 5 May 2024. Teacher resources are on 501 Academy (https://501academy.edu.bz/).", "url": "https://www.moecst.gov.bz/education-services/school-services/national-curriculum-transformation/", "source": "MoECST website (accessed 2026)"}
+    {
+     "name": "Belize National Curriculum Framework (competency-based)",
+     "levels": "Pre-school to Upper Secondary (L1-L6)",
+     "subjects": "Seven Key Learning Areas: Language (English and Spanish), Mathematics, Expressive Arts, Physical Education and Wellness, Science and Technology, Civic Education and History, Religion or Personal Leadership. Also four cross-curriculum areas.",
+     "notes": "Seven core competencies (e.g. critical and innovative thinking, collaboration, multicultural appreciation, digital literacy). Subject frameworks give 'general learning outcomes' and syllabi give 'specific learning outcomes'. Unit plans for each teaching cycle are on 501 Academy.",
+     "url": "http://www.moecst.gov.bz/wp-content/uploads/2023/07/National-Curriculum-Framework-1_230705_151333.pdf",
+     "source": "MoECST, July 2022"
+    },
+    {
+     "name": "National Curriculum Transformation and 501 Academy",
+     "levels": "Pre-school, primary, lower secondary",
+     "subjects": "All",
+     "notes": "Timeline: 2022/23 develop and pilot; 2023/24 primary implementation and secondary pilot; lower secondary implementation expected 2024/25. Preschool Competency-Based Curriculum Framework launched 5 May 2024. Teacher resources are on 501 Academy (https://501academy.edu.bz/).",
+     "url": "https://www.moecst.gov.bz/education-services/school-services/national-curriculum-transformation/",
+     "source": "MoECST website (accessed 2026)"
+    }
    ],
    "assessments": [
-    {"name": "Primary School Examination (PSE)", "grade": "Standard VI (about age 12)", "what": "National end-of-primary examination. MoECST publishes results as an online service, but its content was not verified.", "url": "https://en.wikipedia.org/wiki/Education_in_Belize", "source": "Wikipedia (secondary source); MoECST site lists 'CXC and PSE Examination Results'"},
-    {"name": "CSEC and CAPE", "grade": "Upper secondary and sixth form", "what": "CXC examinations. Belize is a CXC participating country.", "url": "https://www.cxc.org/about/about-cxc", "source": "CXC"}
+    {
+     "name": "Primary School Examination (PSE)",
+     "grade": "Standard VI (about age 12)",
+     "what": "National end-of-primary examination. MoECST publishes results as an online service, but its content was not verified.",
+     "url": "https://en.wikipedia.org/wiki/Education_in_Belize",
+     "source": "Wikipedia (secondary source); MoECST site lists 'CXC and PSE Examination Results'"
+    },
+    {
+     "name": "CSEC and CAPE",
+     "grade": "Upper secondary and sixth form",
+     "what": "CXC examinations. Belize is a CXC participating country.",
+     "url": "https://www.cxc.org/about/about-cxc",
+     "source": "CXC"
+    }
    ],
    "reforms": [
-    {"year": "2022-2025", "what": "National Curriculum Transformation to a competency-based curriculum, with a Preschool Competency-Based Curriculum Framework launched 5 May 2024.", "url": "https://www.moecst.gov.bz/education-services/school-services/national-curriculum-transformation/", "source": "MoECST"},
-    {"year": "2026-2030", "what": "Belize Education Sector Plan 2026-2030, moving 'from Transformation to Impact'. Key Result Area 9 is 'Curriculum and Assessment: Learning What Matters'. It follows BESPlan 2021-2025.", "url": "https://bes.moe.gov.bz", "source": "MoECST BES Plan site"}
+    {
+     "year": "2022-2025",
+     "what": "National Curriculum Transformation to a competency-based curriculum, with a Preschool Competency-Based Curriculum Framework launched 5 May 2024.",
+     "url": "https://www.moecst.gov.bz/education-services/school-services/national-curriculum-transformation/",
+     "source": "MoECST"
+    },
+    {
+     "year": "2026-2030",
+     "what": "Belize Education Sector Plan 2026-2030, moving 'from Transformation to Impact'. Key Result Area 9 is 'Curriculum and Assessment: Learning What Matters'. It follows BESPlan 2021-2025.",
+     "url": "https://bes.moe.gov.bz",
+     "source": "MoECST BES Plan site"
+    }
    ],
    "teacherTips": [
     "Use the 'general' and 'specific learning outcomes' from the subject frameworks and syllabi as LearningOS objective codes. Unit plans are on 501 Academy.",
@@ -321,19 +504,52 @@
   {
    "id": "BS",
    "name": "The Bahamas",
-   "ministry": {"name": "Ministry of Education and Technical and Vocational Training (name since 2021, per Wikipedia; official URL not verified)", "url": "https://en.wikipedia.org/wiki/Ministry_of_Education_(Bahamas)"},
+   "ministry": {
+    "name": "Ministry of Education and Technical and Vocational Training (name since 2021, per Wikipedia; official URL not verified)",
+    "url": "https://en.wikipedia.org/wiki/Ministry_of_Education_(Bahamas)"
+   },
    "structure": "Compulsory from age 5 to 16. Pre-school ages 1-4. Primary is Grades 1-6 (ages 5-11). Lower secondary is Grades 7-9 (ages 12-14) and ends with the Bahamas Junior Certificate (BJC). Upper secondary is Grades 10-12 (ages 15-17) and ends with the Bahamas General Certificate of Secondary Education (BGCSE). Tertiary includes the University of The Bahamas (renamed from the College of The Bahamas in 2016). Source: Wikipedia, which has several 'citation needed' flags.",
    "languages": "English. No language-in-education policy found (unverified).",
    "frameworks": [
-    {"name": "National curriculum (details unverified)", "levels": "Grades 1-12", "subjects": "Primary: mathematics, science, language arts, reading. Secondary includes cultural, vocational and technical subjects.", "notes": "No official curriculum documents could be reached online. The ministry site did not respond.", "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas", "source": "Wikipedia (secondary source)"}
+    {
+     "name": "National curriculum (details unverified)",
+     "levels": "Grades 1-12",
+     "subjects": "Primary: mathematics, science, language arts, reading. Secondary includes cultural, vocational and technical subjects.",
+     "notes": "No official curriculum documents could be reached online. The ministry site did not respond.",
+     "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas",
+     "source": "Wikipedia (secondary source)"
+    }
    ],
    "assessments": [
-    {"name": "Grade Level Assessment Test (GLAT)", "grade": "Primary (Grades 3 and 6 cited)", "what": "National primary assessment. Details unverified.", "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas", "source": "Wikipedia (secondary source)"},
-    {"name": "Bahamas Junior Certificate (BJC)", "grade": "End of Grade 9", "what": "National lower-secondary examination required for progression.", "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas", "source": "Wikipedia (secondary source)"},
-    {"name": "Bahamas General Certificate of Secondary Education (BGCSE)", "grade": "End of Grade 12", "what": "National secondary exit examination. The Bahamas is not among CXC's 16 participating countries, so national exams replace CSEC in most schools.", "url": "https://www.cxc.org/about/about-cxc", "source": "CXC participating countries list; Wikipedia"}
+    {
+     "name": "Grade Level Assessment Test (GLAT)",
+     "grade": "Primary (Grades 3 and 6 cited)",
+     "what": "National primary assessment. Details unverified.",
+     "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas",
+     "source": "Wikipedia (secondary source)"
+    },
+    {
+     "name": "Bahamas Junior Certificate (BJC)",
+     "grade": "End of Grade 9",
+     "what": "National lower-secondary examination required for progression.",
+     "url": "https://en.wikipedia.org/wiki/Education_in_the_Bahamas",
+     "source": "Wikipedia (secondary source)"
+    },
+    {
+     "name": "Bahamas General Certificate of Secondary Education (BGCSE)",
+     "grade": "End of Grade 12",
+     "what": "National secondary exit examination. The Bahamas is not among CXC's 16 participating countries, so national exams replace CSEC in most schools.",
+     "url": "https://www.cxc.org/about/about-cxc",
+     "source": "CXC participating countries list; Wikipedia"
+    }
    ],
    "reforms": [
-    {"year": "2021", "what": "Ministry renamed the Ministry of Education and Technical and Vocational Training (from the Ministry of Education, Science and Technology).", "url": "https://en.wikipedia.org/wiki/Ministry_of_Education_(Bahamas)", "source": "Wikipedia citing OPM, Sept 2021"}
+    {
+     "year": "2021",
+     "what": "Ministry renamed the Ministry of Education and Technical and Vocational Training (from the Ministry of Education, Science and Technology).",
+     "url": "https://en.wikipedia.org/wiki/Ministry_of_Education_(Bahamas)",
+     "source": "Wikipedia citing OPM, Sept 2021"
+    }
    ],
    "teacherTips": [
     "The Bahamas uses its own BJC and BGCSE, not CXC CSEC, so do not map secondary content to CXC syllabuses by default.",
@@ -343,22 +559,72 @@
   {
    "id": "OECS",
    "name": "Organisation of Eastern Caribbean States (regional overview)",
-   "ministry": {"name": "OECS Commission (Education Development Management Unit and Council of Ministers: Education)", "url": "https://oecs.int/en/education-in-the-eastern-caribbean"},
+   "ministry": {
+    "name": "OECS Commission (Education Development Management Unit and Council of Ministers: Education)",
+    "url": "https://oecs.int/en/education-in-the-eastern-caribbean"
+   },
    "structure": "Protocol members: Antigua and Barbuda, Dominica, Grenada, Montserrat, St Kitts and Nevis, Saint Lucia, St Vincent and the Grenadines. Associate members: Anguilla, British Virgin Islands, Martinique, Guadeloupe, Saint Martin. Most English-speaking members use K or Infants plus Grades 1-6 primary, then Forms 1-5 secondary to CSEC, with sixth form or community college for CAPE. Many have replaced Common Entrance with CXC's CPEA.",
    "languages": "English is the official language in the independent members. French-lexicon Kwéyòl is widely spoken in Dominica and Saint Lucia, but its policy status was not verified this session.",
    "frameworks": [
-    {"name": "OECS Harmonised Primary Curriculum (Curriculum Harmonisation)", "levels": "K-Grade 6 (Language Arts: K-2, 3-4, 5-6; Mathematics guides for Grades 1-3 plus a harmonisation document)", "subjects": "Language Arts, Mathematics (Natural Science and Social Science categories are empty in the library)", "notes": "Downloadable from the OECS library (CAMDU curriculum section). A digitised version was developed under OECS PEARL.", "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts", "source": "OECS Commission library (documents dated 2016 and 2021)"},
-    {"name": "OECS Education Sector Strategy (OESS) 2012-2026 and new OESS 2027-2037", "levels": "All", "subjects": "Cross-sector", "notes": "The new ten-year OESS 2027-2037 ('Every Learner Succeeds') was finalised in Antigua and Barbuda, 25-27 Nov 2026, and goes to the Council of Ministers in 2027. Achievements of the previous strategy include the Harmonised Primary Curriculum, the MYPD teacher platform, the 2026 OECS Student Census, PEARL, DECI and SKIP.", "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda", "source": "OECS Pressroom, 2 Dec 2026"},
-    {"name": "OECS PEARL (Partnership for Educational Advancement and Relevant Learning)", "levels": "Grade K-6 and early childhood", "subjects": "Primary curriculum, special needs, leadership", "notes": "Four-year programme in nine English-speaking members, with emphasis on the four Windward Islands (GPE partners). Includes the digitised Harmonised Primary Curriculum.", "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning", "source": "OECS Commission"}
+    {
+     "name": "OECS Harmonised Primary Curriculum (Curriculum Harmonisation)",
+     "levels": "K-Grade 6 (Language Arts: K-2, 3-4, 5-6; Mathematics guides for Grades 1-3 plus a harmonisation document)",
+     "subjects": "Language Arts, Mathematics (Natural Science and Social Science categories are empty in the library)",
+     "notes": "Downloadable from the OECS library (CAMDU curriculum section). A digitised version was developed under OECS PEARL.",
+     "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts",
+     "source": "OECS Commission library (documents dated 2016 and 2021)"
+    },
+    {
+     "name": "OECS Education Sector Strategy (OESS) 2012-2026 and new OESS 2027-2037",
+     "levels": "All",
+     "subjects": "Cross-sector",
+     "notes": "The new ten-year OESS 2027-2037 ('Every Learner Succeeds') was finalised in Antigua and Barbuda, 25-27 Nov 2026, and goes to the Council of Ministers in 2027. Achievements of the previous strategy include the Harmonised Primary Curriculum, the MYPD teacher platform, the 2026 OECS Student Census, PEARL, DECI and SKIP.",
+     "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda",
+     "source": "OECS Pressroom, 2 Dec 2026"
+    },
+    {
+     "name": "OECS PEARL (Partnership for Educational Advancement and Relevant Learning)",
+     "levels": "Grade K-6 and early childhood",
+     "subjects": "Primary curriculum, special needs, leadership",
+     "notes": "Four-year programme in nine English-speaking members, with emphasis on the four Windward Islands (GPE partners). Includes the digitised Harmonised Primary Curriculum.",
+     "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning",
+     "source": "OECS Commission"
+    }
    ],
    "assessments": [
-    {"name": "Caribbean Primary Exit Assessment (CPEA)", "grade": "Grade 6", "what": "Used by several OECS members (e.g. Saint Lucia, St Vincent and the Grenadines, Grenada). See the CXC entry.", "url": "https://www.cxc.org/examinations/cpea/", "source": "CXC"}
+    {
+     "name": "Caribbean Primary Exit Assessment (CPEA)",
+     "grade": "Grade 6",
+     "what": "Used by several OECS members (e.g. Saint Lucia, St Vincent and the Grenadines, Grenada). See the CXC entry.",
+     "url": "https://www.cxc.org/examinations/cpea/",
+     "source": "CXC"
+    }
    ],
    "reforms": [
-    {"year": "2015-2019", "what": "Early Learners Programme (USAID) to raise K-3 reading in the six independent members.", "url": "https://oecs.int/en/elp", "source": "OECS Commission"},
-    {"year": "2022", "what": "DECI initiative (UNICEF/USAID) to deliver 1,500 curriculum-aligned lessons for K-Grade 3 in English, Mathematics, Social Sciences and Natural Sciences.", "url": "https://oecs.int/en/education-in-the-eastern-caribbean", "source": "OECS Commission"},
-    {"year": "2024-2030", "what": "OECS SKIP: World Bank-supported post-secondary and TVET project (US$6 million).", "url": "https://oecs.int/en/skip", "source": "OECS Commission"},
-    {"year": "2026", "what": "OESS 2027-2037 finalised. OECS Student Census 2026 covered over 60,000 students.", "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda", "source": "OECS Pressroom, 2 Dec 2026"}
+    {
+     "year": "2015-2019",
+     "what": "Early Learners Programme (USAID) to raise K-3 reading in the six independent members.",
+     "url": "https://oecs.int/en/elp",
+     "source": "OECS Commission"
+    },
+    {
+     "year": "2022",
+     "what": "DECI initiative (UNICEF/USAID) to deliver 1,500 curriculum-aligned lessons for K-Grade 3 in English, Mathematics, Social Sciences and Natural Sciences.",
+     "url": "https://oecs.int/en/education-in-the-eastern-caribbean",
+     "source": "OECS Commission"
+    },
+    {
+     "year": "2024-2030",
+     "what": "OECS SKIP: World Bank-supported post-secondary and TVET project (US$6 million).",
+     "url": "https://oecs.int/en/skip",
+     "source": "OECS Commission"
+    },
+    {
+     "year": "2026",
+     "what": "OESS 2027-2037 finalised. OECS Student Census 2026 covered over 60,000 students.",
+     "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda",
+     "source": "OECS Pressroom, 2 Dec 2026"
+    }
    ],
    "teacherTips": [
     "Where a national curriculum is hard to find, the OECS Harmonised Primary Curriculum (Language Arts K-6, Mathematics 1-3) is a sound shared reference for objectives.",
@@ -368,20 +634,59 @@
   {
    "id": "AG",
    "name": "Antigua and Barbuda",
-   "ministry": {"name": "Ministry of Education, Sports and Creative Industries", "url": "https://education.gov.ag/"},
+   "ministry": {
+    "name": "Ministry of Education, Sports and Creative Industries",
+    "url": "https://education.gov.ag/"
+   },
    "structure": "Compulsory and free from age 5 to 16. Primary entry at age 5. Universal secondary education introduced in 2013. Secondary leads to CSEC. Early childhood centres are mostly private (about 90% of 92 registered centres in 2017). A Grade Six Assessment (GSA) is referenced. Grade names beyond this were not verified.",
    "languages": "English. No language-policy document verified.",
    "frameworks": [
-    {"name": "OECS Harmonised Primary Curriculum (regional)", "levels": "K-6", "subjects": "Language Arts, Mathematics", "notes": "National curriculum documents could not be found on the Ministry website, which showed only a title page.", "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/mathematics", "source": "OECS Commission library"},
-    {"name": "Education Act 2008", "levels": "All", "subjects": "Legal framework", "notes": "Sets out the duties of the Minister and Director of Education.", "url": "https://laws.gov.ag/wp-content/uploads/2019/02/a2008-21.pdf", "source": "Laws of Antigua and Barbuda, 2008 (cited via Wikipedia, not opened)"}
+    {
+     "name": "OECS Harmonised Primary Curriculum (regional)",
+     "levels": "K-6",
+     "subjects": "Language Arts, Mathematics",
+     "notes": "National curriculum documents could not be found on the Ministry website, which showed only a title page.",
+     "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/mathematics",
+     "source": "OECS Commission library"
+    },
+    {
+     "name": "Education Act 2008",
+     "levels": "All",
+     "subjects": "Legal framework",
+     "notes": "Sets out the duties of the Minister and Director of Education.",
+     "url": "https://laws.gov.ag/wp-content/uploads/2019/02/a2008-21.pdf",
+     "source": "Laws of Antigua and Barbuda, 2008 (cited via Wikipedia, not opened)"
+    }
    ],
    "assessments": [
-    {"name": "Grade Six Assessment (GSA)", "grade": "Grade 6", "what": "Listed in UNICEF's 2017 situation analysis. Content and whether it has moved to CPEA: unverified.", "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf", "source": "UNICEF Situation Analysis of Children in Antigua and Barbuda, Aug 2017"},
-    {"name": "CSEC and CAPE", "grade": "Form 5 and sixth form", "what": "CXC examinations. Fewer than 30% of students gained five CSEC passes including English and maths in 2009-2014.", "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf", "source": "UNICEF, 2017"}
+    {
+     "name": "Grade Six Assessment (GSA)",
+     "grade": "Grade 6",
+     "what": "Listed in UNICEF's 2017 situation analysis. Content and whether it has moved to CPEA: unverified.",
+     "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf",
+     "source": "UNICEF Situation Analysis of Children in Antigua and Barbuda, Aug 2017"
+    },
+    {
+     "name": "CSEC and CAPE",
+     "grade": "Form 5 and sixth form",
+     "what": "CXC examinations. Fewer than 30% of students gained five CSEC passes including English and maths in 2009-2014.",
+     "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf",
+     "source": "UNICEF, 2017"
+    }
    ],
    "reforms": [
-    {"year": "2013", "what": "Universal secondary education introduced.", "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf", "source": "UNICEF, 2017"},
-    {"year": "2026", "what": "Hosted the OECS meeting (25-27 Nov 2026) that finalised the OECS Education Sector Strategy 2027-2037.", "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda", "source": "OECS Pressroom, 2 Dec 2026"}
+    {
+     "year": "2013",
+     "what": "Universal secondary education introduced.",
+     "url": "https://www.unicef.org/easterncaribbean/media/1326/file/ECA-A-and-B-SitAn-2017.pdf",
+     "source": "UNICEF, 2017"
+    },
+    {
+     "year": "2026",
+     "what": "Hosted the OECS meeting (25-27 Nov 2026) that finalised the OECS Education Sector Strategy 2027-2037.",
+     "url": "https://pressroom.oecs.int/oecs-education-leaders-to-shape-the-regions-next-ten-year-education-strategy-in-antigua-and-barbuda",
+     "source": "OECS Pressroom, 2 Dec 2026"
+    }
    ],
    "teacherTips": [
     "Ask the Ministry's curriculum officers for current national syllabuses. Until then, use the OECS harmonised curriculum and CXC syllabuses.",
@@ -391,19 +696,53 @@
   {
    "id": "DM",
    "name": "Dominica",
-   "ministry": {"name": "Ministry of Education (site header: 'Ministry of Education & Human Resource Development'; About page: 'Ministry of Education, Human Resource Planning, Vocational Training and National Excellence')", "url": "https://education.gov.dm/"},
+   "ministry": {
+    "name": "Ministry of Education (site header: 'Ministry of Education & Human Resource Development'; About page: 'Ministry of Education, Human Resource Planning, Vocational Training and National Excellence')",
+    "url": "https://education.gov.dm/"
+   },
    "structure": "Early childhood from age 2.5 to 5 (optional). Primary from age 5 in Key Stage 1 (K-Grade 2) and Key Stage 2 (Grades 3-6). Secondary is five years: Key Stage 3 (Forms 1-3) and Key Stage 4 (Forms 4-5, to CSEC). (UNESCO-IBE, 2010/11)",
    "languages": "English is the language of instruction. UNESCO-IBE (2010) notes extra English support for children who do not speak English at home and some learning through the mother tongue or vernacular. Specific Kwéyòl policy: unverified.",
    "frameworks": [
-    {"name": "Primary curriculum guides (Curriculum and Measurement Unit)", "levels": "Kindergarten-Grade 6", "subjects": "Language Arts, Mathematics, Science (by grade); Social Sciences, HFLE, Visual and Performing Arts (by band K-2, 3-4, 5-6)", "notes": "PDF guides on the Ministry site, which also lists Programmes of Study and Curriculum Reports.", "url": "https://education.gov.dm/departments-units/curriculum-measurement-unit/curriculum-guides.html", "source": "Ministry of Education Dominica (accessed 2026)"},
-    {"name": "National Curriculum Framework (2006)", "levels": "Key Stages 1-4", "subjects": "Seven core subjects: language arts, mathematics, science (including agriculture), social science, HFLE, visual and performing arts, PE and sport", "notes": "Schools control about 15% of curriculum time. Oral French and Spanish from KS2. Describes the system as of 2010.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf", "source": "UNESCO-IBE World Data on Education, 2010/11"}
+    {
+     "name": "Primary curriculum guides (Curriculum and Measurement Unit)",
+     "levels": "Kindergarten-Grade 6",
+     "subjects": "Language Arts, Mathematics, Science (by grade); Social Sciences, HFLE, Visual and Performing Arts (by band K-2, 3-4, 5-6)",
+     "notes": "PDF guides on the Ministry site, which also lists Programmes of Study and Curriculum Reports.",
+     "url": "https://education.gov.dm/departments-units/curriculum-measurement-unit/curriculum-guides.html",
+     "source": "Ministry of Education Dominica (accessed 2026)"
+    },
+    {
+     "name": "National Curriculum Framework (2006)",
+     "levels": "Key Stages 1-4",
+     "subjects": "Seven core subjects: language arts, mathematics, science (including agriculture), social science, HFLE, visual and performing arts, PE and sport",
+     "notes": "Schools control about 15% of curriculum time. Oral French and Spanish from KS2. Describes the system as of 2010.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf",
+     "source": "UNESCO-IBE World Data on Education, 2010/11"
+    }
    ],
    "assessments": [
-    {"name": "Key stage national assessments", "grade": "End of KS1, KS2 and KS3", "what": "KS1 and KS2 assessments are diagnostic. As of 2010 the KS2 assessment was meant to replace Common Entrance, and KS3 feeds the National Junior Secondary Certificate. Current names: unverified.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf", "source": "UNESCO-IBE, 2010/11"},
-    {"name": "CSEC and CAPE", "grade": "Form 5 and sixth form", "what": "CXC examinations. The Ministry site has a CXC page.", "url": "https://education.gov.dm/c-x-c.html", "source": "Ministry of Education Dominica"}
+    {
+     "name": "Key stage national assessments",
+     "grade": "End of KS1, KS2 and KS3",
+     "what": "KS1 and KS2 assessments are diagnostic. As of 2010 the KS2 assessment was meant to replace Common Entrance, and KS3 feeds the National Junior Secondary Certificate. Current names: unverified.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf",
+     "source": "UNESCO-IBE, 2010/11"
+    },
+    {
+     "name": "CSEC and CAPE",
+     "grade": "Form 5 and sixth form",
+     "what": "CXC examinations. The Ministry site has a CXC page.",
+     "url": "https://education.gov.dm/c-x-c.html",
+     "source": "Ministry of Education Dominica"
+    }
    ],
    "reforms": [
-    {"year": "2006", "what": "National Curriculum Framework introduced a key-stage structure and seven core subjects.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf", "source": "UNESCO-IBE, 2010/11"}
+    {
+     "year": "2006",
+     "what": "National Curriculum Framework introduced a key-stage structure and seven core subjects.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf",
+     "source": "UNESCO-IBE, 2010/11"
+    }
    ],
    "teacherTips": [
     "Download grade-level curriculum guides from the Curriculum and Measurement Unit page and tag LearningOS objectives by key stage and grade.",
@@ -413,18 +752,45 @@
   {
    "id": "GD",
    "name": "Grenada",
-   "ministry": {"name": "Ministry of Education, Human Resource Development, Religious Affairs and Information (name as listed by the OECS Commission; the Ministry page did not load)", "url": "https://gov.gd/moe/"},
+   "ministry": {
+    "name": "Ministry of Education, Human Resource Development, Religious Affairs and Information (name as listed by the OECS Commission; the Ministry page did not load)",
+    "url": "https://gov.gd/moe/"
+   },
    "structure": "Pre-school ages 3-5 (not compulsory). Primary is Kindergarten plus Grades 1-6 from age 5. Secondary lower cycle is Forms 1-3 (Grades 7-9) and upper cycle Forms 4-5. Compulsory from age 5 to 16. T.A. Marryshow Community College is the main post-secondary institution. (UNESCO-IBE, 2010/11)",
    "languages": "English. Spanish was historically an optional Common Entrance subject (UNESCO-IBE, 2010/11).",
    "frameworks": [
-    {"name": "OECS Harmonised Primary Curriculum (regional)", "levels": "K-6", "subjects": "Language Arts, Mathematics", "notes": "Grenada is a PEARL focus country (Windward Islands). National documents were not found online.", "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning", "source": "OECS Commission"}
+    {
+     "name": "OECS Harmonised Primary Curriculum (regional)",
+     "levels": "K-6",
+     "subjects": "Language Arts, Mathematics",
+     "notes": "Grenada is a PEARL focus country (Windward Islands). National documents were not found online.",
+     "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning",
+     "source": "OECS Commission"
+    }
    ],
    "assessments": [
-    {"name": "Caribbean Primary Exit Assessment (CPEA)", "grade": "Grade 6", "what": "Assesses mathematical, language, civic and scientific literacies. The government page links it to secondary transfer (2024).", "url": "https://gov.gd/index.php/cpea", "source": "Government of Grenada"},
-    {"name": "Minimum Competency Tests", "grade": "Grades 2 and 4 (and Form 3)", "what": "National tests reported in 2010. Whether they continue: unverified.", "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf", "source": "UNESCO-IBE, 2010/11"}
+    {
+     "name": "Caribbean Primary Exit Assessment (CPEA)",
+     "grade": "Grade 6",
+     "what": "Assesses mathematical, language, civic and scientific literacies. The government page links it to secondary transfer (2024).",
+     "url": "https://gov.gd/index.php/cpea",
+     "source": "Government of Grenada"
+    },
+    {
+     "name": "Minimum Competency Tests",
+     "grade": "Grades 2 and 4 (and Form 3)",
+     "what": "National tests reported in 2010. Whether they continue: unverified.",
+     "url": "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf",
+     "source": "UNESCO-IBE, 2010/11"
+    }
    ],
    "reforms": [
-    {"year": "2024 (or earlier)", "what": "CPEA used for student transfer in place of the former Common Entrance Examination (start year unverified).", "url": "https://gov.gd/index.php/cpea", "source": "Government of Grenada"}
+    {
+     "year": "2024 (or earlier)",
+     "what": "CPEA used for student transfer in place of the former Common Entrance Examination (start year unverified).",
+     "url": "https://gov.gd/index.php/cpea",
+     "source": "Government of Grenada"
+    }
    ],
    "teacherTips": [
     "Map Grade 4-6 LearningOS activities to the four CPEA literacies and plan for its school-based assessment component.",
@@ -434,19 +800,53 @@
   {
    "id": "KN",
    "name": "St Kitts and Nevis",
-   "ministry": {"name": "Ministry of Education", "url": "https://www.education.gov.kn/"},
+   "ministry": {
+    "name": "Ministry of Education",
+    "url": "https://www.education.gov.kn/"
+   },
    "structure": "Primary is a seven-year cycle for ages about 5-12 (Kindergarten/Infants, Lower Primary Grades 3-4, Upper Primary Grades 5-6) with automatic promotion. Secondary Forms 1-5 to CSEC, then CAPE. Compulsory from age 5 to 16 (Education Act 1976, per Wikipedia).",
    "languages": "English. No language-policy document verified.",
    "frameworks": [
-    {"name": "SKN national curriculum documents (Curriculum Development Unit)", "levels": "K-Grade 3 (interim scope and sequence; Language Arts, Mathematics, Science, Social Studies); draft 'enhanced' curricula for Grades 4-6 and Forms 1-2", "subjects": "Language Arts, Mathematics, Science, Social Studies and others", "notes": "Shared as Google Drive folders on the Publications page. An interim primary curriculum revision in 2015 was the first since 2001. Key areas: Science, Mathematics, Language, Social Studies, IT, PE, HFLE, Theatre Arts.", "url": "https://www.education.gov.kn/publications/", "source": "Ministry of Education SKN (accessed 2026)"},
-    {"name": "Education Sector Plan 2017-2021", "levels": "All", "subjects": "Cross-sector", "notes": "Most recent sector plan listed on the Ministry site.", "url": "https://www.education.gov.kn/publications/", "source": "Ministry of Education SKN"}
+    {
+     "name": "SKN national curriculum documents (Curriculum Development Unit)",
+     "levels": "K-Grade 3 (interim scope and sequence; Language Arts, Mathematics, Science, Social Studies); draft 'enhanced' curricula for Grades 4-6 and Forms 1-2",
+     "subjects": "Language Arts, Mathematics, Science, Social Studies and others",
+     "notes": "Shared as Google Drive folders on the Publications page. An interim primary curriculum revision in 2015 was the first since 2001. Key areas: Science, Mathematics, Language, Social Studies, IT, PE, HFLE, Theatre Arts.",
+     "url": "https://www.education.gov.kn/publications/",
+     "source": "Ministry of Education SKN (accessed 2026)"
+    },
+    {
+     "name": "Education Sector Plan 2017-2021",
+     "levels": "All",
+     "subjects": "Cross-sector",
+     "notes": "Most recent sector plan listed on the Ministry site.",
+     "url": "https://www.education.gov.kn/publications/",
+     "source": "Ministry of Education SKN"
+    }
    ],
    "assessments": [
-    {"name": "Test of Standards", "grade": "All primary grades (annual)", "what": "Measures attainment at each primary grade in government and private schools and highlights where curriculum intervention is needed.", "url": "https://www.education.gov.kn/primary-education/", "source": "Ministry of Education SKN"},
-    {"name": "CCSLC, CSEC and CAPE", "grade": "Secondary", "what": "CXC exams. The Ministry posts timetables, merit lists and an SBA handbook.", "url": "https://www.education.gov.kn/publications/", "source": "Ministry of Education SKN"}
+    {
+     "name": "Test of Standards",
+     "grade": "All primary grades (annual)",
+     "what": "Measures attainment at each primary grade in government and private schools and highlights where curriculum intervention is needed.",
+     "url": "https://www.education.gov.kn/primary-education/",
+     "source": "Ministry of Education SKN"
+    },
+    {
+     "name": "CCSLC, CSEC and CAPE",
+     "grade": "Secondary",
+     "what": "CXC exams. The Ministry posts timetables, merit lists and an SBA handbook.",
+     "url": "https://www.education.gov.kn/publications/",
+     "source": "Ministry of Education SKN"
+    }
    ],
    "reforms": [
-    {"year": "2015", "what": "Interim revision of the primary curriculum (first since 2001), followed by draft enhanced curricula for Grades 4-6 and Forms 1-2 (dates of drafts unverified).", "url": "https://www.education.gov.kn/primary-education/", "source": "Ministry of Education SKN"}
+    {
+     "year": "2015",
+     "what": "Interim revision of the primary curriculum (first since 2001), followed by draft enhanced curricula for Grades 4-6 and Forms 1-2 (dates of drafts unverified).",
+     "url": "https://www.education.gov.kn/primary-education/",
+     "source": "Ministry of Education SKN"
+    }
    ],
    "teacherTips": [
     "Use the K-3 interim scope and sequence and the Grade 4-6 enhanced drafts on the Publications page as the official objective lists.",
@@ -456,19 +856,53 @@
   {
    "id": "LC",
    "name": "Saint Lucia",
-   "ministry": {"name": "Ministry of Education, Youth Development, Sports and Digital Transformation (per the Ministry site title)", "url": "https://education.govt.lc/"},
+   "ministry": {
+    "name": "Ministry of Education, Youth Development, Sports and Digital Transformation (per the Ministry site title)",
+    "url": "https://education.govt.lc/"
+   },
    "structure": "Pre-school, then seven years of primary (Kindergarten/Infant to Grade 6), then secondary Forms 1-5 to CSEC, with Sir Arthur Lewis Community College for post-secondary and CAPE. Compulsory from age 5 to 15 (Wikipedia). CPEA is taken in Grade 6. CCSLC is offered in Forms 1-3.",
    "languages": "English is the official language. Kwéyòl (French Creole) is widely spoken, but its role in schools was not verified this session.",
    "frameworks": [
-    {"name": "Curriculum and Materials Development Unit (CAMDU)", "levels": "Primary and secondary", "subjects": "All", "notes": "National curriculum unit (contact camdu.education@govt.lc). A Saint Lucia Language Arts Curriculum is hosted in the OECS library.", "url": "https://education.govt.lc/ministries/education/curriculum-and-materials-development-unit", "source": "Ministry of Education Saint Lucia"},
-    {"name": "Saint Lucia Language Arts Curriculum (OECS library)", "levels": "Primary (grades not stated)", "subjects": "Language Arts", "notes": "Hosted with the OECS harmonised curriculum documents.", "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts", "source": "OECS Commission library (document dated 2021)"}
+    {
+     "name": "Curriculum and Materials Development Unit (CAMDU)",
+     "levels": "Primary and secondary",
+     "subjects": "All",
+     "notes": "National curriculum unit (contact camdu.education@govt.lc). A Saint Lucia Language Arts Curriculum is hosted in the OECS library.",
+     "url": "https://education.govt.lc/ministries/education/curriculum-and-materials-development-unit",
+     "source": "Ministry of Education Saint Lucia"
+    },
+    {
+     "name": "Saint Lucia Language Arts Curriculum (OECS library)",
+     "levels": "Primary (grades not stated)",
+     "subjects": "Language Arts",
+     "notes": "Hosted with the OECS harmonised curriculum documents.",
+     "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts",
+     "source": "OECS Commission library (document dated 2021)"
+    }
    ],
    "assessments": [
-    {"name": "Caribbean Primary Exit Assessment (CPEA)", "grade": "Grade 6", "what": "Replaced the Common Entrance Examination. Decision in Sept 2020, with about 525 teachers trained. The first sitting (May 2022) had 2,055 Grade 6 pupils from 69 schools, with an internal (school-based) and an external component (50 multiple-choice items in each of Mathematics, Social Studies, Language and Science).", "url": "https://govt.lc/news/caribbean-primary-exit-assessment-to-be-held-this-week", "source": "Government of Saint Lucia, 11 May 2022; CXC (https://www.cxc.org/slu-cpea/)"},
-    {"name": "CCSLC", "grade": "Forms 1-3", "what": "Introduced in 2009 and taken up across secondary schools to certify competencies such as communication, teamwork and problem-solving.", "url": "https://www.govt.lc/news/benefits-of-ccslc", "source": "GIS Saint Lucia, 23 Feb 2016"}
+    {
+     "name": "Caribbean Primary Exit Assessment (CPEA)",
+     "grade": "Grade 6",
+     "what": "Replaced the Common Entrance Examination. Decision in Sept 2020, with about 525 teachers trained. The first sitting (May 2022) had 2,055 Grade 6 pupils from 69 schools, with an internal (school-based) and an external component (50 multiple-choice items in each of Mathematics, Social Studies, Language and Science).",
+     "url": "https://govt.lc/news/caribbean-primary-exit-assessment-to-be-held-this-week",
+     "source": "Government of Saint Lucia, 11 May 2022; CXC (https://www.cxc.org/slu-cpea/)"
+    },
+    {
+     "name": "CCSLC",
+     "grade": "Forms 1-3",
+     "what": "Introduced in 2009 and taken up across secondary schools to certify competencies such as communication, teamwork and problem-solving.",
+     "url": "https://www.govt.lc/news/benefits-of-ccslc",
+     "source": "GIS Saint Lucia, 23 Feb 2016"
+    }
    ],
    "reforms": [
-    {"year": "2020-2022", "what": "Moved from Common Entrance to CXC's CPEA, with the first administration in May 2022.", "url": "https://www.cxc.org/slu-cpea/", "source": "CXC"}
+    {
+     "year": "2020-2022",
+     "what": "Moved from Common Entrance to CXC's CPEA, with the first administration in May 2022.",
+     "url": "https://www.cxc.org/slu-cpea/",
+     "source": "CXC"
+    }
    ],
    "teacherTips": [
     "CPEA has a school-based component as well as external papers, so record classroom tasks in LearningOS as evidence for the internal component.",
@@ -478,17 +912,38 @@
   {
    "id": "VC",
    "name": "St Vincent and the Grenadines",
-   "ministry": {"name": "Ministry of Education and National Reconciliation (as listed by the OECS Commission and Government of SVG, 2022)", "url": "http://www.education.gov.vc/education/"},
+   "ministry": {
+    "name": "Ministry of Education and National Reconciliation (as listed by the OECS Commission and Government of SVG, 2022)",
+    "url": "http://www.education.gov.vc/education/"
+   },
    "structure": "Primary ends at Grade 6 with the CPEA, followed by secondary to CSEC and CAPE. Detailed grade and age structure was not verified this session.",
    "languages": "English. No language-policy document verified.",
    "frameworks": [
-    {"name": "OECS Harmonised Primary Curriculum (regional)", "levels": "K-6", "subjects": "Language Arts, Mathematics", "notes": "SVG is a PEARL focus country (Windward Islands). The national ministry site did not respond.", "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning", "source": "OECS Commission"}
+    {
+     "name": "OECS Harmonised Primary Curriculum (regional)",
+     "levels": "K-6",
+     "subjects": "Language Arts, Mathematics",
+     "notes": "SVG is a PEARL focus country (Windward Islands). The national ministry site did not respond.",
+     "url": "https://oecs.int/en/oecs-pearl-educational-advancement-and-relevant-learning",
+     "source": "OECS Commission"
+    }
    ],
    "assessments": [
-    {"name": "Caribbean Primary Exit Assessment (CPEA)", "grade": "Grade 6", "what": "Four 50-item multiple-choice papers (Mathematics, Social Studies, Language Arts, Science), each 1 hour 15 minutes. External component 60%, school-based assessment 40%. 1,714 candidates in 2022.", "url": "https://www.gov.vc/index.php/media-center/2576-caribbean-primary-exit-assessment-cpea-2022", "source": "Government of SVG / Ministry of Education, May 2022"}
+    {
+     "name": "Caribbean Primary Exit Assessment (CPEA)",
+     "grade": "Grade 6",
+     "what": "Four 50-item multiple-choice papers (Mathematics, Social Studies, Language Arts, Science), each 1 hour 15 minutes. External component 60%, school-based assessment 40%. 1,714 candidates in 2022.",
+     "url": "https://www.gov.vc/index.php/media-center/2576-caribbean-primary-exit-assessment-cpea-2022",
+     "source": "Government of SVG / Ministry of Education, May 2022"
+    }
    ],
    "reforms": [
-    {"year": "unverified", "what": "Adoption of CPEA in place of Common Entrance. A 2012 news report signalled the change, but the exact first year is unverified.", "url": "https://www.gov.vc/index.php/media-center/2576-caribbean-primary-exit-assessment-cpea-2022", "source": "Government of SVG"}
+    {
+     "year": "unverified",
+     "what": "Adoption of CPEA in place of Common Entrance. A 2012 news report signalled the change, but the exact first year is unverified.",
+     "url": "https://www.gov.vc/index.php/media-center/2576-caribbean-primary-exit-assessment-cpea-2022",
+     "source": "Government of SVG"
+    }
    ],
    "teacherTips": [
     "The 40% CPEA school-based assessment counts towards the final score, so keep LearningOS task records well organised.",
@@ -498,21 +953,66 @@
   {
    "id": "CXC",
    "name": "Caribbean Examinations Council (regional examining body)",
-   "ministry": {"name": "Caribbean Examinations Council (CXC)", "url": "https://www.cxc.org/about/about-cxc"},
+   "ministry": {
+    "name": "Caribbean Examinations Council (CXC)",
+    "url": "https://www.cxc.org/about/about-cxc"
+   },
    "structure": "16 participating countries: Anguilla, Antigua and Barbuda, Barbados, Belize, British Virgin Islands, Cayman Islands, Dominica, Grenada, Guyana, Jamaica, Montserrat, St Kitts and Nevis, Saint Lucia, St Vincent and the Grenadines, Trinidad and Tobago, Turks and Caicos. CXC also works with Curaçao, Saba, St Eustatius, St Maarten and Suriname. Qualifications run from primary exit (CPEA) through lower secondary (CCSLC), secondary (CSEC, CTEC) and vocational (CVQ) to advanced (CAPE, CAPE Diploma, CXC Associate Degree).",
    "languages": "English (modern-language subjects such as Spanish and French are examined).",
    "frameworks": [
-    {"name": "CXC syllabuses (CSEC, CAPE, CCSLC, CPEA standards)", "levels": "Primary exit to post-secondary", "subjects": "CSEC: 33 subjects (28 General, 5 Technical Proficiency). CAPE: one- or two-Unit subjects, each Unit with three Modules.", "notes": "Syllabus specific objectives are the official objectives for Forms 4-6 across participating countries. CPEA has standards and performance criteria (revised 2026).", "url": "https://www.cxc.org/wp-content/uploads/2018/11/CPEA-Standards-and-Performance-Criteria-Revised-2026.pdf", "source": "CXC"},
-    {"name": "CXC Qualifications Structure", "levels": "Ten levels (pre-primary to tertiary)", "subjects": "Credentials", "notes": "CSEC subject: 3 credits. CAPE Unit: 6 credits. CAPE Diploma (6 Units): 36 credits. Associate Degree (10 Units): 60 credits. Linked to the CARICOM Qualifications Framework.", "url": "https://www.cxc.org/wp-content/uploads/2018/11/CXC-Qualifications-Structure-Overview.pdf", "source": "CXC"},
-    {"name": "CXC AI Standards and Guidelines for Assessments", "levels": "All CXC exams", "subjects": "Responsible use of generative AI", "notes": "Lists approved AI engines and originality checkers. Policy framework and FAQ are downloadable.", "url": "https://www.cxc.org/ai-standards-and-guidelines/", "source": "CXC (undated page; regional AI policy framework reported April 2025)"}
+    {
+     "name": "CXC syllabuses (CSEC, CAPE, CCSLC, CPEA standards)",
+     "levels": "Primary exit to post-secondary",
+     "subjects": "CSEC: 33 subjects (28 General, 5 Technical Proficiency). CAPE: one- or two-Unit subjects, each Unit with three Modules.",
+     "notes": "Syllabus specific objectives are the official objectives for Forms 4-6 across participating countries. CPEA has standards and performance criteria (revised 2026).",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/CPEA-Standards-and-Performance-Criteria-Revised-2026.pdf",
+     "source": "CXC"
+    },
+    {
+     "name": "CXC Qualifications Structure",
+     "levels": "Ten levels (pre-primary to tertiary)",
+     "subjects": "Credentials",
+     "notes": "CSEC subject: 3 credits. CAPE Unit: 6 credits. CAPE Diploma (6 Units): 36 credits. Associate Degree (10 Units): 60 credits. Linked to the CARICOM Qualifications Framework.",
+     "url": "https://www.cxc.org/wp-content/uploads/2018/11/CXC-Qualifications-Structure-Overview.pdf",
+     "source": "CXC"
+    },
+    {
+     "name": "CXC AI Standards and Guidelines for Assessments",
+     "levels": "All CXC exams",
+     "subjects": "Responsible use of generative AI",
+     "notes": "Lists approved AI engines and originality checkers. Policy framework and FAQ are downloadable.",
+     "url": "https://www.cxc.org/ai-standards-and-guidelines/",
+     "source": "CXC (undated page; regional AI policy framework reported April 2025)"
+    }
    ],
    "assessments": [
-    {"name": "See the 'regional' array", "grade": "Grade 6 to post-secondary", "what": "CPEA, CCSLC, CSEC, CTEC, CAPE, CVQ, CXC-AD", "url": "https://www.cxc.org/about/about-cxc", "source": "CXC"}
+    {
+     "name": "See the 'regional' array",
+     "grade": "Grade 6 to post-secondary",
+     "what": "CPEA, CCSLC, CSEC, CTEC, CAPE, CVQ, CXC-AD",
+     "url": "https://www.cxc.org/about/about-cxc",
+     "source": "CXC"
+    }
    ],
    "reforms": [
-    {"year": "2025", "what": "Caribbean Targeted Education Certificate (CTEC) announced 15 Apr 2025: modular, self-paced, at CSEC standard, with three tracks. Pilot from Sept 2025, starting with Mathematics.", "url": "https://jis.gov.jm/cxc-introducing-caribbean-targeted-education-certificate/", "source": "JIS, 17 Apr 2025"},
-    {"year": "2026", "what": "CTEC Maths pilot (May-June 2026): 88% of 2,535 Module One candidates earned acceptable grades. English Language, English Literature and Integrated Science to follow, with nine subjects planned by 2027-2028. Module One is built into CSEC Maths.", "url": "https://jamaica-gleaner.com/article/news/20260819/cxc-finds-maths-formula-exam-body-roll-out-more-subjects-modular-learning", "source": "Jamaica Gleaner, 19 Aug 2026"},
-    {"year": "2026-2028", "what": "Traditional SBA phased out for most non-practical CSEC and CAPE subjects because of generative AI. Replacement is Paper 032: topic released a month ahead, sat under exam conditions with notes allowed. CAPE from May-June 2027. CSEC optional in 2027 and mandatory in 2028. Practical subjects keep SBAs with stronger moderation.", "url": "https://jamaica-gleaner.com/article/news/20260716/cxc-phase-out-traditional-sba-most-csec-cape-subjects-amid-ai-concerns", "source": "Jamaica Gleaner, 16 July 2026; JIS, 18 July 2026 (https://jis.gov.jm/sba-reform-not-intended-to-increase-pressure-on-students-cxc/)"}
+    {
+     "year": "2025",
+     "what": "Caribbean Targeted Education Certificate (CTEC) announced 15 Apr 2025: modular, self-paced, at CSEC standard, with three tracks. Pilot from Sept 2025, starting with Mathematics.",
+     "url": "https://jis.gov.jm/cxc-introducing-caribbean-targeted-education-certificate/",
+     "source": "JIS, 17 Apr 2025"
+    },
+    {
+     "year": "2026",
+     "what": "CTEC Maths pilot (May-June 2026): 88% of 2,535 Module One candidates earned acceptable grades. English Language, English Literature and Integrated Science to follow, with nine subjects planned by 2027-2028. Module One is built into CSEC Maths.",
+     "url": "https://jamaica-gleaner.com/article/news/20260819/cxc-finds-maths-formula-exam-body-roll-out-more-subjects-modular-learning",
+     "source": "Jamaica Gleaner, 19 Aug 2026"
+    },
+    {
+     "year": "2026-2028",
+     "what": "Traditional SBA phased out for most non-practical CSEC and CAPE subjects because of generative AI. Replacement is Paper 032: topic released a month ahead, sat under exam conditions with notes allowed. CAPE from May-June 2027. CSEC optional in 2027 and mandatory in 2028. Practical subjects keep SBAs with stronger moderation.",
+     "url": "https://jamaica-gleaner.com/article/news/20260716/cxc-phase-out-traditional-sba-most-csec-cape-subjects-amid-ai-concerns",
+     "source": "Jamaica Gleaner, 16 July 2026; JIS, 18 July 2026 (https://jis.gov.jm/sba-reform-not-intended-to-increase-pressure-on-students-cxc/)"
+    }
    ],
    "teacherTips": [
     "Prepare CSEC and CAPE classes for Paper 032 (case-study, application-focused, open-notes) in non-practical subjects from 2027-2028.",
@@ -522,14 +1022,77 @@
   }
  ],
  "regional": [
-  {"name": "CPEA (Caribbean Primary Exit Assessment)", "body": "CXC", "what": "End-of-primary assessment of four literacies (mathematical, language, civic, scientific). In SVG it combines external multiple-choice papers in Mathematics, Language Arts, Science and Social Studies (60%) with school-based assessment (40%).", "levels": "Grade 6", "url": "https://www.cxc.org/examinations/cpea/", "source": "CXC; Government of SVG, 2022"},
-  {"name": "CCSLC (Caribbean Certificate of Secondary Level Competence)", "body": "CXC", "what": "Certifies the knowledge and competencies of secondary learners. Core subjects: Digital Literacy, English, Integrated Science, Mathematics, Modern Languages, Social Studies. Award needs English and Mathematics plus three others.", "levels": "Lower secondary (designed for Forms 1-3)", "url": "https://www.cxc.org/examinations/ccslc/", "source": "CXC; GIS Saint Lucia 2016"},
-  {"name": "CSEC (Caribbean Secondary Education Certificate)", "body": "CXC", "what": "Main secondary exit examination since 1979. 33 subjects (28 General, 5 Technical Proficiency). Overall grades I-VI with profile grades A-F. January (re-sits, private candidates) and May/June sittings. 124,856 candidates in 2023.", "levels": "Form 5 / Grade 11 (ages 15-16)", "url": "https://www.cxc.org/examinations/csec/", "source": "CXC; IDB blog, 10 July 2025"},
-  {"name": "CTEC (Caribbean Targeted Education Certificate)", "body": "CXC", "what": "Modular qualification at CSEC standard. Three modules per subject, taken on accelerated, typical or flexible tracks, with up to four years to complete. Maths piloted 2026, with more subjects to follow.", "levels": "Secondary", "url": "https://jis.gov.jm/cxc-introducing-caribbean-targeted-education-certificate/", "source": "JIS, 17 Apr 2025; Jamaica Gleaner, 19 Aug 2026"},
-  {"name": "CAPE (Caribbean Advanced Proficiency Examination)", "body": "CXC", "what": "Advanced-level, one- or two-Unit subjects (three Modules per Unit). CAPE Diploma needs 6 Units including Caribbean Studies. CAPE Associate Degree needs a set cluster of 10 Units including Caribbean Studies and Communication Studies, within five years. 26,369 candidates in 2023.", "levels": "Sixth form (ages 17-19)", "url": "https://www.cxc.org/examinations/cape/", "source": "CXC; IDB blog 2025"},
-  {"name": "CVQ (Caribbean Vocational Qualification)", "body": "CXC (in schools) with National Training Agencies (e.g. HEART/NSTA Trust in Jamaica, TVET Council in Barbados)", "what": "Competency-based award against CARICOM-approved occupational standards. Five levels from supervised entry-level work to managerial or professional. Schools mainly offer Levels 1-2. Learners who complete only some units receive statements.", "levels": "Levels 1-5", "url": "https://www.cxc.org/examinations/cvq/", "source": "CXC; Barbados TVET Council"},
-  {"name": "CXC Associate Degree (CXC-AD)", "body": "CXC", "what": "Macro-credential of 10 CAPE Units (60 credits).", "levels": "Post-secondary", "url": "https://www.cxc.org/wp-content/uploads/2018/11/CXC-Qualifications-Structure-Overview.pdf", "source": "CXC"},
-  {"name": "SBA reform (Paper 032) and AI guidelines", "body": "CXC", "what": "Most non-practical CSEC and CAPE subjects move from SBA to Paper 032 (CAPE 2027; CSEC optional 2027, mandatory 2028) in response to generative AI. CXC publishes AI Standards and Guidelines for assessments.", "levels": "CSEC, CAPE", "url": "https://www.cxc.org/ai-standards-and-guidelines/", "source": "CXC; Jamaica Gleaner, 16 July 2026; JIS, 18 July 2026"},
-  {"name": "OECS Harmonised Primary Curriculum", "body": "OECS Commission", "what": "Shared primary curriculum documents for member states (Language Arts K-6; Mathematics guides Grades 1-3). Digitised under PEARL.", "levels": "K-Grade 6", "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts", "source": "OECS Commission"}
+  {
+   "name": "CPEA (Caribbean Primary Exit Assessment)",
+   "body": "CXC",
+   "what": "End-of-primary assessment of four literacies (mathematical, language, civic, scientific). In SVG it combines external multiple-choice papers in Mathematics, Language Arts, Science and Social Studies (60%) with school-based assessment (40%).",
+   "levels": "Grade 6",
+   "url": "https://www.cxc.org/examinations/cpea/",
+   "source": "CXC; Government of SVG, 2022"
+  },
+  {
+   "name": "CCSLC (Caribbean Certificate of Secondary Level Competence)",
+   "body": "CXC",
+   "what": "Certifies the knowledge and competencies of secondary learners. Core subjects: Digital Literacy, English, Integrated Science, Mathematics, Modern Languages, Social Studies. Award needs English and Mathematics plus three others.",
+   "levels": "Lower secondary (designed for Forms 1-3)",
+   "url": "https://www.cxc.org/examinations/ccslc/",
+   "source": "CXC; GIS Saint Lucia 2016"
+  },
+  {
+   "name": "CSEC (Caribbean Secondary Education Certificate)",
+   "body": "CXC",
+   "what": "Main secondary exit examination since 1979. 33 subjects (28 General, 5 Technical Proficiency). Overall grades I-VI with profile grades A-F. January (re-sits, private candidates) and May/June sittings. 124,856 candidates in 2023.",
+   "levels": "Form 5 / Grade 11 (ages 15-16)",
+   "url": "https://www.cxc.org/examinations/csec/",
+   "source": "CXC; IDB blog, 10 July 2025"
+  },
+  {
+   "name": "CTEC (Caribbean Targeted Education Certificate)",
+   "body": "CXC",
+   "what": "Modular qualification at CSEC standard. Three modules per subject, taken on accelerated, typical or flexible tracks, with up to four years to complete. Maths piloted 2026, with more subjects to follow.",
+   "levels": "Secondary",
+   "url": "https://jis.gov.jm/cxc-introducing-caribbean-targeted-education-certificate/",
+   "source": "JIS, 17 Apr 2025; Jamaica Gleaner, 19 Aug 2026"
+  },
+  {
+   "name": "CAPE (Caribbean Advanced Proficiency Examination)",
+   "body": "CXC",
+   "what": "Advanced-level, one- or two-Unit subjects (three Modules per Unit). CAPE Diploma needs 6 Units including Caribbean Studies. CAPE Associate Degree needs a set cluster of 10 Units including Caribbean Studies and Communication Studies, within five years. 26,369 candidates in 2023.",
+   "levels": "Sixth form (ages 17-19)",
+   "url": "https://www.cxc.org/examinations/cape/",
+   "source": "CXC; IDB blog 2025"
+  },
+  {
+   "name": "CVQ (Caribbean Vocational Qualification)",
+   "body": "CXC (in schools) with National Training Agencies (e.g. HEART/NSTA Trust in Jamaica, TVET Council in Barbados)",
+   "what": "Competency-based award against CARICOM-approved occupational standards. Five levels from supervised entry-level work to managerial or professional. Schools mainly offer Levels 1-2. Learners who complete only some units receive statements.",
+   "levels": "Levels 1-5",
+   "url": "https://www.cxc.org/examinations/cvq/",
+   "source": "CXC; Barbados TVET Council"
+  },
+  {
+   "name": "CXC Associate Degree (CXC-AD)",
+   "body": "CXC",
+   "what": "Macro-credential of 10 CAPE Units (60 credits).",
+   "levels": "Post-secondary",
+   "url": "https://www.cxc.org/wp-content/uploads/2018/11/CXC-Qualifications-Structure-Overview.pdf",
+   "source": "CXC"
+  },
+  {
+   "name": "SBA reform (Paper 032) and AI guidelines",
+   "body": "CXC",
+   "what": "Most non-practical CSEC and CAPE subjects move from SBA to Paper 032 (CAPE 2027; CSEC optional 2027, mandatory 2028) in response to generative AI. CXC publishes AI Standards and Guidelines for assessments.",
+   "levels": "CSEC, CAPE",
+   "url": "https://www.cxc.org/ai-standards-and-guidelines/",
+   "source": "CXC; Jamaica Gleaner, 16 July 2026; JIS, 18 July 2026"
+  },
+  {
+   "name": "OECS Harmonised Primary Curriculum",
+   "body": "OECS Commission",
+   "what": "Shared primary curriculum documents for member states (Language Arts K-6; Mathematics guides Grades 1-3). Digitised under PEARL.",
+   "levels": "K-Grade 6",
+   "url": "https://oecs.int/en/our-work/knowledge/library/education/oecs-curriculum-camdu/language-arts",
+   "source": "OECS Commission"
+  }
  ]
 }

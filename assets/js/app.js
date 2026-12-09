@@ -13,6 +13,7 @@ import TVET from "./data/tvet.js";
 import EXAMS from "./data/exams.js";
 import PACK from "./data/curriculum.js";
 import FUNDING from "./data/funding.js";
+import SUBJECTS from "./data/subjects.js";
 const TODAY = new Date().toISOString().slice(0, 10);
 const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
@@ -182,7 +183,7 @@ function curriculum(param) {
   const q = curFilter.q.toLowerCase();
   const list = all.filter(o =>
     (!curFilter.j || o.jurisdiction === curFilter.j) && (!curFilter.level || o.level === curFilter.level) && (!curFilter.grade || o.grade === curFilter.grade) &&
-    (!curFilter.subject || o.subject === curFilter.subject) &&
+    subjMatch(o.subject, curFilter.subject) &&
     (!q || [o.text, o.code, o.strand, o.grade, o.subject].join(" ").toLowerCase().includes(q)));
   return `
   <header class="page-head"><div><p class="eyebrow">Module 1 · Curriculum Intelligence</p><h1>Curriculum library</h1>
@@ -195,11 +196,25 @@ function curriculum(param) {
     <label>Subject<select name="subject"><option value="">All</option>${subjects.map(s => opt(s, curFilter.subject)).join("")}</select></label>
     <label class="grow">Search<input name="q" type="search" value="${esc(curFilter.q)}" placeholder="Words, code, strand…"></label>
   </form>
+  ${subjectPanel(all)}
   <p class="count">${list.length} objective${list.length === 1 ? "" : "s"}${list.length > curShow ? ` — showing ${curShow}` : ""}</p>
-  <ul class="obj-list">${list.slice(0, curShow).map(objCard).join("") || `<li class="empty">No objectives match. Clear the filters or add one.</li>`}</ul>
+  <ul class="obj-list">${list.slice(0, curShow).map(objCard).join("") || (() => { const doc = SUBJECTS.find(x => x.subject === curFilter.subject && (!curFilter.j || x.jurisdiction === curFilter.j));
+    return doc ? `<li class="card empty">Objectives for <strong>${esc(doc.subject)}</strong> (${esc(jName(doc.jurisdiction))}) are not in LearningOS yet. Use the official document: ${doc.url ? `<a href="${esc(doc.url)}" target="_blank" rel="noopener noreferrer">${esc(doc.documentTitle || "open")}</a>` : "see the Curriculum Atlas"}. You can add objectives from it with <a href="#/curriculum/new">Add objective</a>.</li>` : `<li class="empty">No objectives match. Clear the filters or add one.</li>`; })()}</ul>
   ${list.length > curShow ? `<div class="actions"><button class="btn" data-act="curMore">Show more</button></div>` : ""}`;
 }
 let curShow = 40;
+const baseSubj = x => String(x || "").toLowerCase().replace(/\s*\(.*\)\s*/g, "").replace(/^(csec|cape)\s+/, "").trim();
+const subjMatch = (objSubject, wanted) => !wanted || objSubject === wanted || (baseSubj(objSubject) && baseSubj(objSubject) === baseSubj(wanted));
+
+/* Every subject in the catalogue appears, with its official document, even before its objectives are added. */
+function subjectPanel(all) {
+  const cat = SUBJECTS.filter(x => (!curFilter.j || x.jurisdiction === curFilter.j) && (!curFilter.level || x.level === curFilter.level) && (!curFilter.subject || x.subject === curFilter.subject));
+  if (!cat.length) return "";
+  const count = x => all.filter(o => o.jurisdiction === x.jurisdiction && subjMatch(o.subject, x.subject)).length;
+  return `<details class="card subj"><summary><strong>All subjects${curFilter.j ? " in " + esc(jName(curFilter.j)) : ""}</strong> <span class="src">(${cat.length} in the catalogue; each links to its official curriculum or syllabus)</span></summary>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Subject</th><th scope="col">Where / level</th><th scope="col">Grades</th><th scope="col">Objectives here</th><th scope="col">Official document</th></tr></thead><tbody>
+    ${cat.map(x => { const n = count(x); return `<tr><th scope="row"><button class="linkish" data-act="pickSubject" data-j="${esc(x.jurisdiction)}" data-s="${esc(x.subject)}">${esc(x.subject)}</button>${x.exam ? ` <span class="pill">${esc(x.exam)}</span>` : ""}</th><td>${esc(jName(x.jurisdiction))} · ${esc(x.level)}</td><td>${esc(x.grades || "")}</td><td>${n ? n : `<span class="src">being added — use the document</span>`}</td><td>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.documentTitle || "Open")}</a>` : "—"}</td></tr>`; }).join("")}</tbody></table></div></details>`;
+}
 
 function objCard(o) {
   return `<li class="card obj">
@@ -613,7 +628,7 @@ function settings() {
 
 /* ----- About / status register ----- */
 const STATUS = [
-  ["Curriculum Intelligence", "Built", "Curriculum Explorer with 1,318 objectives from official documents, each with source and page: Jamaica early childhood and Grades 1–9; Trinidad and Tobago early childhood, primary and lower secondary; CSEC Mathematics and English A; CAPE Caribbean Studies and Communication Studies. Plus your own verified objectives and a Curriculum Atlas for 14 jurisdictions. Next: Barbados, more CSEC/CAPE subjects."],
+  ["Curriculum Intelligence", "Built", "Curriculum Explorer: 2,600+ objectives from official documents (Jamaica early childhood to Grade 9 across core and arts, PE, HFLE and IT; Trinidad and Tobago early childhood to lower secondary; Barbados primary; 20 CSEC and 2 CAPE subjects), each with source and page. A catalogue of 376 subjects links every subject to its official document. Plus your own verified objectives and a Curriculum Atlas for 14 jurisdictions."],
   ["Intelligent Teacher Workspace", "Built", "Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools."],
   ["Assessment Intelligence", "Built", "Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal."],
   ["Early Intervention", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels."],
@@ -1204,6 +1219,7 @@ document.addEventListener("click", async e => {
     case "print": window.print(); break;
     case "copyObj": { const o = findObj(id); const c = { ...o, id: E.uid("obj"), pack: false, status: "unverified" }; S.upsert("objectives", c); say("Copied. Check the wording against the printed document, then mark it verified."); location.hash = "#/curriculum/edit-" + c.id; break; }
     case "oppCat": oppFilter.cat = b.dataset.cat; route(); break;
+    case "pickSubject": curFilter = { ...curFilter, j: b.dataset.j, subject: b.dataset.s, grade: "" }; curShow = 40; route(); break;
     case "curMore": curShow += 60; route(); break;
     case "toolCopy": navigator.clipboard?.writeText($("#toolText").value).then(() => say("Copied."), () => say("Select the text and copy it.")); break;
     case "toolDocx": { const v = $("#toolText").value; download(slug(b.dataset.name) + ".docx", buildDocx([{ h: 1, text: b.dataset.name }, ...v.split(/\n{2,}/).map(p => ({ p }))])); break; }

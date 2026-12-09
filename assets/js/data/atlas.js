@@ -62,14 +62,6 @@ export default {
      "source": "MoEYI Curriculum Unit, 2020 (1st ed.), Sept 2021 (2nd ed.)"
     },
     {
-     "name": "Modified National Standards Curriculum 2025-2026 (Bulletin 141/2025)",
-     "levels": "Grades 1-9 (three documents: 1-3, 4-6, 7-9)",
-     "subjects": "All NSC subjects, cut down to essential objectives",
-     "notes": "Required for the rest of 2025-2026 after Hurricane Melissa. National assessments for the year are aligned to it. Printed copies went to schools in late November 2025. In January 2026 the Ministry reported that Grade 6 Language Arts objectives were cut from 138 to 90 and Grade 4 Mathematics objectives from 124 to 48.",
-     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/GENERAL-BULLETIN-141-2025-THE-USE-OF-MODIFIED-NATIONAL-STANDARDS-CURRICULUM-FOR-THE-2025-2026-ACADEMIC-YEAR-GRADES-1-–-9.pdf",
-     "source": "MoESYI General Bulletin 141/2025, 21 Nov 2025; Jamaica Observer, 14 Jan 2026"
-    },
-    {
      "name": "The Jamaica Early Childhood Curriculum for Children Birth to Five Years",
      "levels": "Birth to 3 ('Birth to Three is Key') and ages 4-5 ('Four and Five: Getting Ready for Life'), plus a conceptual framework, scope and sequence documents, and a resource book",
      "subjects": "Integrated, play-based themes. Six learning outcomes: Wellness; Communication; Valuing Culture; Intellectual Empowerment; Respect for Self, Others and the Environment; Resilience. Domains: affective, creative, cognitive (including language), psychomotor.",
@@ -113,7 +105,7 @@ export default {
     {
      "name": "Grade 2 Diagnostic Test",
      "grade": "End of Grade 2",
-     "what": "Suspended for 2025-2026 after Hurricane Melissa. Teachers get a diagnostic tool to use as a school-based assessment at the end of Grade 2 instead.",
+     "what": "Was suspended for the 2025–26 school year after Hurricane Melissa (a school-based diagnostic tool was used instead). Check the Ministry for the current year.",
      "url": "https://www.jamaicaobserver.com/2026/01/07/education-ministry-announces-several-changes-cxc-national-exams/",
      "source": "Jamaica Observer, 7 Jan 2026"
     },
@@ -155,7 +147,7 @@ export default {
     {
      "name": "Grade Nine Achievement Test (GNAT)",
      "grade": "Grade 9",
-     "what": "Suspended for 2026. Grade 9 students placed by a new mechanism, with regional officers overseeing reintegration.",
+     "what": "Was suspended for 2026 after Hurricane Melissa. Check the Ministry for the current arrangements.",
      "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/PRIORITY-BULLETIN-04-2026-UPDATES-TO-ADMINSTRATION-OF-NATIONAL-EXAMINATIONS-FOR-2025-2026-2.pdf",
      "source": "MoESYI Priority Bulletin 04/2026, 7 Jan 2026"
     },
@@ -168,6 +160,12 @@ export default {
     }
    ],
    "reforms": [
+    {
+     "year": "2025–26 (past school year)",
+     "what": "Modified National Standards Curriculum (Bulletin 141/2025): after Hurricane Melissa, schools used a condensed set of essential objectives for Grades 1–9 for the 2025–26 school year. Check the Ministry for the curriculum in force this year.",
+     "url": "https://pep.moey.gov.jm/wp-content/uploads/2026/01/GENERAL-BULLETIN-141-2025-THE-USE-OF-MODIFIED-NATIONAL-STANDARDS-CURRICULUM-FOR-THE-2025-2026-ACADEMIC-YEAR-GRADES-1-–-9.pdf",
+     "source": "MoESYI General Bulletin 141/2025, 21 Nov 2025; Jamaica Observer, 14 Jan 2026"
+    },
     {
      "year": "2016",
      "what": "National Standards Curriculum phased in (full implementation in Grades 1-9 from Sept 2016). APSE set a maximum seven-year secondary period (Grades 7-13).",

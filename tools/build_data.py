@@ -5,7 +5,7 @@ src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "research")
 out = pathlib.Path(__file__).resolve().parent.parent / "assets/js/data"
 files = {"strategies": ("evidence_hub.json", "strategies"), "misconceptions": ("misconceptions.json", "entries"),
          "atlas": ("curriculum_atlas.json", None), "library": ("caribbean_library.json", "resources"), "edudata": ("education_data.json", "indicators"),
-         "tvet": ("tvet.json", None), "exams": ("exams.json", None), "funding": ("funding.json", "programmes")}
+         "tvet": ("tvet.json", None), "exams": ("exams.json", None), "funding": ("funding.json", "programmes"), "subjects": ("subject_catalogue.json", "subjects")}
 for name, (fn, key) in files.items():
     p = src / fn
     data = json.load(open(p)) if p.exists() else ({} if key is None else {key: []})
@@ -17,7 +17,7 @@ for name, (fn, key) in files.items():
 # Curriculum packs: objectives extracted from official documents (wording to be checked by a curriculum specialist)
 import hashlib
 objs = []
-for fn in ["jm_objectives.json", "objectives_more.json"]:
+for fn in ["jm_objectives.json", "objectives_more.json", "jm_objectives_more.json", "cxc_objectives.json", "bb_objectives.json"]:
     p = src / fn
     if not p.exists(): continue
     d = json.load(open(p))

@@ -198,6 +198,11 @@ html[data-theme="dark"] .cat { color: var(--text); } html[data-theme="dark"] .ca
 .dist li .bar { grid-row: span 1; } .dist li.key strong { color: var(--teal); }
 @media (max-width: 860px) { .dist li { grid-template-columns: 1fr; } }
 
+.linkish { all: unset; cursor: pointer; color: var(--blue); text-decoration: underline; font-weight: 700; }
+.linkish:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.subj summary { cursor: pointer; }
+html[data-theme="dark"] .linkish { color: #9DB8FF; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }
