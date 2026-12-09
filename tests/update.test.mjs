@@ -1,5 +1,5 @@
 // Run: node tests/update.test.mjs — expiry rules for the 48-hour update.
-import { deadlineOf, expired, relevantTo } from "../scripts/update.mjs";
+import { deadlineOf, expired, relevantTo, instNames, mentions } from "../scripts/update.mjs";
 import assert from "node:assert/strict";
 let pass = 0, fail = 0;
 const t = (n, f) => { try { f(); pass++; console.log("  ✓", n); } catch (e) { fail++; console.log("  ✗", n, e.message); } };
@@ -26,4 +26,15 @@ t("US state news kept out of global section", () => assert.equal(relevantTo("Glo
 t("international higher-ed news kept", () => assert.equal(relevantTo("Global higher education", { title: "Nearly 30m at stake for universities with most EU students", source: "Times Higher Education" }), true));
 t("Caribbean AI section needs a Caribbean link", () => assert.equal(relevantTo("AI in Caribbean education", { title: "AI tools in Texas classrooms", source: "KXAN" }), false));
 t("Caribbean AI story kept", () => assert.equal(relevantTo("AI in Caribbean education", { title: "Jamaica schools pilot AI tutoring for students", source: "Jamaica Gleaner" }), true));
+{
+  const uwi = { name: "The University of the West Indies", aliases: ["UWI", "Mona", "UWI Mona"] };
+  const inter = { name: "Universidad Interamericana", aliases: ["Inter", "UIPR"] };
+  const n = instNames(uwi), m = instNames(inter);
+  assert.ok(mentions("UWI opens new medical school", n));
+  assert.ok(!mentions("Mona Lisa exhibit draws crowds", n));
+  assert.ok(!mentions("International students rise in Canada", m));
+  assert.ok(mentions("UIPR launches teacher programme", m));
+  console.log("institution matching ok");
+}
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
+

@@ -96,6 +96,14 @@ const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;
 
 /* Expiry: drop anything whose stated deadline has passed. */
 const MONTHS = 'january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec';
+// Names used to spot an institution in a headline. Short or shared names (UB, Mona, Inter…) are left out,
+// and short acronyms must match exactly as whole words, so "Inter" never matches "international".
+const VAGUE = new Set(['UB', 'UA', 'UH', 'UM', 'UO', 'UG', 'UCE', 'USC', 'CTC', 'UCC', 'Inter', 'Poly', 'Mona', 'Cave Hill', 'Galen', 'Mico', 'The Mico', 'Global Campus', 'La Católica', 'RUM', 'UCf']);
+export function instNames(it) { return [it.name.replace(/\s*\(.*?\)/g, ''), ...(it.aliases || [])].filter(n => n && n.length > 2 && !VAGUE.has(n)); }
+export function mentions(title, names) {
+  return names.some(n => n.length <= 6 ? new RegExp(`(^|[^A-Za-z])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^A-Za-z]|$)`).test(title) : title.toLowerCase().includes(n.toLowerCase()));
+}
+
 export function deadlineOf(text) {
   const t = String(text).toLowerCase();
   let m = t.match(new RegExp(`(?:deadline|closes?|closing date|apply by|due)[^0-9a-z]{0,12}(\\d{1,2})(?:st|nd|rd|th)?\\s+(${MONTHS}),?\\s+(20\\d\\d)`));
@@ -152,11 +160,11 @@ if (existsSync('research/institutions.json')) {
   const pool = sections.flatMap(s => s.items);
   const out = {};
   for (const it of inst) {
-    const names = [it.name, ...(it.aliases || [])].filter(n => n && n.length > 3);
-    let items = pool.filter(i => names.some(n => i.title.toLowerCase().includes(n.toLowerCase())));
-    if (items.length < 3) {
-      const q = names.slice(0, 3).map(n => `"${n}"`).join(' OR ');
-      items.push(...(await gnews(q, 5)).filter(i => EDUCATION.test(i.title) || names.some(n => i.title.toLowerCase().includes(n.toLowerCase()))).filter(i => !OFFTOPIC.test(i.title)));
+    const names = instNames(it);
+    let items = pool.filter(i => mentions(i.title, names));
+    if (items.length < 3 && names.length) {
+      const q = names.filter(n => n.length > 5).slice(0, 3).map(n => `"${n}"`).join(' OR ');
+      if (q) items.push(...(await gnews(q, 5)).filter(i => mentions(i.title, names) && !OFFTOPIC.test(i.title)));
     }
     items = dedupe(items).filter(i => i.date >= daysAgo(5)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
     if (items.length) out[it.id] = items;

@@ -781,7 +781,9 @@ function institutionsView(param) {
   const q = instFilter.q.toLowerCase();
   const list = INSTITUTIONS.filter(x => (!instFilter.country || x.country === instFilter.country) && (!instFilter.ranked || (x.rankings || []).length) && (!q || [x.name, x.city, (x.aliases || []).join(" ")].join(" ").toLowerCase().includes(q)));
   const countries = [...new Set(INSTITUTIONS.map(x => x.country))].sort((a, b) => cName(a).localeCompare(cName(b)));
-  const systems = [...new Set(INSTITUTIONS.flatMap(x => (x.rankings || []).map(r => r.system)))];
+  const ORDER = ["THE World University Rankings", "QS World University Rankings", "QS Latin America & The Caribbean Rankings", "THE Latin America University Rankings", "THE Impact Rankings / Sustainability Impact Ratings", "THE Subject Rankings", "Nature Index (Research Leaders / country outputs)", "uniRank University Ranking"];
+  const SHORT = { "THE World University Rankings": "THE World", "QS World University Rankings": "QS World", "QS Latin America & The Caribbean Rankings": "QS Latin America & Caribbean", "THE Latin America University Rankings": "THE Latin America", "THE Impact Rankings / Sustainability Impact Ratings": "THE Impact", "THE Subject Rankings": "THE by subject", "Nature Index (Research Leaders / country outputs)": "Nature Index (in country)", "uniRank University Ranking": "uniRank" };
+  const systems = [...new Set(INSTITUTIONS.flatMap(x => (x.rankings || []).map(r => r.system)))].sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99);
   const best = x => Math.min(...(x.rankings || []).filter(r => /world/i.test(r.scope || r.system)).map(r => rankSort(r.rank)), 99999);
   const sorted = [...list].sort((a, b) => best(a) - best(b) || a.name.localeCompare(b.name));
   return `<header class="page-head"><div><p class="eyebrow">Caribbean Institutions · rankings checked ${esc(accInst || "")} · news refreshed every 24 hours</p><h1>Caribbean Institutions</h1>
@@ -790,7 +792,7 @@ function institutionsView(param) {
     <form class="filters" id="instFilters" role="search"><label>Country<select name="country"><option value="">All</option>${countries.map(c => opt(c, instFilter.country, cName(c))).join("")}</select></label>
       <label class="check"><input type="checkbox" name="ranked" ${instFilter.ranked ? "checked" : ""}> Ranked only</label>
       <label class="grow">Search<input name="q" type="search" value="${esc(instFilter.q)}" placeholder="UWI, UTech, St. George's…"></label></form>
-    <section class="card"><h2>Rankings table</h2><div class="table-wrap"><table class="rank-table"><thead><tr><th scope="col">Institution</th><th scope="col">Country</th>${systems.map(sy => `<th scope="col">${esc(sy)}</th>`).join("")}<th scope="col">News</th></tr></thead><tbody>
+    <section class="card"><h2>Rankings table</h2><div class="table-wrap"><table class="rank-table"><thead><tr><th scope="col">Institution</th><th scope="col">Country</th>${systems.map(sy => `<th scope="col" title="${esc(sy)}">${esc(SHORT[sy] || sy)}</th>`).join("")}<th scope="col">News</th></tr></thead><tbody>
       ${sorted.map(x => `<tr><th scope="row"><a href="#/institutions/${esc(x.id)}">${esc(x.name)}</a></th><td>${esc(cName(x.country))}</td>${systems.map(sy => { const r = (x.rankings || []).find(r => r.system === sy); return `<td>${r ? `<strong>${esc(r.rank)}</strong><br><span class="src">${esc(r.edition)}</span>` : "—"}</td>`; }).join("")}<td>${(news[x.id] || []).filter(freshNews).length || ""}</td></tr>`).join("")}</tbody></table></div>
       <p class="src">Rankings measure mostly research output and reputation; they are one view of quality, not the whole picture.</p></section>` : `<section class="card"><p>The institutions and rankings research is being loaded.</p></section>`}`;
 }

@@ -1,0 +1,1555 @@
+{
+ "accessed": "2026-12-09",
+ "notes": "Rankings only where seen on the ranking body's site or a cited mirror/report. Editions: THE WUR 2027 (Oct 2026); THE Latin America 2026 (3 Dec 2025, no 2027 edition found yet); THE Sustainability Impact Ratings 2026 (formerly Impact Rankings, 24 Jun 2026); QS World 2027; QS Latin America & The Caribbean 2027 (1 Oct 2026, 517 ranked) - read from xuanxiao.org mirror because topuniversities.com tables did not render; Nature Index country outputs 1 Aug 2025-31 Jul 2026. NOT obtained (blocked/unreachable from this session): Webometrics (webometrics.info), SCImago Institutions Rankings (scimagoir.com), US News Best Global Universities. Coordinates: only filled where seen (THE page metadata, Wikipedia infobox, uniRank map); others null - Wikipedia geodata, OpenStreetMap/Nominatim were not reachable. Founded/website null where not verified this session. Where no exact coordinates were found, the map uses the town or city location (marked approximate).",
+ "institutions": [
+  {
+   "id": "uwi",
+   "name": "The University of the West Indies",
+   "country": "JM",
+   "city": "Kingston (Mona, HQ)",
+   "type": "public regional university (multi-campus)",
+   "founded": "1948",
+   "website": "https://www.uwi.edu",
+   "lat": 18.0027,
+   "lon": -76.7523,
+   "coord_source": "THE profile page metadata (Mona) - https://www.timeshighereducation.com/world-university-rankings/university-west-indies",
+   "rankings": [
+    {
+     "system": "THE World University Rankings",
+     "edition": "2027",
+     "rank": "1601-1800",
+     "scope": "World",
+     "url": "https://www.timeshighereducation.com/world-university-rankings/university-west-indies"
+    },
+    {
+     "system": "THE Impact Rankings / Sustainability Impact Ratings",
+     "edition": "2026 (Sustainability Impact Ratings, overall)",
+     "rank": "601-800",
+     "scope": "World",
+     "url": "https://www.timeshighereducation.com/world-university-rankings/university-west-indies",
+     "note": "SDG tables: SDG3 201-300, SDG5 101-200, SDG13 301-400, SDG17 601-800"
+    },
+    {
+     "system": "THE Latin America University Rankings",
+     "edition": "2026",
+     "rank": "=59",
+     "scope": "Latin America",
+     "url": "https://www.timeshighereducation.com/node/740277",
+     "note": "Released 3 Dec 2025; 223 universities"
+    },
+    {
+     "system": "THE Subject Rankings",
+     "edition": "2026",
+     "rank": "Education Studies 601-800; Medical and Health 601-800",
+     "scope": "World (subject)",
+     "url": "https://www.timeshighereducation.com/world-university-rankings/university-west-indies"
+    }
+   ],
+   "aliases": [
+    "UWI",
+    "The UWI",
+    "University of the West Indies",
+    "U.W.I."
+   ],
+   "notes": "THE ranks The UWI as a single institution; QS ranks campuses separately (see campus records)."
+  },
+  {
+   "id": "uwi-mona",
+   "name": "The University of the West Indies, Mona",
+   "country": "JM",
+   "city": "Kingston (Mona)",
+   "type": "public university campus",
+   "founded": "1948",
+   "website": "https://www.mona.uwi.edu",
+   "lat": 18.0027,
+   "lon": -76.7523,
+   "coord_source": "THE profile page metadata - https://www.timeshighereducation.com/world-university-rankings/university-west-indies",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "201-250",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=5",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    },
+    {
+     "system": "Nature Index (Research Leaders / country outputs)",
+     "edition": "1 Aug 2025 - 31 Jul 2026",
+     "rank": "1 (Jamaica)",
+     "scope": "National",
+     "url": "https://www.nature.com/nature-index/country-outputs/Jamaica",
+     "note": "Listed as 'University of the West Indies (UWI Jamaica)'; Count 6, Share 0.32; Jamaica ranked 165th globally"
+    }
+   ],
+   "aliases": [
+    "UWI Mona",
+    "Mona",
+    "University of the West Indies Mona",
+    "UWI Mona Campus"
+   ]
+  },
+  {
+   "id": "uwi-st-augustine",
+   "name": "The University of the West Indies, St. Augustine",
+   "country": "TT",
+   "city": "St. Augustine",
+   "type": "public university campus",
+   "founded": "1960",
+   "website": "https://sta.uwi.edu",
+   "lat": 10.6419,
+   "lon": -61.4,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/University_of_the_West_Indies_at_St._Augustine",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "147",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=3",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    },
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2026",
+     "rank": "=127",
+     "scope": "Latin America & Caribbean",
+     "url": "https://www.qs.com/insights/qs-world-university-rankings-latin-america-and-the-caribbean-2026-results",
+     "note": "QS: highest-ranked new entrant in 2026 edition"
+    },
+    {
+     "system": "Nature Index (Research Leaders / country outputs)",
+     "edition": "1 Aug 2025 - 31 Jul 2026",
+     "rank": "1 (Trinidad and Tobago)",
+     "scope": "National",
+     "url": "https://www.nature.com/nature-index/country-outputs/Trinidad%20and%20Tobago",
+     "note": "Count 5, Share 0.25"
+    }
+   ],
+   "aliases": [
+    "UWI St. Augustine",
+    "UWI St Augustine",
+    "UWI STA",
+    "St. Augustine campus"
+   ]
+  },
+  {
+   "id": "uwi-cave-hill",
+   "name": "The University of the West Indies, Cave Hill",
+   "country": "BB",
+   "city": "Cave Hill, St. Michael",
+   "type": "public university campus",
+   "founded": "1963",
+   "website": "https://www.cavehill.uwi.edu",
+   "lat": 13.1346,
+   "lon": -59.6298,
+   "coord_source": "uniRank map page - https://www.unirank.org/bb/uni/the-university-of-the-west-indies-cave-hill-campus/map/",
+   "rankings": [],
+   "aliases": [
+    "UWI Cave Hill",
+    "Cave Hill",
+    "University of the West Indies Cave Hill"
+   ],
+   "notes": "Not found in QS LAC 2027 pages scanned."
+  },
+  {
+   "id": "uwi-five-islands",
+   "name": "The University of the West Indies, Five Islands",
+   "country": "AG",
+   "city": "Five Islands (near St. John's)",
+   "type": "public university campus",
+   "founded": "2019",
+   "website": "https://fiveislands.uwi.edu",
+   "lat": 17.12,
+   "lon": -61.87,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UWI Five Islands",
+    "Five Islands campus"
+   ]
+  },
+  {
+   "id": "uwi-global",
+   "name": "The University of the West Indies Global Campus",
+   "country": "BB",
+   "city": "Cave Hill (HQ); sites across the Caribbean",
+   "type": "public open/distance campus",
+   "founded": null,
+   "website": "https://global.uwi.edu",
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [],
+   "aliases": [
+    "UWI Global Campus",
+    "UWI Open Campus",
+    "Global Campus"
+   ],
+   "notes": "Formerly the Open Campus (est. 2007 per UWI Wikipedia article; Global Campus Wikipedia infobox says 1960)."
+  },
+  {
+   "id": "utech-jm",
+   "name": "University of Technology, Jamaica",
+   "country": "JM",
+   "city": "Kingston (Papine)",
+   "type": "public university",
+   "founded": "1958",
+   "website": "https://www.utech.edu.jm",
+   "lat": 18.018,
+   "lon": -76.744,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=11",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    },
+    {
+     "system": "Nature Index (Research Leaders / country outputs)",
+     "edition": "1 Aug 2025 - 31 Jul 2026",
+     "rank": "2 (Jamaica, tied)",
+     "scope": "National",
+     "url": "https://www.nature.com/nature-index/country-outputs/Jamaica",
+     "note": "Count 1, Share 0.01"
+    },
+    {
+     "system": "uniRank University Ranking",
+     "edition": "current (seen Dec 2026)",
+     "rank": "4749 (world); 1 (Jamaica)",
+     "scope": "World",
+     "url": "https://www.unirank.org/jm/uni/university-of-technology-jamaica/"
+    }
+   ],
+   "aliases": [
+    "UTech",
+    "UTech Jamaica",
+    "University of Technology"
+   ],
+   "notes": "Listed on THE 'Study in Jamaica' page but with no THE rank."
+  },
+  {
+   "id": "ncu-jm",
+   "name": "Northern Caribbean University",
+   "country": "JM",
+   "city": "Mandeville",
+   "type": "private university (Seventh-day Adventist)",
+   "founded": "1907",
+   "website": "https://www.ncu.edu.jm",
+   "lat": 18.04,
+   "lon": -77.5,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "NCU",
+    "Northern Caribbean University"
+   ]
+  },
+  {
+   "id": "ucc-jm",
+   "name": "University of the Commonwealth Caribbean",
+   "country": "JM",
+   "city": "Kingston",
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": 18.01,
+   "lon": -76.79,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UCC"
+   ]
+  },
+  {
+   "id": "cmu-jm",
+   "name": "Caribbean Maritime University",
+   "country": "JM",
+   "city": "Kingston (Palisadoes)",
+   "type": "public university",
+   "founded": "1980",
+   "website": "https://www.cmu.edu.jm",
+   "lat": 17.94,
+   "lon": -76.78,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "CMU",
+    "Caribbean Maritime University"
+   ]
+  },
+  {
+   "id": "emc-jm",
+   "name": "Edna Manley College of the Visual and Performing Arts",
+   "country": "JM",
+   "city": "Kingston",
+   "type": "public college (arts)",
+   "founded": null,
+   "website": null,
+   "lat": 18.005,
+   "lon": -76.783,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Edna Manley College",
+    "EMCVPA"
+   ]
+  },
+  {
+   "id": "mico-jm",
+   "name": "The Mico University College",
+   "country": "JM",
+   "city": "Kingston",
+   "type": "public university college (teacher education)",
+   "founded": "1836",
+   "website": "https://www.themico.edu.jm",
+   "lat": 17.9885,
+   "lon": -76.7877,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/Mico_University_College",
+   "rankings": [],
+   "aliases": [
+    "Mico",
+    "The Mico",
+    "Mico University College"
+   ],
+   "notes": "Wikipedia body text gives 1835 as founding year; infobox 1836."
+  },
+  {
+   "id": "shortwood-jm",
+   "name": "Shortwood Teachers' College",
+   "country": "JM",
+   "city": "Kingston",
+   "type": "public teachers' college",
+   "founded": null,
+   "website": null,
+   "lat": 18.03,
+   "lon": -76.79,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Shortwood"
+   ]
+  },
+  {
+   "id": "ctc-jm",
+   "name": "Church Teachers' College",
+   "country": "JM",
+   "city": "Mandeville",
+   "type": "teachers' college",
+   "founded": null,
+   "website": null,
+   "lat": 18.03,
+   "lon": -77.52,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Church Teachers' College",
+    "CTC"
+   ]
+  },
+  {
+   "id": "moneague-jm",
+   "name": "Moneague College",
+   "country": "JM",
+   "city": "Moneague, St. Ann",
+   "type": "public college",
+   "founded": null,
+   "website": null,
+   "lat": 18.27,
+   "lon": -77.12,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Moneague College"
+   ]
+  },
+  {
+   "id": "bethlehem-jm",
+   "name": "Bethlehem Moravian College",
+   "country": "JM",
+   "city": "Malvern, St. Elizabeth",
+   "type": "teachers' college (Moravian)",
+   "founded": null,
+   "website": null,
+   "lat": 17.98,
+   "lon": -77.7,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Bethlehem Moravian College",
+    "Bethlehem College"
+   ]
+  },
+  {
+   "id": "heart-cit-jm",
+   "name": "HEART College of Innovation & Technology",
+   "country": "JM",
+   "city": null,
+   "type": "public TVET college",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [],
+   "aliases": [
+    "HEART College",
+    "HCIT",
+    "HEART/NSTA Trust college"
+   ]
+  },
+  {
+   "id": "utt-tt",
+   "name": "The University of Trinidad and Tobago",
+   "country": "TT",
+   "city": null,
+   "type": "public university",
+   "founded": null,
+   "website": "http://www.utt.edu.tt",
+   "lat": 10.63,
+   "lon": -61.28,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "Nature Index (Research Leaders / country outputs)",
+     "edition": "1 Aug 2025 - 31 Jul 2026",
+     "rank": "3 (Trinidad and Tobago)",
+     "scope": "National",
+     "url": "https://www.nature.com/nature-index/country-outputs/Trinidad%20and%20Tobago",
+     "note": "Count 1, Share 0.02"
+    }
+   ],
+   "aliases": [
+    "UTT",
+    "University of Trinidad and Tobago"
+   ]
+  },
+  {
+   "id": "usc-tt",
+   "name": "University of the Southern Caribbean",
+   "country": "TT",
+   "city": "Maracas, St. Joseph",
+   "type": "private university (Seventh-day Adventist)",
+   "founded": null,
+   "website": "http://www.usc.edu.tt",
+   "lat": 10.66,
+   "lon": -61.4,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "Nature Index (Research Leaders / country outputs)",
+     "edition": "1 Aug 2025 - 31 Jul 2026",
+     "rank": "5 (Trinidad and Tobago)",
+     "scope": "National",
+     "url": "https://www.nature.com/nature-index/country-outputs/Trinidad%20and%20Tobago",
+     "note": "Count 1, Share 0.01"
+    }
+   ],
+   "aliases": [
+    "USC",
+    "University of the Southern Caribbean"
+   ]
+  },
+  {
+   "id": "costaatt-tt",
+   "name": "College of Science, Technology and Applied Arts of Trinidad and Tobago",
+   "country": "TT",
+   "city": "Port of Spain (City Campus)",
+   "type": "public community college",
+   "founded": "2000",
+   "website": "https://www.costaatt.edu.tt",
+   "lat": 10.6619,
+   "lon": -61.5142,
+   "coord_source": "Wikipedia infobox (DMS 10°39'43\"N 61°30'51\"W) - https://en.wikipedia.org/wiki/College_of_Science,_Technology_and_Applied_Arts_of_Trinidad_and_Tobago",
+   "rankings": [],
+   "aliases": [
+    "COSTAATT"
+   ],
+   "notes": "Wikipedia does not say which campus the coordinates mark; city assumed Port of Spain for City Campus - verify."
+  },
+  {
+   "id": "bcc-bb",
+   "name": "Barbados Community College",
+   "country": "BB",
+   "city": "St. Michael",
+   "type": "public community college",
+   "founded": "1968",
+   "website": "https://www.bcc.edu.bb",
+   "lat": 13.1,
+   "lon": -59.61,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "BCC",
+    "Barbados Community College"
+   ]
+  },
+  {
+   "id": "sjpi-bb",
+   "name": "Samuel Jackman Prescod Institute of Technology",
+   "country": "BB",
+   "city": "St. Michael",
+   "type": "public technical/vocational institute (polytechnic)",
+   "founded": "1969",
+   "website": "http://sjpi.edu.bb",
+   "lat": 13.09,
+   "lon": -59.58,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "SJPI",
+    "Samuel Jackman Prescod Polytechnic",
+    "SJPP"
+   ]
+  },
+  {
+   "id": "uog-gy",
+   "name": "University of Guyana",
+   "country": "GY",
+   "city": "Georgetown (Turkeyen)",
+   "type": "public university",
+   "founded": "1963",
+   "website": "https://www.uog.edu.gy",
+   "lat": 6.81,
+   "lon": -58.12,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=11",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UG",
+    "UoG",
+    "University of Guyana"
+   ]
+  },
+  {
+   "id": "ub-bz",
+   "name": "University of Belize",
+   "country": "BZ",
+   "city": "Belmopan",
+   "type": "public university",
+   "founded": "2000",
+   "website": "https://www.ub.edu.bz",
+   "lat": 17.2436,
+   "lon": -88.7602,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/University_of_Belize",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=11",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UB",
+    "University of Belize"
+   ]
+  },
+  {
+   "id": "galen-bz",
+   "name": "Galen University",
+   "country": "BZ",
+   "city": "Cayo District (San Ignacio area)",
+   "type": "private university",
+   "founded": "2003",
+   "website": "https://www.galen.edu.bz",
+   "lat": 17.16,
+   "lon": -89.07,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Galen University",
+    "Galen"
+   ]
+  },
+  {
+   "id": "ub-bs",
+   "name": "University of The Bahamas",
+   "country": "BS",
+   "city": "Nassau",
+   "type": "public university",
+   "founded": "1974 (as College of The Bahamas; university status 2016)",
+   "website": "https://www.ub.edu.bs",
+   "lat": 25.05,
+   "lon": -77.35,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UB",
+    "University of The Bahamas",
+    "College of The Bahamas"
+   ]
+  },
+  {
+   "id": "sgu-gd",
+   "name": "St. George's University",
+   "country": "GD",
+   "city": "True Blue, St. George's",
+   "type": "private for-profit university (medical/veterinary)",
+   "founded": "1976",
+   "website": null,
+   "lat": 12.0006,
+   "lon": -61.7731,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/St._George's_University",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "251-300",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=6",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "SGU",
+    "St George's University",
+    "St. George's University Grenada"
+   ]
+  },
+  {
+   "id": "ross-bb",
+   "name": "Ross University School of Medicine",
+   "country": "BB",
+   "city": "Bridgetown",
+   "type": "private medical school",
+   "founded": null,
+   "website": null,
+   "lat": 13.08,
+   "lon": -59.6,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "Ross University",
+    "RUSM"
+   ],
+   "notes": "Campus moved from Dominica to Barbados (2018) - not verified in this session."
+  },
+  {
+   "id": "auamed-ag",
+   "name": "American University of Antigua College of Medicine",
+   "country": "AG",
+   "city": "St. John's (Coolidge)",
+   "type": "private medical school",
+   "founded": "2004",
+   "website": "https://www.auamed.org",
+   "lat": 17.14,
+   "lon": -61.79,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "AUA",
+    "American University of Antigua"
+   ]
+  },
+  {
+   "id": "cfbc-kn",
+   "name": "Clarence Fitzroy Bryant College",
+   "country": "KN",
+   "city": "Basseterre",
+   "type": "public college",
+   "founded": null,
+   "website": null,
+   "lat": 17.3,
+   "lon": -62.72,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "CFBC"
+   ]
+  },
+  {
+   "id": "salcc-lc",
+   "name": "Sir Arthur Lewis Community College",
+   "country": "LC",
+   "city": "Castries (Morne Fortune)",
+   "type": "public community college",
+   "founded": "1985",
+   "website": "https://www.salcc.edu.lc",
+   "lat": 13.9978,
+   "lon": -60.995,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/Sir_Arthur_Lewis_Community_College",
+   "rankings": [],
+   "aliases": [
+    "SALCC",
+    "Sir Arthur Lewis Community College"
+   ]
+  },
+  {
+   "id": "dsc-dm",
+   "name": "Dominica State College",
+   "country": "DM",
+   "city": "Roseau (Stock Farm)",
+   "type": "public college",
+   "founded": null,
+   "website": null,
+   "lat": 15.3,
+   "lon": -61.38,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "DSC",
+    "Dominica State College"
+   ]
+  },
+  {
+   "id": "tamcc-gd",
+   "name": "T.A. Marryshow Community College",
+   "country": "GD",
+   "city": "St. George's (Tanteen)",
+   "type": "public community college",
+   "founded": null,
+   "website": null,
+   "lat": 12.06,
+   "lon": -61.75,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "TAMCC"
+   ]
+  },
+  {
+   "id": "uvi-vi",
+   "name": "University of the Virgin Islands",
+   "country": "VI",
+   "city": "St. Thomas / St. Croix",
+   "type": "public university (HBCU)",
+   "founded": null,
+   "website": null,
+   "lat": 18.34,
+   "lon": -64.97,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UVI",
+    "University of the Virgin Islands"
+   ]
+  },
+  {
+   "id": "hlscc-vg",
+   "name": "H. Lavity Stoutt Community College",
+   "country": "VG",
+   "city": "Road Town (Paraquita Bay), Tortola",
+   "type": "public community college",
+   "founded": "1990",
+   "website": "https://www.hlscc.edu.vg",
+   "lat": 18.4239,
+   "lon": -64.5786,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/H._Lavity_Stoutt_Community_College",
+   "rankings": [],
+   "aliases": [
+    "HLSCC"
+   ]
+  },
+  {
+   "id": "uoc-cw",
+   "name": "University of Curaçao Dr. Moises da Costa Gomez",
+   "country": "CW",
+   "city": "Willemstad",
+   "type": "public university",
+   "founded": "1979",
+   "website": "https://www.uoc.cw",
+   "lat": 12.1569,
+   "lon": -68.9611,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/University_of_Cura%C3%A7ao",
+   "rankings": [],
+   "aliases": [
+    "UoC",
+    "University of Curaçao",
+    "Universiteit van Curaçao"
+   ]
+  },
+  {
+   "id": "adekus-sr",
+   "name": "Anton de Kom Universiteit van Suriname",
+   "country": "SR",
+   "city": "Paramaribo",
+   "type": "public university",
+   "founded": "1968",
+   "website": "https://www.uvs.edu",
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "301-350",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=7",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "AdeKUS",
+    "Anton de Kom University",
+    "University of Suriname"
+   ],
+   "notes": "QS LAC 2026 results page noted a 54-place rise on the academic reputation indicator (no overall rank given there)."
+  },
+  {
+   "id": "upr-pr",
+   "name": "University of Puerto Rico (system)",
+   "country": "PR",
+   "city": "San Juan",
+   "type": "public university system",
+   "founded": "1903 (origins 1900)",
+   "website": null,
+   "lat": 18.4028,
+   "lon": -66.0498,
+   "coord_source": "THE profile page metadata (1187 Flamboyan St, San Juan - system address) - https://timeshighereducation.com/world-university-rankings/university-puerto-rico",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "=39",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    },
+    {
+     "system": "QS World University Rankings",
+     "edition": "2025",
+     "rank": "1001-1200",
+     "scope": "World",
+     "url": "https://topuniversities.com/universities/universidad-de-puerto-rico",
+     "note": "Latest edition shown on QS profile; no 2026/2027 entry shown"
+    },
+    {
+     "system": "THE World University Rankings",
+     "edition": "2025",
+     "rank": "1201-1500",
+     "scope": "World",
+     "url": "https://timeshighereducation.com/world-university-rankings/university-puerto-rico",
+     "note": "THE says Puerto Rico currently has no university in the overall WUR (https://www.timeshighereducation.com/student/where-to-study/study-in-puerto-rico)"
+    },
+    {
+     "system": "THE Impact Rankings / Sustainability Impact Ratings",
+     "edition": "2024",
+     "rank": "801-1000",
+     "scope": "World",
+     "url": "https://timeshighereducation.com/world-university-rankings/university-puerto-rico"
+    }
+   ],
+   "aliases": [
+    "UPR",
+    "Universidad de Puerto Rico",
+    "University of Puerto Rico"
+   ],
+   "notes": "QS ranks the UPR System as one entry; THE profile is system-level. Río Piedras / Mayagüez campus-level ranks not found."
+  },
+  {
+   "id": "upr-rp",
+   "name": "University of Puerto Rico, Río Piedras",
+   "country": "PR",
+   "city": "San Juan (Río Piedras)",
+   "type": "public university campus",
+   "founded": "1903",
+   "website": null,
+   "lat": 18.4,
+   "lon": -66.05,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UPR Río Piedras",
+    "UPRRP",
+    "IUPI"
+   ],
+   "notes": "Ranked only via the UPR System entry (see upr-pr)."
+  },
+  {
+   "id": "upr-m",
+   "name": "University of Puerto Rico at Mayagüez",
+   "country": "PR",
+   "city": "Mayagüez",
+   "type": "public university campus",
+   "founded": "1911",
+   "website": null,
+   "lat": 18.21,
+   "lon": -67.14,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UPRM",
+    "RUM",
+    "Colegio de Mayagüez"
+   ],
+   "notes": "Ranked only via the UPR System entry (see upr-pr)."
+  },
+  {
+   "id": "agm-pr",
+   "name": "Ana G. Méndez University System",
+   "country": "PR",
+   "city": null,
+   "type": "private university system",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "301-350",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=7",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "Ana G. Méndez",
+    "UAGM"
+   ]
+  },
+  {
+   "id": "inter-pr",
+   "name": "Inter American University of Puerto Rico",
+   "country": "PR",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "301-350",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=7",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "Inter",
+    "Universidad Interamericana",
+    "UIPR"
+   ]
+  },
+  {
+   "id": "pupr-pr",
+   "name": "Polytechnic University of Puerto Rico",
+   "country": "PR",
+   "city": "San Juan",
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": 18.42,
+   "lon": -66.06,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "351-400",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=8",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "PUPR",
+    "Poly"
+   ]
+  },
+  {
+   "id": "pucpr-pr",
+   "name": "Pontifical Catholic University of Puerto Rico",
+   "country": "PR",
+   "city": "Ponce",
+   "type": "private university (Catholic)",
+   "founded": "1948",
+   "website": "https://www.pucpr.edu",
+   "lat": 18.0024,
+   "lon": -66.6173,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/Pontifical_Catholic_University_of_Puerto_Rico",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "PUCPR",
+    "La Católica"
+   ]
+  },
+  {
+   "id": "uh-cu",
+   "name": "Universidad de La Habana",
+   "country": "CU",
+   "city": "Havana (Vedado)",
+   "type": "public university",
+   "founded": "1728",
+   "website": "http://www.uh.cu",
+   "lat": 23.1368,
+   "lon": -82.3815,
+   "coord_source": "THE profile page metadata - https://timeshighereducation.com/world-university-rankings/university-havana",
+   "rankings": [
+    {
+     "system": "QS World University Rankings",
+     "edition": "2027",
+     "rank": "851-900",
+     "scope": "World",
+     "url": "https://topuniversities.com/universities/universidad-de-la-habana"
+    },
+    {
+     "system": "THE World University Rankings",
+     "edition": "2027",
+     "rank": "1601-1800",
+     "scope": "World",
+     "url": "https://timeshighereducation.com/world-university-rankings/university-havana"
+    },
+    {
+     "system": "THE Latin America University Rankings",
+     "edition": "2026",
+     "rank": "=24",
+     "scope": "Latin America",
+     "url": "https://www.timeshighereducation.com/node/740277"
+    },
+    {
+     "system": "THE Impact Rankings / Sustainability Impact Ratings",
+     "edition": "2025",
+     "rank": "1001-1500",
+     "scope": "World",
+     "url": "https://timeshighereducation.com/world-university-rankings/university-havana"
+    },
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "=47",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UH",
+    "University of Havana",
+    "Universidad de La Habana"
+   ]
+  },
+  {
+   "id": "uclv-cu",
+   "name": "Universidad Central \"Marta Abreu\" de Las Villas",
+   "country": "CU",
+   "city": "Santa Clara",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 22.43,
+   "lon": -79.88,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "161-170",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=4",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UCLV",
+    "Universidad Central de Las Villas"
+   ]
+  },
+  {
+   "id": "uo-cu",
+   "name": "Universidad de Oriente",
+   "country": "CU",
+   "city": "Santiago de Cuba",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 20.02,
+   "lon": -75.82,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "201-250",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=5",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UO",
+    "Universidad de Oriente"
+   ]
+  },
+  {
+   "id": "ucf-cu",
+   "name": "Universidad de Cienfuegos",
+   "country": "CU",
+   "city": "Cienfuegos",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 22.15,
+   "lon": -80.44,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "351-400",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=8",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UCf",
+    "University of Cienfuegos"
+   ]
+  },
+  {
+   "id": "umcc-cu",
+   "name": "Universidad de Matanzas",
+   "country": "CU",
+   "city": "Matanzas",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 23.04,
+   "lon": -81.58,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=10",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UM",
+    "University of Matanzas"
+   ]
+  },
+  {
+   "id": "upinar-cu",
+   "name": "Universidad de Pinar del Río",
+   "country": "CU",
+   "city": "Pinar del Río",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 22.42,
+   "lon": -83.7,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=11",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "Universidad de Pinar del Río",
+    "University of Pinar del Río"
+   ]
+  },
+  {
+   "id": "pucmm-do",
+   "name": "Pontificia Universidad Católica Madre y Maestra",
+   "country": "DO",
+   "city": "Santiago de los Caballeros",
+   "type": "private university (Catholic)",
+   "founded": null,
+   "website": null,
+   "lat": 19.4445,
+   "lon": -70.6833,
+   "coord_source": "THE profile page metadata - https://www.timeshighereducation.com/world-university-rankings/pontificia-universidad-catolica-madre-y-maestra-pucmm/for-professionals",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "140",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=3",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool; Confirmed by Revista Mercado (12 Oct 2026): 140th LAC, 3rd in the Caribbean"
+    },
+    {
+     "system": "THE Latin America University Rankings",
+     "edition": "2026",
+     "rank": "126-150",
+     "scope": "Latin America",
+     "url": "https://www.timeshighereducation.com/node/740277"
+    }
+   ],
+   "aliases": [
+    "PUCMM",
+    "Madre y Maestra",
+    "la PUCMM"
+   ],
+   "notes": "THE 'Study in the Dominican Republic' page lists PUCMM as 'Reporter' (no overall WUR rank)."
+  },
+  {
+   "id": "intec-do",
+   "name": "Instituto Tecnológico de Santo Domingo",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "type": "private university",
+   "founded": "1972",
+   "website": "http://www.intec.edu.do",
+   "lat": 18.49,
+   "lon": -69.96,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "161-170",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=4",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool; Revista Mercado (12 Oct 2026): 161st, 5th in the Caribbean"
+    }
+   ],
+   "aliases": [
+    "INTEC"
+   ]
+  },
+  {
+   "id": "unphu-do",
+   "name": "Universidad Nacional Pedro Henríquez Ureña",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": 18.47,
+   "lon": -69.99,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "210",
+     "scope": "Latin America & Caribbean",
+     "url": "https://revistamercado.do/money-invest/daily-news/ranking-qs-2027-mejores-universidades-dominicanas/",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool; Mirror shows band 201-250; Revista Mercado reports 210th, 7th in the Caribbean"
+    }
+   ],
+   "aliases": [
+    "UNPHU"
+   ]
+  },
+  {
+   "id": "unibe-do",
+   "name": "Universidad Iberoamericana",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": 18.45,
+   "lon": -69.93,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "201-250",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=5",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UNIBE"
+   ]
+  },
+  {
+   "id": "uasd-do",
+   "name": "Universidad Autónoma de Santo Domingo",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "type": "public university",
+   "founded": "1538",
+   "website": "https://www.uasd.edu.do",
+   "lat": 18.4608,
+   "lon": -69.9178,
+   "coord_source": "Wikipedia infobox - https://en.wikipedia.org/wiki/Universidad_Aut%C3%B3noma_de_Santo_Domingo",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "351-400",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=8",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UASD"
+   ]
+  },
+  {
+   "id": "unapec-do",
+   "name": "Universidad APEC (Acción Pro-Educación y Cultura)",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UNAPEC"
+   ]
+  },
+  {
+   "id": "ucsd-do",
+   "name": "Universidad Católica Santo Domingo",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UCSD"
+   ]
+  },
+  {
+   "id": "ucateci-do",
+   "name": "Universidad Católica del Cibao",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UCATECI"
+   ]
+  },
+  {
+   "id": "uce-do",
+   "name": "Universidad Central del Este",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UCE"
+   ]
+  },
+  {
+   "id": "oym-do",
+   "name": "Universidad Dominicana O&M",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "O&M",
+    "UDOYM"
+   ]
+  },
+  {
+   "id": "ufhec-do",
+   "name": "Universidad Federico Henríquez y Carvajal",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=9",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UFHEC"
+   ]
+  },
+  {
+   "id": "unicaribe-do",
+   "name": "Universidad del Caribe",
+   "country": "DO",
+   "city": null,
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "coord_source": null,
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://xuanxiao.org/en/rankings/qs/regional/latin-america-caribbean-overall?page=10",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool"
+    }
+   ],
+   "aliases": [
+    "UNICARIBE"
+   ]
+  },
+  {
+   "id": "ueh-ht",
+   "name": "Université d'État d'Haïti",
+   "country": "HT",
+   "city": "Port-au-Prince",
+   "type": "public university",
+   "founded": null,
+   "website": null,
+   "lat": 18.54,
+   "lon": -72.34,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UEH",
+    "State University of Haiti"
+   ]
+  },
+  {
+   "id": "uniq-ht",
+   "name": "Université Quisqueya",
+   "country": "HT",
+   "city": "Port-au-Prince",
+   "type": "private university",
+   "founded": null,
+   "website": null,
+   "lat": 18.52,
+   "lon": -72.3,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [
+    {
+     "system": "QS Latin America & The Caribbean Rankings",
+     "edition": "2027",
+     "rank": "401+",
+     "scope": "Latin America & Caribbean",
+     "url": "https://www.qs.com/insights/latin-america-rankings",
+     "note": "Seen on xuanxiao.org mirror of the QS table (QS edition published 2026-10-01); topuniversities.com table would not render for the fetch tool; QS insight page (1 Oct 2026) confirms 401+ entry, Haiti's first institution in any QS ranking"
+    }
+   ],
+   "aliases": [
+    "UniQ",
+    "Quisqueya University"
+   ]
+  },
+  {
+   "id": "ua-fr",
+   "name": "Université des Antilles",
+   "country": "GP",
+   "city": "Pointe-à-Pitre (Guadeloupe) / Schoelcher (Martinique)",
+   "type": "public university (France)",
+   "founded": null,
+   "website": null,
+   "lat": 16.24,
+   "lon": -61.53,
+   "coord_source": "Approximate: town or city location, not the exact campus",
+   "rankings": [],
+   "aliases": [
+    "UA",
+    "Université des Antilles"
+   ],
+   "notes": "Country code GP (Guadeloupe); also campus in Martinique (MQ)."
+  }
+ ]
+}
