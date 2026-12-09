@@ -684,7 +684,8 @@ function about() {
 function fixLinks(root = view()) {
   const bad = live.links?.links; if (!bad) return;
   root.querySelectorAll('a[href^="http"]').forEach(a => {
-    const v = bad[a.href] || bad[a.getAttribute("href")]; if (!v) return;
+    const raw = a.getAttribute("href"); let dec = raw; try { dec = decodeURI(raw); } catch {}
+    const v = bad[raw] || bad[a.href] || bad[dec]; if (!v) return;
     if (v.archive) { a.href = v.archive; a.title = "The original page has moved; this is a saved copy from the Internet Archive."; a.insertAdjacentHTML("afterend", ' <span class="pill" title="Original link no longer works">archived copy</span>'); }
     else { const s = document.createElement("span"); s.className = "dead-link"; s.textContent = a.textContent; s.title = "This page is no longer available at its source."; a.replaceWith(s); s.insertAdjacentHTML("afterend", ' <span class="pill warn">link unavailable</span>'); }
   });
