@@ -22,7 +22,7 @@ const RELEVANT = {
   'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
   'Funding and grants': /(grant|funding|call for (proposals|applications)|fund\b).*(school|teacher|educat|research|student|universit|scholar|literacy)|(school|teacher|educat|research|student|universit|literacy).*(grant|funding|call for|fund\b)/i
 };
-export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
+export const OFFTOPIC = /\b(murder|vs\.?|volleyball|netball|Fort Buchanan|National Guard|readiness|ROTC|murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/;
 const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed)|ceremony|attends?|boosts?|donat\w*|heads? to|in memory|land-grant|investigation|how to prepare|awards?|awarded|exhibit|keynote|gala|urges|to benefit)\b/i;
@@ -98,7 +98,7 @@ const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;
 const MONTHS = 'january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec';
 // Names used to spot an institution in a headline. Short or shared names (UB, Mona, Inter…) are left out,
 // and short acronyms must match exactly as whole words, so "Inter" never matches "international".
-const VAGUE = new Set(['UB', 'UA', 'UH', 'UM', 'UO', 'UG', 'UCE', 'USC', 'CTC', 'UCC', 'Inter', 'Poly', 'Mona', 'Cave Hill', 'Galen', 'Mico', 'The Mico', 'Global Campus', 'La Católica', 'RUM', 'UCf']);
+const VAGUE = new Set(['UB', 'UA', 'UH', 'UM', 'UO', 'UG', 'UCE', 'USC', 'CTC', 'UCC', 'Inter', 'Poly', 'Mona', 'Cave Hill', 'Galen', 'Mico', 'The Mico', 'Global Campus', 'La Católica', 'RUM', 'UCf', 'University of Technology', 'Inter', 'Galen University']);
 export function instNames(it) { return [it.name.replace(/\s*\(.*?\)/g, ''), ...(it.aliases || [])].filter(n => n && n.length > 2 && !VAGUE.has(n)); }
 export function mentions(title, names) {
   return names.some(n => n.length <= 6 ? new RegExp(`(^|[^A-Za-z])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^A-Za-z]|$)`).test(title) : title.toLowerCase().includes(n.toLowerCase()));
@@ -166,7 +166,7 @@ if (existsSync('research/institutions.json')) {
       const q = names.filter(n => n.length > 5).slice(0, 3).map(n => `"${n}"`).join(' OR ');
       if (q) items.push(...(await gnews(q, 5)).filter(i => mentions(i.title, names) && !OFFTOPIC.test(i.title)));
     }
-    items = dedupe(items).filter(i => i.date >= daysAgo(5)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+    items = dedupe(items).filter((i, k, a) => a.findIndex(j => j.title === i.title) === k).filter(i => !OFFTOPIC.test(i.title) && i.date >= daysAgo(5)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
     if (items.length) out[it.id] = items;
   }
   writeFileSync('data/institution_news.json', JSON.stringify({ updated: now.toISOString(), news: out }, null, 1) + '\n');
