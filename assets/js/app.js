@@ -17,7 +17,7 @@ import SUBJECTS from "./data/subjects.js";
 import INSTITUTIONS, { accessed as accInst } from "./data/institutions.js";
 import { BOX, LAND } from "./data/basemap.js";
 const TODAY = new Date().toISOString().slice(0, 10);
-const OFFTOPIC = /\b(murder|vs\.?|volleyball|netball|Fort Buchanan|National Guard|readiness|ROTC|murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
+const OFFTOPIC = /\b(murder|vs\.?|volleyball|netball|Fort Buchanan|National Guard|ROTC|murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
 const FIVE_DAYS_AGO = new Date(Date.now() - 5 * 864e5).toISOString().slice(0, 10);
