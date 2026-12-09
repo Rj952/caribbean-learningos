@@ -1,20 +1,26 @@
 {
- "updated": "2026-12-08T13:05:15.260Z",
- "edition": "2026-12-08",
- "nextUpdate": "2026-12-10",
+ "updated": "2026-12-09T10:49:33.313Z",
+ "edition": "2026-12-09",
+ "nextUpdate": "2026-12-11",
  "digest": [
   "57 education stories from the past 10 days across 5 areas.",
-  "Caribbean higher education: 14 stories; latest from UNESCO.",
-  "Caribbean schools: 11 stories; latest from Caribbean National Weekly.",
-  "TVET and skills: 8 stories; latest from Jamaica Information Service.",
-  "Global higher education: 15 stories; latest from University World News.",
-  "AI in education: 9 stories; latest from Devdiscourse."
+  "Caribbean higher education: 12 stories; latest from Jamaica Gleaner.",
+  "Caribbean schools: 14 stories; latest from Guyana Chronicle.",
+  "TVET and skills: 7 stories; latest from Bioengineer.org.",
+  "Global higher education: 15 stories; latest from Asian Pacific Post.",
+  "AI in education: 9 stories; latest from BBC."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
  "sections": [
   {
    "name": "Caribbean higher education",
    "items": [
+    {
+     "title": "UWI project to collect memories of Hurricane Melissa",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUxkMXNrbHBMY2JjQ1djM3ZfSDBfbFhlaHNtMHRtMHRsaVdvM1phRFZwajVhV2lxdXctcEowWFh1SXFXajZoV05sS1FqT3J1UkVOSXBQRWN5UDBqeThFMHNpd1BjVHVNZlhhSzRtU21rQURsOWRacENQc0hwb19SQVlYd3pzcmVTM0dlNko0ekcwQnp0SW1OWDA2TQ?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-08"
+    },
     {
      "title": "Higher education enrolment in Latin America and the Caribbean more than doubled in 20 years, but graduation gaps and inequalities remain",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHZOdmU2Vk13RzVSbUFYTTl6WDJFREpIeHhGeGJ6UVVnOG9Eb291WXEweDZxSUxqeXBOZkZMY0NTRS1uRC1mbFVaWGFVdHk5cndIWjhGakY1ZXhNMldWcmRvN2J0cDl3OEFjVUxmeUt0M2x3SEtEQ3BadFhfVUxPM0RaVmhBaGNTSk1USUFOajBLYVpQUEN5VklHUkJoR21fQVBjY1hrbG1STThvZ2MtR3p6YTFPRVc5MWhVa29lSkgzRWhWdUtkOTVnWlhZbnV4Y2sxdw?oc=5",
@@ -31,12 +37,6 @@
      "title": "UWI student takes boys’ education plan to Caribbean ministers",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzZRZ1dVRGR0TnZ1LV9RTDBleHdTVFJDaGxIU3dvdC1HTlB1WGtzOGl6T3RYWmxyb2tvNVAyNnJCRm53ZEdVOGVaYzVsbDBIaVhoV1pIRGZhMm1wSFJnYzhTcGdYUnlwSFVKX2FEZDd6Y0U0V3VGRTZxeWtxakRtQmkxcUg1LTRkZGNmTVN4Z0ZsVFJlNWUxRF94ZnhsUXJUc2Jud3BFOVFodw?oc=5",
      "source": "Jamaica Gleaner",
-     "date": "2026-12-06"
-    },
-    {
-     "title": "Beaubrun urges support for UWI Mona’s restoration",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazlCZzh1OTVCX1hEZnhkc1lzcjVxbF9ZMC1iX1Q1NmVNS3VBTlRaTGpEdW91am93T3ZhQXBSOGNld3RhU1NudW5TdF8wUzBlcENJTnZVVFYtS0R5MUdyUlFIbnpFMTJwei03Q0FkaUVlMzN6T0V2dlJyNU9CQWJ5RURVMngtQzFLMjJWMGE5NlBsUQ?oc=5",
-     "source": "Jamaica Observer",
      "date": "2026-12-06"
     },
     {
@@ -82,21 +82,9 @@
      "date": "2026-12-02"
     },
     {
-     "title": "Editorial | Financing student loans",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0Z0Q1l4anRLNUktQ0E1NWd3cUh5ZVFMdkhCU0ZaOFZHTkoyVEpLd0x1am4zQktTLU9QczM5Mjk4Ukw1X1dvSEdSWElaWHc2YkxXejJDbk41MWkycHdCY1JVSE9pY3V2X01pQnladDZ0SXNMd1dCR0NVTFpQWFhBcjNaaWxBMWc0ck9YNVhoMEJHZw?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-11-30"
-    },
-    {
      "title": "Ghana, Barbados Explore Expanded Student Exchanges in Medicine and Engineering",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0xLUElPeVJ0MWxoVm96Q09aQ3JIbFloNjlZYjluX3FORkZwX1BJaGxmeVV2RE5YVE55aDFSUmg5dTI3REx5aWdrbVZRSUJqVTJVT2pmLW4zcGxpdU9nSGEzY2NjQ3N5NEZkWlRCVFMtbklOc3E5ZThTRkl4ZVpwNzQyaHZmU3A5VHpqNHllSmNLT3AyUTBoOFdvb9IBmgFBVV95cUxPT0NuVmlFd0JVeHFXcURURVplWG5pM09QMFpJUTI1M2Jfc09FRmxHbmRVWWMxaTItRXBTLUNmdXAxb1NpRzViX0xMaWdIYUs0UjV3VU44ZHllRmxkdnVZRGxkT2NVQTBCWGxlc0VYS0h5ckZtbDJGckJFamltYWNnRGRNeGtweFhiaTdVTmRJZFRiYnVia1FkS0tR?oc=5",
      "source": "Modern Ghana",
-     "date": "2026-11-29"
-    },
-    {
-     "title": "Twin brothers graduate with distinctions, four academic awards at IDCE",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXJvQ1RLTVJMdmZXZWpuSFVmLXFuRGFiTXFLZjhsM0lpaWcxRUVRQ29CaEZxU1Iza05pZjloeXRFMFNPQXR3ZGxVeUJHSHRaT1lPT3pLVGowdWJjcWRScktLdE9RcGQ5dnB5NFlDTDcwVHZXbWFsUHU1S1NGZWF6ZVVVTzdxS3d4LTByQmQ0Y2FSVjZ1VG1xVkphZm1xamh6dmpvZ3U2QlgyanNldVE?oc=5",
-     "source": "Guyana Chronicle",
      "date": "2026-11-29"
     }
    ]
@@ -104,6 +92,24 @@
   {
    "name": "Caribbean schools",
    "items": [
+    {
+     "title": "Two specialised schools planned for Tuschen, Vryheid’s Lust",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjZud01xa1BCMkZVQW5od1h1QU8wM1FaMjhyXy1kNFBDbTlQRFNkMzNfSnFFWXkzSU14VFdBOEhPdnNJd0lFalR1eDhCTXFGUGFJZTdpNzdtY3NDSmFhUnNhY3NwTWtoOXNwTTFqaVFrc0hHZXhmSjFuMnlheHh3S1MyVEJCaF9CZ1NwMXdHUWZVQy1mOEZTMXh2OGIwZw?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Schools urged to host PEP Maths Winter Camps Dec 7-18",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHVFQUlzYk90TVpCQ05WbnZMWmlna1FLNzktYkpNdzhmUDBHOXkzSnBGZm9mZ1J4aVhMQUdYVDhVMVg5WXpsTzk4RHVGMm9yU1h5OW5tWFduN3dHQnMybEEwdHhnM2IwdGhjcUdUSVpLTVRGZmlXQ2ZnR2JQS1ZYa3E5QUl6VjVpaTNLSmkyNEVxN2YtVUxMVkt3?oc=5",
+     "source": "Jamaica Observer",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Blackman: Keep unhealthy products out of schools",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOG4xVEZTc3RMbFdTal9PSkEwVzhMczQ3WVFCNWdnNnk0WFhlQ2dIOU1mT0t2VE5EUnBadjNEbmF1SUplRFBhc2VTQjFLNjhYWVNrWXNKMmx5UUlqd3d2MGdEQlhUbFVoZHRGNC1SdkU0N1FRU0JYQnRfS2NjUXZJQlcwZjRPTzE4WnNJag?oc=5",
+     "source": "Barbados Today",
+     "date": "2026-12-08"
+    },
     {
      "title": "Trinidad considers placing underperforming schools under religious management",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjdPTkdCTlVvbVNGLVpZQm9HNFA1UzFKazU4Wjk0U2JaWGtRQnhpMlVvMDZXQVZrTVJCNDRjRk1ISlRadGhZTXhhSndGTW8xLW8xRDkwZzlOZ0FHeUpwaXoxZXRzYTY5bEYySTZxaVhXbDA3VmhoeUtKZ3pMUW9IM2kzWnpuNkNWS0pKNlIwekR4cjd5UzVIelI5MkZIWFNobmNlYklNNUI4TFlWX2VpeW9QTXRwalBvY2lDeWhRcVk?oc=5",
@@ -135,15 +141,15 @@
      "date": "2026-12-05"
     },
     {
-     "title": "ITA Urges Driving Schools, Instructors To Include Training For Motorcyclists",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjlIY0RNSFFIeWIxSEF1YmZEblc5dHhmT3l4a3VPTVFCZ3FxaVByVEVicG5yLXFtaHI5aV9MZ0dPc05TTkUwMXRxY0ZMWXZYeUcwR3UxM2VEMndiRmpvNExheFBhcDJsaHJGR0RnR2NvR2c0RmRxbkVNNE0yQ2FJdUs4d2FoOUpqa213bkRIeEljdDVHU3N1MV9ESGFuOHhKSTNZblF3U1hMNlhVb3BjcG1BbVlNZzA?oc=5",
-     "source": "Radio Jamaica News Online",
-     "date": "2026-12-04"
-    },
-    {
      "title": "Teachers, all public servants to receive 9% retroactive salary increase",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnZaSF9neEFKeUpiUy13bHVRVXBRb0s0dFMyeWVLUjZQMmw1NEdVRFZRVHVsdEZXVHoyV1lkZ3ZRYVdIVUNRal9wNmpkMjI4ei1LZTRaOFBKZzR3VnZDQmMtZWpFQVlRcVRIRW4zUnRPaHlNT25iZ200VUVkS0VabXhNSmFSbHV4Uzkzd1gxNVQ1d1VyWFgtTVNGSUdGRFpNbXBVc2ZxLVlrTHVtaGc?oc=5",
      "source": "Guyana Chronicle",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "ITA Urges Driving Schools, Instructors To Include Training For Motorcyclists",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjlIY0RNSFFIeWIxSEF1YmZEblc5dHhmT3l4a3VPTVFCZ3FxaVByVEVicG5yLXFtaHI5aV9MZ0dPc05TTkUwMXRxY0ZMWXZYeUcwR3UxM2VEMndiRmpvNExheFBhcDJsaHJGR0RnR2NvR2c0RmRxbkVNNE0yQ2FJdUs4d2FoOUpqa213bkRIeEljdDVHU3N1MV9ESGFuOHhKSTNZblF3U1hMNlhVb3BjcG1BbVlNZzA?oc=5",
+     "source": "Radio Jamaica News Online",
      "date": "2026-12-04"
     },
     {
@@ -176,6 +182,12 @@
    "name": "TVET and skills",
    "items": [
     {
+     "title": "Kampala focus groups reveal stigma and domestic demands hindering vocational training",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGZ2RDBxZWtMdWVhNHdJODhqUlF5TWowd2hZUVd3emNtei02a2U5cXZ0WGFuVzdXbk5HWjdMYWdrcmpzYjhidGJyNV82ZDF2RVF2Tk1jdWd5dDFTRV9hTlpfRFQ0Ujk3MHFzcmNFbFBGTGwydWRzNEEtcDR4eTZiZnpsOVVRbmg0NEVWOGZpZ2VHNEc5SWFUR2RDN2tTN1AxVDczMFpxcHJkTlUwNVE0?oc=5",
+     "source": "Bioengineer.org",
+     "date": "2026-12-06"
+    },
+    {
      "title": "Gov’t Investing $400M in Technical High School Labs",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROU5HalZqY1ZEOGhoREZnVnhXUm9MSkNVb3VjU0NIUUR6aTl0RkJLeHAwOEhpSWN6SEI3bTNWSDlGZlRxcF9DUmt3OXhIc0FCV1UzS0RDeXZzNjE4SnhJNTBDMEtuQl9hWUdYd05xTDY3aThVWjc5ZA?oc=5",
      "source": "Jamaica Information Service",
@@ -185,12 +197,6 @@
      "title": "E-Governance Academy completes 1st phase of Digital Skills training for public officers",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdkM4UVFjSnFPWGJjVFUyZHd3OEZLY1BDQjdpbzlQYmZjbEJCbzhSUGVKdFdNTGZCd2xvV201ZV9Eekl1bXp3NzZMaExlRzRsZV9RSkxIU2ZrMUdNSWEtX0dhbkxTbm5EUEJwa3VWc0pwMkx1XzliaHcwbzNaRUZ1NzRZNDl0SEtqc2xZZHUzNU85QjdIZTdFUnRRYnZoSmlKZWZNUGcwdk1MV3JSLWZiTkUwNE51T3d5RDgtYWVfbHN3OU9hNUx5U2J4U1BCMUE?oc=5",
      "source": "Belize News and Opinion on www.breakingbelizenews.com",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Seaside Travel expands apprenticeship programme with six recruits - Travel Weekly",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObzFSTG9HbXVQNGdSdXFYX3VLSXRma1FPUE9xc203eWc2b05jZFVGV3lmTGZXRmlLaGh1eERDT3RISVRRVWVibEdBNUJfOFI0SWc3R0pDQS1YRnNlNDZzUTVCMjFoeXBxZ3E1NmJuRGE5dEhIQXBxQXVoN2ZRenZZZWNic0k3enZUZFpJTXpER01CTzUyWTVyZWl4TUNiZw?oc=5",
-     "source": "Home",
      "date": "2026-12-03"
     },
     {
@@ -216,12 +222,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFllb0JXejNZcTBUN1NBbGZiR1F2VkMwUFRuTjRjQy1pdENIbWk0ZFJwa0V0a0hFcnpCQTRZU1g2WHFpR1JaUGhONkdBNTBZTEgyU1RvMnFkeXk3bXhxREQxTW14THg4MWdHVjBWNXZnd1NLblFBaHhPYk1DQ0NxdXdZY0IzWUZkNUVEM3l2VVlETXNjOW5kYjFpY3Vuci1mdXBNNVN6RDQ?oc=5",
      "source": "Cayman Compass",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Ghana, Barbados Explore Expanded Skills Training in Health and Engineering",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Kbl9pa0g4OXhZNW1PeTlCRHJEMmJrM0F2bVVUYUx4S2djRTh6LXUxT29JMndONFZacE1vV3daNlVxdFkxLWVwNGdIeFZyaTdYQTdTazk2dGRtWVZ3OUZKZHdMQdIBXEFVX3lxTE9LOVBadE96UU0yeGxGVzFzTjB1cW1vSTQ2b1otRXhoMlJsV0tJblhPVDFtV2tOLWJhRC1TNG9VU1UyZUZmdG9zWVo5VUJVbFNuVGVxN0Y5dEFPM29u?oc=5",
-     "source": "Modern Ghana",
-     "date": "2026-11-28"
     }
    ]
   },
@@ -229,16 +229,28 @@
    "name": "Global higher education",
    "items": [
     {
-     "title": "Can mainstream higher education learn from TNE?",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80YUZfaXd0cHJQbGEzUDFackJkVlFWV3p5c0R3OXJzRGtyanZQeEZpcjhvYzVqWmMyU2Z5LXBESU5LYXpIdXlCbUw2M0xMZmtVWjRldHR1R3hvellpTFZGMUszbUJTSk1jWjhHRjFVOGw1ZDc1YnVZ?oc=5",
-     "source": "University World News",
-     "date": "2026-12-08"
+     "title": "International Students Eye Asia as Canada Cuts Intake",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVMQjRoektFZzFEYUFVMGYxcmNwaWtjeVQ4cVJzTXRmcmNqbm5sUmNDYmtVVTcydGNtS1lpUHp3VU1tU1dRUkdRVUcxZER5NGlYWlRFZHJkdVZoTTF6MlZsNXhPV0g3QUxQS1BJSVFLdzdOOVQycjAzc1FtTmxDdGQ0NlVEbzJKdXF2Q2E4ODJxT3VTZkpOc1dHQm1Rakk?oc=5",
+     "source": "Asian Pacific Post",
+     "date": "2026-12-09"
     },
     {
-     "title": "‘Nearly £30m at stake’ for universities with most EU students",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWhlZHh4dEFJaExIX3FlaTA4WUlzNE5UVjRjWmlfeVNmU0hMaGNyN3R2cGV2bkN4MDZFMzVVY2NqUkFjWkhsV0xVbk1OWmJEdGdoS2VxbzFndHlSNV90ZFlrMGtUdmdvUEp1OVFxU3pFZVJ6cUs5OUdQZEYyZXgyWW9zMjY5SU1YbWhWcDViTllqM291?oc=5",
+     "title": "Stop asking why students leave – and ask what is getting in their way",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUo5V0NvLTVFWk9SdTNJOElZSV8yYU80dzlhS0JVd29Lc1lXckRqbFJHSGV2TUNYRzRyVElUMUQ4N05oVzBtckY2Rms4a1QwMXIwMm5TSUowZk5oN29KZjFRWVhNNEd5bVN0cEVvTHYtQmpKNk5XbHdiVUROSXFnZkdwSkFMSkxzU1puLUlNNDc1RWNLd2kzZFpvd0ZtTkx2Slozd0hYUHg?oc=5",
      "source": "Times Higher Education",
-     "date": "2026-12-07"
+     "date": "2026-12-09"
+    },
+    {
+     "title": "How to retain students from an educator’s viewpoint",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmQ0TFdMV3FSR0ltME1NMEdPeF9leE9xNHUzVW91OHYwbnJsRzhkRTdmQnlhUmRPYVNtTEpXZ2tQSjd2M0FGdTNTV0ZRS0k4Z3pzdmFvdmVHdENnc0FjRDM2WDdZcEx5dUp0bFF1ZGdRci1OdTdmTEpLUE9UbUV6U0Riemlzb19HQS1j?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "UNESCO champions a future where student wellbeing comes first",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkNKSmtfNHR2czVDYVp0VHppaHIwWXFTNmF4cUlwcEdqblZEUno5YWdCTFpBc09wLW5RMlh3d280RFUxZFQxcTBuRlZ2c1k2VkVDM0FyZ1dKLXFpcE1jS3BaeUEtMjlmTHFnbUlZb1gwdGRwR1MzQktyX01JczkwNk9mNFFhZXc0bko5M3dJUmJxZ0p0ZG1NVk53?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-08"
     },
     {
      "title": "China’s second-richest man gifts £1.1bn to set up new university",
@@ -247,22 +259,16 @@
      "date": "2026-12-07"
     },
     {
+     "title": "‘Nearly £30m at stake’ for universities with most EU students",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWhlZHh4dEFJaExIX3FlaTA4WUlzNE5UVjRjWmlfeVNmU0hMaGNyN3R2cGV2bkN4MDZFMzVVY2NqUkFjWkhsV0xVbk1OWmJEdGdoS2VxbzFndHlSNV90ZFlrMGtUdmdvUEp1OVFxU3pFZVJ6cUs5OUdQZEYyZXgyWW9zMjY5SU1YbWhWcDViTllqM291?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-07"
+    },
+    {
      "title": "Campuses are no place for enforced nationalistic rituals",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEY2dW90dk5MaVhPMklnTFpuZVhISWRZV21raFZRVDl1Szk5U1JESjJ0cWhtRTR3MUEzSFJIN3NVSWxTa1J0anBfLWZYUzRYUU9maGVBajI3eFppd2tLTTRqSVh1OGNRMms1TFRwd01qS1hmZVhhVWd6SFZYRmVDTElTWE9kYTMxclJ5V3dyd0w2Y05OZ1NVRzNCWmVOdw?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-07"
-    },
-    {
-     "title": "Give students a career ladder with networks that open doors",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTdreXVYbVdNeWl0VTB2QkxEWTI5RVd5YVFmTkQwNWNkMFktaVdqUGNVWmxUaFdkandUYnVrSW1wMmxrNzNqa3JDWUJqbGRDdDNSQmlJSjVpOWhOZElKLVdZZGZnN0ZZeW8za3RoOVpwcnNFOWJ4aWF2NmFnazdpNHRTM2kxVlNONjVxTEZHQnl0a2lUcHc?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-07"
-    },
-    {
-     "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXJnSEttSFJkaERjOEpwSm1xNF9QbW1MV0MwaGdZdF82ZnU4VHdxVFNLemNoS0l6bkJFMWYxV2hRdmphamxlMmM0S21zZnN2VmdISXExUlRDT1BVUE4ydWplU2k1S3VINmZURndwcHNBckNSSDlLbnlLTVVuUGlnb1RTM3VEbE9yTlhHNzRNU1NuVTZmQ2E3ZG1wUnlMdEIzOGEzRzFyZ3J1ekk1Z1BFblFKQVBzUkF2T2hqYjFPVDdaVzU1MlZjeWxMeGs2VnlT?oc=5",
-     "source": "The Guardian",
-     "date": "2026-12-06"
     },
     {
      "title": "Universities ‘getting basics wrong’, marginalised students say",
@@ -277,52 +283,52 @@
      "date": "2026-12-04"
     },
     {
-     "title": "Universities in England face £1.4bn loss amid fall in foreign students, regulator says",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnRUdk1qX2lPTlpjcmlRVl9PMF9xZDFpMFFZdml4WVUzcnJBQzk5SFNmYXJBdFhtVzF5YWp1SFZ1RjN2MEVIa3h5THBRMDRLMmpRZXN0ckhPZjNvelhqaU42eXh1c0FpcWFDRkZpQ0ZVUGRqZW8tRVNsNENsVmhmM2Nuck1WZUZvRlMwVEpBTlVJNGJpX2dJYnJmaE8wdHN1d1J1TmlDSHJxdl9xWFF3cGlR?oc=5",
-     "source": "The Guardian",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "OfS: Student visa slump ‘blew £1 billion hole in finances’",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTS14cGJsUEJOZmVnc2NxSlBDSXlwdWRtU3V3US00Sk9SNWRVWGpuTFRSaXRqbWFaWDdYZTBibmdzR3kwMU00bXpCSVdwNG1OX2pEWWlRT210VDVRbGxKSUZRc3VqYkNzYWk4UWYycHBPcjVEdVZyc2dXbWFfV3pzXzVfOElJa3NfOXNFdHZkQjVjajVCdTdKbFlFbw?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Buckinghamshire New University loses student visa licence",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFJRVndsRi0waUltTkJhTTB2NHM0Y0VzMjA0UzM1dkJ0NGRRRHNLZG9qWFF4X01LMjYzcGlDMkl0Q2F6Qm5PS2pfcW05YVdMSVVfOExwaTVFZmhmWTE3Z2g1QWRablZ0T1Z2TGZoOG02SVJvYlNqQlJDWHhSZ0lNd1hxQ3dKSWQ5MTVTcDBqMVN0d3hCQWgxNHcwTTJkcFlC?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Campus Talks: Why are senior academics retreating from intellectual leadership?",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTNuTXQzQk9ZNTE5ZTdFZ296aGNac01WaklBZllPUDVmcGR1OVBnbnFrQkhCQ1VxQkxhSVNyY3VmRzl2ejZ0Nmx5UTBMUm55WTNUOFJnT2lGZjhkdVNQeWV3MmNsS2doQjluQjBSY3g0aEM0REd0VmhwamE3UGtaU08tR1JBVEluMmxCX25PZ1AxcmRUMHBTWmlnakk2T2ZCMjFPdG5Rcm1MZTNVUnBFTjFUUFllbjQ?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Below-inflation deal for Scottish universities, Budget confirms",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMTYtbUkxXzNuc3FHeEF5RFJKSmpJOTM2VW9BV3lUVEdXRktFcTUtUHl5MUpqVlE3eFFWREVfNS1aaFpVZnVza3pQeWsxdW8tMUhWN1dVU0pjYUxtREZkU0V0UmgtZlBHOURnSVpiX0JUTEdIeFBzLVRLVFZZV1dwQnI4WTlscHc5UnQ2Q2FLQi05V01XOVZOc3FjTFp1TlV2SXc?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Universities urged to upgrade cybersecurity in face of AI threat",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEF6S0xIYzFScXBHeWdHYmZFWExIa1JpRUxUS3lybFd2THhlY3ljQ0FtN1RxaWJFRUlsZ01RcHRTM0Rwenl2dmZCblVnWG82YktPZWg0d09TNVBjMnJnd1gyMlRYZXRNQXBtMmo3VHpNZk4wV05FS3k2N1FhNFA4NnFwNm5kYmV1MTJQMDZDSjAzMVpKMWU1SmVzeHBkQQ?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Can we move towards a global higher education area?",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oWE9EUUFENlVYeWRXZDRVOHdITnk0OGczT1c4UFNfeGdyTEtXSlZ5V2ZMSFRObUdSNU1mZXZ5Q0RpNGJwaExTUTJxX0lWMVBlWFUxS1NoVXlHNkMzLVg1UHNQSFBMX2cyWENwY1JpcmhPYlZBcDV3?oc=5",
+     "title": "The great AI risk for universities is institutional paralysis",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOVNyQnctaWRiLXRBRjVvUnVkV2dLdXhkX1NzVHBJOURLMjJERVExWkdpbmh0TXVMWWJLMkIzQ2hjbTlHQnduaTJVU3poakE0UFRIbnFqVXprUm5XaENFelYwV1F0ekM3U0hVNnFzai1VQ25O?oc=5",
      "source": "University World News",
-     "date": "2026-12-02"
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Do English language tests gauge academic preparedness?",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HUklQUTJ5TmZENDlsSUZXQU1hcnBhT0d0Nl9YTldIckFhemJlek40bWI0TlhvRW9hVmZmT0V4X1U2Z2NLRjdfZDNzLVVRcEdtY1gxcHBiN0p4bG5pa2gzSVd2U1BVR2JQMURGN3JnOWhQQ21JMGQ4?oc=5",
+     "source": "University World News",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Universities issue fee ultimatums as students face deferment",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOekQ4Y3ZxRWtQOHE1NElsR2tLMmE3MmxNcU4zWFpSa2ctSGpiZGw2RkxXVWJNTmtkcXNNa1BycVRoempEdVozZ3RKa2lLRllQQ1dianZiRGVNWjgxRHVVd0N1M2dLRmQ0clQzeVhkNkpDanRiNmJZ?oc=5",
+     "source": "University World News",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Academics step up response to rising student suicide rates",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9venhUX3c1MURheDNfb2pkbm8wVFliTGlwNVQxZEw5c3BkVkhwNjR3SDhudWNKQUtoNk9OVnZqWTRMNE9na3ZnT3Z1TzRaRG9YdkhBSXZyUTdpTk94bGJmTkZNOWlBdmUyWGxqT2Q5MzBmQ195TUE?oc=5",
+     "source": "University World News",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "UK losing race to recruit foreign students to China, Germany",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9keVE4UVZKTUxYZU9URUNhZXFRLVdwNkJUNnJmOF9hY0h1bEE4MzdoZEVqaUM1NmhycXNmMEM1V1BnNGc1akk0eEE4MWkySWtuWEhKbG1zT3B1Qm5DeDEzUFN5eXMwczJ2bUZRRkRQamgxSGJNVm5R?oc=5",
+     "source": "University World News",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "New guidelines seek standardised foreign degrees evaluation",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WRUJhWnVncFJmT0FmMmV3MFEzMnI0UC12d3FfazdSNTdRUnU3MnRNd201TTR5ZTdfazBaaHpfTHV6cXA0R2cxMFlidV8zRVBmWnU5MzJVd1pFNTYycTVjQXNqTXdCSXRaZjlCWWZMZFJzdW1UZ29N?oc=5",
+     "source": "University World News",
+     "date": "2026-12-04"
     }
    ]
   },
   {
    "name": "AI in education",
    "items": [
+    {
+     "title": "AI revision adverts aimed at students banned after making misleading claims",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kQkJtMmVzSmJma0FZYkFjX1BZMFgwZ3pwUnIzVDNnUllydHpxODE5NXBfc1c2OU1GeHR3NXdFNV9wdEVJMVhYV2h0ZkVyS3Y3dG8wMmZwNlQwMEU?oc=5",
+     "source": "BBC",
+     "date": "2026-12-09"
+    },
     {
      "title": "AI Literacy Could Hold the Key to Responsible AI Integration in Primary Schools",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2RiNjEwV3VBU0NwLVVBaHJlV0RHR3djejRSMVByX0RINlNxVEtrMjhiRFFtWVdJMmhPb1FRQVI4azBidV93LUxOZkQzb21pVGp3a0ZnREFOcHhMcEM3R0l5ell5ek9yb0R1RFlaUmhyVllfak10Z3RRWXBWLS1QUjV4anFBd2lLVjF1OFpRR1lRNWV0bTZSRVpxV0NrdkpOZlJTTTJ4U2xBRVQ1aHlobDdjeEs2dkZTcmFhUUVZTkhPWUZBQVZiQW1fSXZ3SW_SAdQBQVVfeXFMTndkU25RVENKaGQ5X2x1UXpQaUYtVS1VY3VnYmRiU3JPSUZNY25SOFZlVk1OWV9CZE50aXV5QTdzYS1CTmJ6V0NQVHBiLXpTYTJHNEVaVi1SdndjYm9scGNHQU9EY0x5VDA1S0RFejhNZ0V1MHdPUUY2SFZSUjNKeFdyU295TnlWQXNOY21mMlJ2WW9PTUFUT25yQ3N0MHZLNVhOaDNpSnhKY2tqdEpqWWQ4RnVSdE04NHFjVkN6TVZfcUtIWERSelo2enBkbWFfZ3NWM3A?oc=5",
@@ -342,9 +348,9 @@
      "date": "2026-12-07"
     },
     {
-     "title": "The great AI risk for universities is institutional paralysis",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOVNyQnctaWRiLXRBRjVvUnVkV2dLdXhkX1NzVHBJOURLMjJERVExWkdpbmh0TXVMWWJLMkIzQ2hjbTlHQnduaTJVU3poakE0UFRIbnFqVXprUm5XaENFelYwV1F0ekM3U0hVNnFzai1VQ25O?oc=5",
-     "source": "University World News",
+     "title": "England proposes AI lessons in primary school and a broader Computing GCSE",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnY0TzYteU5USGtVcnJBUndXZGItaFMwLVdCNXdZNUxJblpVSlJNUC1mU3ZkWlVJdkVSclF5Qkg5T2hKcEtZMXJVb3FQQ19vUTJ1M1JhMDBxSGFtUmdmZ2hKR2luLTRQcUNrb1ItVnQ1Q2o3WlpDZnlfSmpjQlNQWlVsMzZBNnU0amlpOUpOdHgtWmZKQ1RpLWtRQ0Z0X1lhVG5FbEdlcDdJajAyR3UwVEt2QUpoZw?oc=5",
+     "source": "EdTech Innovation Hub",
      "date": "2026-12-04"
     },
     {
@@ -370,12 +376,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWC1iUE45WDlBLU5jQXh5YTdETlc1WjFQTzF2VEhoejE4MWFIY3N1OFJiempNQXA3STZTZTNQSkVKa1FJMW5IQ0g1d2xoSS1yTWtpX0RTaHJia0V5Tk1zXzJRREQzMDVWdDdDZVZzTlB2UFRlb2RIM2R2VFJrbndBNU1ybDViTUhsUnE2VGRFbTdEQ1NYWDBOSG9ORV9TbDhFT2FpV3RlRmNNSTl4VDRiZjRRTGVOOFRRVnhvcmRObjh0eDlYeEx5NDlnbUt3YnlzMHV3?oc=5",
      "source": "EdTech Innovation Hub",
      "date": "2026-11-30"
-    },
-    {
-     "title": "Gateshead and Durham pupils take AI literacy plea to Downing Street",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlMngwTzQ4OFRfdmZUQTFzcVRUQUl6ZnNySzJIbm1HeUtSUEU5alVvSEp3MVB1OGYzSnFlNWJxODI4bkFtSE1faUxVNkg1RGNUTUVmeE41d2IzUUU?oc=5",
-     "source": "BBC",
-     "date": "2026-11-29"
     }
    ]
   }
