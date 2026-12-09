@@ -17,7 +17,7 @@ for name, (fn, key) in files.items():
 # Curriculum packs: objectives extracted from official documents (wording to be checked by a curriculum specialist)
 import hashlib
 objs = []
-for fn in ["jm_objectives.json", "objectives_more.json", "jm_objectives_more.json", "cxc_objectives.json", "bb_objectives.json"]:
+for fn in ["jm_objectives.json", "objectives_more.json", "jm_objectives_more.json", "cxc_objectives.json", "bb_objectives.json", "tt_objectives_more.json", "gap_objectives.json"]:
     p = src / fn
     if not p.exists(): continue
     d = json.load(open(p))
