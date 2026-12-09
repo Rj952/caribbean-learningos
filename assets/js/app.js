@@ -19,9 +19,9 @@ const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|electio
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
 const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "") && (!i.title || ((EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && !OFFTOPIC.test(i.title)));
-const live = { briefing: null, opps: null, videos: null };
+const live = { briefing: null, opps: null, videos: null, links: null };
 async function loadLive() {
-  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"], ["videos", "data/videos.json"]]) {
+  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"], ["videos", "data/videos.json"], ["links", "data/linkcheck.json"]]) {
     try { const r = await fetch(f, { cache: "no-cache" }); if (r.ok) live[k] = await r.json(); } catch { /* offline: keep cached */ }
   }
 }
@@ -680,6 +680,16 @@ function about() {
   <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.2 · research edition</p></div></section>`;
 }
 
+/* Dead outside links (found by the 48-hour link check) go to an Internet Archive copy, or are marked unavailable. */
+function fixLinks(root = view()) {
+  const bad = live.links?.links; if (!bad) return;
+  root.querySelectorAll('a[href^="http"]').forEach(a => {
+    const v = bad[a.href] || bad[a.getAttribute("href")]; if (!v) return;
+    if (v.archive) { a.href = v.archive; a.title = "The original page has moved; this is a saved copy from the Internet Archive."; a.insertAdjacentHTML("afterend", ' <span class="pill" title="Original link no longer works">archived copy</span>'); }
+    else { const s = document.createElement("span"); s.className = "dead-link"; s.textContent = a.textContent; s.title = "This page is no longer available at its source."; a.replaceWith(s); s.insertAdjacentHTML("afterend", ' <span class="pill warn">link unavailable</span>'); }
+  });
+}
+
 /* ----- Video guides from Dr. Jowallah (shown only when a YouTube link is set in data/videos.json) ----- */
 const ytId = u => { const m = String(u || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || String(u || "").match(/^([\w-]{11})$/); return m ? m[1] : ""; };
 function videosFor(page) {
@@ -1049,6 +1059,7 @@ function route() {
   const fn = ROUTES[name] || home;
   renderChrome(ROUTES[name] ? name : "home");
   view().innerHTML = fn(param ? decodeURIComponent(param) : "", new URLSearchParams(qs || ""));
+  fixLinks();
   const vids = !param ? videosFor(ROUTES[name] ? name : "home") : "";
   if (vids) { const head = view().querySelector(".page-head, .hero"); head ? head.insertAdjacentHTML("afterend", vids) : view().insertAdjacentHTML("afterbegin", vids); }
   document.title = (($("h1", view())?.textContent || "Home").trim()) + " · Caribbean LearningOS";
@@ -1364,5 +1375,5 @@ window.addEventListener("offline", () => renderChrome((location.hash.slice(2) ||
 applyPrefs();
 route.moved = false;
 route();
-loadLive().then(() => { if (live.videos && Object.values(live.videos).some(c => c && ytId(c.youtube))) route(); });
+loadLive().then(() => { if (live.videos && Object.values(live.videos).some(c => c && ytId(c.youtube))) route(); else fixLinks(); });
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

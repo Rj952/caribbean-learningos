@@ -233,6 +233,8 @@ html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
 .video-meta h2 { margin-top: .2rem; }
 @media (max-width: 860px) { .video-card { grid-template-columns: 1fr; } }
 
+.dead-link { text-decoration: line-through; color: var(--muted); }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

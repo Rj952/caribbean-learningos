@@ -16,13 +16,16 @@ jobs:
       - name: Gather news and opportunities, remove expired items
         run: node scripts/update.mjs
         continue-on-error: true
+      - name: Check every outside link; archive or mark dead ones
+        run: node scripts/check-links.mjs
+        continue-on-error: true
       - name: Run tests
         run: node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs
       - name: Commit if anything changed
         run: |
           git config user.name "LearningOS update"
           git config user.email "actions@users.noreply.github.com"
-          git add data feed.xml
+          git add data feed.xml docs/broken-links.md
           git diff --cached --quiet || git commit -m "48-hour update $(date -u +%F): briefing and opportunities"
           git pull --rebase origin main
           git push
