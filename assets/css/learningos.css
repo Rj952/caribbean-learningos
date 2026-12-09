@@ -203,6 +203,27 @@ html[data-theme="dark"] .cat { color: var(--text); } html[data-theme="dark"] .ca
 .subj summary { cursor: pointer; }
 html[data-theme="dark"] .linkish { color: #9DB8FF; }
 
+.site-search { display: flex; gap: .4rem; flex: 1; max-width: 460px; margin-left: 1rem; }
+.site-search input { background: #FFFDF0; border-color: var(--sun); min-height: 40px; }
+.site-search .btn { background: var(--sun); color: var(--ink); border-color: var(--sun); min-height: 40px; }
+.big-search input[type=search] { font-size: 1.1rem; min-height: 52px; border-width: 3px; border-color: var(--blue); }
+.browse-h { margin-top: 1.5rem; }
+.acc { border: 2px solid var(--line); border-radius: 12px; background: var(--card); margin: .5rem 0; }
+.acc > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .8rem; padding: .7rem 1rem; min-height: 44px; font-weight: 700; }
+.acc > summary::-webkit-details-marker { display: none; }
+.acc > summary::before { content: "▸"; color: var(--blue); transition: transform .15s; }
+.acc[open] > summary::before { transform: rotate(90deg); }
+.acc > summary:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
+.acc-t { flex: 1; }
+.acc-n { background: var(--navy); color: var(--sun); border-radius: 999px; padding: .05rem .6rem; font-size: .85rem; }
+.acc-1 { border-left: 8px solid var(--blue); } .acc-1 > summary { font-family: var(--head); font-weight: 400; font-size: 1.3rem; color: var(--navy); }
+.acc-2 { margin: .4rem 1rem; border-left: 6px solid var(--sun-deep); } .acc-3 { margin: .3rem 1rem; border-left: 5px solid var(--teal); }
+.acc-4 { margin: .25rem .8rem; } .acc .obj-list { padding: 0 .8rem .4rem; }
+.grade-chips { padding-bottom: .3rem; }
+.headlines .src { display: block; }
+html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
+@media (max-width: 860px) { .site-search { order: 3; max-width: none; margin: .4rem 0 0; flex-basis: 100%; } .topbar { flex-wrap: wrap; } .acc-2, .acc-3 { margin-left: .4rem; margin-right: .4rem; } }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

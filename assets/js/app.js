@@ -178,30 +178,54 @@ function curriculum(param) {
   if (param === "new" || (param && param.startsWith("edit-"))) return objectiveForm(param === "new" ? null : findObj(param.slice(5)));
   if (param === "import") return importObjectives();
   const all = allObjectives();
-  const subjects = [...new Set(all.map(o => o.subject).filter(Boolean))].sort();
-  const grades = [...new Set(all.filter(o => !curFilter.j || o.jurisdiction === curFilter.j).map(o => o.grade).filter(Boolean))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-  const q = curFilter.q.toLowerCase();
-  const list = all.filter(o =>
-    (!curFilter.j || o.jurisdiction === curFilter.j) && (!curFilter.level || o.level === curFilter.level) && (!curFilter.grade || o.grade === curFilter.grade) &&
-    subjMatch(o.subject, curFilter.subject) &&
-    (!q || [o.text, o.code, o.strand, o.grade, o.subject].join(" ").toLowerCase().includes(q)));
+  const q = curFilter.q.trim().toLowerCase();
+  const terms = q.split(/\s+/).filter(Boolean);
+  const inScope = o => (!curFilter.j || o.jurisdiction === curFilter.j) && (!curFilter.level || o.level === curFilter.level);
+  const hits = q ? all.filter(o => inScope(o) && terms.every(t => [o.text, o.code, o.strand, o.grade, o.subject, jName(o.jurisdiction)].join(" ").toLowerCase().includes(t))) : [];
+  const countries = [...new Set(all.map(o => o.jurisdiction))].sort((a, b) => (a === "JM" ? -1 : b === "JM" ? 1 : jName(a).localeCompare(jName(b))));
   return `
-  <header class="page-head"><div><p class="eyebrow">Module 1 · Curriculum Intelligence</p><h1>Curriculum library</h1>
-  <p>Every objective shows where it came from. Only objectives checked against a named source document and page are marked <strong>verified</strong>. LearningOS never invents objective codes.</p></div>
+  <header class="page-head"><div><p class="eyebrow">Module 1 · Curriculum Intelligence · ${all.length.toLocaleString()} objectives</p><h1>Curriculum Explorer</h1>
+  <p>Search, or open a country, level and subject. Every objective shows its source and page; LearningOS never invents objective codes.</p></div>
   <div class="actions"><a class="btn primary" href="#/curriculum/new">Add objective</a><a class="btn" href="#/curriculum/import">Import CSV</a></div></header>
-  <form class="filters" id="curFilters" role="search">
-    <label>Jurisdiction<select name="j"><option value="">All</option>${E.JURISDICTIONS.map(j => opt(j.id, curFilter.j, j.name)).join("")}</select></label>
+  <form class="filters big-search" id="curFilters" role="search">
+    <label class="grow">Search objectives<input name="q" type="search" value="${esc(curFilter.q)}" placeholder="Try: fractions grade 4 · hurricanes · persuasive writing · photosynthesis" autocomplete="off"></label>
+    <label>Country<select name="j"><option value="">All</option>${countries.map(j => opt(j, curFilter.j, jName(j))).join("")}</select></label>
     <label>Level<select name="level"><option value="">All</option>${E.LEVELS.map(l => opt(l, curFilter.level)).join("")}</select></label>
-    <label>Grade<select name="grade"><option value="">All</option>${grades.map(g => opt(g, curFilter.grade)).join("")}</select></label>
-    <label>Subject<select name="subject"><option value="">All</option>${subjects.map(s => opt(s, curFilter.subject)).join("")}</select></label>
-    <label class="grow">Search<input name="q" type="search" value="${esc(curFilter.q)}" placeholder="Words, code, strand…"></label>
   </form>
-  ${subjectPanel(all)}
-  <p class="count">${list.length} objective${list.length === 1 ? "" : "s"}${list.length > curShow ? ` — showing ${curShow}` : ""}</p>
-  <ul class="obj-list">${list.slice(0, curShow).map(objCard).join("") || (() => { const doc = SUBJECTS.find(x => x.subject === curFilter.subject && (!curFilter.j || x.jurisdiction === curFilter.j));
-    return doc ? `<li class="card empty">Objectives for <strong>${esc(doc.subject)}</strong> (${esc(jName(doc.jurisdiction))}) are not in LearningOS yet. Use the official document: ${doc.url ? `<a href="${esc(doc.url)}" target="_blank" rel="noopener noreferrer">${esc(doc.documentTitle || "open")}</a>` : "see the Curriculum Atlas"}. You can add objectives from it with <a href="#/curriculum/new">Add objective</a>.</li>` : `<li class="empty">No objectives match. Clear the filters or add one.</li>`; })()}</ul>
-  ${list.length > curShow ? `<div class="actions"><button class="btn" data-act="curMore">Show more</button></div>` : ""}`;
+  ${q ? `<p class="count" role="status">${hits.length} match${hits.length === 1 ? "" : "es"} for “${esc(curFilter.q)}”${hits.length > curShow ? ` — showing ${curShow}` : ""}</p>
+    <ul class="obj-list">${hits.slice(0, curShow).map(objCard).join("") || `<li class="empty">No objectives match. Try fewer words, or browse below.</li>`}</ul>
+    ${hits.length > curShow ? `<div class="actions"><button class="btn" data-act="curMore">Show more</button></div>` : ""}<h2 class="browse-h">Browse</h2>` : ""}
+  ${curriculumTree(all.filter(inScope))}
+  ${subjectPanel(all)}`;
 }
+
+/* Accordion: country → level → subject → grade. Objectives render only when a grade is opened. */
+const sortGrade = (a, b) => a.localeCompare(b, undefined, { numeric: true });
+function groupBy(arr, f) { const m = new Map(); for (const x of arr) { const k = f(x) || "Other"; if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; }
+function curriculumTree(objs) {
+  const byJ = groupBy(objs, o => o.jurisdiction);
+  return `<div class="tree">${[...byJ].sort((a, b) => (a[0] === "JM" ? -1 : b[0] === "JM" ? 1 : 0)).map(([j, jo]) => {
+    const byL = groupBy(jo, o => o.level);
+    return `<details class="acc acc-1" ${byJ.size === 1 ? "open" : ""}><summary><span class="acc-t">${esc(jName(j))}</span><span class="acc-n">${jo.length}</span></summary>
+      ${[...byL].sort((a, b) => E.LEVELS.indexOf(a[0]) - E.LEVELS.indexOf(b[0])).map(([l, lo]) => {
+        const byS = groupBy(lo, o => o.subject);
+        return `<details class="acc acc-2"><summary><span class="acc-t">${esc(l)}</span><span class="acc-n">${lo.length}</span></summary>
+          ${[...byS].sort((a, b) => a[0].localeCompare(b[0])).map(([sub, so]) => {
+            const byG = groupBy(so, o => o.grade);
+            return `<details class="acc acc-3"><summary><span class="acc-t">${esc(sub)}</span><span class="acc-n">${so.length}</span></summary>
+              <div class="grade-chips">${[...byG.keys()].sort(sortGrade).map(g => `<details class="acc acc-4" data-lazy="${esc(JSON.stringify([j, l, sub, g]))}"><summary><span class="acc-t">${esc(g)}</span><span class="acc-n">${byG.get(g).length}</span></summary><div class="lazy"></div></details>`).join("")}</div></details>`;
+          }).join("")}</details>`;
+      }).join("")}</details>`;
+  }).join("")}</div>`;
+}
+document.addEventListener("toggle", e => {
+  const d = e.target;
+  if (!(d instanceof HTMLDetailsElement) || !d.open || !d.dataset.lazy) return;
+  const box = d.querySelector(".lazy"); if (!box || box.dataset.done) return;
+  const [j, l, sub, g] = JSON.parse(d.dataset.lazy);
+  const objs = allObjectives().filter(o => o.jurisdiction === j && o.level === l && o.subject === sub && (o.grade || "Other") === g);
+  box.innerHTML = `<ul class="obj-list">${objs.map(objCard).join("")}</ul>`; box.dataset.done = "1";
+}, true);
 let curShow = 40;
 const baseSubj = x => String(x || "").toLowerCase().replace(/\s*\(.*\)\s*/g, "").replace(/^(csec|cape)\s+/, "").trim();
 const subjMatch = (objSubject, wanted) => !wanted || objSubject === wanted || (baseSubj(objSubject) && baseSubj(objSubject) === baseSubj(wanted));
@@ -656,6 +680,27 @@ function about() {
   <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.2 · research edition</p></div></section>`;
 }
 
+/* ----- Site-wide search ----- */
+function searchView(_, query) {
+  const q = (query.get("q") || "").trim(), terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const has = (...f) => { const t = f.join(" ").toLowerCase(); return terms.every(w => t.includes(w)); };
+  if (!terms.length) return `<header class="page-head"><div><h1>Search</h1><p>Type in the search box at the top of any page.</p></div></header>`;
+  const groups = [
+    ["Curriculum objectives", allObjectives().filter(o => has(o.text, o.subject, o.grade, o.strand, o.code, jName(o.jurisdiction))), o => `<a href="#/plan/new?obj=${encodeURIComponent(o.id)}">${esc(o.text)}</a><span class="src">${esc(jName(o.jurisdiction))} · ${esc(o.grade)} · ${esc(o.subject)}${o.page ? " · p. " + esc(o.page) : ""}</span>`],
+    ["Subjects and official documents", SUBJECTS.filter(x => has(x.subject, x.exam, x.grades, jName(x.jurisdiction))), x => `<button class="linkish" data-act="pickSubject" data-j="${esc(x.jurisdiction)}" data-s="${esc(x.subject)}">${esc(x.subject)}</button><span class="src">${esc(jName(x.jurisdiction))} · ${esc(x.level)} ${x.grades ? "· " + esc(x.grades) : ""}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">official document</a>` : ""}</span>`],
+    ["Exams", (EXAMS.exams || []).filter(x => has(x.exam, x.subject, x.jurisdiction, x.grade)), x => `<a href="#/exams/${esc(x.id)}">${esc(x.exam)} ${esc(x.subject || "")}</a><span class="src">${esc(x.jurisdiction)}</span>`],
+    ["Teaching strategies", STRATEGIES.filter(x => has(x.name, x.summary, (x.bestFor || []).join(" "), x.category)), x => `<a href="#/evidence/${esc(x.id)}">${esc(x.name)}</a><span class="src">${esc(x.category)}</span>`],
+    ["Misconceptions", MISCONCEPTIONS.filter(x => has(x.topic, x.subject, x.misconception, (x.keywords || []).join(" "))), x => `<strong>${esc(x.subject)} · ${esc(x.topic)}:</strong> ${esc(x.misconception)}<span class="src">Fix: ${esc(x.address)}</span>`],
+    ["TVET qualifications", (TVET.qualifications || []).filter(x => has(x.title, x.sector, x.framework)), x => `${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>` : esc(x.title)}<span class="src">${esc(x.framework)} · level ${esc(x.level)} · ${esc(x.jurisdictions || "")}</span>`],
+    ["Caribbean Library", LIBRARY.filter(x => has(x.title, x.org, x.notes, x.topic)), x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a><span class="src">${esc(x.org || "")} · ${esc(x.type)}</span>`],
+    ["Tools and pages", [...TOOLS.map(t => ({ t: t[2], d: t[3], h: t[4] || "#/tools/" + t[1] })), ...NAV.filter(n => !n[0].startsWith("#")).map(n => ({ t: n[1], d: "", h: "#/" + n[0] }))].filter(x => has(x.t, x.d)), x => `<a href="${x.h}">${esc(x.t)}</a><span class="src">${esc(x.d)}</span>`]
+  ].filter(g => g[1].length);
+  const total = groups.reduce((a, g) => a + g[1].length, 0);
+  return `<header class="page-head"><div><p class="eyebrow">Search</p><h1>Results for “${esc(q)}”</h1><p role="status">${total} result${total === 1 ? "" : "s"} across ${groups.length} area${groups.length === 1 ? "" : "s"}.</p></div></header>
+    ${groups.map(([name, items, fmt], i) => `<details class="acc acc-1" ${i < 2 ? "open" : ""}><summary><span class="acc-t">${esc(name)}</span><span class="acc-n">${items.length}</span></summary>
+      <ul class="headlines">${items.slice(0, 50).map(x => `<li>${fmt(x)}</li>`).join("")}</ul>${items.length > 50 ? `<p class="src">Showing 50 of ${items.length}. Add another word to narrow it.</p>` : ""}</details>`).join("") || `<p class="card empty">Nothing found. Try a shorter or different word.</p>`}`;
+}
+
 /* ----- Education Briefing (refreshed every 48 hours) ----- */
 const fmtDay = d => d ? new Date(d + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
 const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the briefing and new opportunities every 48 hours.</p>
@@ -986,7 +1031,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";
@@ -1041,6 +1086,7 @@ document.addEventListener("submit", async e => {
   e.preventDefault();
   const fd = new FormData(f), st = S.get(), data = Object.fromEntries(fd.entries());
 
+  if (f.id === "siteSearch") { const v = (data.q || "").trim(); if (v) location.hash = "#/search?q=" + encodeURIComponent(v); return; }
   if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters"].includes(f.id)) return;
   if (f.id.startsWith("tool-")) {
     const id = f.id.slice(5), useAI = e.submitter?.value === "ai";
@@ -1219,7 +1265,7 @@ document.addEventListener("click", async e => {
     case "print": window.print(); break;
     case "copyObj": { const o = findObj(id); const c = { ...o, id: E.uid("obj"), pack: false, status: "unverified" }; S.upsert("objectives", c); say("Copied. Check the wording against the printed document, then mark it verified."); location.hash = "#/curriculum/edit-" + c.id; break; }
     case "oppCat": oppFilter.cat = b.dataset.cat; route(); break;
-    case "pickSubject": curFilter = { ...curFilter, j: b.dataset.j, subject: b.dataset.s, grade: "" }; curShow = 40; route(); break;
+    case "pickSubject": curFilter = { ...curFilter, j: b.dataset.j, subject: b.dataset.s, grade: "", q: b.dataset.s }; curShow = 40; if (location.hash.startsWith("#/curriculum")) route(); else location.hash = "#/curriculum"; break;
     case "curMore": curShow += 60; route(); break;
     case "toolCopy": navigator.clipboard?.writeText($("#toolText").value).then(() => say("Copied."), () => say("Select the text and copy it.")); break;
     case "toolDocx": { const v = $("#toolText").value; download(slug(b.dataset.name) + ".docx", buildDocx([{ h: 1, text: b.dataset.name }, ...v.split(/\n{2,}/).map(p => ({ p }))])); break; }
