@@ -44,6 +44,19 @@ const NAV = [
   ["#System"], ["about", "About", null], ["status", "Platform status", null], ["settings", "Settings", null]
 ];
 
+/* Each step of the improvement cycle opens a panel of the pages and tools that belong to it. */
+const STAGES = {
+  Plan: ["Start from the curriculum and plan with evidence.", [["#/curriculum", "Curriculum Explorer", "Official objectives by country, grade and subject"], ["#/atlas", "Curriculum Atlas", "Frameworks, exams and reforms by country"], ["#/plan/new", "Plan a lesson", "Research-matched strategies and misconceptions"], ["#/tools/exit", "Starters and exit tickets", "Quick checks for any lesson"], ["#/levels", "Levels of education", "Early childhood to teacher education"]]],
+  Teach: ["Teach so every learner can reach the goal.", [["#/differentiate", "Differentiate", "Support, core, extension, access"], ["#/tools/leveller", "Text leveller", "Fit any text to a reading level"], ["#/tools/questions", "Questions from a text", "Comprehension questions in seconds"], ["#/tools/vocab", "Vocabulary builder", "Key words with Creole–English bridges"], ["#/coach", "Learning Coach", "Student practice with teacher-set help"], ["#/tvet", "TVET Hub", "Competency-based training tools"]]],
+  Assess: ["Gather evidence of learning.", [["#/assess/new", "Build an assessment", "Including misconception-linked diagnostic questions"], ["#/assess", "Assessment Centre", "Your saved assessments"], ["#/tools/rubric", "Rubric builder", "Clear level descriptors"], ["#/exams", "Exams Hub", "PEP, SEA, CSEC, CAPE, CVQ…"], ["#/tools/sba", "CXC SBA AI-use kit", "Declaration, drafts log, conversation guide"]]],
+  Analyse: ["Turn results into understanding.", [["#/analyse", "Analyse results", "Difficulty, discrimination, reliability, mastery"], ["#/analyse", "What wrong answers reveal", "Distractor analysis linked to misconceptions"], ["#/atlas", "Education data", "PEP, CSEC, CAPE and PISA context"]]],
+  Intervene: ["Act early, with evidence and your approval.", [["#/intervene", "Intervention Centre", "Evidence → recommendation → approval"], ["#/tools/tarl", "Teaching at the Right Level", "Group by level, not grade"], ["#/tools/continuity", "Hurricane continuity pack", "Take-home learning when schools close"], ["#/tools/family", "Family letter", "Bring home into the plan"]]],
+  Reassess: ["Check whether the support worked.", [["#/intervene", "Record reassessment", "Compare with the baseline"], ["#/assess/new", "Parallel check", "A fresh diagnostic on the same objective"], ["#/analyse", "Re-analyse", "See which misconceptions remain"]]],
+  Reflect: ["Think about practice and judgement.", [["#/plan", "Lesson reflections", "Reflection prompts in every plan"], ["#/judgement", "JudgementLab", "Reason through real dilemmas"], ["#/tools/comments", "Report comments", "Strengths and next steps"]]],
+  Improve: ["Keep growing, keep current.", [["#/evidence", "Evidence Hub", "45 research-based strategies"], ["#/library", "Caribbean Library", "Attributed Caribbean resources"], ["#/news", "Education Briefing", "Every 48 hours"], ["#/opportunities", "Scholarships & Funding", "For teachers, students and research"]]]
+};
+let openStage = "";
+
 function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 
 function renderChrome(route) {
@@ -51,7 +64,14 @@ function renderChrome(route) {
     `<a href="#/${r}" ${r === route ? 'aria-current="page"' : ""}>${esc(label)}</a>`).join("");
   const stage = stageFor(route);
   $("#cycle").innerHTML = E.CYCLE.map((s, i) =>
-    `<li class="${s === stage ? "on" : ""}"><span class="num">${i + 1}</span>${s}</li>`).join("");
+    `<li class="${s === stage ? "on" : ""} ${s === openStage ? "open" : ""}"><button type="button" class="stage-btn" data-stage="${s}" aria-expanded="${s === openStage}" aria-controls="stagePanel"><span class="num">${i + 1}</span>${s}</button></li>`).join("");
+  const panel = $("#stagePanel");
+  if (openStage && STAGES[openStage]) {
+    const [desc, items] = STAGES[openStage];
+    panel.hidden = false;
+    panel.innerHTML = `<div class="stage-inner"><div class="stage-head"><h2>${esc(openStage)}</h2><p>${esc(desc)}</p><button type="button" class="btn ghost stage-close" data-stage-close>Close</button></div>
+      <ul class="stage-links">${items.map(([h, t, d]) => `<li><a href="${h}"><strong>${esc(t)}</strong><span>${esc(d)}</span></a></li>`).join("")}</ul></div>`;
+  } else { panel.hidden = true; panel.innerHTML = ""; }
   const ai = S.getAI();
   $("#aiState").textContent = ai ? `AI: ${PROVIDERS[ai.provider].name}` : "AI: off (template engine)";
   $("#netState").textContent = navigator.onLine ? "Online" : "Offline — saved work and templates still available";
@@ -954,6 +974,7 @@ function notFound() { return `<section class="card"><h1>Not found</h1><p>That it
 const ROUTES = { home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
+  openStage = "";
   const [path, qs] = (location.hash.slice(2) || "home").split("?");
   const [name, param] = path.split("/");
   const fn = ROUTES[name] || home;
@@ -1245,6 +1266,17 @@ document.addEventListener("click", async e => {
     case "erase": if (confirm("Erase all LearningOS data on this device? This cannot be undone. Download a backup first if you need one.")) { S.eraseAll(); applyPrefs(); route(); say("All data erased."); } break;
   }
 });
+
+document.addEventListener("click", e => {
+  const sb = e.target.closest(".stage-btn");
+  if (sb) { openStage = openStage === sb.dataset.stage ? "" : sb.dataset.stage; renderChrome(currentRoute()); if (openStage) $("#stagePanel a")?.focus(); return; }
+  if (e.target.closest("[data-stage-close]")) { const was = openStage; openStage = ""; renderChrome(currentRoute()); $(`.stage-btn[data-stage="${was}"]`)?.focus(); return; }
+  if (openStage && !e.target.closest("#stagePanel") && !e.target.closest(".cycle")) { openStage = ""; renderChrome(currentRoute()); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && openStage) { const was = openStage; openStage = ""; renderChrome(currentRoute()); $(`.stage-btn[data-stage="${was}"]`)?.focus(); }
+});
+const currentRoute = () => { const n = (location.hash.slice(2) || "home").split(/[/?]/)[0]; return ROUTES[n] ? n : "home"; };
 
 $("#menu").addEventListener("click", () => {
   const open = document.body.classList.toggle("nav-open");
