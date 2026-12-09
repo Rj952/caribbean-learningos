@@ -1,33 +1,17 @@
 {
- "checked": "2026-12-09T11:15:21.811Z",
- "total": 609,
- "ok": 593,
- "fixed": 15,
- "dead": 1,
+ "checked": "2026-12-09T11:26:36.615Z",
+ "total": 659,
+ "ok": 647,
+ "fixed": 12,
+ "dead": 0,
  "links": {
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf": {
    "status": 404,
    "archive": "https://web.archive.org/web/20261019125921/https://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf"
   },
-  "https://gov.gd/moe/": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20250706170555/https://www.gov.gd/moe"
-  },
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf": {
    "status": 404,
    "archive": "https://web.archive.org/web/20230314095300/http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf"
-  },
-  "https://gov.gd/index.php/cpea": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20240626185543/https://www.gov.gd/index.php/cpea"
-  },
-  "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20260610153407/https://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf"
-  },
-  "https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20250805043329/https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf"
   },
   "https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-baptist-war/": {
    "status": 410,
@@ -40,6 +24,10 @@
   "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/": {
    "status": 410,
    "archive": "https://web.archive.org/web/20260515111139/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/"
+  },
+  "https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf": {
+   "status": 404,
+   "archive": "https://web.archive.org/web/20250805043329/https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf"
   },
   "https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm": {
    "status": 404,
@@ -56,10 +44,6 @@
   "https://actt.org.tt/nqf-tt": {
    "status": 404,
    "archive": "https://web.archive.org/web/20261001190722/https://www.actt.org.tt/nqf-tt"
-  },
-  "https://jtec.gov.jm/?p=2619": {
-   "status": 404,
-   "archive": ""
   },
   "https://www.actt.org.tt/images/documents/NQF/NQF-TT_Abridged_Report_06Nov2025.pdf": {
    "status": 404,
