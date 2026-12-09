@@ -652,7 +652,7 @@ function settings() {
 
 /* ----- About / status register ----- */
 const STATUS = [
-  ["Curriculum Intelligence", "Built", "Curriculum Explorer: 2,600+ objectives from official documents (Jamaica early childhood to Grade 9 across core and arts, PE, HFLE and IT; Trinidad and Tobago early childhood to lower secondary; Barbados primary; 20 CSEC and 2 CAPE subjects), each with source and page. A catalogue of 376 subjects links every subject to its official document. Plus your own verified objectives and a Curriculum Atlas for 14 jurisdictions."],
+  ["Curriculum Intelligence", "Built", "Curriculum Explorer: 3,250+ objectives from official documents, each with source and page: Jamaica early childhood to Grade 9 (core subjects, arts, PE, HFLE, IT); Trinidad and Tobago early childhood to Form 3 (all core and most other subjects); Barbados Classes 1–4 (7 subjects); 21 CSEC and CAPE subjects. A catalogue of 376 subjects links every subject to its official document; a scheduled gap-filler adds missing subjects every 48 hours."],
   ["Intelligent Teacher Workspace", "Built", "Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools."],
   ["Assessment Intelligence", "Built", "Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal."],
   ["Early Intervention", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels."],
