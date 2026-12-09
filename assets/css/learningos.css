@@ -246,6 +246,11 @@ html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
 .carib-map .pin:focus { outline: none; } .carib-map .pin:focus-visible circle:not(.news-ring) { stroke: #fff; stroke-width: 3; }
 .rank-table td, .rank-table th { white-space: nowrap; } .rank-table th[scope=row] { white-space: normal; min-width: 14rem; }
 
+.news-switch { display: inline-flex; gap: .3rem; padding: .3rem; margin: 0 0 1rem; background: var(--navy); border-radius: 999px; flex-wrap: wrap; }
+.news-switch a { padding: .55rem 1.1rem; border-radius: 999px; color: #fff; font-weight: 700; text-decoration: none; }
+.news-switch a:hover, .news-switch a:focus-visible { background: var(--blue); }
+.news-switch a[aria-current="page"] { background: var(--sun); color: var(--navy); }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

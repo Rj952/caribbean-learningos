@@ -41,7 +41,7 @@ const view = () => $("#view");
 /* ---------- Navigation ---------- */
 const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
-  ["news", "Education Briefing", "Improve"], ["ai-news", "AI & Education News", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
+  ["news", "News (Education · AI)", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
   ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
@@ -58,7 +58,7 @@ const STAGES = {
   Intervene: ["Act early, with evidence and your approval.", [["#/intervene", "Intervention Centre", "Evidence → recommendation → approval"], ["#/tools/tarl", "Teaching at the Right Level", "Group by level, not grade"], ["#/tools/continuity", "Hurricane continuity pack", "Take-home learning when schools close"], ["#/tools/family", "Family letter", "Bring home into the plan"]]],
   Reassess: ["Check whether the support worked.", [["#/intervene", "Record reassessment", "Compare with the baseline"], ["#/assess/new", "Parallel check", "A fresh diagnostic on the same objective"], ["#/analyse", "Re-analyse", "See which misconceptions remain"]]],
   Reflect: ["Think about practice and judgement.", [["#/plan", "Lesson reflections", "Reflection prompts in every plan"], ["#/judgement", "JudgementLab", "Reason through real dilemmas"], ["#/tools/comments", "Report comments", "Strengths and next steps"]]],
-  Improve: ["Keep growing, keep current.", [["#/evidence", "Evidence Hub", "45 research-based strategies"], ["#/library", "Caribbean Library", "Attributed Caribbean resources"], ["#/news", "Education Briefing", "Every 24 hours"], ["#/ai-news", "AI & Education News", "Caribbean and global, last 5 days"], ["#/institutions", "Caribbean Institutions", "Rankings and live map"], ["#/opportunities", "Scholarships & Funding", "For teachers, students and research"]]]
+  Improve: ["Keep growing, keep current.", [["#/evidence", "Evidence Hub", "45 research-based strategies"], ["#/library", "Caribbean Library", "Attributed Caribbean resources"], ["#/news", "News", "Education news and AI & Education news, every 24 hours"], ["#/institutions", "Caribbean Institutions", "Rankings and live map"], ["#/opportunities", "Scholarships & Funding", "For teachers, students and research"]]]
 };
 let openStage = "";
 
@@ -66,7 +66,7 @@ function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 
 function renderChrome(route) {
   $("#nav").innerHTML = NAV.map(([r, label]) => r.startsWith("#") ? `<p class="nav-h">${esc(r.slice(1))}</p>` :
-    `<a href="#/${r}" ${r === route ? 'aria-current="page"' : ""}>${esc(label)}</a>`).join("");
+    `<a href="#/${r}" ${r === route || (r === "news" && route === "ai-news") ? 'aria-current="page"' : ""}>${esc(label)}</a>`).join("");
   const stage = stageFor(route);
   $("#cycle").innerHTML = E.CYCLE.map((s, i) =>
     `<li class="${s === stage ? "on" : ""} ${s === openStage ? "open" : ""}"><button type="button" class="stage-btn" data-stage="${s}" aria-expanded="${s === openStage}" aria-controls="stagePanel"><span class="num">${i + 1}</span>${s}</button></li>`).join("");
@@ -733,15 +733,17 @@ const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the brie
   <div class="actions"><a class="btn primary" href="feed.xml" target="_blank" rel="noopener">RSS feed</a>
   <a class="btn" href="https://blogtrottr.com/?subscribe=${encodeURIComponent("https://rj952.github.io/caribbean-learningos/feed.xml")}" target="_blank" rel="noopener noreferrer">Get it by email</a></div>
   <p class="src">Email delivery uses Blogtrottr, a free outside service that turns the feed into emails; you can unsubscribe from any email. The RSS feed works in any news reader.</p></div>`;
+/* One News section with two feeds; readers switch between them. */
+const newsSwitch = cur => `<nav class="news-switch" aria-label="Choose a news feed">${[["news", "Education News"], ["ai-news", "AI & Education News"]].map(([r, l]) => `<a href="#/${r}" ${cur === r ? 'aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
 function newsView() {
   const b = live.briefing;
   if (!b) { loadLive().then(() => { if (location.hash.startsWith("#/news")) route(); }); }
   const secs = (b?.sections || []).filter(s => !/^AI in/.test(s.name)).map(s => ({ ...s, items: (s.items || []).filter(notExpired).filter(freshNews) })).filter(s => s.items.length);
-  return `<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 24 hours · news from the last 5 days only${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
-    <p>What is happening in education across the Caribbean and the world: higher education, schools and TVET. AI news has <a href="#/ai-news">its own page</a>. Headlines link to the original publisher.</p></div></header>
+  return `${newsSwitch("news")}<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 24 hours · news from the last 5 days only${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
+    <p>What is happening in education across the Caribbean and the world: higher education, schools and TVET. Headlines link to the original publisher.</p></div></header>
     ${b?.digest?.length && secs.length ? `<section class="card principle"><h2>This edition</h2><ul>${b.digest.map(d => `<li>${esc(d)}</li>`).join("")}</ul>${b.nextUpdate ? `<p class="src">Next update: ${esc(fmtDay(b.nextUpdate))}</p>` : ""}</section>` : ""}
     ${secs.length ? secs.map(s => `<section class="card news"><h2>${esc(s.name)}</h2><ul class="headlines">${s.items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul></section>`).join("")
-      : `<section class="card"><p>${b ? "The first automated edition is being prepared. It appears here after the next 48-hour update." : "Loading the latest briefing… (needs an internet connection)"}</p></section>`}
+      : `<section class="card"><p>${b ? "The first automated edition is being prepared. It appears here after the next daily update." : "Loading the latest briefing… (needs an internet connection)"}</p></section>`}
     ${SUBSCRIBE}
     <p class="src">${esc(b?.source || "Headlines from the GDELT open news index and publishers' RSS feeds: title, source, date and link only.")} Nothing older than 5 days is kept.</p>`;
 }
@@ -753,7 +755,7 @@ function aiNewsView() {
   const pick = n => ((b?.sections || []).find(s => s.name === n)?.items || []).filter(notExpired).filter(freshNews);
   const car = pick("AI in Caribbean education"), glo = pick("AI in education");
   const list = items => items.length ? `<ul class="headlines">${items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul>` : `<p class="src">${b ? "No stories in the last 5 days. The next refresh is within 24 hours." : "Loading… (needs an internet connection)"}</p>`;
-  return `<header class="page-head"><div><p class="eyebrow">AI & Education News · refreshed every 24 hours · last 5 days only${b?.edition ? ` · updated ${esc(fmtDay(b.edition))}` : ""}</p><h1>AI & Education News</h1>
+  return `${newsSwitch("ai-news")}<header class="page-head"><div><p class="eyebrow">AI & Education News · refreshed every 24 hours · last 5 days only${b?.edition ? ` · updated ${esc(fmtDay(b.edition))}` : ""}</p><h1>AI & Education News</h1>
     <p>How artificial intelligence is changing teaching and learning, in the Caribbean and around the world. Only education stories; nothing older than five days is kept.</p></div></header>
     <div class="two"><section class="card news"><h2>Caribbean</h2>${list(car)}</section><section class="card news"><h2>Global</h2>${list(glo)}</section></div>
     <section class="card evidence-box"><h2>Thinking critically about AI in education</h2><p>Read each story with the same questions you would ask of any source: who benefits, what evidence is offered, and what it means for Caribbean learners. For classroom guidance see the <a href="#/tools/sba">CXC SBA AI-use kit</a> and the <a href="#/evidence">Evidence Hub</a>.</p></section>
