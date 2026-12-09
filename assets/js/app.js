@@ -3,6 +3,7 @@ import * as E from "./engine.js";
 import * as S from "./store.js";
 import { PROVIDERS, callAI, validateSections, lessonPrompt, sectionPrompt, assessmentPrompt, tutorSystem } from "./ai.js";
 import { buildDocx } from "./docx.js";
+import * as LP from "./lessonplans.js";
 import STRATEGIES, { accessed as accStrat } from "./data/strategies.js";
 import MISCONCEPTIONS from "./data/misconceptions.js";
 import ATLAS from "./data/atlas.js";
@@ -43,7 +44,7 @@ const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
   ["news", "News (Education · AI)", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
-  ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
+  ["#Do"], ["tools", "Teacher Tools", "Teach"], ["lessons", "Lesson Plan Builder", "Plan"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
   ["intervene", "Intervention Centre", "Reassess"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
   ["#System"], ["about", "About", null], ["status", "Platform status", null], ["settings", "Settings", null]
@@ -51,7 +52,7 @@ const NAV = [
 
 /* Each step of the improvement cycle opens a panel of the pages and tools that belong to it. */
 const STAGES = {
-  Plan: ["Start from the curriculum and plan with evidence.", [["#/curriculum", "Curriculum Explorer", "Official objectives by country, grade and subject"], ["#/atlas", "Curriculum Atlas", "Frameworks, exams and reforms by country"], ["#/plan/new", "Plan a lesson", "Research-matched strategies and misconceptions"], ["#/tools/exit", "Starters and exit tickets", "Quick checks for any lesson"], ["#/levels", "Levels of education", "Early childhood to teacher education"]]],
+  Plan: ["Start from the curriculum and plan with evidence.", [["#/lessons", "Lesson Plan Builder", "Ready lesson plans for 3,400+ objectives, or write your own; download as Word"], ["#/curriculum", "Curriculum Explorer", "Official objectives by country, grade and subject"], ["#/atlas", "Curriculum Atlas", "Frameworks, exams and reforms by country"], ["#/plan/new", "Plan a lesson", "Research-matched strategies and misconceptions"], ["#/tools/exit", "Starters and exit tickets", "Quick checks for any lesson"], ["#/levels", "Levels of education", "Early childhood to teacher education"]]],
   Teach: ["Teach so every learner can reach the goal.", [["#/differentiate", "Differentiate", "Support, core, extension, access"], ["#/tools/leveller", "Text leveller", "Fit any text to a reading level"], ["#/tools/questions", "Questions from a text", "Comprehension questions in seconds"], ["#/tools/vocab", "Vocabulary builder", "Key words with Creole–English bridges"], ["#/coach", "Learning Coach", "Student practice with teacher-set help"], ["#/tvet", "TVET Hub", "Competency-based training tools"]]],
   Assess: ["Gather evidence of learning.", [["#/assess/new", "Build an assessment", "Including misconception-linked diagnostic questions"], ["#/assess", "Assessment Centre", "Your saved assessments"], ["#/tools/rubric", "Rubric builder", "Clear level descriptors"], ["#/exams", "Exams Hub", "PEP, SEA, CSEC, CAPE, CVQ…"], ["#/tools/sba", "CXC SBA AI-use kit", "Declaration, drafts log, conversation guide"]]],
   Analyse: ["Turn results into understanding.", [["#/analyse", "Analyse results", "Difficulty, discrimination, reliability, mastery"], ["#/analyse", "What wrong answers reveal", "Distractor analysis linked to misconceptions"], ["#/atlas", "Education data", "PEP, CSEC, CAPE and PISA context"]]],
@@ -251,7 +252,8 @@ function objCard(o) {
     <p class="obj-text">${o.code ? `<strong>${esc(o.code)}</strong> ` : ""}${esc(o.text)}</p>
     <p class="src">Source: ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.source || "document")}</a>` : esc(o.source || "not recorded")}${o.page ? ", p. " + esc(o.page) : ""}${o.version ? " · version " + esc(o.version) : ""}${o.reviewer ? " · checked by " + esc(o.reviewer) : ""}</p>
     <div class="actions small">
-      <a class="btn primary" href="#/plan/new?obj=${encodeURIComponent(o.id)}">Plan lesson</a>
+      <a class="btn primary" href="#/lessons?obj=${encodeURIComponent(o.id)}">Lesson plan</a>
+      <a class="btn" href="#/plan/new?obj=${encodeURIComponent(o.id)}">Plan & Teach</a>
       <a class="btn" href="#/assess/new?obj=${encodeURIComponent(o.id)}">Assess</a>
       <a class="btn" href="#/differentiate/${encodeURIComponent(o.id)}">Differentiate</a>
       ${o.pack ? `<button class="btn ghost" data-act="copyObj" data-id="${esc(o.id)}">Copy to my objectives to verify</button>` : `<a class="btn ghost" href="#/curriculum/edit-${encodeURIComponent(o.id)}">Edit</a>
@@ -665,6 +667,7 @@ const STATUS = [
   ["TVET Hub", "Built", "Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check."],
   ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
   ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 24 hours; RSS and email subscription; nothing older than 5 days kept."],
+  ["Lesson Plan Builder", "Built", "A lesson plan for every curriculum objective (3,400+), all subjects and levels including TVET: choose objectives, lesson model, length, assessment, grouping, class and resources, or write your own; edit on the page; download as Word."],
   ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
   ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
   ["Scholarships & Funding", "Partial", "Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
@@ -807,6 +810,159 @@ function caribMap(list, news) {
       return `<a href="#/institutions/${esc(x.id)}" class="pin ${ranked ? "ranked" : ""}" aria-label="${esc(x.name)}${ranked ? ", ranked" : ""}${n ? ", " + n + " news stories" : ""}">${n ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="10" class="news-ring"></circle>` : ""}<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${ranked ? 6 : 4.5}"></circle><title>${esc(x.name)} — ${esc(cName(x.country))}${ranked ? " · ranked" : ""}${n ? " · " + n + " recent stories" : ""}</title></a>`; }).join("")}
   </svg>`;
 }
+
+/* ----- Lesson Plan Builder: choose objectives and options, or write your own; edit; download as Word ----- */
+const LP_COUNTRIES = [["JM", "Jamaica"], ["TT", "Trinidad and Tobago"], ["BB", "Barbados"], ["CXC", "Regional exams and CVQ (CSEC, CAPE, CVQ)"]];
+const LP_LEVELS = ["Early childhood", "Primary", "Secondary", "Sixth form", "Technical and vocational"];
+let lp = { country: "JM", level: "Primary", subject: "", grade: "", q: "", picked: [], own: "", show: 40, plan: null, o: {} };
+const lpNat = (a, b) => String(a).localeCompare(String(b), undefined, { numeric: true });
+function lpObjectives() {
+  return allObjectives().filter(o => (o.jurisdiction || "") === lp.country && (o.level || "") === lp.level);
+}
+function lpSubjects() {
+  const set = new Map();
+  lpObjectives().forEach(o => set.set(o.subject, (set.get(o.subject) || 0) + 1));
+  SUBJECTS.filter(s => s.jurisdiction === lp.country && s.level === lp.level).forEach(s => { if (!set.has(s.subject)) set.set(s.subject, 0); });
+  if (lp.level === "Technical and vocational") {
+    const cn = LP_COUNTRIES.find(c => c[0] === lp.country)?.[1] || "";
+    (TVET.qualifications || []).filter(q => lp.country === "CXC" ? /CVQ|regional/i.test(q.framework + q.jurisdictions) : new RegExp(`${lp.country}\\b|${cn}|Regional`, "i").test(q.jurisdictions || "")).forEach(q => { const n = `${q.title} (${q.framework} Level ${q.level})`; if (!set.has(n)) set.set(n, 0); });
+  }
+  return [...set.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+function lpPool() {
+  const q = lp.q.toLowerCase();
+  return lpObjectives().filter(o => (!lp.subject || o.subject === lp.subject) && (!lp.grade || o.grade === lp.grade) && (!q || [o.text, o.strand, o.code].join(" ").toLowerCase().includes(q)));
+}
+const lpOpt = (v, cur, label) => `<option value="${esc(v)}" ${String(v) === String(cur) ? "selected" : ""}>${esc(label ?? v)}</option>`;
+function lpChoice(name, label, options, help = "") {
+  const v = lp.o[name] ?? "", own = lp.o[name + "Own"] ?? "";
+  return `<label>${esc(label)}${help ? `<span class="hint">${esc(help)}</span>` : ""}<select name="${name}" data-lp="opt">${options.map(([val, lab]) => lpOpt(val, v, lab)).join("")}<option value="__own" ${v === "__own" ? "selected" : ""}>Other: write my own…</option></select>
+    <input name="${name}Own" data-lp="txt" value="${esc(own)}" placeholder="Type your own" ${v === "__own" ? "" : "hidden"}></label>`;
+}
+function lpChecks(name, legend, options) {
+  const cur = lp.o[name] || [];
+  return `<fieldset class="lp-checks"><legend>${esc(legend)}</legend>${options.map(x => `<label class="check"><input type="checkbox" name="${name}" value="${esc(x)}" data-lp="chk" ${cur.includes(x) ? "checked" : ""}> ${esc(x)}</label>`).join("")}
+    <label class="grow">Other<input name="${name}Own" data-lp="txt" value="${esc(lp.o[name + "Own"] || "")}" placeholder="Add your own, separated by commas"></label></fieldset>`;
+}
+const lpVal = n => lp.o[n] === "__own" ? (lp.o[n + "Own"] || "").trim() : (lp.o[n] || "");
+const lpList = n => [...(lp.o[n] || []), ...String(lp.o[n + "Own"] || "").split(",").map(s => s.trim()).filter(Boolean)];
+function lpSelection() {
+  const country = lp.country === "__own" ? lp.o.countryOwn : LP_COUNTRIES.find(c => c[0] === lp.country)?.[1];
+  const picked = lp.picked.map(findObj).filter(Boolean);
+  const own = String(lp.own || "").split("\n").map(s => s.trim()).filter(Boolean).map(text => ({ text }));
+  return { country, level: lp.level === "__own" ? lp.o.levelOwn : lp.level, subject: lp.subject === "__own" ? lp.o.subjectOwn : lp.subject.replace(/\s*\(.*\)$/, ""), grade: lp.grade === "__own" ? lp.o.gradeOwn : lp.grade,
+    topic: (lp.o.topic || "").trim(), title: (lp.o.title || "").trim(), objectives: [...picked, ...own], model: lpVal("model"), duration: lp.o.duration === "__own" ? lp.o.durationOwn : (lp.o.duration || ""),
+    profiles: lpList("profiles"), resources: lpList("resources"), assessment: lpVal("assessment"), grouping: lpVal("grouping"), context: lpVal("context"), cross: lpVal("cross"),
+    prior: lp.o.prior || "", notes: lp.o.notes || "", teacher: lp.o.teacher || "", school: lp.o.school || "", seed: lp.seed || 0 };
+}
+function lpPlanHTML(p) {
+  return `<section class="card lp-plan" id="lpPlan" aria-live="polite"><p class="eyebrow">Draft lesson plan · ${esc(p.familyLabel)} · click any line to edit it</p>
+    <h2 contenteditable="true" class="lp-title">${esc(p.title)}</h2>
+    ${p.sections.map(s => `<h3 contenteditable="true">${esc(s.h)}</h3><ul class="lp-ul">${s.items.map(i => `<li contenteditable="true">${esc(i)}</li>`).join("")}</ul>${s.note ? `<p contenteditable="true"><strong>${esc(s.note)}</strong></p><ul class="lp-ul">${(s.after || []).map(i => `<li contenteditable="true">${esc(i)}</li>`).join("")}</ul>` : ""}`).join("")}
+    <div class="actions"><button class="btn primary" data-act="lpDocx">Download as Word (.docx)</button><button class="btn" data-act="lpSave">Save to my lesson plans</button><button class="btn" data-act="lpShuffle">Try different activities</button><button class="btn ghost" data-act="lpPrint">Print</button></div>
+    <p class="src">The Word file opens in Word, Google Docs or LibreOffice for further editing. Your edits on this page are included in the download.</p></section>`;
+}
+function lpBlocksFromDom() {
+  const root = $("#lpPlan"); const b = [{ h: 1, text: $(".lp-title", root).textContent.trim() }];
+  root.querySelectorAll("h3, li, p[contenteditable]").forEach(n => { const t = n.textContent.trim(); if (!t) return; b.push(n.tagName === "H3" ? { h: 2, text: t } : n.tagName === "LI" ? { bullet: t } : { p: t, bold: true }); });
+  b.push({ p: "Prepared with Caribbean LearningOS (rj952.github.io/caribbean-learningos). Check objectives against the official curriculum document.", italic: true });
+  return b;
+}
+function lpBody() {
+  const subs = lpSubjects(), pool = lpPool();
+  const grades = [...new Set(lpObjectives().filter(o => !lp.subject || o.subject === lp.subject).map(o => o.grade).filter(Boolean))].sort(lpNat);
+  const pickedObjs = lp.picked.map(findObj).filter(Boolean);
+  const total = allObjectives().length, P = LP.possibilities(total);
+  const mine = S.get().plans || [];
+  return `<form id="lpForm" class="lp-form">
+    <section class="card"><h2><span class="step-n">1</span> What are you teaching?</h2>
+      <div class="filters">
+        <label>Country<select name="country" data-lp="nav">${LP_COUNTRIES.map(([v, l]) => lpOpt(v, lp.country, l)).join("")}<option value="__own" ${lp.country === "__own" ? "selected" : ""}>Other: write my own…</option></select>${lp.country === "__own" ? `<input name="countryOwn" data-lp="txt" value="${esc(lp.o.countryOwn || "")}" placeholder="Country or curriculum">` : ""}</label>
+        <label>Level<select name="level" data-lp="nav">${LP_LEVELS.map(v => lpOpt(v, lp.level)).join("")}<option value="__own" ${lp.level === "__own" ? "selected" : ""}>Other: write my own…</option></select>${lp.level === "__own" ? `<input name="levelOwn" data-lp="txt" value="${esc(lp.o.levelOwn || "")}" placeholder="e.g. Adult education">` : ""}</label>
+        <label>Subject<select name="subject" data-lp="nav"><option value="">All subjects</option>${subs.map(([s, n]) => lpOpt(s, lp.subject, `${s}${n ? ` (${n})` : ""}`)).join("")}<option value="__own" ${lp.subject === "__own" ? "selected" : ""}>Other: write my own…</option></select>${lp.subject === "__own" ? `<input name="subjectOwn" data-lp="txt" value="${esc(lp.o.subjectOwn || "")}" placeholder="Your subject">` : ""}</label>
+        <label>Grade or form<select name="grade" data-lp="nav"><option value="">All</option>${grades.map(g => lpOpt(g, lp.grade)).join("")}<option value="__own" ${lp.grade === "__own" ? "selected" : ""}>Other: write my own…</option></select>${lp.grade === "__own" ? `<input name="gradeOwn" data-lp="txt" value="${esc(lp.o.gradeOwn || "")}" placeholder="e.g. Grade 5">` : ""}</label>
+      </div>
+      <h3>Choose objectives <span class="hint">${pool.length} in this selection · tick one or more</span></h3>
+      <label class="grow">Find an objective<input name="q" data-lp="search" type="search" value="${esc(lp.q)}" placeholder="e.g. fractions, persuasive writing, photosynthesis, slavery"></label>
+      ${pool.length ? `<ul class="lp-objs">${pool.slice(0, lp.show).map(o => `<li><label class="check"><input type="checkbox" data-lp="obj" value="${esc(o.id)}" ${lp.picked.includes(o.id) ? "checked" : ""}> <span><strong>${esc(o.grade || "")}${o.strand ? " · " + esc(o.strand) : ""}</strong> ${o.code ? esc(o.code) + " " : ""}${esc(o.text)}</span></label></li>`).join("")}</ul>
+        ${pool.length > lp.show ? `<button type="button" class="btn ghost" data-act="lpMore">Show more (${pool.length - lp.show} left)</button>` : ""}`
+        : `<p class="src">No listed objectives here yet${lp.subject ? ` for ${esc(lp.subject)}` : ""}. Write your own below; the plan is built the same way.</p>`}
+      ${pickedObjs.length ? `<p class="lp-picked"><strong>Selected (${pickedObjs.length}):</strong> ${pickedObjs.map(o => `<button type="button" class="pill" data-act="lpUnpick" data-id="${esc(o.id)}" aria-label="Remove ${esc(E.shorten(o.text, 40))}">${esc(E.shorten(o.text, 60))} ✕</button>`).join(" ")}</p>` : ""}
+      <label class="grow">Or write your own objectives (one per line)<textarea name="own" data-lp="own" rows="3" placeholder="e.g. Learners will be able to compare the causes of the 1865 Morant Bay Rebellion and the 1938 labour riots.">${esc(lp.own)}</textarea></label>
+      <div class="filters"><label class="grow">Topic (optional)<input name="topic" data-lp="txt" value="${esc(lp.o.topic || "")}" placeholder="e.g. Fractions in the market"></label><label class="grow">Lesson title (optional)<input name="title" data-lp="txt" value="${esc(lp.o.title || "")}" placeholder="Leave blank for an automatic title"></label></div>
+    </section>
+    <section class="card"><h2><span class="step-n">2</span> Shape the lesson <span class="hint">Every choice is optional; leave it and a good default is used.</span></h2>
+      <div class="filters lp-grid">
+        ${lpChoice("model", "Lesson model", [["", "Best fit for the subject"], ...LP.MODELS.map(m => [m.id, m.name])])}
+        ${lpChoice("duration", "Length", [["", "60 minutes"], ...LP.DURATIONS.map(d => [d, d + " minutes"])])}
+        ${lpChoice("assessment", "Main assessment", [["", "Best fit for the subject"], ...LP.ASSESSMENTS.map(a => [a, a])])}
+        ${lpChoice("grouping", "Grouping", [["", "Small groups"], ...LP.GROUPINGS.map(a => [a, a])])}
+        ${lpChoice("context", "Caribbean context", [["", "Choose for me"], ...LP.CONTEXTS.map(a => [a, a])])}
+        ${lpChoice("cross", "Cross-curricular link", [["", "None"], ...LP.CROSS_LINKS.map(a => [a, a])])}
+      </div>
+      ${lpChecks("profiles", "My class", LP.CLASS_PROFILES)}
+      ${lpChecks("resources", "Resources I have", LP.RESOURCE_SETTINGS)}
+      <div class="filters"><label class="grow">What learners already know (optional)<input name="prior" data-lp="txt" value="${esc(lp.o.prior || "")}"></label><label class="grow">Notes for this lesson (optional)<input name="notes" data-lp="txt" value="${esc(lp.o.notes || "")}"></label></div>
+      <div class="filters"><label>Teacher name (optional)<input name="teacher" data-lp="txt" value="${esc(lp.o.teacher || "")}"></label><label>School (optional)<input name="school" data-lp="txt" value="${esc(lp.o.school || "")}"></label></div>
+      <div class="actions"><button type="button" class="btn primary big" data-act="lpBuild">Build my lesson plan</button>${lp.plan ? `<span class="hint">Building again replaces edits on the draft below.</span>` : ""}</div>
+    </section></form>
+    ${lp.plan ? lpPlanHTML(lp.plan) : ""}
+    ${mine.length ? `<section class="card"><h2>My saved lesson plans (${mine.length})</h2><p class="src">Saved on this device only.</p><ul class="lp-saved">${mine.map(p => `<li><strong>${esc(p.title)}</strong> <span class="src">${esc(fmtDay(String(p.saved).slice(0, 10)))}</span> <button class="btn small" data-act="lpOpen" data-id="${esc(p.id)}">Open</button> <button class="btn small" data-act="lpSavedDocx" data-id="${esc(p.id)}">Word</button> <button class="btn small ghost danger" data-act="lpDel" data-id="${esc(p.id)}">Delete</button></li>`).join("")}</ul></section>` : ""}
+    <p class="src">${total.toLocaleString()} curriculum objectives each give a ready lesson plan; with the lesson models, lengths, assessments and contexts there are over ${(Math.floor(P.combos / 1e6)).toLocaleString()} million combinations, and anything can be replaced with your own words.</p>`;
+}
+function lessonsView(param, query) {
+  const id = query?.get("obj");
+  if (id && lp.fromLink !== id) {
+    const o = findObj(id);
+    if (o) { lp = { ...lp, country: o.jurisdiction || lp.country, level: o.level || lp.level, subject: o.subject || "", grade: o.grade || "", q: "", picked: [o.id], fromLink: id }; lp.plan = LP.buildPlan(lpSelection()); }
+  }
+  return `<header class="page-head"><div><p class="eyebrow">Plan · lesson plans for every subject and level</p><h1>Lesson Plan Builder</h1>
+    <p>Pick a curriculum objective (or several), choose how you want to teach it, and get a complete lesson plan you can edit and download as a Word document. Prefer your own? Every box takes your own words.</p></div>
+    <div class="actions"><a class="btn ghost" href="#/curriculum">Browse objectives</a><a class="btn ghost" href="#/plan">Plan & Teach (step-by-step editor)</a></div></header>
+    <div id="lpApp">${lpBody()}</div>`;
+}
+function lpRender(focusName) {
+  const a = $("#lpApp"); if (!a) return; const y = window.scrollY; a.innerHTML = lpBody(); window.scrollTo(0, y);
+  if (focusName) { const i = $(`#lpForm [name="${focusName}"]`); if (i) { i.focus(); if (i.setSelectionRange && i.value) i.setSelectionRange(i.value.length, i.value.length); } }
+}
+document.addEventListener("change", e => {
+  const t = e.target; if (!t.closest?.("#lpForm")) return;
+  const k = t.dataset.lp;
+  if (k === "nav") { lp[t.name] = t.value; if (t.name === "country" || t.name === "level") { lp.subject = ""; lp.grade = ""; } if (t.name === "subject") lp.grade = ""; lp.show = 40; lpRender(); }
+  else if (k === "opt") { lp.o[t.name] = t.value; const own = t.parentElement.querySelector("input"); if (own) { own.hidden = t.value !== "__own"; if (!own.hidden) own.focus(); } }
+  else if (k === "chk") { lp.o[t.name] = [...$("#lpForm").querySelectorAll(`input[name="${t.name}"]:checked`)].map(x => x.value); }
+  else if (k === "obj") { lp.picked = t.checked ? [...new Set([...lp.picked, t.value])] : lp.picked.filter(x => x !== t.value); lpRender(); }
+});
+document.addEventListener("submit", e => { if (e.target.id === "lpForm") e.preventDefault(); }, true);
+let lpT;
+document.addEventListener("input", e => {
+  const t = e.target; if (!t.closest?.("#lpForm")) return;
+  if (t.dataset.lp === "txt") lp.o[t.name] = t.value;
+  if (t.dataset.lp === "own") lp.own = t.value;
+  if (t.dataset.lp === "search") { clearTimeout(lpT); lpT = setTimeout(() => { lp.q = t.value; lp.show = 40; lpRender("q"); }, 300); }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act^=lp]"); if (!b) return;
+  const act = b.dataset.act, id = b.dataset.id;
+  if (act === "lpMore") { lp.show += 60; lpRender(); }
+  if (act === "lpUnpick") { lp.picked = lp.picked.filter(x => x !== id); lpRender(); }
+  if (act === "lpBuild" || act === "lpShuffle") {
+    if (act === "lpShuffle") lp.seed = (lp.seed || 0) + 1;
+    const sel = lpSelection();
+    if (!sel.objectives.length && !sel.topic) { say("Tick at least one objective, write your own, or give a topic."); return; }
+    lp.plan = LP.buildPlan(sel); lpRender(); $("#lpPlan")?.scrollIntoView({ behavior: "smooth", block: "start" }); say("Lesson plan ready. Click any line to edit it.");
+  }
+  if (act === "lpDocx") { const bl = lpBlocksFromDom(); download(slug(bl[0].text) + ".docx", buildDocx(bl)); say("Word file downloaded."); }
+  if (act === "lpPrint") window.print();
+  if (act === "lpSave") { const bl = lpBlocksFromDom(); S.update(st => { (st.plans ||= []).unshift({ id: E.uid("lp"), title: bl[0].text, blocks: bl, saved: new Date().toISOString() }); }); say("Saved to My lesson plans on this device."); lpRender(); }
+  if (act === "lpSavedDocx") { const p = (S.get().plans || []).find(x => x.id === id); if (p) download(slug(p.title) + ".docx", buildDocx(p.blocks)); }
+  if (act === "lpDel") { S.update(st => { st.plans = (st.plans || []).filter(x => x.id !== id); }); lpRender(); say("Deleted."); }
+  if (act === "lpOpen") {
+    const p = (S.get().plans || []).find(x => x.id === id); if (!p) return;
+    const secs = []; p.blocks.slice(1).forEach(x => { if (x.h) secs.push({ h: x.text, items: [] }); else if (x.bullet && secs.length) secs[secs.length - 1].items.push(x.bullet); });
+    lp.plan = { title: p.title, familyLabel: "saved plan", sections: secs }; lpRender(); $("#lpPlan")?.scrollIntoView({ block: "start" });
+  }
+});
 
 /* ----- Scholarships & Funding ----- */
 const OPP_CATS = ["Teacher development", "Student degrees", "Classroom funding", "Research funding"];
@@ -1119,7 +1275,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";

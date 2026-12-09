@@ -20,7 +20,7 @@ jobs:
         run: node scripts/check-links.mjs
         continue-on-error: true
       - name: Run tests
-        run: node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs
+        run: node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs && node tests/lessonplans.test.mjs
       - name: Commit if anything changed
         run: |
           git config user.name "LearningOS update"
