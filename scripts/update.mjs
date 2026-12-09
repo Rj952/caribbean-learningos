@@ -17,6 +17,7 @@ const RELEVANT = {
   'Caribbean schools': { test: t => /school|teacher|student|pupil|educat|classroom|exam|curriculum|literacy|numeracy|principal|ministry of education/i.test(t) || /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE)\b/.test(t) },
   'TVET and skills': /TVET|HEART|vocational|skill|apprentic|training|technical|CVQ|NVQ|trade|certif|workforce/i,
   'Global higher education': /universit|college|higher education|tertiary|student|academic|campus|degree|research/i,
+  'AI in Caribbean education': { test: t => /artificial intelligence|ChatGPT|generative|machine learning/i.test(t) || /\bAI\b/.test(t) },
   'AI in education': { test: t => /artificial intelligence|ChatGPT|generative|machine learning/i.test(t) || /\bAI\b/.test(t) },
   'Scholarships': /scholarship|fellowship|bursar|stipend|award.*(study|student)|study abroad/i,
   'Funding and grants': /(grant|funding|call for (proposals|applications)|fund\b).*(school|teacher|educat|research|student|universit|scholar|literacy)|(school|teacher|educat|research|student|universit|literacy).*(grant|funding|call for|fund\b)/i
@@ -25,9 +26,10 @@ export const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|TVET|vocational|apprentic|skills training|training programme|exam/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART)\b/;
 const NOT_A_CALL = /\b(honou?red|receives?|received|awarded to|wins?|winners?|recipients?|congratulat|celebrat|earns?|graduat(es|ed)|ceremony|attends?|boosts?|donat\w*|heads? to|in memory|land-grant|investigation|how to prepare|awards?|awarded|exhibit|keynote|gala|urges|to benefit)\b/i;
+const CARIB = /Caribbean|CARICOM|OECS|Jamaica|Gleaner|Observer|Trinidad|Tobago|Barbados|Guyana|Bahamas|Belize|Lucia|Grenada|Dominica|Antigua|Kitts|Nevis|Vincent|Cayman|Bermuda|Turks|Virgin Islands|Anguilla|Montserrat|Suriname|Haiti|Cura[cç]ao|Aruba|UWI|UTech|CXC|Loop|Nationnews|Newsday|Kaieteur|Stabroek|JIS|Radio Jamaica|Nationwide|Tribune|Breaking Belize|St Lucia Times/i;
 const US_STATES = /\b(Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|Wisconsin|Wyoming|Houston|Chicago|Phoenix|Tempe|AAUP|AFT|school district|school board)\b/;
 const INTERNATIONAL_SOURCES = /UNESCO|UNICEF|Times Higher Education|University World News|OECD|World Bank|Conversation|Brookings|Commonwealth|IDB|ILO|Devdiscourse|EdTech|Caribbean|Jamaica|Gleaner|Observer|Trinidad|Barbados|Guyana|Bahamas|Belize|Lucia|Grenada|Dominica|Antigua|Kitts|Vincent|CARICOM|OECS|UWI|Global Partnership|GPE|Education International|Times Educational|Guardian|BBC|Reuters|Al Jazeera|Africa|Ghana|Nigeria|Kenya|India|Asia|Europe/i;
-export const relevantTo = (name, i) => (!['Global higher education', 'AI in education'].includes(name) || (INTERNATIONAL_SOURCES.test(i.source || '') && !US_STATES.test(i.title) && !/^US |U\.S\. /.test(i.title))) && (EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
+export const relevantTo = (name, i) => (name === 'AI in Caribbean education' ? CARIB.test(i.title + ' ' + (i.source || '')) : true) && (!['Global higher education', 'AI in education'].includes(name) || (INTERNATIONAL_SOURCES.test(i.source || '') && !US_STATES.test(i.title) && !/^US |U\.S\. /.test(i.title))) && (EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && (RELEVANT[name] ? RELEVANT[name].test(i.title) : true) && !OFFTOPIC.test(i.title) &&
   (!['Scholarships', 'Funding and grants'].includes(name) || !NOT_A_CALL.test(i.title));
 
 // Google News RSS searches: reliable from GitHub's servers; titles end with " - Publisher".
@@ -37,7 +39,8 @@ const GNEWS = {
   'Caribbean schools': [`(schools OR teachers OR "Ministry of Education" OR CXC OR CSEC OR PEP OR SEA) ${C}`],
   'TVET and skills': [`(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "skills training") ${C}`],
   'Global higher education': ['"higher education" (UNESCO OR OECD OR "World Bank" OR international OR global OR Commonwealth)', 'universities international students policy -sports', 'site:universityworldnews.com higher education', 'site:timeshighereducation.com universities'],
-  'AI in education': ['AI Caribbean education', '"artificial intelligence" education UNESCO OR OECD OR "World Bank"', '"AI literacy" schools curriculum', 'generative AI universities international'],
+  'AI in education': ['"artificial intelligence" education UNESCO OR OECD OR "World Bank"', '"AI literacy" schools curriculum', 'generative AI universities international', 'AI teachers classrooms policy'],
+  'AI in Caribbean education': [`("artificial intelligence" OR AI OR ChatGPT OR "generative AI") (education OR school OR schools OR teachers OR students OR university) ${C}`, `AI (education OR schools OR university) (Jamaica OR Trinidad OR Barbados OR Guyana OR Bahamas OR "Saint Lucia")`],
   'Scholarships': [`(scholarship OR scholarships OR fellowship) ${C}`, '(scholarship OR fellowship) (Caribbean OR CARICOM OR "small island") students'],
   'Funding and grants': [`(grant OR "call for proposals" OR funding) (school OR teachers OR education OR research) ${C}`]
 };
@@ -52,7 +55,8 @@ const NEWS = [
   ['Caribbean schools', `(school OR teachers OR "Ministry of Education" OR CXC OR CSEC OR CAPE OR "Primary Exit Profile" OR SEA) ${PLACES}`],
   ['TVET and skills', `(TVET OR "HEART/NSTA" OR "vocational training" OR apprenticeship OR CVQ OR "NVQ" OR "skills training") ${PLACES}`],
   ['Global higher education', '("higher education" OR universities) (domainis:universityworldnews.com OR domainis:timeshighereducation.com OR domainis:insidehighered.com OR domainis:theconversation.com OR domainis:unesco.org)'],
-  ['AI in education', '("artificial intelligence" OR "generative AI" OR ChatGPT) (education OR teachers OR schools OR universities OR students)']
+  ['AI in education', '("artificial intelligence" OR "generative AI" OR ChatGPT) (education OR teachers OR schools OR universities OR students)'],
+  ['AI in Caribbean education', `("artificial intelligence" OR "generative AI" OR ChatGPT) (education OR teachers OR schools OR university OR students) ${PLACES}`]
 ];
 const OPPS = [
   ['Scholarships', `(scholarship OR scholarships OR fellowship OR bursary) ${PLACES}`],
@@ -123,24 +127,43 @@ const dedupe = list => { const s = new Set(); return list.filter(i => { const k 
 const sections = []; const used = new Set();
 for (const [name, q] of NEWS) {
   let items = [];
-  for (const gq of GNEWS[name] || []) items.push(...await gnews(gq, 10));
-  items.push(...await gdelt(q, '7d'));
+  for (const gq of GNEWS[name] || []) items.push(...await gnews(gq, 5));
+  items.push(...await gdelt(q, '5d'));
   for (const f of (feeds.news || []).filter(f => f.verified && f.section === name)) items.push(...await rss(f));
-  items = dedupe(items).filter(i => i.date >= daysAgo(10) && !expired(i) && relevantTo(name, i) && !used.has(i.title.toLowerCase())).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
+  items = dedupe(items).filter(i => i.date >= daysAgo(5) && !expired(i) && relevantTo(name, i) && !used.has(i.title.toLowerCase())).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15);
   items.forEach(i => used.add(i.title.toLowerCase()));
   console.log(`${name}: ${items.length} items`);
   sections.push({ name, items });
 }
 const total = sections.reduce((a, s) => a + s.items.length, 0);
 const briefing = {
-  updated: now.toISOString(), edition: today, nextUpdate: new Date(+now + 2 * 864e5).toISOString().slice(0, 10),
+  updated: now.toISOString(), edition: today, nextUpdate: new Date(+now + 864e5).toISOString().slice(0, 10),
   digest: [
-    `${total} education stories from the past 10 days across ${sections.filter(s => s.items.length).length} areas.`,
+    `${total} education stories from the past 5 days across ${sections.filter(s => s.items.length).length} areas.`,
     ...sections.filter(s => s.items.length).map(s => `${s.name}: ${s.items.length} stories; latest from ${s.items[0].source}.`)
   ],
   source: 'Headlines from the GDELT open news index and publishers\' own RSS feeds. Title, source, date and link only; read the full story at the source.',
   sections
 };
+
+// ---- News about each Caribbean institution (for the live map), last 5 days ----
+if (existsSync('research/institutions.json')) {
+  const inst = JSON.parse(readFileSync('research/institutions.json')).institutions || [];
+  const pool = sections.flatMap(s => s.items);
+  const out = {};
+  for (const it of inst) {
+    const names = [it.name, ...(it.aliases || [])].filter(n => n && n.length > 3);
+    let items = pool.filter(i => names.some(n => i.title.toLowerCase().includes(n.toLowerCase())));
+    if (items.length < 3) {
+      const q = names.slice(0, 3).map(n => `"${n}"`).join(' OR ');
+      items.push(...(await gnews(q, 5)).filter(i => EDUCATION.test(i.title) || names.some(n => i.title.toLowerCase().includes(n.toLowerCase()))).filter(i => !OFFTOPIC.test(i.title)));
+    }
+    items = dedupe(items).filter(i => i.date >= daysAgo(5)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+    if (items.length) out[it.id] = items;
+  }
+  writeFileSync('data/institution_news.json', JSON.stringify({ updated: now.toISOString(), news: out }, null, 1) + '\n');
+  console.log('Institution news:', Object.keys(out).length, 'institutions with stories');
+}
 
 // ---- Opportunities (calls found in the news and opportunity feeds) ----
 let opps = [];
@@ -153,7 +176,7 @@ const opportunities = { updated: now.toISOString(), edition: today, items: opps,
 // Do not overwrite good data with nothing if every source failed this run.
 const prevB = existsSync('data/briefing.json') ? JSON.parse(readFileSync('data/briefing.json')) : null;
 if (total > 0 || !prevB) writeFileSync('data/briefing.json', JSON.stringify(briefing, null, 1) + '\n');
-else { prevB.sections.forEach(s => { s.items = s.items.filter(i => i.date >= daysAgo(10)); }); writeFileSync('data/briefing.json', JSON.stringify(prevB, null, 1) + '\n'); }
+else { prevB.sections.forEach(s => { s.items = s.items.filter(i => i.date >= daysAgo(5)); }); writeFileSync('data/briefing.json', JSON.stringify(prevB, null, 1) + '\n'); }
 const prevO = existsSync('data/opportunities.json') ? JSON.parse(readFileSync('data/opportunities.json')) : null;
 if (opps.length || !prevO) writeFileSync('data/opportunities.json', JSON.stringify(opportunities, null, 1) + '\n');
 else { prevO.items = prevO.items.filter(i => !expired(i) && i.date >= daysAgo(30)); writeFileSync('data/opportunities.json', JSON.stringify(prevO, null, 1) + '\n'); }

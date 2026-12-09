@@ -12,8 +12,8 @@ Mapped to the Caribbean LearningOS engineering brief and master directive. Nothi
 | Literacy & Numeracy | Partial | Teaching at the Right Level grouping, 95 researched misconceptions, literacy and numeracy strategies. Not yet: per-learner foundational tracking. |
 | TVET Hub | Built | Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check. |
 | Exams Hub | Built | 41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only). |
-| Education Briefing | Built | Caribbean and global education news, refreshed every 48 hours; RSS and email subscription; items older than 10 days removed. |
-| Scholarships & Funding | Partial | Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes. |
+| Education Briefing | Built | Caribbean and global education news, refreshed every 24 hours; RSS and email subscription; nothing older than 5 days kept. |
+| Scholarships & Funding | Partial | Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes. |
 | Student Learning | Partial | Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking. |
 | JudgementLab | Partial | Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately. |
 | Caribbean Knowledge | Built | 77 attributed resources sorted by kind of source; educators can add their own. |
@@ -24,7 +24,7 @@ Mapped to the Caribbean LearningOS engineering brief and master directive. Nothi
 | LMS integrations (LTI, OneRoster, QTI) | Roadmap | Not claimed until built and tested. |
 
 ## How content stays current
-- Every 48 hours (`.github/workflows/update.yml`): news briefing, scholarship and funding calls, subscriber feed; expired and off-topic items removed; tests run; site redeployed.
+- Every 24 hours (`.github/workflows/update.yml`): news briefing, scholarship and funding calls, subscriber feed; expired and off-topic items removed; tests run; site redeployed.
 - Researched content (`research/*.json`) carries its access date and a source link for every item. Re-run the research and `python3 tools/build_data.py research` to refresh it.
 
 ## Known limitations

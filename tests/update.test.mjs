@@ -24,4 +24,6 @@ t("'Caribbean Sea' cruise story rejected", () => assert.equal(relevantTo("Caribb
 t("old film rejected", () => assert.equal(relevantTo("Caribbean schools", { title: "Jewels of the Caribbean Sea (1994)" }), false));
 t("US state news kept out of global section", () => assert.equal(relevantTo("Global higher education", { title: "Oregon's higher education system is under strain", source: "Axios" }), false));
 t("international higher-ed news kept", () => assert.equal(relevantTo("Global higher education", { title: "Nearly 30m at stake for universities with most EU students", source: "Times Higher Education" }), true));
+t("Caribbean AI section needs a Caribbean link", () => assert.equal(relevantTo("AI in Caribbean education", { title: "AI tools in Texas classrooms", source: "KXAN" }), false));
+t("Caribbean AI story kept", () => assert.equal(relevantTo("AI in Caribbean education", { title: "Jamaica schools pilot AI tutoring for students", source: "Jamaica Gleaner" }), true));
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

@@ -1,8 +1,8 @@
-name: 48-hour update (news briefing, opportunities, feed)
-# Every 48 hours: gather education headlines and scholarship/funding calls, remove anything expired,
+name: Daily update (news, AI news, institutions map, opportunities, links)
+# Every 24 hours: gather education headlines and scholarship/funding calls, remove anything expired,
 # rebuild the subscriber feed, run the tests, commit and redeploy the site. Free on GitHub; no API keys.
 on:
-  schedule: [{ cron: '23 10 */2 * *' }]   # 05:23 Jamaica time, every second day
+  schedule: [{ cron: '23 10 * * *' }]   # 05:23 Jamaica time, every day
   workflow_dispatch:
 permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: false }

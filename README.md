@@ -15,7 +15,7 @@ A free, research-based education platform for the Caribbean, from early childhoo
 - **TVET Hub**: qualification frameworks (NVQ-J, CVQ, TTNVQ, BVQ), 70 qualifications, competency-based assessment tools.
 - **Exams Hub**: PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ structures, examiner findings and official past-paper sources (links only).
 - **Evidence Hub, Caribbean Library, Teacher Tools** (20 tools, all usable offline).
-- **Education Briefing** and **Scholarships & Funding**: refreshed every 48 hours, with expired items removed; RSS and email subscription.
+- **Education Briefing** and **Scholarships & Funding**: refreshed every 24 hours, with expired items removed; RSS and email subscription.
 
 ## Principles
 No accounts, no tracking, no cost. Work stays on the teacher's device. Optional AI uses the teacher's own key and never receives learner names or scores. Every claim shows its source; nothing expired is shown.

@@ -235,6 +235,17 @@ html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
 
 .dead-link { text-decoration: line-through; color: var(--muted); }
 
+.map-card { padding: .6rem; }
+.carib-map { width: 100%; height: auto; display: block; border-radius: 12px; }
+.carib-map .sea { fill: #0E3A8C; }
+.carib-map .land { fill: #F7E7A6; stroke: #C9A93E; stroke-width: .6; }
+.carib-map .pin circle:not(.news-ring) { fill: var(--sea); stroke: var(--navy); stroke-width: 1.5; }
+.carib-map .pin.ranked circle:not(.news-ring) { fill: var(--sun); stroke: var(--navy); stroke-width: 2; }
+.carib-map .news-ring { fill: none; stroke: var(--sun); stroke-width: 2.5; opacity: .9; }
+.carib-map .pin:hover circle:not(.news-ring), .carib-map .pin:focus circle:not(.news-ring) { fill: #fff; }
+.carib-map .pin:focus { outline: none; } .carib-map .pin:focus-visible circle:not(.news-ring) { stroke: #fff; stroke-width: 3; }
+.rank-table td, .rank-table th { white-space: nowrap; } .rank-table th[scope=row] { white-space: normal; min-width: 14rem; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

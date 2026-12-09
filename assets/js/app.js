@@ -14,14 +14,18 @@ import EXAMS from "./data/exams.js";
 import PACK from "./data/curriculum.js";
 import FUNDING from "./data/funding.js";
 import SUBJECTS from "./data/subjects.js";
+import INSTITUTIONS, { accessed as accInst } from "./data/institutions.js";
+import { BOX, LAND } from "./data/basemap.js";
 const TODAY = new Date().toISOString().slice(0, 10);
 const OFFTOPIC = /\b(murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
+const FIVE_DAYS_AGO = new Date(Date.now() - 5 * 864e5).toISOString().slice(0, 10);
+const freshNews = i => !i.date || i.date >= FIVE_DAYS_AGO;
 const notExpired = i => !(i.deadline && i.deadline < TODAY) && !/\b(closed|expired)\b/i.test(i.title || "") && (!i.title || ((EDUCATION.test(i.title) || EDU_ACRONYM.test(i.title)) && !OFFTOPIC.test(i.title)));
-const live = { briefing: null, opps: null, videos: null, links: null };
+const live = { briefing: null, opps: null, videos: null, links: null, inst: null };
 async function loadLive() {
-  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"], ["videos", "data/videos.json"], ["links", "data/linkcheck.json"]]) {
+  for (const [k, f] of [["briefing", "data/briefing.json"], ["opps", "data/opportunities.json"], ["videos", "data/videos.json"], ["links", "data/linkcheck.json"], ["inst", "data/institution_news.json"]]) {
     try { const r = await fetch(f, { cache: "no-cache" }); if (r.ok) live[k] = await r.json(); } catch { /* offline: keep cached */ }
   }
 }
@@ -37,7 +41,7 @@ const view = () => $("#view");
 /* ---------- Navigation ---------- */
 const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
-  ["news", "Education Briefing", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
+  ["news", "Education Briefing", "Improve"], ["ai-news", "AI & Education News", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
   ["#Do"], ["tools", "Teacher Tools", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
@@ -54,7 +58,7 @@ const STAGES = {
   Intervene: ["Act early, with evidence and your approval.", [["#/intervene", "Intervention Centre", "Evidence → recommendation → approval"], ["#/tools/tarl", "Teaching at the Right Level", "Group by level, not grade"], ["#/tools/continuity", "Hurricane continuity pack", "Take-home learning when schools close"], ["#/tools/family", "Family letter", "Bring home into the plan"]]],
   Reassess: ["Check whether the support worked.", [["#/intervene", "Record reassessment", "Compare with the baseline"], ["#/assess/new", "Parallel check", "A fresh diagnostic on the same objective"], ["#/analyse", "Re-analyse", "See which misconceptions remain"]]],
   Reflect: ["Think about practice and judgement.", [["#/plan", "Lesson reflections", "Reflection prompts in every plan"], ["#/judgement", "JudgementLab", "Reason through real dilemmas"], ["#/tools/comments", "Report comments", "Strengths and next steps"]]],
-  Improve: ["Keep growing, keep current.", [["#/evidence", "Evidence Hub", "45 research-based strategies"], ["#/library", "Caribbean Library", "Attributed Caribbean resources"], ["#/news", "Education Briefing", "Every 48 hours"], ["#/opportunities", "Scholarships & Funding", "For teachers, students and research"]]]
+  Improve: ["Keep growing, keep current.", [["#/evidence", "Evidence Hub", "45 research-based strategies"], ["#/library", "Caribbean Library", "Attributed Caribbean resources"], ["#/news", "Education Briefing", "Every 24 hours"], ["#/ai-news", "AI & Education News", "Caribbean and global, last 5 days"], ["#/institutions", "Caribbean Institutions", "Rankings and live map"], ["#/opportunities", "Scholarships & Funding", "For teachers, students and research"]]]
 };
 let openStage = "";
 
@@ -652,7 +656,7 @@ function settings() {
 
 /* ----- About / status register ----- */
 const STATUS = [
-  ["Curriculum Intelligence", "Built", "Curriculum Explorer: 3,250+ objectives from official documents, each with source and page: Jamaica early childhood to Grade 9 (core subjects, arts, PE, HFLE, IT); Trinidad and Tobago early childhood to Form 3 (all core and most other subjects); Barbados Classes 1–4 (7 subjects); 21 CSEC and CAPE subjects. A catalogue of 376 subjects links every subject to its official document; a scheduled gap-filler adds missing subjects every 48 hours."],
+  ["Curriculum Intelligence", "Built", "Curriculum Explorer: 3,400+ objectives from official documents, each with source and page: Jamaica early childhood to Grade 9 (core subjects, arts, PE, HFLE, IT); Trinidad and Tobago early childhood to Form 3 (all core and most other subjects); Barbados Classes 1–4 (7 subjects); 21 CSEC and CAPE subjects. A catalogue of 376 subjects links every subject to its official document; a scheduled gap-filler adds missing subjects every 48 hours."],
   ["Intelligent Teacher Workspace", "Built", "Lesson planning with research-matched strategies and misconceptions, regenerate-one-section, version history, Word/Markdown/PDF export; 20 teacher tools."],
   ["Assessment Intelligence", "Built", "Nine item types including misconception-linked diagnostic questions; rubrics; difficulty, discrimination, reliability, mastery by objective, and distractor analysis that shows which misconception wrong answers reveal."],
   ["Early Intervention", "Built", "Evidence → possible gap → recommendation → teacher approval → sessions → reassessment → progress. No risk scores or labels."],
@@ -660,8 +664,10 @@ const STATUS = [
   ["Literacy & Numeracy", "Partial", "Teaching at the Right Level grouping, 95 researched misconceptions, literacy and numeracy strategies. Not yet: per-learner foundational tracking."],
   ["TVET Hub", "Built", "Bodies, qualification levels, 70 qualifications, competency-based assessment record, portfolio log, workplace simulation, prior-learning self-check."],
   ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
-  ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 48 hours; RSS and email subscription; items older than 10 days removed."],
-  ["Scholarships & Funding", "Partial", "Calls refreshed every 48 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
+  ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 24 hours; RSS and email subscription; nothing older than 5 days kept."],
+  ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
+  ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
+  ["Scholarships & Funding", "Partial", "Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
   ["Student Learning", "Partial", "Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking."],
   ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately."],
   ["Caribbean Knowledge", "Built", "77 attributed resources sorted by kind of source; educators can add their own."],
@@ -680,7 +686,7 @@ function about() {
   <div><h2>Credits</h2><p>Caribbean LearningOS™ was conceptualised by Dr. Rohan Jowallah. Educational decisions remain with qualified educators.</p><p class="src">Version 0.2 · research edition</p></div></section>`;
 }
 
-/* Dead outside links (found by the 48-hour link check) go to an Internet Archive copy, or are marked unavailable. */
+/* Dead outside links (found by the daily link check) go to an Internet Archive copy, or are marked unavailable. */
 function fixLinks(root = view()) {
   const bad = live.links?.links; if (!bad) return;
   root.querySelectorAll('a[href^="http"]').forEach(a => {
@@ -721,7 +727,7 @@ function searchView(_, query) {
       <ul class="headlines">${items.slice(0, 50).map(x => `<li>${fmt(x)}</li>`).join("")}</ul>${items.length > 50 ? `<p class="src">Showing 50 of ${items.length}. Add another word to narrow it.</p>` : ""}</details>`).join("") || `<p class="card empty">Nothing found. Try a shorter or different word.</p>`}`;
 }
 
-/* ----- Education Briefing (refreshed every 48 hours) ----- */
+/* ----- Education Briefing (refreshed every 24 hours) ----- */
 const fmtDay = d => d ? new Date(d + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
 const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the briefing and new opportunities every 48 hours.</p>
   <div class="actions"><a class="btn primary" href="feed.xml" target="_blank" rel="noopener">RSS feed</a>
@@ -730,14 +736,72 @@ const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the brie
 function newsView() {
   const b = live.briefing;
   if (!b) { loadLive().then(() => { if (location.hash.startsWith("#/news")) route(); }); }
-  const secs = (b?.sections || []).map(s => ({ ...s, items: (s.items || []).filter(notExpired) })).filter(s => s.items.length);
-  return `<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 48 hours${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
-    <p>What is happening in education across the Caribbean and the world: higher education, schools, TVET and AI in education. Headlines link to the original publisher.</p></div></header>
+  const secs = (b?.sections || []).filter(s => !/^AI in/.test(s.name)).map(s => ({ ...s, items: (s.items || []).filter(notExpired).filter(freshNews) })).filter(s => s.items.length);
+  return `<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 24 hours · news from the last 5 days only${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
+    <p>What is happening in education across the Caribbean and the world: higher education, schools and TVET. AI news has <a href="#/ai-news">its own page</a>. Headlines link to the original publisher.</p></div></header>
     ${b?.digest?.length && secs.length ? `<section class="card principle"><h2>This edition</h2><ul>${b.digest.map(d => `<li>${esc(d)}</li>`).join("")}</ul>${b.nextUpdate ? `<p class="src">Next update: ${esc(fmtDay(b.nextUpdate))}</p>` : ""}</section>` : ""}
     ${secs.length ? secs.map(s => `<section class="card news"><h2>${esc(s.name)}</h2><ul class="headlines">${s.items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul></section>`).join("")
       : `<section class="card"><p>${b ? "The first automated edition is being prepared. It appears here after the next 48-hour update." : "Loading the latest briefing… (needs an internet connection)"}</p></section>`}
     ${SUBSCRIBE}
-    <p class="src">${esc(b?.source || "Headlines from the GDELT open news index and publishers' RSS feeds: title, source, date and link only.")} Items older than 10 days are removed automatically.</p>`;
+    <p class="src">${esc(b?.source || "Headlines from the GDELT open news index and publishers' RSS feeds: title, source, date and link only.")} Nothing older than 5 days is kept.</p>`;
+}
+
+/* ----- AI & Education News (24-hour refresh, 5 days max) ----- */
+function aiNewsView() {
+  const b = live.briefing;
+  if (!b) { loadLive().then(() => { if (location.hash.startsWith("#/ai-news")) route(); }); }
+  const pick = n => ((b?.sections || []).find(s => s.name === n)?.items || []).filter(notExpired).filter(freshNews);
+  const car = pick("AI in Caribbean education"), glo = pick("AI in education");
+  const list = items => items.length ? `<ul class="headlines">${items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul>` : `<p class="src">${b ? "No stories in the last 5 days. The next refresh is within 24 hours." : "Loading… (needs an internet connection)"}</p>`;
+  return `<header class="page-head"><div><p class="eyebrow">AI & Education News · refreshed every 24 hours · last 5 days only${b?.edition ? ` · updated ${esc(fmtDay(b.edition))}` : ""}</p><h1>AI & Education News</h1>
+    <p>How artificial intelligence is changing teaching and learning, in the Caribbean and around the world. Only education stories; nothing older than five days is kept.</p></div></header>
+    <div class="two"><section class="card news"><h2>Caribbean</h2>${list(car)}</section><section class="card news"><h2>Global</h2>${list(glo)}</section></div>
+    <section class="card evidence-box"><h2>Thinking critically about AI in education</h2><p>Read each story with the same questions you would ask of any source: who benefits, what evidence is offered, and what it means for Caribbean learners. For classroom guidance see the <a href="#/tools/sba">CXC SBA AI-use kit</a> and the <a href="#/evidence">Evidence Hub</a>.</p></section>
+    ${SUBSCRIBE}`;
+}
+
+/* ----- Caribbean Institutions: rankings + live map ----- */
+let instFilter = { country: "", ranked: "", q: "" };
+const COUNTRY = { JM: "Jamaica", TT: "Trinidad and Tobago", BB: "Barbados", GY: "Guyana", BZ: "Belize", BS: "The Bahamas", AG: "Antigua and Barbuda", DM: "Dominica", GD: "Grenada", KN: "St Kitts and Nevis", LC: "Saint Lucia", VC: "St Vincent and the Grenadines", VI: "US Virgin Islands", VG: "British Virgin Islands", CW: "Curaçao", SR: "Suriname", PR: "Puerto Rico", CU: "Cuba", DO: "Dominican Republic", HT: "Haiti", GP: "Guadeloupe", MQ: "Martinique", KY: "Cayman Islands", BM: "Bermuda", AW: "Aruba", TC: "Turks and Caicos", AI: "Anguilla", MS: "Montserrat", GF: "French Guiana", SX: "Sint Maarten" };
+const cName = c => COUNTRY[c] || c;
+function mapXY(lat, lon) { return [(lon - BOX.w) * BOX.k * BOX.scale, (BOX.n - lat) * BOX.scale]; }
+function rankSort(r) { const m = String(r || "").match(/\d+/); return m ? Number(m[0]) : 99999; }
+function institutionsView(param) {
+  const news = live.inst?.news || {};
+  if (!live.inst) { loadLive().then(() => { if (location.hash.startsWith("#/institutions")) route(); }); }
+  if (param) {
+    const it = INSTITUTIONS.find(x => x.id === param); if (!it) return notFound();
+    const ns = (news[it.id] || []).filter(freshNews);
+    return `<header class="page-head"><div><p class="eyebrow">Caribbean Institutions · ${esc(cName(it.country))}</p><h1>${esc(it.name)}</h1>
+      <p>${esc([it.city, it.type, it.founded ? "founded " + it.founded : ""].filter(Boolean).join(" · "))}${it.website ? ` · <a href="${esc(it.website)}" target="_blank" rel="noopener noreferrer">website</a>` : ""}</p></div>
+      <div class="actions"><a class="btn ghost" href="#/institutions">All institutions</a></div></header>
+      <section class="card"><h2>Rankings</h2>${(it.rankings || []).length ? `<div class="table-wrap"><table><thead><tr><th scope="col">Ranking</th><th scope="col">Edition</th><th scope="col">Scope</th><th scope="col">Position</th></tr></thead><tbody>${it.rankings.map(r => `<tr><th scope="row">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.system)}</a>` : esc(r.system)}</th><td>${esc(r.edition)}</td><td>${esc(r.scope || "")}</td><td><strong>${esc(r.rank)}</strong></td></tr>`).join("")}</tbody></table></div>` : `<p>Not listed in the international rankings checked. Many excellent Caribbean institutions are small, teaching-focused or specialist, which these rankings do not measure well.</p>`}</section>
+      <section class="card news"><h2>In the news (last 5 days)</h2>${ns.length ? `<ul class="headlines">${ns.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul>` : `<p class="src">No stories in the last 5 days.</p>`}</section>`;
+  }
+  const q = instFilter.q.toLowerCase();
+  const list = INSTITUTIONS.filter(x => (!instFilter.country || x.country === instFilter.country) && (!instFilter.ranked || (x.rankings || []).length) && (!q || [x.name, x.city, (x.aliases || []).join(" ")].join(" ").toLowerCase().includes(q)));
+  const countries = [...new Set(INSTITUTIONS.map(x => x.country))].sort((a, b) => cName(a).localeCompare(cName(b)));
+  const systems = [...new Set(INSTITUTIONS.flatMap(x => (x.rankings || []).map(r => r.system)))];
+  const best = x => Math.min(...(x.rankings || []).filter(r => /world/i.test(r.scope || r.system)).map(r => rankSort(r.rank)), 99999);
+  const sorted = [...list].sort((a, b) => best(a) - best(b) || a.name.localeCompare(b.name));
+  return `<header class="page-head"><div><p class="eyebrow">Caribbean Institutions · rankings checked ${esc(accInst || "")} · news refreshed every 24 hours</p><h1>Caribbean Institutions</h1>
+    <p>Where the region's universities and colleges stand in the main global and regional rankings, with today's news on the map. Every ranking links to its source.</p></div></header>
+    ${INSTITUTIONS.length ? `<section class="card map-card"><h2 class="sr-only">Map</h2>${caribMap(list, news)}<p class="src">Tap a dot for details. Gold rings: news in the last 5 days. Base map: Natural Earth (public domain).</p></section>
+    <form class="filters" id="instFilters" role="search"><label>Country<select name="country"><option value="">All</option>${countries.map(c => opt(c, instFilter.country, cName(c))).join("")}</select></label>
+      <label class="check"><input type="checkbox" name="ranked" ${instFilter.ranked ? "checked" : ""}> Ranked only</label>
+      <label class="grow">Search<input name="q" type="search" value="${esc(instFilter.q)}" placeholder="UWI, UTech, St. George's…"></label></form>
+    <section class="card"><h2>Rankings table</h2><div class="table-wrap"><table class="rank-table"><thead><tr><th scope="col">Institution</th><th scope="col">Country</th>${systems.map(sy => `<th scope="col">${esc(sy)}</th>`).join("")}<th scope="col">News</th></tr></thead><tbody>
+      ${sorted.map(x => `<tr><th scope="row"><a href="#/institutions/${esc(x.id)}">${esc(x.name)}</a></th><td>${esc(cName(x.country))}</td>${systems.map(sy => { const r = (x.rankings || []).find(r => r.system === sy); return `<td>${r ? `<strong>${esc(r.rank)}</strong><br><span class="src">${esc(r.edition)}</span>` : "—"}</td>`; }).join("")}<td>${(news[x.id] || []).filter(freshNews).length || ""}</td></tr>`).join("")}</tbody></table></div>
+      <p class="src">Rankings measure mostly research output and reputation; they are one view of quality, not the whole picture.</p></section>` : `<section class="card"><p>The institutions and rankings research is being loaded.</p></section>`}`;
+}
+function caribMap(list, news) {
+  const W = BOX.w2, H = BOX.h2;
+  return `<svg class="carib-map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of Caribbean institutions: ${list.length} shown">
+    <rect width="${W}" height="${H}" class="sea"></rect>
+    ${LAND.map(p => `<path d="${p.d}" class="land"><title>${esc(p.n)}</title></path>`).join("")}
+    ${list.filter(x => typeof x.lat === "number").map(x => { const [cx, cy] = mapXY(x.lat, x.lon); const n = (news[x.id] || []).filter(freshNews).length; const ranked = (x.rankings || []).length;
+      return `<a href="#/institutions/${esc(x.id)}" class="pin ${ranked ? "ranked" : ""}" aria-label="${esc(x.name)}${ranked ? ", ranked" : ""}${n ? ", " + n + " news stories" : ""}">${n ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="10" class="news-ring"></circle>` : ""}<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${ranked ? 6 : 4.5}"></circle><title>${esc(x.name)} — ${esc(cName(x.country))}${ranked ? " · ranked" : ""}${n ? " · " + n + " recent stories" : ""}</title></a>`; }).join("")}
+  </svg>`;
 }
 
 /* ----- Scholarships & Funding ----- */
@@ -750,7 +814,7 @@ function oppsView() {
   const match = i => (!oppFilter.cat || i.category === oppFilter.cat) && (!q || [i.name, i.title, i.org, i.funds, i.who].join(" ").toLowerCase().includes(q));
   const calls = (o?.items || []).filter(notExpired).filter(match);
   const progs = FUNDING.filter(notExpired).filter(match);
-  return `<header class="page-head"><div><p class="eyebrow">Scholarships & Funding · calls refreshed every 48 hours · expired items removed</p><h1>Scholarships & Funding</h1>
+  return `<header class="page-head"><div><p class="eyebrow">Scholarships & Funding · calls refreshed every 24 hours · expired items removed</p><h1>Scholarships & Funding</h1>
     <p>For teachers growing their practice, students seeking degrees, and educators seeking money for classroom projects or research. Always confirm eligibility and the current deadline on the official page.</p></div></header>
     <div class="cat-tiles">${OPP_CATS.map(c => `<button class="cat ${oppFilter.cat === c ? "on" : ""}" data-act="oppCat" data-cat="${esc(c)}"><strong>${esc(c)}</strong><span>${FUNDING.filter(p => p.category === c).length} programmes</span></button>`).join("")}</div>
     <form class="filters" id="oppFilters" role="search"><label class="grow">Search<input name="q" type="search" value="${esc(oppFilter.q)}" placeholder="Fulbright, master's, classroom grant…"></label>${oppFilter.cat ? `<button type="button" class="btn ghost" data-act="oppCat" data-cat="">Show all categories</button>` : ""}</form>
@@ -1051,7 +1115,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";
@@ -1110,7 +1174,7 @@ document.addEventListener("submit", async e => {
   const fd = new FormData(f), st = S.get(), data = Object.fromEntries(fd.entries());
 
   if (f.id === "siteSearch") { const v = (data.q || "").trim(); if (v) location.hash = "#/search?q=" + encodeURIComponent(v); return; }
-  if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters"].includes(f.id)) return;
+  if (["curFilters", "evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters", "instFilters"].includes(f.id)) return;
   if (f.id.startsWith("tool-")) {
     const id = f.id.slice(5), useAI = e.submitter?.value === "ai";
     if (useAI) busy(true, "Working with your AI…");
@@ -1257,6 +1321,7 @@ document.addEventListener("change", e => {
   const f = e.target.form;
   if (f?.id === "curFilters") { curFilter = Object.fromEntries(new FormData(f).entries()); route(); }
   if (f?.id === "evFilters" && e.target.name !== "q") { evFilter = { ...evFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
+  if (f?.id === "instFilters" && e.target.name !== "q") { const d = Object.fromEntries(new FormData(f).entries()); instFilter = { ...instFilter, country: d.country || "", ranked: d.ranked ? "1" : "" }; route(); }
   if (f?.id === "tvetFilters" && e.target.name !== "q") { tvetFilter = { ...tvetFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
   if (f?.id === "exFilters" && e.target.name !== "q") { exFilter = { ...exFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
   if (f?.id === "libFilters" && e.target.name !== "q") { libFilter = { ...libFilter, ...Object.fromEntries(new FormData(f).entries()) }; route(); }
@@ -1269,9 +1334,9 @@ let searchT;
 document.addEventListener("input", e => {
   const t = e.target;
   if (t.form?.id === "curFilters" && t.name === "q") { clearTimeout(searchT); searchT = setTimeout(() => { curFilter.q = t.value; route(); const i = $("#curFilters input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350); }
-  if (["evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters"].includes(t.form?.id) && t.name === "q") {
+  if (["evFilters", "libFilters", "tvetFilters", "exFilters", "oppFilters", "instFilters"].includes(t.form?.id) && t.name === "q") {
     clearTimeout(searchT); const fid = t.form.id;
-    searchT = setTimeout(() => { ({ evFilters: evFilter, libFilters: libFilter, tvetFilters: tvetFilter, exFilters: exFilter, oppFilters: oppFilter })[fid].q = t.value; route(); const i = $("#" + fid + " input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350);
+    searchT = setTimeout(() => { ({ evFilters: evFilter, libFilters: libFilter, tvetFilters: tvetFilter, exFilters: exFilter, oppFilters: oppFilter, instFilters: instFilter })[fid].q = t.value; route(); const i = $("#" + fid + " input[name=q]"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 350);
   }
   if (t.dataset.sec) { // autosave lesson sections
     const l = S.get().lessons.find(x => x.id === t.dataset.id);
