@@ -853,19 +853,38 @@ function lpSelection() {
   return { country, level: lp.level === "__own" ? lp.o.levelOwn : lp.level, subject: lp.subject === "__own" ? lp.o.subjectOwn : lp.subject.replace(/\s*\(.*\)$/, ""), grade: lp.grade === "__own" ? lp.o.gradeOwn : lp.grade,
     topic: (lp.o.topic || "").trim(), title: (lp.o.title || "").trim(), objectives: [...picked, ...own], model: lpVal("model"), duration: lp.o.duration === "__own" ? lp.o.durationOwn : (lp.o.duration || ""),
     profiles: lpList("profiles"), resources: lpList("resources"), assessment: lpVal("assessment"), grouping: lpVal("grouping"), context: lpVal("context"), cross: lpVal("cross"),
-    prior: lp.o.prior || "", notes: lp.o.notes || "", teacher: lp.o.teacher || "", school: lp.o.school || "", seed: lp.seed || 0 };
+    learners: lp.o.learners || "", prior: lp.o.prior || "", notes: lp.o.notes || "", teacher: lp.o.teacher || "", school: lp.o.school || "", seed: lp.seed || 0 };
+}
+function lpBlocksHTML(blocks) {
+  const cell = (t, tag = "td") => `<${tag} contenteditable="true">${esc(t)}</${tag}>`;
+  let out = "", ul = false;
+  const close = () => { if (ul) { out += "</ul>"; ul = false; } };
+  blocks.slice(1).forEach(x => {
+    if (x.bullet !== undefined) { if (!ul) { out += `<ul class="lp-ul">`; ul = true; } out += `<li contenteditable="true">${esc(x.bullet)}</li>`; return; }
+    close();
+    if (x.h) out += `<h3 contenteditable="true">${esc(x.text)}</h3>`;
+    else if (x.table) out += `<div class="table-wrap"><table class="lp-table${x.table.head ? "" : " kv"}">${x.table.head ? `<thead><tr>${x.table.head.map(h => cell(h, "th")).join("")}</tr></thead>` : ""}<tbody>${x.table.rows.map(r => `<tr>${r.map((c, i) => cell(c, !x.table.head && i === 0 ? "th" : "td")).join("")}</tr>`).join("")}</tbody></table></div>`;
+    else if (x.p !== undefined) out += `<p contenteditable="true" class="${x.bold ? "lp-b" : ""}">${esc(x.p)}</p>`;
+  });
+  close();
+  return out;
 }
 function lpPlanHTML(p) {
-  return `<section class="card lp-plan" id="lpPlan" aria-live="polite"><p class="eyebrow">Draft lesson plan · ${esc(p.familyLabel)} · click any line to edit it</p>
-    <h2 contenteditable="true" class="lp-title">${esc(p.title)}</h2>
-    ${p.sections.map(s => `<h3 contenteditable="true">${esc(s.h)}</h3><ul class="lp-ul">${s.items.map(i => `<li contenteditable="true">${esc(i)}</li>`).join("")}</ul>${s.note ? `<p contenteditable="true"><strong>${esc(s.note)}</strong></p><ul class="lp-ul">${(s.after || []).map(i => `<li contenteditable="true">${esc(i)}</li>`).join("")}</ul>` : ""}`).join("")}
+  const blocks = p.blocks || LP.planToBlocks(p);
+  return `<section class="card lp-plan" id="lpPlan" aria-live="polite"><p class="eyebrow">Lesson plan${p.familyLabel ? " · " + esc(p.familyLabel) : ""} · click any line or table cell to edit it</p>
+    <h2 contenteditable="true" class="lp-title">${esc(blocks[0].text)}</h2>${lpBlocksHTML(blocks)}
     <div class="actions"><button class="btn primary" data-act="lpDocx">Download as Word (.docx)</button><button class="btn" data-act="lpSave">Save to my lesson plans</button><button class="btn" data-act="lpShuffle">Try different activities</button><button class="btn ghost" data-act="lpPrint">Print</button></div>
-    <p class="src">The Word file opens in Word, Google Docs or LibreOffice for further editing. Your edits on this page are included in the download.</p></section>`;
+    <p class="src">About two pages. Opens in Word, Google Docs or LibreOffice. Your edits on this page are included in the download. Items marked [CHECK] need your confirmation.</p></section>`;
 }
 function lpBlocksFromDom() {
   const root = $("#lpPlan"); const b = [{ h: 1, text: $(".lp-title", root).textContent.trim() }];
-  root.querySelectorAll("h3, li, p[contenteditable]").forEach(n => { const t = n.textContent.trim(); if (!t) return; b.push(n.tagName === "H3" ? { h: 2, text: t } : n.tagName === "LI" ? { bullet: t } : { p: t, bold: true }); });
-  b.push({ p: "Prepared with Caribbean LearningOS (rj952.github.io/caribbean-learningos). Check objectives against the official curriculum document.", italic: true });
+  root.querySelectorAll("h3, li, p[contenteditable], table").forEach(n => {
+    if (n.tagName === "TABLE") { const head = [...n.querySelectorAll("thead th")].map(c => c.textContent.trim()); const rows = [...n.querySelectorAll("tbody tr")].map(r => [...r.children].map(c => c.textContent.trim()));
+      b.push({ table: head.length ? { head, rows, widths: [1500, 3200, 2200, 1800, 1380] } : { rows, widths: [2400, 7680] } }); return; }
+    const t = n.textContent.trim(); if (!t) return;
+    b.push(n.tagName === "H3" ? { h: 2, text: t } : n.tagName === "LI" ? { bullet: t } : { p: t, bold: n.classList.contains("lp-b") });
+  });
+  b.push({ p: "Prepared with Caribbean LearningOS · Universal Lesson Planning framework by Dr Rohan Jowallah.", italic: true });
   return b;
 }
 function lpBody() {
@@ -903,7 +922,7 @@ function lpBody() {
       ${lpChecks("profiles", "My class", LP.CLASS_PROFILES)}
       ${lpChecks("resources", "Resources I have", LP.RESOURCE_SETTINGS)}
       <div class="filters"><label class="grow">What learners already know (optional)<input name="prior" data-lp="txt" value="${esc(lp.o.prior || "")}"></label><label class="grow">Notes for this lesson (optional)<input name="notes" data-lp="txt" value="${esc(lp.o.notes || "")}"></label></div>
-      <div class="filters"><label>Teacher name (optional)<input name="teacher" data-lp="txt" value="${esc(lp.o.teacher || "")}"></label><label>School (optional)<input name="school" data-lp="txt" value="${esc(lp.o.school || "")}"></label></div>
+      <div class="filters"><label>Number of learners<input name="learners" data-lp="txt" type="number" min="1" max="200" value="${esc(lp.o.learners || "")}" placeholder="e.g. 32"></label><label>Teacher name (optional)<input name="teacher" data-lp="txt" value="${esc(lp.o.teacher || "")}"></label><label>School (optional)<input name="school" data-lp="txt" value="${esc(lp.o.school || "")}"></label></div>
       <div class="actions"><button type="button" class="btn primary big" data-act="lpBuild">Build my lesson plan</button>${lp.plan ? `<span class="hint">Building again replaces edits on the draft below.</span>` : ""}</div>
     </section></form>
     ${lp.plan ? lpPlanHTML(lp.plan) : ""}
@@ -917,7 +936,7 @@ function lessonsView(param, query) {
     if (o) { lp = { ...lp, country: o.jurisdiction || lp.country, level: o.level || lp.level, subject: o.subject || "", grade: o.grade || "", q: "", picked: [o.id], fromLink: id }; lp.plan = LP.buildPlan(lpSelection()); }
   }
   return `<header class="page-head"><div><p class="eyebrow">Plan · lesson plans for every subject and level</p><h1>Lesson Plan Builder</h1>
-    <p>Pick a curriculum objective (or several), choose how you want to teach it, and get a complete lesson plan you can edit and download as a Word document. Prefer your own? Every box takes your own words.</p></div>
+    <p>Pick a curriculum objective (or several), choose how you want to teach it, and get a simple two-page lesson plan you can edit and download as a Word document. Prefer your own? Every box takes your own words.</p></div>
     <div class="actions"><a class="btn ghost" href="#/curriculum">Browse objectives</a><a class="btn ghost" href="#/plan">Plan & Teach (step-by-step editor)</a></div></header>
     <div id="lpApp">${lpBody()}</div>`;
 }
@@ -959,8 +978,7 @@ document.addEventListener("click", e => {
   if (act === "lpDel") { S.update(st => { st.plans = (st.plans || []).filter(x => x.id !== id); }); lpRender(); say("Deleted."); }
   if (act === "lpOpen") {
     const p = (S.get().plans || []).find(x => x.id === id); if (!p) return;
-    const secs = []; p.blocks.slice(1).forEach(x => { if (x.h) secs.push({ h: x.text, items: [] }); else if (x.bullet && secs.length) secs[secs.length - 1].items.push(x.bullet); });
-    lp.plan = { title: p.title, familyLabel: "saved plan", sections: secs }; lpRender(); $("#lpPlan")?.scrollIntoView({ block: "start" });
+    lp.plan = { blocks: p.blocks, familyLabel: "saved plan" }; lpRender(); $("#lpPlan")?.scrollIntoView({ block: "start" });
   }
 });
 

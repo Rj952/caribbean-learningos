@@ -1,5 +1,6 @@
 /* Minimal, dependency-free .docx writer (stored ZIP, no compression).
- * blocks: [{ h: 1|2|3, text }] or [{ p: text, bold?, italic? }] or [{ bullet: text }] */
+ * blocks: [{ h: 1|2|3, text }] or [{ p: text, bold?, italic? }] or [{ bullet: text }]
+ *         or [{ table: { head?: [cells], rows: [[cells]], widths?: [twentieths of a point] } }] */
 
 const CRC_TABLE = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
 function crc32(bytes) { let c = 0xFFFFFFFF; for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
@@ -37,10 +38,20 @@ function run(text, { bold, italic, size, color } = {}) {
   return lines.map((l, i) => `<w:r>${rpr}${i ? "<w:br/>" : ""}<w:t xml:space="preserve">${x(l)}</w:t></w:r>`).join("");
 }
 
+function table({ head, rows = [], widths }) {
+  const cols = Math.max(head?.length || 0, ...rows.map(r => r.length));
+  const total = 10080, w = widths || Array(cols).fill(Math.floor(total / cols));
+  const border = `<w:tblBorders>${["top", "left", "bottom", "right", "insideH", "insideV"].map(k => `<w:${k} w:val="single" w:sz="4" w:space="0" w:color="9AA7C7"/>`).join("")}</w:tblBorders>`;
+  const cell = (t, i, hd) => `<w:tc><w:tcPr><w:tcW w:w="${w[i] || w[0]}" w:type="dxa"/>${hd ? '<w:shd w:val="clear" w:color="auto" w:fill="FFE9A0"/>' : ""}</w:tcPr><w:p><w:pPr><w:spacing w:before="40" w:after="40"/></w:pPr>${run(t ?? "", { bold: hd, size: 20 })}</w:p></w:tc>`;
+  const row = (r, hd) => `<w:tr>${hd ? "<w:trPr><w:tblHeader/></w:trPr>" : ""}${Array.from({ length: cols }, (_, i) => cell(r[i], i, hd)).join("")}</w:tr>`;
+  return `<w:tbl><w:tblPr><w:tblW w:w="${total}" w:type="dxa"/>${border}<w:tblLayout w:type="fixed"/></w:tblPr><w:tblGrid>${w.map(v => `<w:gridCol w:w="${v}"/>`).join("")}</w:tblGrid>${head ? row(head, true) : ""}${rows.map(r => row(r, false)).join("")}</w:tbl><w:p/>`;
+}
+
 export function buildDocx(blocks) {
   const body = blocks.map(b => {
-    if (b.h) return `<w:p><w:pPr><w:spacing w:before="240" w:after="120"/></w:pPr>${run(b.text, { bold: true, size: b.h === 1 ? 36 : b.h === 2 ? 28 : 24, color: "0E2A7A" })}</w:p>`;
-    if (b.bullet !== undefined) return `<w:p><w:pPr><w:ind w:left="360" w:hanging="240"/></w:pPr>${run("• " + b.bullet)}</w:p>`;
+    if (b.h) return `<w:p><w:pPr><w:spacing w:before="${b.h === 1 ? 0 : 140}" w:after="60"/></w:pPr>${run(b.text, { bold: true, size: b.h === 1 ? 32 : b.h === 2 ? 25 : 23, color: "0E2A7A" })}</w:p>`;
+    if (b.table) return table(b.table);
+    if (b.bullet !== undefined) return `<w:p><w:pPr><w:spacing w:after="40"/><w:ind w:left="360" w:hanging="240"/></w:pPr>${run("• " + b.bullet)}</w:p>`;
     return `<w:p><w:pPr><w:spacing w:after="120"/></w:pPr>${run(b.p, b)}</w:p>`;
   }).join("");
   const doc = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>`;

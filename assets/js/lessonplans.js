@@ -1,4 +1,6 @@
 /* Lesson Plan Builder — pure functions, no DOM.
+ * Output follows the Universal Lesson Planning skill conceptualised by Dr Rohan Jowallah: a compact plan of about
+ * 1.5–2 pages in eight parts, British English, constructive alignment, [CHECK] on anything to verify.
  * Builds a full lesson plan from a selection (objectives, subject, level, lesson model, class, resources,
  * assessment, Caribbean context …). Every choice can be replaced by the teacher's own words.
  * Plan structure follows Dr. Jowallah's quality lesson plan framework: snapshot, objectives, alignment map,
@@ -152,120 +154,113 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? "");
  *        profiles:[], resources:[], assessment, grouping, context, cross, prior, notes, teacher, school, seed } */
 export function buildPlan(sel) {
   const seed = Number(sel.seed) || 0;
-  const objs = (sel.objectives || []).filter(o => o && String(o.text || "").trim());
+  const objs = (sel.objectives || []).filter(o => o && String(o.text || "").trim()).slice(0, 4);
   if (!objs.length) objs.push({ text: sel.topic ? `explain the key ideas of ${sel.topic}` : "meet the lesson objective set by the teacher" });
   const fam = familyOf(sel.subject, sel.level), F = FAMILIES[fam];
   const model = MODELS.find(m => m.id === sel.model) || (sel.model ? null : MODELS.find(m => m.id === suggestedModel(fam)));
-  const customModel = model ? "" : String(sel.model);
+  const approach = model ? model.name : String(sel.model);
   const duration = Math.max(15, Math.min(240, Number(sel.duration) || 60));
   const rawTopic = sel.topic || objs[0].strand || sel.subject || "the topic";
-  const topic = sel.topic ? rawTopic : rawTopic.replace(/\s*\(.*?\)/g, "").replace(/^[A-Z][a-z]/, m => m.toLowerCase());
+  const topic = sel.topic ? rawTopic : rawTopic.replace(/\s*\(.*?\)/g, "").replace(/^(module|unit|section|term|strand|theme)\s*[\w.]+\s*[:\-–]\s*/i, "").replace(/^[A-Z][a-z]/, m => m.toLowerCase());
   const c = clause(objs[0].text);
+  const cs = c.split(" ").length > 9 ? "meet objective 1" : c;
   const hook = fill(pick(F.hooks, seed), { topic });
   const ctx = sel.context || pick(CONTEXTS, seed + objs[0].text.length);
   const lowRes = !sel.resources?.length || sel.resources.some(r => /low resource|board, paper/i.test(r));
   const mctx = { text: objs.map(o => o.text).join(" "), topic, subject: sel.subject, level: sel.level };
-  const strategies = matchStrategies(DATA.strategies, mctx, 3);
-  const miscon = matchMisconceptions(DATA.misconceptions, mctx, 3);
-  const acts = [pick(F.activities, seed), pick(F.activities, seed + 1), pick(F.activities, seed + 2)].filter((v, i, a) => a.indexOf(v) === i).map(a => fill(a, { topic }));
+  const strategy = matchStrategies(DATA.strategies, mctx, 1)[0];
+  const miscon = matchMisconceptions(DATA.misconceptions, mctx, 1);
+  const acts = [0, 1, 2].map(i => fill(pick(F.activities, seed + i), { topic })).filter((v, i, a) => a.indexOf(v) === i);
   const assess = sel.assessment || F.evidence[0];
-  const grouping = sel.grouping || (/large/i.test((sel.profiles || []).join(" ")) ? "Groups of 5–6" : "Small groups of 3–4");
-  const blooms = objs.map(o => bloomOf(o.text));
+  const assessShort = cap(assess.split(/ with | \(|:| checked | against /)[0]);
+  const grouping = sel.grouping || (/large/i.test((sel.profiles || []).join(" ")) ? "groups of 5–6" : "small groups of 3–4");
   const title = sel.title || `${sel.subject || "Lesson"}${sel.grade ? " · " + sel.grade : ""}: ${cap(topic)}`;
-
-  const S = [];
-  S.push({ h: "1. Lesson snapshot", items: [
-    ["Subject", sel.subject || "—"], ["Level and grade", [sel.level, sel.grade].filter(Boolean).join(" · ") || "—"], ["Country / curriculum", sel.country || "—"],
-    ["Topic", cap(topic)], ["Duration", duration + " minutes"], ["Lesson model", model ? model.name : customModel],
-    ["Grouping", grouping], ["Class", (sel.profiles || []).join("; ") || "Mixed ability"], ["Resources", (sel.resources || []).join("; ") || "Low resource (board, paper, local materials)"],
-    ["Caribbean context", ctx], ...(sel.cross ? [["Cross-curricular link", sel.cross]] : []), ...(sel.teacher ? [["Teacher", sel.teacher]] : []), ...(sel.school ? [["School", sel.school]] : [])
-  ].map(([k, v]) => `${k}: ${v}`) });
-
-  S.push({ h: "2. Learning objectives", items: objs.map((o, i) => `${cap(clause(o.text))} (${blooms[i]})${o.code ? " — code " + o.code : ""}${o.source ? ` — ${o.source}${o.page ? ", p. " + o.page : ""}` : " — teacher's own objective"}`),
-    note: "Success criteria (share with learners):", after: [
-      "I can say what today's learning is about in my own words.",
-      ...objs.map(o => `I can ${clause(o.text)}.`),
-      "I can explain how I know my work is right."] });
-
-  S.push({ h: "3. Alignment map", items: objs.map((o, i) => `Objective ${i + 1} (${blooms[i]}) → learning activity: ${acts[i % acts.length].split(":")[0]} → evidence: ${i === 0 ? assess : F.evidence[(i) % F.evidence.length]}`),
-    note: "Every objective is taught and every objective is checked." });
-
-  S.push({ h: "4. Key concepts and language", items: [
-    `Key idea: learners need to understand ${topic} well enough to ${c}.`,
-    "Key vocabulary: list 4–6 subject words from the objective and text; teach them with a picture, an example and a non-example.",
-    F.language,
-    `Sentence frames: "I think … because …", "The evidence shows …", "First …, next …, so …".`,
-    ...(sel.prior ? [`Prior knowledge learners need: ${sel.prior}`] : [])
-  ] });
-
-  const phases = model ? split(duration, model.phases) : split(duration, [["Opening", .15, "Hook ({hook}) and retrieval."], [customModel || "Main learning", .6, "Teach and practise so that learners can {c}."], ["Closing", .25, "Check and reflect."]]);
-  S.push({ h: `5. Lesson sequence (${duration} minutes)`, items: phases.map(p => `${p.minutes} min — ${p.name}: ${fill(p.text, { c, hook, topic })}`) });
-
-  S.push({ h: "6. Learning activities", items: [
-    ...acts.map((a, i) => `${i === 0 ? "Main activity" : i === 1 ? "Practice activity" : "Alternative activity"}: ${a}.`),
-    `Caribbean connection (${ctx}): set the task in this context so learners see why it matters.`,
-    ...(strategies[0] ? [`Evidence-based strategy: ${strategies[0].name} — ${strategies[0].summary}`] : []),
-    ...(sel.cross ? [`Cross-curricular link with ${sel.cross}: add one question or task that uses ${sel.cross.toLowerCase()} skills.`] : []),
-    lowRes ? "Low-resource note: every step works with a board, paper and local objects." : "Technology note: keep a paper alternative for every digital step."
-  ] });
-
-  S.push({ h: "7. Assessment", items: [
-    `Main check: ${assess} — learners show they can ${c}.`,
-    "During the lesson: questioning and observation during practice; note who needs support.",
-    `Key questions: What does it mean to ${c}? How do you know your answer is right? Where would someone in the Caribbean use this?`,
-    pick(["Peer check: one star and one step using the success criteria.", "Self-check: learners rate themselves on each success criterion and give one reason."], seed),
-    ...(/past-paper|csec|cape|pep|sea|cee/i.test(assess) ? ["Use the Exams Hub to find a matching past-paper style question and mark scheme."] : [])
-  ] });
-
   const prof = (sel.profiles || []).join(" ").toLowerCase();
-  S.push({ h: "8. Differentiation and Universal Design for Learning", items: [
-    `Support: a worked example, word bank and sentence frames; shorter task with the same objective.`,
-    `Core: learners ${c} as planned.`,
-    `Extension: apply the idea to a new context (${pick(CONTEXTS, seed + 3).toLowerCase()}) and explain what changes.`,
-    ...(prof.includes("reading below") ? ["Reading support: read texts aloud, pre-teach words, give a simplified version with the same ideas."] : []),
-    ...(prof.includes("creole") || prof.includes("patois") ? ["Language bridge: let learners talk ideas through in Creole first, then express them in Standard English with frames."] : []),
-    ...(prof.includes("special") ? ["SEN: chunk instructions, give visual schedules, allow extra time and alternative ways to respond; follow any IEP."] : []),
-    ...(prof.includes("gifted") ? ["Gifted: open-ended challenge question and a role as group leader or explainer."] : []),
-    ...(prof.includes("large") ? ["Large class: fixed groups with roles (leader, recorder, timekeeper, reporter); use choral response and mini-whiteboards."] : []),
-    ...(prof.includes("multigrade") ? ["Multigrade: same topic, tiered tasks by grade; older learners act as peer tutors."] : []),
-    "UDL: give at least two ways to take in content (spoken, visual, hands-on) and two ways to show learning (written, oral, drawn, made)."
+  const S = [];
+
+  // 1. Lesson information
+  const std = objs.filter(o => o.source).map(o => `${o.code ? o.code + " " : ""}${o.source}${o.page ? ", p. " + o.page : ""} [CHECK wording against the official document]`);
+  S.push({ h: "1. Lesson information", rows: [
+    ["Subject, level, time", `${sel.subject || "[subject]"} — ${cap(topic)} · ${[sel.level, sel.grade].filter(Boolean).join(", ") || "[level]"} · ${duration} min · ${sel.learners ? sel.learners + " learners" : "[number of learners]"}`],
+    ["Curriculum standard", std.length ? std.join("; ") : (sel.country ? `${sel.country} curriculum: [CHECK — add the official standard]` : "[CHECK — add the official standard]")],
+    ["Prior knowledge", sel.prior || `[What learners already know about ${topic}]`],
+    ["Resources and needs", `${[...new Set([...(sel.resources || []), ...F.resources.slice(0, 3)])].join("; ")} · ${(sel.profiles || []).join("; ") || "Mixed ability"}${lowRes ? " · every activity works with a board, paper and local materials" : ""}`],
+    ["Approach", `${approach}${strategy ? ` (supported by: ${strategy.name})` : ""}; ${grouping}; Caribbean context: ${ctx}`]
   ] });
 
-  S.push({ h: "9. Possible misconceptions", items: miscon.length
-    ? miscon.map(m => `${m.misconception} — check: ${m.diagnose} Teach: ${m.address}`)
-    : ["List two or three errors learners often make with this objective, and plan a question that brings each one into the open."] });
+  // 2. Objectives and success criteria (2–4, measurable, Bloom-informed; cognitive, affective, psychomotor where relevant)
+  const list = objs.map(o => ({ text: cap(clause(o.text)), bloom: bloomOf(o.text), domain: "Cognitive" }));
+  if (list.length < 2) {
+    const extra = { technical: ["Psychomotor", "carry out the task safely and to the workplace standard"], health: ["Psychomotor", "perform the skill with correct technique"], arts: ["Psychomotor", "use the technique with control"], science: ["Psychomotor", "handle equipment safely and record observations accurately"], early: ["Affective", "take turns and share materials during play"] }[fam] || ["Affective", `value how ${topic} matters in Caribbean life by giving one example`];
+    list.push({ text: cap(extra[1]), bloom: extra[0] === "Affective" ? "Value" : "Perform", domain: extra[0], suggested: true });
+  }
+  S.push({ h: "2. Learning objectives and success criteria", lead: "By the end of the lesson, learners will be able to:",
+    items: list.map(o => `${o.text} (${o.domain} — ${o.bloom})${o.suggested ? " [suggested]" : ""}`),
+    note: "Success criteria — I can " + list.map(o => clause(o.text)).concat("explain how I know my work is right").join("; ") + "." });
 
-  S.push({ h: "10. Teacher notes and reflection", items: [
-    ...(F.safety ? ["Safety: " + F.safety] : []),
-    ...(sel.notes ? ["Notes: " + sel.notes] : []),
-    "After the lesson: Which learners met the success criteria, and what is my evidence?",
-    "What took more or less time than planned? What will I re-teach or change next lesson?"
+  // 3. Key content and resources
+  S.push({ h: "3. Key content and resources", items: [
+    `Key concepts and vocabulary: what learners must understand about ${topic} to ${c}; [4–6 subject words], each taught with an example and a non-example.`,
+    `Example: ${cap(ctx.toLowerCase())} — ${hook}.`,
+    ...(miscon.length ? miscon.map(m => `Misconception: ${m.misconception} Address it: ${m.address}`) : ["Misconception: [one or two common errors with this objective]"]),
+    ...(lowRes ? [] : ["Technology: use it only where it helps; keep a paper alternative."])
   ] });
 
-  S.push({ h: "11. Materials checklist", items: [...new Set([...(F.resources || []), ...((sel.resources || []).filter(r => !RESOURCE_SETTINGS.includes(r)))])].map(r => "☐ " + r) });
+  // 4. Timed teaching and learning sequence (five adaptable stages; timings sum to the lesson)
+  const st = split(duration, [["Introduction / Hook", .12], ["Development / Teach", .23], ["Practice / Explore", .28], ["Application / Assess", .25], ["Closure / Reflect", .12]].map(([n, s]) => [n, s, ""]));
+  const mp = model ? model.phases.map(p => fill(p[2], { c, hook, topic })) : [];
+  const mid = mp.length > 2 ? mp.slice(1, -1).join(" ") : "";
+  const rows = [
+    [`Recall prior learning; present ${hook}; share objectives.`, "Answer recall questions; predict; ask questions.", `What do you already know about ${topic}?`, "Responses to recall questions"],
+    [model && model.id !== "gradual" && mid && mid.split(" ").length < 35 ? mid.replace(c, cs) : `Explain the key idea; model how to ${cs} with a worked example; check understanding.`, "Listen, note key words, answer check questions.", `Why does this step matter? What would happen if …?`, "Mini-whiteboard answers"],
+    [`Set up: ${acts[0]}. Circulate, question and support.`, `Work in ${grouping}; ${acts[1] ? acts[1].charAt(0).toLowerCase() + acts[1].slice(1) : "practise together"}.`, "How did you decide? Can you show another way?", "Observation; group work"],
+    [`Set the task: learners ${cs} on their own; collect the ${assessShort.toLowerCase()}.`, "Complete the task; check it against the success criteria.", "How do you know your answer is right?", assessShort],
+    ["Summarise; address errors seen; preview next lesson.", "State one thing learned and one question.", "What will you remember from today?", "Exit comments"]
+  ];
+  S.push({ h: `4. Teaching and learning sequence (${duration} minutes)`, table: { head: ["Stage (min)", "Teacher", "Learners", "Key questions", "Evidence"], rows: st.map((p, i) => [`${p.name} (${p.minutes})`, ...rows[i]]), widths: [1500, 3200, 2200, 1800, 1380] } });
 
-  S.push({ h: "12. Follow-up", items: [
-    pick([`Home learning: find one example of ${topic} at home or in the community and explain it to a family member.`, `Home learning: a short practice task (10–15 minutes) on today's objective.`], seed),
-    "Next lesson: start with a three-question retrieval check on today's objective.",
-    "Plan a spaced review one week from now."
+  // 5. Differentiation and inclusion
+  S.push({ h: "5. Differentiation and inclusion", items: [
+    `Support: worked example, word bank and sentence frames; shorter task, same objective. Expected level: main task as planned.${prof.includes("large") ? " Large class: fixed groups with roles (leader, recorder, timekeeper, reporter)." : ""}`,
+    `Challenge: apply the idea to a new context (${pick(CONTEXTS, seed + 3).toLowerCase()}) and explain what changes.`,
+    `Additional needs: ${prof.includes("special") ? "chunk instructions, visual prompts, extra time; follow any IEP" : "spoken and written instructions, extra time, choice of response"}. UDL: real Caribbean examples and choice; ideas shown visually, orally and hands-on; learning shown by writing, speaking, drawing or making.`,
+    "Language: Creole is a bridge — learners may talk ideas through first, then use Standard English with sentence frames.",
+
+    ...(prof.includes("multigrade") ? ["Multigrade: same topic, tiered tasks; older learners act as peer tutors."] : []),
+    ...(F.safety ? ["Safety: " + F.safety] : [])
   ] });
 
-  const refs = [];
-  strategies.forEach(x => (x.sources || []).slice(0, 1).forEach(s => refs.push(`${x.name}: ${cite([s])}${s.url ? " — " + s.url : ""}`)));
-  miscon.forEach(x => (x.sources || []).slice(0, 1).forEach(s => refs.push(`Misconception (${x.topic}): ${cite([s])}${s.url ? " — " + s.url : ""}`)));
-  objs.filter(o => o.url).forEach(o => refs.push(`Curriculum: ${o.source || "official document"}${o.page ? ", p. " + o.page : ""} — ${o.url}`));
-  S.push({ h: "13. Sources and research basis", items: refs.length ? [...new Set(refs)] : ["Add the curriculum document and any sources you used."] });
+  // 6. Assessment and feedback
+  S.push({ h: "6. Assessment and feedback", rows: [
+    ["Diagnostic and formative", `Recall questions on ${topic} at the start; questioning, observation and mini-whiteboard checks during practice.`],
+    ["End of lesson", `${assessShort} on objective 1${list.length > 1 ? " (others by observation)" : ""}.`],
+    ["Question and success", `"Show how to ${c}. Explain each step." Success: correct ${list[0].bloom === "Remember" ? "recall" : "reasoning"} with subject vocabulary and evidence. Expected response: [model answer — CHECK].`],
+    ["Feedback", pick(["Oral feedback during practice; written comment on the exit task (one strength, one next step).", "Peer feedback using the success criteria (one star, one step), then teacher check."], seed)]
+  ] });
+
+  // 7. Extension and remediation
+  S.push({ h: "7. Extension and remediation", items: [
+    `Support: re-teach with a different example and a guided practice sheet; check again next lesson.`,
+    `Extension: ${acts[2] || "an open-ended problem"} — at a harder level.`,
+    `Authentic application: ${pick([`find an example of ${topic} at home or in the community and explain it`, `use today's learning in a short task linked to ${ctx.toLowerCase()}`], seed)}.`
+  ] });
+
+  // 8. Teacher reflection
+  S.push({ h: "8. Teacher reflection", items: ["(1) To what extent did learners achieve the objectives? (2) Which strategies worked, and which learners needed more support? (3) What will I adjust for the next lesson?"] });
 
   return { title, family: fam, familyLabel: F.label, model: model?.id || "custom", duration, sections: S };
 }
 
 /* Blocks for the .docx writer. */
 export function planToBlocks(plan) {
-  const b = [{ h: 1, text: plan.title }, { p: "Lesson plan — Caribbean LearningOS. Edit freely.", italic: true }];
+  const b = [{ h: 1, text: plan.title }];
   for (const s of plan.sections) {
     b.push({ h: 2, text: s.h });
-    s.items.forEach(t => b.push({ bullet: t }));
-    if (s.note) b.push({ p: s.note, bold: true });
+    if (s.rows) b.push({ table: { rows: s.rows, widths: [2400, 7680] } });
+    if (s.lead) b.push({ p: s.lead });
+    if (s.table) b.push({ table: s.table });
+    (s.items || []).forEach(t => b.push({ bullet: t }));
+    if (s.note) b.push({ p: s.note, bold: !s.items || s.h.startsWith("2.") ? false : true });
     (s.after || []).forEach(t => b.push({ bullet: t }));
   }
   return b;

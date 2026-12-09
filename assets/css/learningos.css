@@ -267,6 +267,11 @@ html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
 .lp-plan h3 { color: var(--navy); margin-top: 1.2rem; border-bottom: 2px solid var(--sun); padding-bottom: .2rem; }
 .lp-plan [contenteditable]:hover { background: #FFF6D6; } .lp-plan [contenteditable]:focus { outline: 2px solid var(--blue); background: #fff; }
 .lp-ul li { margin: .3rem 0; }
+.lp-table { width: 100%; border-collapse: collapse; font-size: .95rem; margin: .4rem 0 .8rem; }
+.lp-table th, .lp-table td { border: 1px solid #c9cfe3; padding: .45rem .55rem; vertical-align: top; text-align: left; }
+.lp-table thead th { background: #FFE9A0; color: var(--navy); }
+.lp-table.kv th { width: 12rem; background: #FFF6D6; color: var(--navy); }
+.lp-plan .lp-b { font-weight: 700; }
 .btn.big { font-size: 1.1rem; padding: .8rem 1.4rem; }
 .lp-saved li { margin: .4rem 0; }
 @media print { .lp-form, .lp-plan .actions, .lp-plan .eyebrow, .lp-plan > .src { display: none !important; } }
