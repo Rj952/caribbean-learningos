@@ -20,7 +20,7 @@ jobs:
         run: node scripts/check-links.mjs
         continue-on-error: true
       - name: Run tests
-        run: for f in assets/js/*.js assets/js/data/*.js scripts/*.mjs; do node --check "$f"; done && node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs && node tests/lessonplans.test.mjs
+        run: for f in assets/js/*.js assets/js/data/*.js scripts/*.mjs; do node --check "$f"; done && node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs && node tests/lessonplans.test.mjs && node tests/sen.test.mjs
       - name: Commit if anything changed
         run: |
           git config user.name "LearningOS update"

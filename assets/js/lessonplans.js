@@ -7,6 +7,7 @@
  * key concepts and language, lesson sequence, activities, assessment, differentiation and UDL,
  * misconceptions, teacher notes and reflection, materials, research basis, follow-up. */
 import { bloomLevel, matchStrategies, matchMisconceptions, cite, DATA } from "./engine.js";
+import { planAdjustments } from "./sen.js";
 
 /* Turn an objective into a clause: "Learners will be able to add fractions." -> "add fractions" */
 export const clause = t => {
@@ -227,6 +228,7 @@ export function buildPlan(sel) {
     "Language: Creole is a bridge — learners may talk ideas through first, then use Standard English with sentence frames.",
 
     ...(prof.includes("multigrade") ? ["Multigrade: same topic, tiered tasks; older learners act as peer tutors."] : []),
+    ...planAdjustments(sel.sen || [], seed).map(t => "Learning support — " + t),
     ...(F.safety ? ["Safety: " + F.safety] : [])
   ] });
 

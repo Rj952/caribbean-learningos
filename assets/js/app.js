@@ -5,6 +5,7 @@ import { PROVIDERS, callAI, validateSections, lessonPrompt, sectionPrompt, asses
 import { buildDocx } from "./docx.js";
 import * as LP from "./lessonplans.js";
 import * as C from "./cloud.js";
+import * as SEN from "./sen.js";
 import STRATEGIES, { accessed as accStrat } from "./data/strategies.js";
 import MISCONCEPTIONS from "./data/misconceptions.js";
 import ATLAS from "./data/atlas.js";
@@ -45,7 +46,7 @@ const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
   ["news", "News (Education · AI)", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
-  ["#Do"], ["tools", "Teacher Tools", "Teach"], ["lessons", "Lesson Plan Builder", "Plan"], ["plan", "Plan & Teach", "Plan"],
+  ["#Do"], ["tools", "Teacher Tools", "Teach"], ["lessons", "Lesson Plan Builder", "Plan"], ["support", "Learning Support (SEN)", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
   ["intervene", "Intervention Centre", "Reassess"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
   ["#System"], ["about", "About", null], ["status", "Platform status", null], ["settings", "Settings", null]
@@ -69,7 +70,7 @@ function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 /* Six doors keep the menu short; each opens to the pages behind it. */
 const DOORS = [
   ["Plan", ["lessons", "curriculum", "atlas", "plan", "levels"]],
-  ["Teach", ["tools", "differentiate", "coach", "tvet"]],
+  ["Teach", ["support", "tools", "differentiate", "coach", "tvet"]],
   ["Assess", ["assess", "exams", "analyse", "intervene"]],
   ["Grow", ["evidence", "library", "judgement", "institutions"]],
   ["News", ["news"]],
@@ -683,6 +684,7 @@ const STATUS = [
   ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
   ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 24 hours; RSS and email subscription; nothing older than 5 days kept."],
   ["Lesson Plan Builder", "Built", "A lesson plan for every curriculum objective (6,100+), all subjects and levels including TVET: choose objectives, lesson model, length, assessment, grouping, class and resources, or write your own; edit on the page; download as Word."],
+  ["Learning Support (SEN)", "Built", "Special educational needs hub: four areas of need with signs, class adjustments and strategies; assistive technology from low- to high-tech; levels of support; exam access arrangements; getting support in Jamaica, Trinidad and Tobago, Barbados and for CXC; a families guide; a notice-and-note checklist (never a diagnosis); and an IEP builder kept on the device and downloadable as Word. SEN adjustments added to the Lesson Plan Builder. Reference-only disclaimer throughout."],
   ["Free accounts", "Built", "Free sign-up connects educators: members get the Lesson Plan Builder, full news, Scholarships & Funding and the teacher tools, with work saved across devices and lesson plans shareable with colleagues. Open areas stay free to browse without an account."],
   ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
   ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
@@ -888,17 +890,21 @@ async function loadMyShared() {
 }
 document.addEventListener("click", async e => { const b = e.target.closest("[data-act=unshareMine]"); if (!b) return; if (!confirmInline(b, "Stop sharing this plan?")) return; try { await C.deleteShared(b.dataset.id); say("Sharing stopped."); loadMyShared(); } catch (err) { say(err.message); } });
 function privacyView() {
-  return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>How we use your information</h1><p>Plain and short. Last updated 9 December 2026.</p></div></header>
+  return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>Privacy and terms of use</h1><p>Plain and short. Last updated 9 December 2026.</p></div></header>
   <section class="card prose"><h2>What we collect</h2><ul><li>When you create an account: your name, email, role, country and (if you choose) your school.</li><li>Your work, if you are signed in: lesson plans, objectives, assessments, results and interventions you create, so they follow you to any device.</li><li>Which pages members open (page name and time only), so we know what helps and what to improve.</li></ul>
   <h2>What we don't do</h2><ul><li>We don't sell or share your information with advertisers.</li><li>We don't put learners' names into anything we collect; please use initials or codes for learners in class data.</li><li>We don't track people who are not signed in.</li></ul>
   <h2>Where it is kept</h2><p>Accounts and saved work are held by our database provider, Supabase, on servers in the United States. Each person's work can be read only by that person. Shared lesson plans can be opened by anyone with the link.</p>
   <h2>Your choices</h2><ul><li>See and change your details on your account page.</li><li>Ask for a copy of your data, or for your account and everything in it to be deleted, by emailing <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a>.</li><li>You can keep using the open areas of the site without an account.</li></ul>
+  <h2>Terms of use</h2><ul><li>Caribbean LearningOS is a free reference and planning aid. Its content supports, but does not replace, the professional judgement of teachers, school leaders and qualified specialists.</li>
+  <li>Curriculum objectives, examination information, scholarships, news and special educational needs guidance are summarised from public sources and may change; always check the official ministry, examination-body or funder document before relying on them.</li>
+  <li>Nothing on this site is a diagnosis, clinical or psychological assessment, or medical, legal or financial advice.</li>
+  <li>Use of the site is at your own discretion. Caribbean LearningOS and Dr. Rohan Jowallah accept no liability for loss or harm arising from its use, to the extent the law allows.</li></ul>
   <p class="src">Caribbean LearningOS is created by Dr. Rohan Jowallah. Questions: <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a>.</p></section>`;
 }
 
 /* Sync: the workspace is pushed shortly after each change and pulled when a member signs in. */
 let syncNote = "", syncT = null, pulling = false;
-const syncable = st => { const { prefs, ...rest } = st; return rest; };
+const syncable = st => { const { prefs, ieps, ...rest } = st; return rest; }; /* IEPs never leave the device */
 S.onSave(st => { if (!C.signedIn() || pulling) return; clearTimeout(syncT); syncT = setTimeout(() => C.push(syncable(S.get())).then(() => { syncNote = "Saved to your account just now."; const e = $("#syncState"); if (e) e.textContent = syncNote; }).catch(() => { syncNote = "Couldn't reach your account; your work is safe on this device and will sync later."; }), 1500); });
 async function syncDown() {
   if (!C.signedIn()) return;
@@ -933,6 +939,100 @@ document.addEventListener("click", async e => {
       try { await navigator.clipboard.writeText(url); say("Link copied. Send it to your colleague: they can open, edit and download the plan."); } catch { say("Copy this link and send it to your colleague: " + url); } }
     catch (err) { say("Couldn't share: " + err.message); }
   }
+});
+
+/* ----- Learning Support (special educational needs): hub, assistive technology, checklist, IEP builder ----- */
+let senTab = "areas", senTicks = {}, iep = null;
+const senDisclaimer = () => `<aside class="sen-disclaimer" role="note"><strong>Reference only.</strong> ${esc(SEN.DISCLAIMER.replace(/^Reference only\.\s*/, ""))}</aside>`;
+const SEN_TABS = [["areas", "Areas of need"], ["at", "Assistive technology"], ["tiers", "Levels of support"], ["exams", "Exam arrangements"], ["pathways", "Getting support"], ["families", "For families"], ["checklist", "Notice and note"], ["iep", "IEP builder"]];
+function supportView(param) {
+  if (param && SEN_TABS.some(t => t[0] === param)) senTab = param;
+  const tabs = `<nav class="news-switch sen-tabs" aria-label="Learning Support sections">${SEN_TABS.map(([k, l]) => `<a href="#/support/${k}" ${senTab === k ? 'aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
+  const head = `<header class="page-head sen-head"><div><p class="eyebrow">Learning Support · special educational needs and inclusion</p><h1>Every learner belongs</h1>
+    <p>Practical help for teachers and families: what to look for, what to try in class, assistive technology, how to get support in Jamaica, Trinidad and Tobago and Barbados, and an Individual Education Plan you can download.</p></div></header>`;
+  let body = "";
+  if (senTab === "areas") body = `<p class="lede">We group needs by what you see in the classroom, not by diagnosis. A learner may have needs in more than one area.</p>
+    ${SEN.AREAS.map((a, i) => `<details class="acc acc-1 sen-area" ${i === 0 ? "open" : ""}><summary><h2>${esc(a.name)}</h2></summary>
+      <div class="three"><section><h3>You may notice</h3><ul>${a.signs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+      <section><h3>Try in class</h3><ul>${a.adjust.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+      <section><h3>Teaching strategies</h3><ul>${a.strategies.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section></div></details>`).join("")}
+    <p class="src">Add these adjustments to any lesson in the <a href="#/lessons">Lesson Plan Builder</a> (step 2, "Learners who need support").</p>`;
+  if (senTab === "at") body = `<p class="lede">Assistive technology is any tool that removes a barrier to learning, from a picture card to a screen reader. Start with what's free and already on the device.</p>
+    <ul class="sen-tips">${SEN.AT_TIPS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+    ${SEN.AT.map(a => `<details class="acc acc-1" open><summary><h2>${esc(a.name)}</h2></summary><div class="two"><section><h3>No-cost and low-tech</h3><ul>${a.low.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section><section><h3>Digital and high-tech</h3><ul>${a.high.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section></div></details>`).join("")}
+    <p class="src">Product names are examples, not endorsements. Check privacy settings and costs before using any app with learners.</p>`;
+  if (senTab === "tiers") body = `<p class="lede">Most learners' needs are met through good teaching for everyone. Support increases step by step, with notes kept at each step.</p>
+    <div class="three">${SEN.TIERS.map(([t, d], i) => `<section class="card tier tier-${i + 1}"><h2>${esc(t)}</h2><p>${esc(d)}</p></section>`).join("")}</div>
+    <p>Use the <a href="#/intervene">Intervention Centre</a> to plan and track Tier 2 groups, and the <a href="#/support/iep">IEP builder</a> for Tier 3.</p>`;
+  if (senTab === "exams") body = `<p class="lede">Access arrangements let learners show what they know without the barrier getting in the way. They must be applied for, and approved, before the examination.</p>
+    <section class="card"><h2>Common arrangements</h2><ul class="cols">${SEN.ACCESS.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+    <section class="card"><h2>Tips</h2><ul><li>Use the same arrangements in class tests throughout the year so they become the learner's normal way of working.</li><li>Start early: applications need supporting reports and have deadlines.</li><li>For CXC, schools apply through the Local Registrar; in Trinidad and Tobago, local examinations use the Ministry's Special Concessions process. See <a href="#/support/pathways">Getting support</a> for links.</li></ul></section>`;
+  if (senTab === "pathways") body = SEN.COUNTRIES.map(c => `<details class="acc acc-1" ${c.code === "JM" ? "open" : ""}><summary><h2>${esc(c.name)}</h2></summary>
+      <p><strong>Who helps:</strong> ${esc(c.who)}</p><ol>${c.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+      <p><strong>Official sources:</strong></p><ul>${c.links.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a></li>`).join("")}</ul></details>`).join("") + `<p class="src">Procedures change. Always confirm the current process with your Ministry of Education, Regional Education Office or examination body.</p>`;
+  if (senTab === "families") body = `<p class="lede">A plain guide for parents and guardians.</p><div class="two">${SEN.FAMILY.map(([t, d]) => `<section class="card"><h2>${esc(t)}</h2><p>${esc(d)}</p></section>`).join("")}</div>`;
+  if (senTab === "checklist") body = MEMBERS_GATE("support") || senChecklist();
+  if (senTab === "iep") body = MEMBERS_GATE("support") || iepView();
+  return head + tabs + `<div class="sen-body">${body}</div>` + senDisclaimer();
+}
+const MEMBERS_GATE = next => (C.enabled() && !C.signedIn()) ? `<section class="card gate-mini"><h2>Free account needed</h2><p>The checklist and the IEP builder are free for members. They stay on your device: nothing about a learner is sent to us.</p><div class="actions"><a class="btn primary" href="#/account?next=${esc(next)}&mode=up">Create a free account</a><a class="btn" href="#/account?next=${esc(next)}">Sign in</a></div></section>` : "";
+function senChecklist() {
+  const r = SEN.checklistSummary(senTicks);
+  return `<p class="lede">Tick what you have noticed over several weeks. This is <strong>not a diagnosis</strong>: it helps you decide what to try and when to talk with the family about a referral. Nothing you tick leaves this page.</p>
+    <form id="senCheck" class="sen-check">${SEN.AREAS.map(a => `<fieldset class="lp-checks"><legend>${esc(a.name)}</legend>${a.signs.map((s, i) => `<label class="check"><input type="checkbox" name="${a.id}-${i}" ${senTicks[`${a.id}-${i}`] ? "checked" : ""}> ${esc(s)}</label>`).join("")}</fieldset>`).join("")}</form>
+    <section class="card sen-result" aria-live="polite"><h2>What to do next</h2><p>${esc(r.advice)}</p>
+      ${[...r.strong, ...r.some].map(x => `<h3>${esc(x.area.name)} (${x.n} of ${x.area.signs.length})</h3><ul>${x.area.adjust.slice(0, 3).map(t => `<li>${esc(t)}</li>`).join("")}</ul>`).join("")}
+      <div class="actions"><button type="button" class="btn" data-act="senReset">Clear</button>${r.strong.length || r.some.length ? `<a class="btn primary" href="#/support/iep" data-act="senToIep">Start an IEP with these areas</a>` : ""}</div></section>`;
+}
+const blankIep = () => ({ id: E.uid("iep"), code: "", grade: "", term: "", author: "", start: new Date().toISOString().slice(0, 10), review: "", areas: [], strengths: "", current: "", goals: [{}, {}, {}], adjust: [], access: [], support: "", family: "", updated: "" });
+function iepView() {
+  const list = S.get().ieps || [];
+  if (!iep) iep = blankIep();
+  const opts = SEN.AREAS.filter(a => iep.areas.includes(a.id)).flatMap(a => a.adjust);
+  return `<p class="lede">Build an Individual Education Plan, download it as a Word document, and keep editing it. <strong>Use a learner code (e.g. "G4-07"), not the learner's name.</strong> IEPs are saved only on this device and are never sent to your account or to us.</p>
+    <form id="iepForm" class="card iep-form">
+      <div class="filters"><label>Learner code<input name="code" value="${esc(iep.code)}" placeholder="e.g. G4-07" required></label><label>Grade / class<input name="grade" value="${esc(iep.grade)}"></label><label>School year / term<input name="term" value="${esc(iep.term)}" placeholder="2026–27, Term 2"></label><label>Plan written by<input name="author" value="${esc(iep.author)}"></label><label>Start<input name="start" type="date" value="${esc(iep.start)}"></label><label>Review<input name="review" type="date" value="${esc(iep.review)}"></label></div>
+      <fieldset class="lp-checks"><legend>Areas of need</legend>${SEN.AREAS.map(a => `<label class="check"><input type="checkbox" name="areas" value="${a.id}" ${iep.areas.includes(a.id) ? "checked" : ""} data-iep="area"> ${esc(a.name)}</label>`).join("")}</fieldset>
+      <label class="grow">Strengths and interests (start here)<textarea name="strengths" rows="2">${esc(iep.strengths)}</textarea></label>
+      <label class="grow">What the learner can do now<textarea name="current" rows="2" placeholder="e.g. Reads 20 words per minute at Grade 2 level; adds within 20 using counters">${esc(iep.current)}</textarea></label>
+      <h3>Goals (up to 3)</h3>${iep.goals.map((g, i) => `<div class="filters iep-goal"><label class="grow">Goal ${i + 1}<input name="goal${i}" value="${esc(g.goal || "")}" placeholder="e.g. Read a Grade 3 passage at 50 words per minute"></label><label>Starting point<input name="base${i}" value="${esc(g.base || "")}"></label><label>Target<input name="target${i}" value="${esc(g.target || "")}"></label><label>By when<input name="when${i}" value="${esc(g.when || "")}"></label><label>How checked<input name="check${i}" value="${esc(g.check || "")}" placeholder="e.g. 1-minute reading every 2 weeks"></label></div>`).join("")}
+      <fieldset class="lp-checks"><legend>Adjustments ${opts.length ? "" : "(choose areas of need above to see suggestions)"}</legend>${opts.map(x => `<label class="check"><input type="checkbox" name="adjust" value="${esc(x)}" ${iep.adjust.includes(x) ? "checked" : ""}> ${esc(x)}</label>`).join("")}<label class="grow">Other adjustments<input name="adjustOwn" value="${esc(iep.adjustOwn || "")}" placeholder="Separate with commas"></label></fieldset>
+      <fieldset class="lp-checks"><legend>Access arrangements for tests</legend>${SEN.ACCESS.map(x => `<label class="check"><input type="checkbox" name="access" value="${esc(x)}" ${iep.access.includes(x) ? "checked" : ""}> ${esc(x)}</label>`).join("")}</fieldset>
+      <label class="grow">Support: who, what and how often<textarea name="support" rows="2" placeholder="e.g. Small-group reading with the special education assistant, 20 minutes, 4 times a week">${esc(iep.support)}</textarea></label>
+      <label class="grow">Family voice and learner voice<textarea name="family" rows="2">${esc(iep.family)}</textarea></label>
+      <div class="actions"><button type="button" class="btn primary" data-act="iepSave">Save on this device</button><button type="button" class="btn" data-act="iepDocx">Download as Word</button><button type="button" class="btn ghost" data-act="iepNew">New IEP</button></div>
+    </form>
+    ${list.length ? `<section class="card"><h2>IEPs on this device (${list.length})</h2><ul class="lp-saved">${list.map(x => `<li><strong>${esc(x.code || "No code")}</strong> ${esc(x.grade || "")} <span class="src">review ${esc(x.review || "not set")}</span> <button class="btn small" data-act="iepOpen" data-id="${esc(x.id)}">Open</button> <button class="btn small ghost danger" data-act="iepDel" data-id="${esc(x.id)}">Delete</button></li>`).join("")}</ul></section>` : ""}`;
+}
+function readIep() {
+  const f = $("#iepForm"); if (!f) return;
+  const d = new FormData(f);
+  Object.assign(iep, { code: (d.get("code") || "").trim(), grade: d.get("grade") || "", term: d.get("term") || "", author: d.get("author") || "", start: d.get("start") || "", review: d.get("review") || "",
+    areas: d.getAll("areas"), strengths: d.get("strengths") || "", current: d.get("current") || "", support: d.get("support") || "", family: d.get("family") || "", adjustOwn: d.get("adjustOwn") || "",
+    access: d.getAll("access"), goals: [0, 1, 2].map(i => ({ goal: d.get("goal" + i) || "", base: d.get("base" + i) || "", target: d.get("target" + i) || "", when: d.get("when" + i) || "", check: d.get("check" + i) || "" })) });
+  iep.adjust = [...d.getAll("adjust"), ...String(iep.adjustOwn).split(",").map(x => x.trim()).filter(Boolean)];
+}
+document.addEventListener("change", e => {
+  if (e.target.closest?.("#senCheck")) { senTicks[e.target.name] = e.target.checked; const y = scrollY; route(); scrollTo(0, y); }
+  if (e.target.dataset?.iep === "area") { readIep(); const y = scrollY; route(); scrollTo(0, y); }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act^=sen],[data-act^=iep]"); if (!b) return;
+  const a = b.dataset.act, id = b.dataset.id;
+  if (a === "senReset") { senTicks = {}; route(); }
+  if (a === "senToIep") { const r = SEN.checklistSummary(senTicks); iep = blankIep(); iep.areas = [...r.strong, ...r.some].map(x => x.area.id); }
+  if (a === "iepNew") { iep = blankIep(); route(); }
+  if (a === "iepSave" || a === "iepDocx") {
+    readIep();
+    if (!iep.code) { say("Please add a learner code first (not the learner's name)."); return; }
+    iep.updated = new Date().toISOString();
+    S.update(st => { st.ieps = [iep, ...(st.ieps || []).filter(x => x.id !== iep.id)]; });
+    if (a === "iepDocx") { download(`IEP-${slug(iep.code)}.docx`, buildDocx(SEN.iepBlocks(iep))); say("IEP downloaded. It opens in Word or Google Docs."); }
+    else say("Saved on this device only.");
+    const y = scrollY; route(); scrollTo(0, y);
+  }
+  if (a === "iepOpen") { const x = (S.get().ieps || []).find(i => i.id === id); if (x) { iep = JSON.parse(JSON.stringify(x)); route(); } }
+  if (a === "iepDel") { if (!confirmInline(b, "Delete this IEP from this device?")) return; S.update(st => { st.ieps = (st.ieps || []).filter(i => i.id !== id); }); if (iep?.id === id) iep = null; route(); say("Deleted."); }
 });
 
 /* ----- Admin: members, activity and shared plans (only for accounts listed as admins) ----- */
@@ -1073,7 +1173,7 @@ function lpSelection() {
   return { country, level: lp.level === "__own" ? lp.o.levelOwn : lp.level, subject: lp.subject === "__own" ? lp.o.subjectOwn : lp.subject.replace(/\s*\(.*\)$/, ""), grade: lp.grade === "__own" ? lp.o.gradeOwn : lp.grade,
     topic: (lp.o.topic || "").trim(), title: (lp.o.title || "").trim(), objectives: [...picked, ...own], model: lpVal("model"), duration: lp.o.duration === "__own" ? lp.o.durationOwn : (lp.o.duration || ""),
     profiles: lpList("profiles"), resources: lpList("resources"), assessment: lpVal("assessment"), grouping: lpVal("grouping"), context: lpVal("context"), cross: lpVal("cross"),
-    learners: lp.o.learners || "", prior: lp.o.prior || "", notes: lp.o.notes || "", teacher: lp.o.teacher || "", school: lp.o.school || "", seed: lp.seed || 0 };
+    sen: lp.o.sen || [], learners: lp.o.learners || "", prior: lp.o.prior || "", notes: lp.o.notes || "", teacher: lp.o.teacher || "", school: lp.o.school || "", seed: lp.seed || 0 };
 }
 function lpBlocksHTML(blocks) {
   const cell = (t, tag = "td") => `<${tag} contenteditable="true">${esc(t)}</${tag}>`;
@@ -1104,7 +1204,7 @@ function lpBlocksFromDom() {
     const t = n.textContent.trim(); if (!t) return;
     b.push(n.tagName === "H3" ? { h: 2, text: t } : n.tagName === "LI" ? { bullet: t } : { p: t, bold: n.classList.contains("lp-b") });
   });
-  b.push({ p: "Prepared with Caribbean LearningOS · Universal Lesson Planning framework by Dr Rohan Jowallah.", italic: true });
+  b.push({ p: "Prepared with Caribbean LearningOS · Universal Lesson Planning framework by Dr Rohan Jowallah. For reference only: check objectives against the official curriculum and adapt to your learners; the teacher remains responsible for the lesson.", italic: true });
   return b;
 }
 function lpBody() {
@@ -1141,6 +1241,7 @@ function lpBody() {
       </div>
       ${lpChecks("profiles", "My class", LP.CLASS_PROFILES)}
       ${lpChecks("resources", "Resources I have", LP.RESOURCE_SETTINGS)}
+      <fieldset class="lp-checks"><legend>Learners who need support <a href="#/support" class="hint">What these mean</a></legend>${SEN.AREAS.map(a => `<label class="check"><input type="checkbox" name="sen" value="${a.id}" data-lp="chk" ${(lp.o.sen || []).includes(a.id) ? "checked" : ""}> ${esc(a.name)}</label>`).join("")}</fieldset>
       <div class="filters"><label class="grow">What learners already know (optional)<input name="prior" data-lp="txt" value="${esc(lp.o.prior || "")}"></label><label class="grow">Notes for this lesson (optional)<input name="notes" data-lp="txt" value="${esc(lp.o.notes || "")}"></label></div>
       <div class="filters"><label>Number of learners<input name="learners" data-lp="txt" type="number" min="1" max="200" value="${esc(lp.o.learners || "")}" placeholder="e.g. 32"></label><label>Teacher name (optional)<input name="teacher" data-lp="txt" value="${esc(lp.o.teacher || "")}"></label><label>School (optional)<input name="school" data-lp="txt" value="${esc(lp.o.school || "")}"></label></div>
       <div class="actions"><button type="button" class="btn primary big" data-act="lpBuild">Build my lesson plan</button>${lp.plan ? `<span class="hint">Building again replaces edits on the draft below.</span>` : ""}</div>
@@ -1519,7 +1620,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { support: supportView, admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";

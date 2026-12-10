@@ -316,6 +316,19 @@ label .hint { display: block; margin: 0; }
 .bars b { display: block; width: var(--w); background: var(--sun); color: var(--navy); padding: .15rem .4rem; border-radius: 6px; min-width: 2rem; }
 .admin-table td, .admin-table th { white-space: nowrap; } .admin-tabs { margin-top: .5rem; }
 
+.sen-head { border-bottom-color: var(--teal); }
+.sen-tabs a { font-size: .95rem; }
+.sen-area summary h2, .acc summary h2 { display: inline; }
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+.sen-disclaimer { margin: 1.5rem 0 .5rem; padding: 1rem 1.2rem; border: 2px dashed var(--navy); border-radius: 12px; background: #fff; font-size: .92rem; line-height: 1.5; }
+.sen-tips li { margin: .35rem 0; }
+.tier { border-top: 8px solid var(--sun); } .tier-2 { border-top-color: var(--blue); } .tier-3 { border-top-color: var(--teal); }
+ul.cols { columns: 2 14rem; }
+.iep-form { display: flex; flex-direction: column; gap: .8rem; } .iep-form label { display: flex; flex-direction: column; gap: .25rem; font-weight: 700; } .iep-form label.check { flex-direction: row; font-weight: 400; }
+.iep-goal { border-left: 4px solid var(--sun); padding-left: .6rem; }
+.sen-result { border-left: 8px solid var(--teal); }
+.foot-note { font-size: .82rem; opacity: .9; margin-top: .3rem; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

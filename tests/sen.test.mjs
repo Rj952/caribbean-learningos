@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import * as SEN from "../assets/js/sen.js";
+let pass = 0, fail = 0; const t = (n, f) => { try { f(); pass++; } catch (e) { fail++; console.log("FAIL", n, e.message); } };
+t("four need areas, each with signs, adjustments and strategies", () => { assert.equal(SEN.AREAS.length, 4); SEN.AREAS.forEach(a => assert.ok(a.signs.length >= 4 && a.adjust.length >= 4 && a.strategies.length >= 4)); });
+t("assistive technology covers every area with low and high tech", () => { assert.equal(SEN.AT.length, 4); SEN.AT.forEach(a => assert.ok(a.low.length && a.high.length)); });
+t("checklist never diagnoses", () => { const r = SEN.checklistSummary({ "cog-0": 1, "cog-1": 1, "cog-2": 1 }); assert.equal(r.strong.length, 1); assert.ok(!/diagnos(is|ed) (with|of)/i.test(r.advice)); assert.ok(/referral/i.test(r.advice)); });
+t("plan adjustments only for chosen areas", () => { assert.equal(SEN.planAdjustments(["sens"]).length, 1); assert.equal(SEN.planAdjustments([]).length, 0); });
+t("IEP blocks carry code, goals table and disclaimer", () => { const b = SEN.iepBlocks({ code: "G4-07", areas: ["cog"], goals: [{ goal: "Read 50 wpm" }], adjust: ["x"] }); assert.ok(b[0].text.includes("G4-07")); assert.ok(b.some(x => x.table?.head?.[0] === "Goal")); assert.ok(b.at(-1).p.includes("Reference only")); });
+t("every country pathway links to an official source", () => SEN.COUNTRIES.forEach(c => assert.ok(c.links.length && c.links.every(([, u]) => u.startsWith("https://")))));
+console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
