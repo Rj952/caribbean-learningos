@@ -6,6 +6,7 @@ import { buildDocx } from "./docx.js";
 import * as LP from "./lessonplans.js";
 import * as C from "./cloud.js";
 import * as SEN from "./sen.js";
+import * as LV from "./learnview.js";
 import STRATEGIES, { accessed as accStrat } from "./data/strategies.js";
 import MISCONCEPTIONS from "./data/misconceptions.js";
 import ATLAS from "./data/atlas.js";
@@ -46,6 +47,7 @@ const NAV = [
   ["#Start"], ["home", "Home", null], ["levels", "Levels of education", null], ["tvet", "TVET Hub", "Teach"], ["exams", "Exams Hub", "Assess"],
   ["news", "News (Education · AI)", "Improve"], ["institutions", "Caribbean Institutions", "Improve"], ["opportunities", "Scholarships & Funding", "Improve"],
   ["#Know"], ["atlas", "Curriculum Atlas", "Plan"], ["curriculum", "Curriculum Explorer", "Plan"], ["evidence", "Evidence Hub", "Improve"], ["library", "Caribbean Library", "Improve"],
+  ["#Learn"], ["learn", "Learner Studio", "Teach"], ["family", "Family view", "Reflect"],
   ["#Do"], ["tools", "Teacher Tools", "Teach"], ["lessons", "Lesson Plan Builder", "Plan"], ["support", "Learning Support (SEN)", "Teach"], ["plan", "Plan & Teach", "Plan"],
   ["differentiate", "Differentiate", "Teach"], ["assess", "Assessment Centre", "Assess"], ["analyse", "Analyse", "Analyse"],
   ["intervene", "Intervention Centre", "Reassess"], ["coach", "Learning Coach", "Teach"], ["judgement", "JudgementLab", "Reflect"],
@@ -69,6 +71,7 @@ function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 
 /* Six doors keep the menu short; each opens to the pages behind it. */
 const DOORS = [
+  ["Learn", ["learn", "family"]],
   ["Plan", ["lessons", "curriculum", "atlas", "plan", "levels"]],
   ["Teach", ["support", "tools", "differentiate", "coach", "tvet"]],
   ["Assess", ["assess", "exams", "analyse", "intervene"]],
@@ -78,7 +81,7 @@ const DOORS = [
 ];
 const navLabel = r => (NAV.find(n => n[0] === r) || [])[1] || r;
 function renderChrome(route) {
-  const cur = route === "ai-news" ? "news" : route;
+  const cur = route === "ai-news" ? "news" : ["unit", "diagnostic", "term"].includes(route) ? "learn" : route;
   const link = (r, label) => `<a href="#/${r}" ${r === cur ? 'aria-current="page"' : ""}>${esc(label)}</a>`;
   $("#nav").innerHTML = link("home", "Home") + DOORS.map(([door, rs]) => rs.length === 1
     ? `<a class="door-link" href="#/${rs[0]}" ${rs[0] === cur ? 'aria-current="page"' : ""}>${esc(door)}<span>${esc({ news: "Education and AI news", opportunities: "Scholarships and funding" }[rs[0]] || navLabel(rs[0]))}</span></a>`
@@ -134,60 +137,98 @@ const slug = s => String(s || "file").replace(/[^\w\- ]+/g, "").trim().replace(/
 
 function home() {
   const st = S.get(), p = st.profile;
-  const verified = st.objectives.filter(o => o.status === "verified").length + PACK.length;
+  const cat = LV.catalogue(), tracks = Object.values(cat);
+  const units = tracks.reduce((n, t) => n + t.units, 0), subjects = tracks.reduce((n, t) => n + t.subjects.length, 0);
   const pending = st.interventions.filter(i => i.status === "awaiting approval").length;
+  const hasWork = st.lessons.length || st.assessments.length || st.interventions.length || C.signedIn();
+  const k = n => Number(n).toLocaleString();
+  const ico = d => `<svg class="f-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+  const I = {
+    plan: "M5 3h11l3 3v15H5z M8 9h8 M8 13h8 M8 17h5", test: "M4 4h16v16H4z M7 9l2 2 4-4 M7 16h10", heart: "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z",
+    tool: "M14 6l4 4-9 9H5v-4z M13 7l4 4", map: "M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14", news: "M4 5h13v14H6a2 2 0 0 1-2-2z M17 9h3v8a2 2 0 0 1-2 2 M7 9h7 M7 13h7",
+    exam: "M12 3l9 5-9 5-9-5z M6 10v5c3 2 9 2 12 0v-5", spark: "M12 2v5 M12 17v5 M2 12h5 M17 12h5 M5 5l3 3 M16 16l3 3 M19 5l-3 3 M8 16l-3 3"
+  };
+  const features = [
+    ["#/learn", I.spark, "Learner Studio", `${k(units)} study units with steps, Caribbean examples, practice and instant feedback.`],
+    ["#/lessons", I.plan, "Lesson Plan Builder", "A ready, editable plan for any of the 6,100+ objectives. Download as Word."],
+    ["#/assess", I.test, "Assess and analyse", "Diagnostic questions linked to misconceptions, rubrics and item analysis."],
+    ["#/support", I.heart, "Learning Support (SEN)", "Need areas, assistive technology, adjustments and a private IEP builder."],
+    ["#/exams", I.exam, "Exams Hub", `${(EXAMS.exams || []).length} exams explained, from PEP and SEA to CSEC, CAPE and CVQ.`],
+    ["#/tvet", I.tool, "TVET Hub", `${(TVET.qualifications || []).length} qualifications and competency-based assessment tools.`],
+    ["#/institutions", I.map, "Institutions map", "Caribbean colleges and universities, rankings and news on a live map."],
+    ["#/news", I.news, "Daily briefing", "Education news, AI and education, scholarships and funding: refreshed every 24 hours."]
+  ];
   return `
-  <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow">Teacher workspace</p>
-      <h1>${p.name ? "Good to see you, " + esc(p.name) + "." : "One Caribbean. Every classroom. Every learner."}</h1>
-      <p class="lede">Plan from your curriculum, teach with differentiation, assess, find gaps, and decide what happens next. Suggestions are drafts. You make the calls.</p>
-      <div class="actions">
-        <a class="btn primary" href="#/plan/new">Plan a lesson</a>
-        <a class="btn" href="#/assess/new">Build an assessment</a>
-        <a class="btn ghost" href="#/curriculum">Open curriculum</a>
-      </div>
+  <section class="front">
+    <div class="front-text">
+      <p class="eyebrow">${p.name ? "Welcome back, " + esc(p.name) : "Free for Caribbean learners, teachers and families"}</p>
+      <h1>One Caribbean.<br>Every classroom.<br><span class="hl">Every learner.</span></h1>
+      <p class="lede">The curriculum-aware learning platform built from the region's own curricula. Learners study from Grade 1 to CSEC, CAPE and CVQ. Teachers plan, assess and intervene. Families see real progress.</p>
+      <div class="actions"><a class="btn primary big" href="#/learn">Start learning</a><a class="btn big" href="#/lessons">I'm a teacher</a><a class="btn ghost big" href="#/family">For families</a></div>
+      <ul class="trust"><li>Free, no card</li><li>Works offline</li><li>Learner data stays on your device</li><li>Every unit cites its source</li></ul>
     </div>
-    <div class="hero-wave" aria-hidden="true"></div>
+    <div class="front-art" aria-hidden="true">${frontArt()}</div>
   </section>
 
-  <section class="tiles" aria-label="Your work">
-    ${tile("Curriculum objectives", st.objectives.length + PACK.length, `${PACK.length} from official documents`, "#/curriculum")}
+  <section class="numbers" aria-label="LearningOS in numbers">
+    ${[[k(units), "study units for learners"], [k(PACK.length), "objectives from official documents"], [k(subjects), "subjects across 10 tracks"], [String((EXAMS.exams || []).length), "exams explained"], [String((TVET.qualifications || []).length), "TVET qualifications"], [String(MISCONCEPTIONS.length), "researched misconceptions"]].map(([n, l]) => `<div><span class="n">${n}</span><span>${l}</span></div>`).join("")}
+  </section>
+  <p class="numbers-note">Live counts from the platform itself, not marketing estimates.</p>
+
+  <section class="audiences" aria-label="Who it is for">
+    ${[["aud-learn", "Learners", "Study smarter, one unit at a time.", ["Placement check in every subject", "Instant feedback, even offline", "Five levels from Starting to Mastering"], "#/learn", "Open the Learner Studio"],
+      ["aud-teach", "Teachers", "Plan, teach, assess and act early.", ["Lesson plans for 6,100+ objectives", "Assessments that reveal misconceptions", "Intervention with your approval"], "#/lessons", "Open the teacher workspace"],
+      ["aud-fam", "Families", "See the learning, not just the grade.", ["Strengths and the next focus", "Printable weekly report", "Confirm each new level together"], "#/family", "Open the Family view"],
+      ["aud-lead", "Leaders and TVET", "Know the system, build the skills.", ["Curriculum Atlas for 14 jurisdictions", "TVET qualifications and CBET records", "Exams, data and funding in one place"], "#/atlas", "Explore the Atlas"]]
+      .map(([c, h, sub, pts, href, cta]) => `<a class="aud ${c}" href="${href}"><h2>${h}</h2><p class="aud-sub">${sub}</p><ul>${pts.map(x => `<li>${x}</li>`).join("")}</ul><span class="aud-cta">${cta} →</span></a>`).join("")}
+  </section>
+
+  <section class="journey" aria-labelledby="jh"><div class="journey-head"><p class="eyebrow">How learners progress</p><h2 id="jh">From first check to full mastery</h2><p>A clear route through every subject, built on retrieval practice, feedback and mastery: three of the best-evidenced ideas in the learning sciences.</p></div>
+    <ol class="journey-steps">${[["Find your level", "A five-minute placement check in any subject suggests the module to start with."], ["Learn in small units", "Each unit is one official objective: the big idea, how to learn it, a Caribbean example, then practice."], ["Practise with feedback", "Check every answer against a clear rubric in seconds. Add AI feedback when a teacher allows it."], ["Move up by mastery", "Five levels, Starting to Mastering. A parent or teacher confirms each step up."], ["Make it stick", "A 13-week term plan brings every unit back at about 3 and 10 weeks."]].map(([h, t], i) => `<li><span class="j-n">${i + 1}</span><h3>${h}</h3><p>${t}</p></li>`).join("")}</ol></section>
+
+  <section class="coverage" aria-labelledby="ch"><h2 id="ch" class="sec-title">What you can study</h2>
+    <div class="cov-grid">${tracks.map(t => `<a class="cov" href="#/learn/${esc(t.id)}"><span class="cov-h"><strong>${esc(t.name)}</strong><span>${t.subjects.length} subjects · ${k(t.units)} units</span></span><span class="cov-chips">${t.subjects.slice(0, 8).map(s => `<span>${esc(s.name.replace(/\s*\(.*\)$/, ""))}</span>`).join("")}${t.subjects.length > 8 ? `<span class="more">+${t.subjects.length - 8} more</span>` : ""}</span></a>`).join("")}</div></section>
+
+  <section class="features" aria-labelledby="fh"><h2 id="fh" class="sec-title">Everything inside LearningOS</h2>
+    <div class="feat-grid">${features.map(([h, d, t, x]) => `<a class="feat" href="${h}">${ico(d)}<strong>${t}</strong><span>${x}</span></a>`).join("")}</div></section>
+
+  <section class="founder" aria-labelledby="fdh"><div class="founder-text"><p class="eyebrow">Built by an educator</p><h2 id="fdh">Dr. Rohan Jowallah</h2>
+    <p>Caribbean LearningOS was conceptualised by Dr. Rohan Jowallah, an educator, scholar and advocate for inclusive, human-centred AI in education. His work runs from the word to the algorithm: critical literacy and Freirean pedagogy, applied to how the Caribbean uses technology on its own terms.</p>
+    <ul class="creds"><li><strong>Ed.D.</strong> Language and Literacy in Education, University of Sheffield</li><li><strong>FHEA</strong> Fellow of the Higher Education Academy</li><li><strong>30+ years</strong> teaching in Jamaica, England and the United States</li><li><strong>2025 USDLA</strong> Outstanding Leadership Award (Gold)</li><li><strong>50+</strong> invited keynotes and presentations</li></ul>
+    <a class="btn sun" href="#/about">Read more</a></div>
+    <blockquote class="principle-q"><p>LearningOS does not replace teachers, automate judgement or reduce learners to numbers. It strengthens the capacity of educators and learners to think, understand, create, evaluate, reflect and decide.</p><footer>Founding principle</footer></blockquote></section>
+
+  <section class="promises" aria-labelledby="ph"><h2 id="ph" class="sec-title">Our promises</h2>
+    <div class="prom-grid">${[["Sources, always", "Every unit links to the official document and page it comes from. We never invent objectives or exam claims."], ["No invented results", "We show real counts, not made-up pass rates. Your progress belongs to you."], ["Private by design", "Learner progress and IEPs stay on your device. No ads, and we never sell data."], ["Humans decide", "AI is optional and labelled. Levels, plans and interventions need a person's approval."], ["Built for real conditions", "Low bandwidth, shared phones, hurricane closures: it works offline after the first visit."], ["Caribbean first", "Our curricula, our examples, our languages, from early childhood to TVET."]].map(([h, t]) => `<div class="prom"><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></section>
+
+  <section class="free-band"><div><p class="eyebrow">Price</p><h2>Free. No card. No countdown.</h2><p>Learners and families use the Learner Studio without an account. Teachers create a free account to save work across devices.</p></div>
+    <div class="actions"><a class="btn sun big" href="#/learn">Start learning</a><a class="btn big" href="#/account?mode=up">Create a teacher account</a></div></section>
+
+  ${hasWork ? `<h2 class="sec-title">Your workspace on this device</h2><section class="tiles" aria-label="Your work">
     ${tile("Lesson plans", st.lessons.length, "saved on this device", "#/plan")}
     ${tile("Assessments", st.assessments.length, `${Object.keys(st.analyses).length} with results`, "#/assess")}
     ${tile("Interventions", st.interventions.length, pending ? `${pending} awaiting your approval` : "none awaiting approval", "#/intervene")}
-  </section>
+    ${tile("My objectives", st.objectives.length, "added or verified by you", "#/curriculum")}</section>` : ""}
 
-  <section class="research-band" aria-label="Research inside LearningOS">
-    <a href="#/atlas"><span class="n">${(ATLAS.jurisdictions || []).length}</span> Caribbean jurisdictions in the Curriculum Atlas</a>
-    <a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based teaching strategies</a>
-    <a href="#/library"><span class="n">${LIBRARY.length}</span> attributed Caribbean resources</a>
-    <a href="#/about"><span class="n">${MISCONCEPTIONS.length}</span> researched misconceptions used in planning</a>
-  </section>
-
-  <section class="research-band">
-    <a href="#/news"><span class="n">48h</span> Education Briefing: Caribbean and global</a>
-    <a href="#/opportunities"><span class="n">${FUNDING.length || "◆"}</span> scholarships and funding programmes</a>
-    <a href="#/tvet"><span class="n">${(TVET.qualifications || []).length}</span> TVET qualifications</a>
-    <a href="#/exams"><span class="n">${(EXAMS.exams || []).length}</span> Caribbean exams explained</a>
-  </section>
-
-  <section class="panel two">
-    <div>
-      <h2>Where to start</h2>
-      <ol class="steps">
-        <li><strong>Find your curriculum</strong> in the <a href="#/atlas">Curriculum Atlas</a>, then add a verified objective under <a href="#/curriculum">My Objectives</a> with its source and page. The starter objectives are examples only.</li>
-        <li><strong>Plan a lesson</strong> from that objective. Edit any section, or regenerate one section without losing the rest.</li>
-        <li><strong>Create an aligned assessment</strong>, give it, then paste the scores into <em>Analyse</em>.</li>
-        <li><strong>Review the gaps</strong> the analysis finds and approve, change or reject each intervention.</li>
-      </ol>
-    </div>
-    <div class="principle">
-      <h2>Founding principle</h2>
-      <p>Caribbean LearningOS does not replace teachers, automate educational judgement or reduce learners to numbers. It strengthens the capacity of educators and learners to think, understand, create, evaluate, reflect and decide.</p>
-      <p class="sig"><a class="sig-link" href="#/about">Created by Dr. Rohan Jowallah</a></p>
-    </div>
+  <section class="faq" aria-labelledby="fqh"><h2 id="fqh" class="sec-title">Questions</h2>
+    ${[["Is it really free?", "Yes. The Learner Studio, Family view, Curriculum Explorer, Exams Hub and TVET Hub are free with no account. Teachers create a free account for the planning and assessment tools."],
+      ["Where does the content come from?", "Every study unit is an objective from a published curriculum or syllabus (Jamaica's Ministry of Education, Trinidad and Tobago's Ministry, Barbados, and CXC), shown with its source and page. Practice questions and steps are study aids built from that objective."],
+      ["Does it mark my answers?", "Check my answer gives instant feedback on how well an answer is built: key words, examples, reasoning and detail. It cannot judge whether every fact is correct, so it says so. If a teacher connects AI, learners can also get AI feedback, always labelled as a draft."],
+      ["What does a parent or teacher confirm?", "Levels rise as units become secure. Moving up a level needs a parent, guardian or teacher to look at the work and confirm it, so progress means something."],
+      ["Is my child's information safe?", "Learner progress is saved only in the browser on your device. It is not uploaded or synced, and nothing with a learner's name is sent to an AI service."],
+      ["Does it work without the internet?", "After the first visit, most of LearningOS works offline, including study units, feedback and the Family view."]]
+      .map(([q, a]) => `<details class="faq-item"><summary>${q}</summary><p>${a}</p></details>`).join("")}
   </section>`;
+}
+function frontArt() {
+  const orbit = ["CSEC", "CAPE", "CVQ", "PEP", "SEA", "TVET", "SEN", "IEP"];
+  return `<svg viewBox="0 0 420 380" class="front-svg"><defs><linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B63F0"/><stop offset="1" stop-color="#1747D1"/></linearGradient><radialGradient id="fsun"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".55" stop-color="#FFD23F"/><stop offset="1" stop-color="#F2B705"/></radialGradient><clipPath id="fclip"><rect width="420" height="380" rx="36"/></clipPath></defs>
+    <g clip-path="url(#fclip)"><rect width="420" height="380" fill="url(#fsky)"/>
+    <g class="rays">${Array.from({ length: 12 }, (_, i) => `<rect x="207" y="48" width="6" height="34" rx="3" fill="#FFE89A" opacity=".55" transform="rotate(${i * 30} 210 172)"/>`).join("")}</g>
+    <circle class="sun" cx="210" cy="172" r="74" fill="url(#fsun)"/>
+    <g class="orbit">${orbit.map((t, i) => { const a = i / orbit.length * Math.PI * 2, x = 210 + Math.cos(a) * 150, y = 172 + Math.sin(a) * 118; return `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><rect x="-30" y="-15" width="60" height="30" rx="15" fill="#0E2A7A" stroke="#FFD23F" stroke-width="2"/><text y="5" text-anchor="middle" fill="#FFD23F" font-size="13" font-weight="700" font-family="Atkinson Hyperlegible, sans-serif">${t}</text></g>`; }).join("")}</g>
+    <g class="sea"><path class="w1" d="M-40 290c35-18 70-18 105 0s70 18 105 0 70-18 105 0 70 18 105 0 70-18 105 0v120H-40z" fill="#7FE3D6"/><path class="w2" d="M-40 310c35-16 70-16 105 0s70 16 105 0 70-16 105 0 70 16 105 0 70-16 105 0v100H-40z" fill="#0E2A7A"/></g></g>
+  </svg>`;
 }
 const tile = (label, n, sub, href) => `<a class="tile" href="${href}"><span class="n">${n}</span><span class="l">${esc(label)}</span><span class="s">${esc(sub)}</span></a>`;
 
@@ -689,7 +730,7 @@ const STATUS = [
   ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
   ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
   ["Scholarships & Funding", "Partial", "Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
-  ["Student Learning", "Partial", "Learning Coach with teacher-set assistance levels 0–5 enforced in code. Not yet: student accounts, adaptive pathways, mastery tracking."],
+  ["Student Learning", "Built", "Learner Studio: CSEC, CAPE, CVQ, CCSLC, Jamaica, Trinidad and Tobago and Barbados tracks; study units from official objectives; placement check in every subject; instant rubric feedback (offline) and optional AI feedback; maths keyboard; five mastery levels confirmed by a parent or teacher; 13-week term planner with spaced look-backs; Family view and printable weekly report. Progress stays on the device. Not yet: teacher class view of learner progress."],
   ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately."],
   ["Caribbean Knowledge", "Built", "77 attributed resources sorted by kind of source; educators can add their own."],
   ["Hurricane continuity", "Built", "Offline use after first visit; printable take-home learning packs from any lesson."],
@@ -904,7 +945,7 @@ function privacyView() {
 
 /* Sync: the workspace is pushed shortly after each change and pulled when a member signs in. */
 let syncNote = "", syncT = null, pulling = false;
-const syncable = st => { const { prefs, ieps, ...rest } = st; return rest; }; /* IEPs never leave the device */
+const syncable = st => { const { prefs, ieps, learner, ...rest } = st; return rest; }; /* IEPs and learner progress never leave the device */
 S.onSave(st => { if (!C.signedIn() || pulling) return; clearTimeout(syncT); syncT = setTimeout(() => C.push(syncable(S.get())).then(() => { syncNote = "Saved to your account just now."; const e = $("#syncState"); if (e) e.textContent = syncNote; }).catch(() => { syncNote = "Couldn't reach your account; your work is safe on this device and will sync later."; }), 1500); });
 async function syncDown() {
   if (!C.signedIn()) return;
@@ -1620,7 +1661,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { support: supportView, admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { learn: LV.learnView, unit: LV.unitView, diagnostic: LV.diagnosticView, term: LV.termView, family: LV.familyView, support: supportView, admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";
@@ -1953,3 +1994,10 @@ if (C.signedIn()) syncDown();
 route();
 loadLive().then(() => { if (live.videos && Object.values(live.videos).some(c => c && ytId(c.youtube))) route(); else fixLinks(); });
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+/* ---------- Learner Studio wiring ---------- */
+LV.initLearn({ route, say, download });
+document.addEventListener("submit", e => { if (LV.handleLearnSubmit(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+document.addEventListener("change", e => { LV.handleLearnChange(e); });
+document.addEventListener("input", e => { LV.handleLearnInput(e); });
+document.addEventListener("click", e => { LV.handleLearnClick(e); });
