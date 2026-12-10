@@ -226,8 +226,8 @@ function frontArt() {
     <g clip-path="url(#fclip)"><rect width="420" height="380" fill="url(#fsky)"/>
     <g class="rays">${Array.from({ length: 12 }, (_, i) => `<rect x="207" y="48" width="6" height="34" rx="3" fill="#FFE89A" opacity=".55" transform="rotate(${i * 30} 210 172)"/>`).join("")}</g>
     <circle class="sun" cx="210" cy="172" r="74" fill="url(#fsun)"/>
-    <g class="orbit">${orbit.map((t, i) => { const a = i / orbit.length * Math.PI * 2, x = 210 + Math.cos(a) * 150, y = 172 + Math.sin(a) * 118; return `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><rect x="-30" y="-15" width="60" height="30" rx="15" fill="#0E2A7A" stroke="#FFD23F" stroke-width="2"/><text y="5" text-anchor="middle" fill="#FFD23F" font-size="13" font-weight="700" font-family="Atkinson Hyperlegible, sans-serif">${t}</text></g>`; }).join("")}</g>
-    <g class="sea"><path class="w1" d="M-40 290c35-18 70-18 105 0s70 18 105 0 70-18 105 0 70 18 105 0 70-18 105 0v120H-40z" fill="#7FE3D6"/><path class="w2" d="M-40 310c35-16 70-16 105 0s70 16 105 0 70-16 105 0 70 16 105 0 70-16 105 0v100H-40z" fill="#0E2A7A"/></g></g>
+    <g class="sea"><path class="w1" d="M-40 290c35-18 70-18 105 0s70 18 105 0 70-18 105 0 70 18 105 0 70-18 105 0v120H-40z" fill="#7FE3D6"/><path class="w2" d="M-40 310c35-16 70-16 105 0s70 16 105 0 70-16 105 0 70 16 105 0 70-16 105 0v100H-40z" fill="#0E2A7A"/></g>
+    <g class="orbit">${orbit.map((t, i) => { const a = i / orbit.length * Math.PI * 2 - Math.PI / 2, x = 210 + Math.cos(a) * 150, y = 166 + Math.sin(a) * 108; return `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><rect x="-30" y="-15" width="60" height="30" rx="15" fill="#0E2A7A" stroke="#FFD23F" stroke-width="2"/><text y="5" text-anchor="middle" fill="#FFD23F" font-size="13" font-weight="700" font-family="Atkinson Hyperlegible, sans-serif">${t}</text></g>`; }).join("")}</g></g>
   </svg>`;
 }
 const tile = (label, n, sub, href) => `<a class="tile" href="${href}"><span class="n">${n}</span><span class="l">${esc(label)}</span><span class="s">${esc(sub)}</span></a>`;
