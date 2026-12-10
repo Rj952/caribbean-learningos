@@ -279,6 +279,21 @@ html[data-theme="dark"] .acc-1 > summary { color: var(--sun); }
 .hint { font-family: inherit; font-size: .85rem; font-weight: 400; color: #4a4a4a; margin-left: .4rem; display: inline-block; }
 label .hint { display: block; margin: 0; }
 
+.door { margin: .15rem 0; display: flex; flex-direction: column; } .door > a, .nav-foot a { display: block; } .nav-foot { display: flex; flex-direction: column; }
+.door summary, .side a.door-link { display: block; cursor: pointer; font-family: "Gloock", serif; font-size: 1.15rem; color: var(--sun); font-weight: 400; padding: .55rem .9rem; border-radius: 10px; list-style: none; text-decoration: none; }
+.door summary::-webkit-details-marker { display: none; }
+.door summary::after { content: "▾"; float: right; font-size: .9rem; opacity: .8; transition: transform .2s; }
+.door:not([open]) summary::after { transform: rotate(-90deg); }
+.door summary:hover, .door-link:hover { background: rgba(255,255,255,.08); }
+.door a { padding-left: 1.6rem !important; }
+.door-link span { display: block; font-family: "Atkinson Hyperlegible", sans-serif; font-size: .8rem; color: #cfe0ff; font-weight: 400; }
+.door-link[aria-current="page"] { background: var(--sun); color: var(--navy); } .door-link[aria-current="page"] span { color: var(--navy); }
+.nav-foot a { font-weight: 400; padding: .35rem .8rem !important; }
+.nav-foot { margin-top: 1rem; padding-top: .6rem; border-top: 1px solid rgba(255,255,255,.2); font-size: .9rem; }
+
+.ex-objs { list-style: none; padding: 0; } .ex-objs li { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: .5rem 0; border-bottom: 1px dashed #e8d58a; flex-wrap: wrap; }
+.ex-objs li > span:first-child { flex: 1 1 24rem; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

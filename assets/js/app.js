@@ -18,7 +18,7 @@ import SUBJECTS from "./data/subjects.js";
 import INSTITUTIONS, { accessed as accInst } from "./data/institutions.js";
 import { BOX, LAND } from "./data/basemap.js";
 const TODAY = new Date().toISOString().slice(0, 10);
-const OFFTOPIC = /\b(murder|vs\.?|volleyball|netball|Fort Buchanan|National Guard|ROTC|murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
+const OFFTOPIC = /\b(murder|vs\.?|FC|JWPL|JPL|ISSA|Manning Cup|daCosta Cup|champions?|championships?|premier league|semi-?finals?|quarter-?finals?|opener|cup|volleyball|netball|Fort Buchanan|National Guard|ROTC|murder|shoot|shot dead|gun|crash|police|court|trial|election|campaign|cricket|football|soccer|basketball|athlet|olympic|match|tournament|league|sport|obituar|military|army|navy|boat strike|strike on|airstrike|drug|cartel|killed|dies|death|war|troops|missile|Trump|Biden|Democrat|Republican|Congress|White House|Senate|Pentagon|immigration raid|deport|survivor|attack|stabb|whisk|cruise|film|movie)/i;
 const EDUCATION = /school|teacher|student|pupil|educat|learn|classroom|curriculum|literacy|numeracy|universit|college|tertiary|campus|lecturer|academic|degree|scholarship|fellowship|bursar|grant|fund|TVET|vocational|apprentic|skills|training|exam|artificial intelligence/i;
 const EDU_ACRONYM = /\b(?:CXC|CSEC|CAPE|PEP|SEA|NCSE|UWI|UTech|HEART|AI)\b/;
 const FIVE_DAYS_AGO = new Date(Date.now() - 5 * 864e5).toISOString().slice(0, 10);
@@ -65,9 +65,23 @@ let openStage = "";
 
 function stageFor(route) { return (NAV.find(n => n[0] === route) || [])[2]; }
 
+/* Six doors keep the menu short; each opens to the pages behind it. */
+const DOORS = [
+  ["Plan", ["lessons", "curriculum", "atlas", "plan", "levels"]],
+  ["Teach", ["tools", "differentiate", "coach", "tvet"]],
+  ["Assess", ["assess", "exams", "analyse", "intervene"]],
+  ["Grow", ["evidence", "library", "judgement", "institutions"]],
+  ["News", ["news"]],
+  ["Opportunities", ["opportunities"]]
+];
+const navLabel = r => (NAV.find(n => n[0] === r) || [])[1] || r;
 function renderChrome(route) {
-  $("#nav").innerHTML = NAV.map(([r, label]) => r.startsWith("#") ? `<p class="nav-h">${esc(r.slice(1))}</p>` :
-    `<a href="#/${r}" ${r === route || (r === "news" && route === "ai-news") ? 'aria-current="page"' : ""}>${esc(label)}</a>`).join("");
+  const cur = route === "ai-news" ? "news" : route;
+  const link = (r, label) => `<a href="#/${r}" ${r === cur ? 'aria-current="page"' : ""}>${esc(label)}</a>`;
+  $("#nav").innerHTML = link("home", "Home") + DOORS.map(([door, rs]) => rs.length === 1
+    ? `<a class="door-link" href="#/${rs[0]}" ${rs[0] === cur ? 'aria-current="page"' : ""}>${esc(door)}<span>${esc({ news: "Education and AI news", opportunities: "Scholarships and funding" }[rs[0]] || navLabel(rs[0]))}</span></a>`
+    : `<details class="door" ${rs.includes(cur) ? "open" : ""}><summary>${esc(door)}</summary>${rs.map(r => link(r, navLabel(r))).join("")}</details>`).join("")
+    + `<div class="nav-foot">${link("about", "About")}${link("settings", "Settings")}${link("status", "Platform status")}</div>`;
   const stage = stageFor(route);
   $("#cycle").innerHTML = E.CYCLE.map((s, i) =>
     `<li class="${s === stage ? "on" : ""} ${s === openStage ? "open" : ""}"><button type="button" class="stage-btn" data-stage="${s}" aria-expanded="${s === openStage}" aria-controls="stagePanel"><span class="num">${i + 1}</span>${s}</button></li>`).join("");
@@ -732,7 +746,7 @@ function searchView(_, query) {
 
 /* ----- Education Briefing (refreshed every 24 hours) ----- */
 const fmtDay = d => d ? new Date(d + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
-const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the briefing and new opportunities every 48 hours.</p>
+const SUBSCRIBE = `<div class="subscribe card"><h2>Subscribe</h2><p>Get the briefing and new opportunities every day.</p>
   <div class="actions"><a class="btn primary" href="feed.xml" target="_blank" rel="noopener">RSS feed</a>
   <a class="btn" href="https://blogtrottr.com/?subscribe=${encodeURIComponent("https://rj952.github.io/caribbean-learningos/feed.xml")}" target="_blank" rel="noopener noreferrer">Get it by email</a></div>
   <p class="src">Email delivery uses Blogtrottr, a free outside service that turns the feed into emails; you can unsubscribe from any email. The RSS feed works in any news reader.</p></div>`;
@@ -997,7 +1011,7 @@ function oppsView() {
     <div class="cat-tiles">${OPP_CATS.map(c => `<button class="cat ${oppFilter.cat === c ? "on" : ""}" data-act="oppCat" data-cat="${esc(c)}"><strong>${esc(c)}</strong><span>${FUNDING.filter(p => p.category === c).length} programmes</span></button>`).join("")}</div>
     <form class="filters" id="oppFilters" role="search"><label class="grow">Search<input name="q" type="search" value="${esc(oppFilter.q)}" placeholder="Fulbright, master's, classroom grant…"></label>${oppFilter.cat ? `<button type="button" class="btn ghost" data-act="oppCat" data-cat="">Show all categories</button>` : ""}</form>
     <section class="card"><h2>Latest calls and scholarship news${o?.edition ? ` <span class="src">(updated ${esc(fmtDay(o.edition))})</span>` : ""}</h2>
-      ${calls.length ? `<ul class="headlines">${calls.slice(0, 30).map(i => `<li><span class="pill">${esc(i.category)}</span> <a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}${i.deadline ? ` · deadline ${esc(fmtDay(i.deadline))}` : ""}</span></li>`).join("")}</ul>` : `<p>${o ? "No current calls match. New calls are gathered every 48 hours." : "Loading current calls… (needs an internet connection)"}</p>`}</section>
+      ${calls.length ? `<ul class="headlines">${calls.slice(0, 30).map(i => `<li><span class="pill">${esc(i.category)}</span> <a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}${i.deadline ? ` · deadline ${esc(fmtDay(i.deadline))}` : ""}</span></li>`).join("")}</ul>` : `<p>${o ? "No current calls match. New calls are gathered every 24 hours." : "Loading current calls… (needs an internet connection)"}</p>`}</section>
     <section class="card"><h2>Recurring programmes</h2><p class="src">Programmes that open regularly. Each links to the official page; dates change each cycle.</p>
       <div class="ev-grid">${progs.map(p => `<article class="card ev"><span class="pill">${esc(p.category)}</span><h3><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a></h3><p class="src">${esc(p.org)}</p><p>${esc(p.funds || "")}</p>
         <p class="src">${p.who ? "For: " + esc([].concat(p.who).join(", ")) + ". " : ""}${p.countries ? "Eligible: " + esc(p.countries) + ". " : ""}${p.cycle ? "Usual cycle: " + esc(p.cycle) + ". " : "Check the current call. "}${p.amount ? "Value: " + esc(p.amount) + "." : ""}</p></article>`).join("") || `<p class="empty">The programme directory is being researched.</p>`}</div></section>
@@ -1022,7 +1036,7 @@ function aboutView() {
     <li><strong>Free and private.</strong> No accounts, no tracking; your work stays on your device.</li></ul>
     <p class="sig">One Caribbean. Every classroom. Every learner.</p></section></div>
   <section class="research-band"><a href="#/levels"><span class="n">9</span> levels of education</a><a href="#/curriculum"><span class="n">${PACK.length}</span> curriculum objectives from official documents</a><a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based strategies</a><a href="#/tvet"><span class="n">${(TVET.qualifications || []).length}</span> TVET qualifications</a></section>
-  <section class="card"><h2>How it stays current</h2><p>Every 48 hours an automated update gathers education news and scholarship and funding calls, removes anything expired, and republishes the site. Curriculum, research and exam information carry the date they were checked and a link to the source.</p><p><a href="#/status">See what is built and what is coming</a>.</p></section>`;
+  <section class="card"><h2>How it stays current</h2><p>Every 24 hours an automated update gathers education news and scholarship and funding calls, removes anything expired, and republishes the site. Curriculum, research and exam information carry the date they were checked and a link to the source.</p><p><a href="#/status">See what is built and what is coming</a>.</p></section>`;
 }
 
 /* ----- TVET Hub ----- */
@@ -1060,6 +1074,10 @@ function examsView(param) {
       <div class="actions"><a class="btn ghost" href="#/exams">All exams</a><a class="btn primary" href="#/assess/new">Build practice items</a></div></header>
       ${(x.structure || []).length ? `<section class="card"><h2>Structure</h2><div class="table-wrap"><table><thead><tr><th scope="col">Component</th><th scope="col">Format</th><th scope="col">Time</th><th scope="col">Weight</th></tr></thead><tbody>${x.structure.map(c => `<tr><th scope="row">${esc(c.component)}</th><td>${esc(c.format)}</td><td>${esc(c.duration || "")}</td><td>${esc(c.weight || "")}</td></tr>`).join("")}</tbody></table></div>${x.sba ? `<p><strong>School-based / internal assessment:</strong> ${esc(x.sba)}</p>` : ""}</section>` : ""}
       ${(x.weaknesses || []).length ? `<div class="two"><section class="card"><h2>What examiners say candidates find hard</h2><ul>${x.weaknesses.map(w => `<li>${esc(w)}</li>`).join("")}</ul></section><section class="card evidence-box"><h2>Examiners' recommendations</h2><ul>${(x.recommendations || []).map(w => `<li>${esc(w)}</li>`).join("")}</ul>${x.reportUrl ? `<p class="src">From the ${linkOr((x.reportYear || "") + " subject report", x.reportUrl)}</p>` : ""}</section></div>` : ""}
+      ${(() => { const subj = String(x.subject || "").replace(/\s*\(.*\)/, "").toLowerCase(); const objs = subj ? PACK.filter(o => (o.jurisdiction === "CXC" || o.jurisdiction === x.jurisdiction) && o.subject.toLowerCase().replace(/\s*\(.*\)/, "") === subj && (x.exam === "CAPE" ? o.level === "Sixth form" : x.exam === "CSEC" ? o.level === "Secondary" : true)) : [];
+        return objs.length ? `<section class="card"><h2>Practise this exam's syllabus</h2><p>Pick a syllabus objective to build practice questions (including misconception-linked diagnostic items) or a lesson plan. ${objs.length} objectives listed.</p>
+        <ul class="ex-objs">${objs.slice(0, 15).map(o => `<li><span>${o.code ? `<strong>${esc(o.code)}</strong> ` : ""}${esc(o.text)}</span><span class="actions small"><a class="btn primary" href="#/assess/new?obj=${encodeURIComponent(o.id)}">Practice questions</a><a class="btn" href="#/lessons?obj=${encodeURIComponent(o.id)}">Lesson plan</a></span></li>`).join("")}</ul>
+        ${objs.length > 15 ? `<p><a href="#/curriculum">See all ${objs.length} in the Curriculum Explorer</a></p>` : ""}</section>` : ""; })()}
       <section class="card"><h2>Official papers and syllabus</h2><ul>${x.syllabusUrl ? `<li>${linkOr("Current syllabus", x.syllabusUrl)}</li>` : ""}${(x.pastPaperSources || []).map(p => `<li>${linkOr(p.title, p.url)}${p.free === false ? " (paid)" : p.free ? " (free)" : ""}</li>`).join("")}</ul>
       <p class="src">Past papers and mark schemes belong to the exam body. LearningOS links to official sources and never copies their questions; use them with your class as the body's terms allow.</p>${x.notes ? `<p>${esc(x.notes)}</p>` : ""}</section>`;
   }

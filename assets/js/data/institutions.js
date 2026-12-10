@@ -389,9 +389,9 @@ export default [
   "type": "public TVET college",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.01,
+  "lon": -76.79,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [],
   "aliases": [
    "HEART College",
@@ -895,9 +895,9 @@ export default [
   "type": "private university system",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.25,
+  "lon": -65.97,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -921,9 +921,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.41,
+  "lon": -66.06,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1320,9 +1320,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.47,
+  "lon": -69.91,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1345,9 +1345,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.46,
+  "lon": -69.96,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1370,9 +1370,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 19.22,
+  "lon": -70.53,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1395,9 +1395,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.46,
+  "lon": -69.3,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1420,9 +1420,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.48,
+  "lon": -69.93,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1446,9 +1446,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.45,
+  "lon": -69.94,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
@@ -1471,9 +1471,9 @@ export default [
   "type": "private university",
   "founded": null,
   "website": null,
-  "lat": null,
-  "lon": null,
-  "coord_source": null,
+  "lat": 18.49,
+  "lon": -69.9,
+  "coord_source": "Approximate: town or city location, not the exact campus",
   "rankings": [
    {
     "system": "QS Latin America & The Caribbean Rankings",
