@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs && node tests/lessonplans.test.mjs
+      - run: for f in assets/js/*.js assets/js/data/*.js scripts/*.mjs; do node --check "$f"; done && node tests/engine.test.mjs && node tests/tools.test.mjs && node tests/update.test.mjs && node tests/lessonplans.test.mjs
   deploy:
     needs: test
     runs-on: ubuntu-latest

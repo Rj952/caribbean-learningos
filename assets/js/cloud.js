@@ -35,7 +35,7 @@ function friendly(d, status) {
   const m = String(d?.msg || d?.error_description || d?.message || d?.error || "");
   if (/invalid login credentials/i.test(m)) return "That email and password don't match. Try again, or reset your password.";
   if (/email not confirmed/i.test(m)) return "Please confirm your email first: open the link we sent you.";
-  if (/already registered|already been registered/i.test(m)) return "This email already has an account. Sign in, or use "Forgot password?" on the sign-in page to set a new password.";
+  if (/already registered|already been registered/i.test(m)) return "This email already has an account. Sign in, or use 'Forgot password?' on the sign-in page to set a new password.";
   if (/password should be|weak/i.test(m)) return "Please choose a longer password (at least 8 characters).";
   if (/sending (confirmation|recovery|magic link) email|not authorized|email_address_not_authorized/i.test(m)) return "We couldn't send the email just now. Please try again later, or contact rohanjowallah@gmail.com.";
   if (/rate limit|too many/i.test(m) || status === 429) return "Too many attempts. Please wait a minute and try again.";
