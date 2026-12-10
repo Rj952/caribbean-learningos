@@ -345,3 +345,58 @@ export function mathBits(text) {
   }
   return out.slice(0, 6);
 }
+
+/* ---------- Daily review: spaced retrieval, about 10 minutes a day ----------
+ * Each studied unit sits in a box. Box n comes back after INTERVALS[n] days.
+ * "Got it" moves it up a box, "Hard" keeps it, "Forgot" sends it back to the start. */
+export const INTERVALS = [1, 3, 7, 21, 60];
+const DAY = 864e5;
+export function dueDate(p) {
+  if (!p || !p.at) return null;
+  if (p.rev?.due) return p.rev.due;
+  return new Date(new Date(p.at).getTime() + INTERVALS[0] * DAY).toISOString();
+}
+export function dueUnits(cat, learner = {}, now = new Date(), max = 10) {
+  const progress = learner.units || {}, seen = new Set(), out = [];
+  for (const t of Object.values(cat)) for (const s of t.subjects) for (const m of s.modules) for (const u of m.units) {
+    const p = progress[u.id]; if (!p || seen.has(u.id)) continue; seen.add(u.id);
+    const due = dueDate(p); if (due && due <= now.toISOString()) out.push({ id: u.id, text: u.text, subject: s.id, subjectName: s.name, track: t.name, module: m.title, due, box: p.rev?.box || 0 });
+  }
+  out.sort((a, b) => a.due.localeCompare(b.due));
+  return { due: out.length, today: out.slice(0, max) };
+}
+export function applyReview(p = {}, rating, now = new Date()) {
+  const box0 = p.rev?.box || 0;
+  const box = rating === "got" ? Math.min(INTERVALS.length - 1, box0 + 1) : rating === "forgot" ? 0 : box0;
+  const days = rating === "hard" ? Math.max(1, Math.round(INTERVALS[box] / 2)) : INTERVALS[box];
+  const next = { ...p, rev: { box, due: new Date(now.getTime() + days * DAY).toISOString(), last: now.toISOString(), n: (p.rev?.n || 0) + 1 } };
+  if (rating === "forgot" && !p.checked) next.conf = Math.min(p.conf ?? 1, 1);
+  return next;
+}
+
+/* ---------- Mock exam: timed, written, one question per module, marked by the rubric ---------- */
+export function mockPaper(subject, track, { questions = 6, minutes = 0, seed = Date.now() } = {}) {
+  const mods = subject.modules.filter(m => m.units.length);
+  const n = Math.min(questions, Math.max(mods.length, 1) * 2, subject.units.length);
+  const picks = []; let r = seed >>> 0;
+  const rnd = k => { r = (Math.imul(r, 1664525) + 1013904223) >>> 0; return r % k; };
+  for (let i = 0; picks.length < n && i < n * 6; i++) {
+    const m = mods[i % mods.length], u = m.units[rnd(m.units.length)];
+    if (!picks.find(x => x.id === u.id)) picks.push({ id: u.id, module: m.id, moduleTitle: m.title, text: u.text, marks: /Analyse|Evaluate|Create/.test(bloomLevel(u.text)) ? 8 : /Apply/.test(bloomLevel(u.text)) ? 6 : 4 });
+  }
+  const q = picks.map((p, i) => ({ ...p, n: i + 1, prompt: `${p.text.replace(/\.?$/, ".")} Answer fully: show working or give an example, explain your reasoning, and use the correct subject terms.` }));
+  return { subject: subject.id, track, questions: q, minutes: minutes || Math.max(15, q.reduce((s, x) => s + x.marks, 0) * 2), totalMarks: q.reduce((s, x) => s + x.marks, 0) };
+}
+export function markMock(paper, answers = {}, unitFor) {
+  const rows = paper.questions.map(q => {
+    const a = String(answers[q.n] || "");
+    const fb = autoFeedback(a, unitFor(q));
+    const got = a.trim() ? Math.round((fb.score / fb.max) * q.marks) : 0;
+    return { n: q.n, module: q.module, moduleTitle: q.moduleTitle, marks: q.marks, got, fb, answered: !!a.trim() };
+  });
+  const by = new Map();
+  for (const r of rows) { const m = by.get(r.module) || { title: r.moduleTitle, got: 0, of: 0 }; m.got += r.got; m.of += r.marks; by.set(r.module, m); }
+  const got = rows.reduce((s, r) => s + r.got, 0);
+  const modules = [...by.values()].map(m => ({ ...m, pct: Math.round(m.got / m.of * 100) }));
+  return { rows, got, of: paper.totalMarks, pct: Math.round(got / paper.totalMarks * 100), modules, weakest: modules.slice().sort((a, b) => a.pct - b.pct)[0] };
+}

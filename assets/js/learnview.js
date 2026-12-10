@@ -56,10 +56,16 @@ export function learnView(param) {
   ${recent.length || rep.subjects.length ? `<section class="card continue"><h2>Pick up where you left off</h2>
     <div class="cont-grid">${recent.map(({ r, w }) => `<a class="cont" href="#/unit/${encodeURIComponent(r.id)}?s=${encodeURIComponent(w.s.id)}"><span class="cont-k">${esc(w.t.name)} · ${esc(w.s.name)}</span><strong>${esc(short(w.m.units.find(u => u.id === r.id)?.text || "", 80))}</strong></a>`).join("")}</div>
     ${rep.subjects.length ? `<div class="my-subjects">${rep.subjects.map(s => `<a class="my-sub" href="#/learn/${encodeURIComponent(s.id)}">${ring(s.pct)}<span><strong>${esc(s.name)}</strong><span>${esc(s.track)} · Level ${s.earned.n}: ${esc(s.earned.name)}</span></span></a>`).join("")}</div>` : ""}</section>` : ""}
+  ${reviewCard()}
   <section class="how-learn" aria-label="How the Learner Studio works">${[["1", "Find your level", "A quick placement check in any subject shows where to start."], ["2", "Study small units", "Each unit is one official objective, with steps, Caribbean examples and practice questions."], ["3", "Get instant feedback", "Check every answer against a clear rubric, even offline. Add AI feedback if your teacher allows it."], ["4", "Move up by mastery", "Five levels from Starting to Mastering, confirmed by a parent or teacher."]].map(([n, h, t]) => `<div><span class="hl-n">${n}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</section>
   <h2 id="learnTracks" class="sec-title">Choose your level</h2>
   <div class="track-grid">${Object.values(cat).map(t => `<a class="track-card tc-${esc(t.id)}" href="#/learn/${esc(t.id)}"><span class="tc-name">${esc(t.name)}</span><span class="tc-full">${esc(t.full)}</span><span class="tc-n"><strong>${t.subjects.length}</strong> subjects · <strong>${t.units.toLocaleString()}</strong> units</span></a>`).join("")}</div>
   <p class="src">Every unit comes from a published curriculum or syllabus and links to its source and page. Practice questions and feedback are study aids, not official exam marks. Progress is saved on this device only.</p>`;
+}
+function reviewCard() {
+  const lr = learner(); if (!Object.keys(lr.units).length) return "";
+  const d = L.dueUnits(catalogue(), lr);
+  return `<a class="review-card" href="#/review"><span class="rc-n">${d.today.length}</span><span><strong>${d.today.length ? "Today's 10-minute review" : "All caught up"}</strong><span>${d.today.length ? `${d.today.length} unit${d.today.length === 1 ? " is" : "s are"} ready for a quick check, so they stick.` : "Nothing due today. Study a new unit, and it will come back tomorrow."}</span></span><span class="rc-go">${d.today.length ? "Start →" : ""}</span></a>`;
 }
 function journeyArt() {
   return `<svg viewBox="0 0 320 240"><defs><linearGradient id="ja" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1747D1"/><stop offset="1" stop-color="#0E2A7A"/></linearGradient></defs><rect width="320" height="240" rx="28" fill="url(#ja)"/><circle class="sunpulse" cx="250" cy="62" r="30" fill="#FFD23F"/>${L.LEVELS.map((l, i) => `<g transform="translate(${30 + i * 56} ${178 - i * 28})"><rect width="48" height="${20 + i * 28}" rx="8" fill="${i === 4 ? "#FFD23F" : "#7FE3D6"}" opacity="${0.55 + i * 0.1}"/><text x="24" y="-8" text-anchor="middle" fill="#FFF6D6" font-size="11" font-family="Atkinson Hyperlegible, sans-serif">${l.name}</text></g>`).join("")}<path d="M0 210c40-14 80-14 120 0s80 14 120 0 60-12 80-6v36H0z" fill="#0A1B3F" opacity=".55"/></svg>`;
@@ -78,7 +84,7 @@ function subjectView(s) {
   const firstOpen = m.modules.find(x => x.status !== "Secure")?.id;
   return `${crumbs([["#/learn", "Learner Studio"], ["#/learn/" + t.id, t.name], ["", s.name]])}
   <header class="page-head subj-head"><div><p class="eyebrow">${esc(t.full)}</p><h1>${esc(s.name)}</h1><p>${s.modules.length} modules · ${s.units.length} units · ${m.secure} secure, ${m.growing} growing</p>
-    <div class="actions"><a class="btn primary" href="#/diagnostic/${encodeURIComponent(s.id)}">${diag ? "Retake" : "Take"} the placement check</a><a class="btn" href="#/term/${encodeURIComponent(s.id)}">Plan my 13-week term</a>${ex ? `<a class="btn ghost" href="#/exams/${esc(ex.id)}">${esc(t.name)} exam guide</a>` : ""}</div></div>${ring(m.pct, true)}</header>
+    <div class="actions"><a class="btn primary" href="#/diagnostic/${encodeURIComponent(s.id)}">${diag ? "Retake" : "Take"} the placement check</a><a class="btn" href="#/term/${encodeURIComponent(s.id)}">Plan my 13-week term</a>${/^(csec|cape)$/.test(s.track) ? `<a class="btn" href="#/mock/${encodeURIComponent(s.id)}">Mock exam</a>` : ""}${ex ? `<a class="btn ghost" href="#/exams/${esc(ex.id)}">${esc(t.name)} exam guide</a>` : ""}</div></div>${ring(m.pct, true)}</header>
   <section class="ladder card" aria-label="Mastery levels"><h2>Your level</h2>
     <ol class="ladder-steps">${L.LEVELS.map(l => `<li class="${l.n <= m.confirmed ? "done" : ""} ${l.n === m.earned.n ? "here" : ""}"><span class="ls-n">${l.n}</span><strong>${l.name}</strong><span>${l.blurb}</span>${l.n <= m.confirmed && l.n > 1 ? `<em>Confirmed</em>` : l.n === m.earned.n && l.n > m.confirmed ? `<em>Earned</em>` : ""}</li>`).join("")}</ol>
     ${m.canMoveUp ? `<form class="signoff" id="signoffForm" data-subject="${esc(s.id)}" data-level="${m.earned.n}"><p><strong>Ready to move up to ${esc(m.earned.name)}.</strong> A parent, guardian or teacher looks over the progress below, then confirms.</p>
@@ -106,6 +112,7 @@ export function unitView(id, query) {
   return `${crumbs([["#/learn", "Learner Studio"], ["#/learn/" + t.id, t.name], ["#/learn/" + encodeURIComponent(s.id), s.name], ["", short(modLabel(m), 40)]])}
   <header class="page-head unit-head"><div><p class="eyebrow">${esc(m.title)} · unit ${i + 1} of ${all.length}</p><h1>${esc(short(u.objective, 140))}</h1>
     <p class="chips"><span class="prov prov-research">From the official ${esc(t.name)} curriculum</span><span class="prov">Thinking skill: ${esc(u.bloom)}</span>${u.code ? `<span class="prov">${esc(u.code)}</span>` : ""}</p>
+    <div class="actions">${speakBtn(u.objective + ". " + u.steps.map(x => x.h + ". " + x.t).join(" "), "Read this unit aloud")}</div>
     <p class="src">Source: ${u.url ? `<a href="${esc(u.url)}" target="_blank" rel="noopener noreferrer">${esc(u.source)}</a>` : esc(u.source)}${u.page ? `, p. ${esc(u.page)}` : ""}</p></div></header>
   <ol class="study-steps">${u.steps.map((x, k) => `<li><span class="ss-n">${k + 1}</span><div><h2>${esc(x.h)}</h2><p>${esc(x.t)}</p></div></li>`).join("")}</ol>
   ${u.keyWords.length ? `<p class="kw">Key words: ${u.keyWords.map(k => `<span>${esc(k)}</span>`).join("")}</p>` : ""}
@@ -113,7 +120,7 @@ export function unitView(id, query) {
   <section class="practice" aria-label="Practice"><h2 class="sec-title">Practise</h2>
     ${u.checks.map((c, k) => `<form class="card pcheck" data-unit="${esc(id)}" data-k="${k}" data-subject="${esc(s.id)}"><p class="ck-kind">${esc(c.kind)}</p><label for="ans-${k}"><strong>${esc(c.q)}</strong></label>
       ${maths ? mathKeys(k) : ""}<textarea id="ans-${k}" name="answer" rows="5" data-math="${maths ? 1 : 0}">${esc((p.ans || {})[k] || "")}</textarea>${maths ? `<div class="math-preview" id="mp-${k}" aria-live="polite"></div>` : ""}
-      <div class="actions"><button class="btn primary">Check my answer</button>${ai ? `<button type="button" class="btn" data-l="aiFeedback" data-k="${k}">AI feedback</button>` : ""}</div><div class="fb" id="fb-${k}"></div></form>`).join("")}</section>
+      <div class="actions"><button class="btn primary">Check my answer</button>${speakBtn(c.q, "Read question")}${micBtn("ans-" + k)}${ai ? `<button type="button" class="btn" data-l="aiFeedback" data-k="${k}">AI feedback</button>` : ""}</div><div class="fb" id="fb-${k}"></div></form>`).join("")}</section>
   <form class="card confidence" id="confForm" data-unit="${esc(id)}" data-subject="${esc(s.id)}"><h2>How sure are you?</h2>
     <fieldset class="conf-opts"><legend class="sr-only">Confidence</legend>${["Not yet", "A little", "Mostly", "I can do it and explain it"].map((l, v) => `<label><input type="radio" name="conf" value="${v}" ${Number(p.conf) === v ? "checked" : ""}> ${l}</label>`).join("")}</fieldset>
     <label class="check-line"><input type="checkbox" name="checked" ${p.checked ? "checked" : ""}> A parent, guardian or teacher has checked my work on this unit</label>
@@ -207,6 +214,13 @@ export function handleLearnSubmit(f) {
     lr.signoffs.push({ id: uid("so"), subject: f.dataset.subject, level: lvl, role: new FormData(f).get("role"), at: new Date().toISOString() });
     S.save(); ctx.say(`Level ${lvl} confirmed.`); ctx.route(); return true;
   }
+  if (f.id === "mockSetup") {
+    const s = L.findSubject(catalogue(), f.dataset.subject), d = new FormData(f);
+    const paper = L.mockPaper(s, s.track, { questions: Number(d.get("questions")), minutes: Number(d.get("minutes")) });
+    mock = { subject: s.id, paper, answers: {}, flags: {}, left: paper.minutes * 60 };
+    stopTimer(); timerId = setInterval(tick, 1000); ctx.route(); window.scrollTo(0, 0); ctx.say(`Clock started: ${paper.minutes} minutes.`); return true;
+  }
+  if (f.id === "mockForm") return true;
   if (f.id === "diagForm") {
     learner().diag[f.dataset.subject] = { answers: Object.fromEntries(new FormData(f).entries()), at: new Date().toISOString() };
     S.save(); location.hash = "#/learn/" + encodeURIComponent(f.dataset.subject); ctx.say("Placement saved. Your suggested starting module is shown."); return true;
@@ -215,12 +229,14 @@ export function handleLearnSubmit(f) {
 }
 export function handleLearnChange(e) {
   const f = e.target.form;
+  if (e.target.dataset?.flag && mock) { mock.flags[e.target.dataset.flag] = e.target.checked; e.target.closest(".mq")?.classList.toggle("flagged", e.target.checked); return true; }
   if (f?.id === "termForm") { termOpts[f.dataset.subject] = { fromModule: Number(f.fromModule.value), perWeek: Number(f.perWeek.value) }; ctx.route(); return true; }
   return false;
 }
 export function handleLearnInput(e) {
   const ta = e.target;
   if (ta.tagName === "TEXTAREA" && ta.dataset.math === "1") { previewMath(ta); return true; }
+  if (ta.dataset?.mq && mock) { mock.answers[ta.dataset.mq] = ta.value; const pr = document.querySelector(".mock-prog"); if (pr) pr.textContent = `${Object.values(mock.answers).filter(a => a.trim()).length} of ${mock.paper.questions.length} answered`; return true; }
   return false;
 }
 function previewMath(ta) {
@@ -240,6 +256,18 @@ export async function handleLearnClick(e) {
   }
   const b = e.target.closest("[data-l]"); if (!b) return false;
   const a = b.dataset.l;
+  if (a === "speak") { speak(b.dataset.text, b); return true; }
+  if (a === "mic") { toggleMic(b); return true; }
+  if (a === "rev") {
+    const lr = learner(), id = b.dataset.id, w = where(id, b.dataset.s);
+    const item = { id, text: w.m.units.find(x => x.id === id).text, subject: w.s.id, subjectName: w.s.name, track: w.t.name };
+    lr.units[id] = L.applyReview(lr.units[id], b.dataset.r); S.save();
+    reviewDone[id] = { rating: b.dataset.r, next: lr.units[id].rev.due, item };
+    const y = scrollY; ctx.route(); scrollTo(0, y); ctx.say("Saved."); return true;
+  }
+  if (a === "mockSubmit") { const left = mock.paper.questions.filter(q => !(mock.answers[q.n] || "").trim()).length; if (left && !b.dataset.sure) { b.dataset.sure = "1"; b.textContent = `${left} unanswered: press again to mark`; return true; } finishMock(); return true; }
+  if (a === "mockQuit") { if (!b.dataset.sure) { b.dataset.sure = "1"; b.textContent = "Press again to abandon"; return true; } stopTimer(); mock = null; ctx.route(); return true; }
+  if (a === "mockAgain") { mock = null; ctx.route(); return true; }
   if (a === "toTracks") { document.getElementById("learnTracks")?.scrollIntoView({ behavior: "smooth" }); return true; }
   if (a === "printTerm" || a === "printFamily") { window.print(); return true; }
   if (a === "dlTerm") { const s = L.findSubject(catalogue(), b.dataset.subject); ctx.download(`${s.name} term plan.md`.replace(/[^\w .-]/g, ""), new Blob([termText(s)], { type: "text/markdown" })); return true; }
@@ -256,4 +284,109 @@ export async function handleLearnClick(e) {
     return true;
   }
   return false;
+}
+
+/* ---------- Read aloud and voice answers (browser speech; nothing stored) ---------- */
+const canSpeak = () => typeof window !== "undefined" && "speechSynthesis" in window;
+const Rec = () => typeof window !== "undefined" && (window.SpeechRecognition || window.webkitSpeechRecognition);
+let speakingBtn = null, rec = null;
+function speak(text, btn) {
+  if (!canSpeak()) return;
+  const was = speakingBtn === btn && speechSynthesis.speaking;
+  speechSynthesis.cancel(); if (speakingBtn) { speakingBtn.setAttribute("aria-pressed", "false"); speakingBtn = null; }
+  if (was) return;
+  const u = new SpeechSynthesisUtterance(text), vs = speechSynthesis.getVoices();
+  u.voice = vs.find(v => /en[-_](JM|TT|BB)/i.test(v.lang)) || vs.find(v => /en[-_]GB/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+  u.rate = Number(learner().rate || 0.95);
+  u.onend = () => { btn?.setAttribute("aria-pressed", "false"); if (speakingBtn === btn) speakingBtn = null; };
+  btn?.setAttribute("aria-pressed", "true"); speakingBtn = btn;
+  speechSynthesis.speak(u);
+}
+const speakBtn = (text, label = "Read aloud") => canSpeak() ? `<button type="button" class="btn small say-btn" data-l="speak" data-text="${esc(text)}" aria-pressed="false">🔊 ${esc(label)}</button>` : "";
+const micBtn = forId => Rec() ? `<button type="button" class="btn small mic-btn" data-l="mic" data-for="${esc(forId)}" aria-pressed="false">🎤 Speak my answer</button>` : "";
+function toggleMic(btn) {
+  const R = Rec(); if (!R) return;
+  if (rec) { rec.stop(); return; }
+  const ta = document.getElementById(btn.dataset.for); if (!ta) return;
+  rec = new R(); rec.lang = "en-GB"; rec.interimResults = false; rec.continuous = true;
+  rec.onresult = e => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) { ta.value = (ta.value ? ta.value.replace(/\s*$/, " ") : "") + e.results[i][0].transcript.trim(); ta.dispatchEvent(new Event("input", { bubbles: true })); } };
+  rec.onend = () => { btn.setAttribute("aria-pressed", "false"); btn.textContent = "🎤 Speak my answer"; rec = null; };
+  rec.onerror = ev => ctx.say(ev.error === "not-allowed" ? "Allow the microphone to use voice answers." : "Voice typing stopped.");
+  btn.setAttribute("aria-pressed", "true"); btn.textContent = "■ Stop listening"; rec.start();
+  ctx.say("Listening. Speak your answer, then press Stop.");
+}
+if (typeof window !== "undefined") window.addEventListener("hashchange", () => { if (canSpeak()) speechSynthesis.cancel(); rec?.stop(); if (!location.hash.startsWith("#/mock")) stopTimer(); });
+
+/* ---------- Daily review ---------- */
+let reviewDone = {};
+export function reviewView() {
+  const lr = learner(), d = L.dueUnits(catalogue(), lr);
+  const items = d.today.concat(Object.keys(reviewDone).filter(id => !d.today.find(x => x.id === id)).map(id => reviewDone[id].item));
+  return `${crumbs([["#/learn", "Learner Studio"], ["", "Today's review"]])}
+  <header class="page-head"><div><p class="eyebrow">Daily review · about 10 minutes</p><h1>Today's 10</h1>
+  <p>Units you studied before, brought back just as you are about to forget them. For each one: say or write what you remember, check the hint, then be honest about how it went. Units you know well come back less often.</p></div></header>
+  ${items.length ? `<p class="count" role="status">${Object.keys(reviewDone).length} of ${items.length} done${d.due > d.today.length ? ` · ${d.due - d.today.length} more waiting for another day` : ""}</p>
+  <ol class="rev-list">${items.map((it, k) => { const done = reviewDone[it.id]; const u = L.studyUnit(where(it.id, it.subject).m.units.find(x => x.id === it.id), where(it.id, it.subject).s.track, it.subjectName);
+    return `<li class="card rev ${done ? "rev-done" : ""}"><p class="ck-kind">${esc(it.track)} · ${esc(it.subjectName)}</p><h2>${esc(short(it.text, 160))}</h2>
+      ${done ? `<p class="rev-res">${{ got: "✓ Got it", hard: "◐ Hard", forgot: "↺ Forgot" }[done.rating]}. Next review ${esc(new Date(done.next).toLocaleDateString(undefined, { dateStyle: "medium" }))}.</p>`
+      : `<p>${esc(u.checks[0].q)}</p><details class="hint"><summary>Show a hint</summary><p>${esc(u.steps[0].t)}</p>${u.keyWords.length ? `<p class="kw">Key words: ${u.keyWords.map(w => `<span>${esc(w)}</span>`).join("")}</p>` : ""}</details>
+      <div class="actions">${speakBtn(it.text + ". " + u.checks[0].q, "Read")}<button class="btn rv-forgot" data-l="rev" data-r="forgot" data-id="${esc(it.id)}" data-s="${esc(it.subject)}">↺ Forgot</button><button class="btn rv-hard" data-l="rev" data-r="hard" data-id="${esc(it.id)}" data-s="${esc(it.subject)}">◐ Hard</button><button class="btn primary" data-l="rev" data-r="got" data-id="${esc(it.id)}" data-s="${esc(it.subject)}">✓ Got it</button>
+      <a class="btn ghost" href="#/unit/${encodeURIComponent(it.id)}?s=${encodeURIComponent(it.subject)}">Open the unit</a></div>`}</li>`; }).join("")}</ol>`
+  : `<section class="card empty-fam"><h2>${Object.keys(lr.units).length ? "All caught up!" : "Nothing to review yet"}</h2><p>${Object.keys(lr.units).length ? "No units are due today. Come back tomorrow, or study a new unit." : "Study a few units in the Learner Studio. They will come back here a day later for a quick check."}</p><a class="btn primary" href="#/learn">Open the Learner Studio</a></section>`}`;
+}
+
+/* ---------- Mock exam ---------- */
+let mock = null, timerId = null;
+function stopTimer() { clearInterval(timerId); timerId = null; }
+const fmtTime = s => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, "0")}`;
+const unitFor = q => { const w = where(q.id); return L.studyUnit(w.m.units.find(x => x.id === q.id), w.s.track, w.s.name); };
+export function mockView(id) {
+  const s = L.findSubject(catalogue(), id); if (!s) return missing();
+  const t = catalogue()[s.track], ex = examFor(s, s.track), lr = learner();
+  const head = crumbs([["#/learn", "Learner Studio"], ["#/learn/" + t.id, t.name], ["#/learn/" + encodeURIComponent(s.id), s.name], ["", "Mock exam"]]);
+  if (mock && mock.subject === s.id && mock.result) return head + mockResultView(s, t, ex);
+  if (mock && mock.subject === s.id && !mock.result) return head + mockRunView(s);
+  const past = (lr.mocks || []).filter(m => m.subject === s.id).slice(-5).reverse();
+  return `${head}<header class="page-head"><div><p class="eyebrow">${esc(t.name)} · timed practice</p><h1>${esc(s.name)} mock exam</h1>
+    <p>Written questions drawn from across the syllabus, against the clock. When you finish (or time runs out), you get a mark for each answer from the rubric, a breakdown by module, and what to study next.</p></div></header>
+  <div class="two"><form class="card mock-setup" id="mockSetup" data-subject="${esc(s.id)}"><h2>Set up your paper</h2>
+    <label>Questions<select name="questions">${[4, 6, 8, 10].map(n => `<option ${n === 6 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+    <label>Time<select name="minutes"><option value="0">Suggested for the marks</option>${[20, 30, 45, 60, 90].map(n => `<option value="${n}">${n} minutes</option>`).join("")}</select></label>
+    <button class="btn primary big">Start the clock</button>
+    <p class="src">Rubric marks reward complete, well-reasoned answers. They are practice estimates, not CXC grades.</p></form>
+  <section class="card"><h2>The real exam</h2>${ex ? `<ul class="exam-struct">${(ex.structure || []).map(c => `<li><strong>${esc(c.component)}</strong>: ${esc(c.format)}${c.duration ? ` · ${esc(c.duration)}` : ""}${c.weight ? ` · ${esc(c.weight)}` : ""}</li>`).join("")}</ul>
+    <p>Practise the multiple-choice paper with official specimen papers:</p><ul>${(ex.pastPaperSources || []).map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a></li>`).join("")}</ul><p><a href="#/exams/${esc(ex.id)}">Full exam guide and examiners' advice</a></p>`
+    : `<p>See the <a href="#/exams">Exams Hub</a> for this exam's structure and official past-paper sources.</p>`}
+    ${past.length ? `<h3>Your recent mocks</h3><ul class="mock-past">${past.map(m => `<li><strong>${m.pct}%</strong> · ${m.n} questions · ${esc(new Date(m.at).toLocaleDateString())}</li>`).join("")}</ul>` : ""}</section></div>`;
+}
+function mockRunView(s) {
+  const p = mock.paper;
+  return `<div class="mock-bar" role="timer" aria-live="off"><strong>${esc(s.name)} mock</strong><span id="mockTimer" class="mock-time">${fmtTime(mock.left)}</span><span class="mock-prog">${Object.values(mock.answers).filter(a => a.trim()).length} of ${p.questions.length} answered</span><button class="btn sun" data-l="mockSubmit">Finish and mark</button></div>
+  <form id="mockForm" class="mock-paper">${p.questions.map(q => `<section class="card mq ${mock.flags[q.n] ? "flagged" : ""}" id="mq-${q.n}"><p class="ck-kind">Question ${q.n} · ${q.marks} marks · ${esc(short(q.moduleTitle, 50))}</p>
+    <label for="mqa-${q.n}"><strong>${esc(q.prompt)}</strong></label>
+    <div class="actions">${speakBtn(q.prompt, "Read")}${micBtn("mqa-" + q.n)}<label class="check-line flag"><input type="checkbox" data-flag="${q.n}" ${mock.flags[q.n] ? "checked" : ""}> Flag to come back</label></div>
+    <textarea id="mqa-${q.n}" data-mq="${q.n}" rows="7">${esc(mock.answers[q.n] || "")}</textarea></section>`).join("")}
+  <div class="actions"><button type="button" class="btn sun big" data-l="mockSubmit">Finish and mark</button><button type="button" class="btn ghost" data-l="mockQuit">Abandon this mock</button></div></form>`;
+}
+function mockResultView(s, t, ex) {
+  const r = mock.result, used = mock.paper.minutes * 60 - mock.left;
+  return `<header class="page-head"><div><p class="eyebrow">Mock result · ${esc(t.name)}</p><h1>${esc(s.name)}: ${r.got} / ${r.of} (${r.pct}%)</h1>
+    <p>Time used ${fmtTime(used)} of ${mock.paper.minutes}:00 · ${r.rows.filter(x => x.answered).length} of ${r.rows.length} answered${mock.timedOut ? " · time ran out" : ""}</p></div>${ring(r.pct, true)}</header>
+  <section class="card"><h2>By module</h2><ul class="mod-break">${r.modules.map(m => `<li><span>${esc(m.title)}</span><strong>${m.got}/${m.of}</strong>${bar(m.pct, `${m.pct}%`)}</li>`).join("")}</ul>
+    ${r.weakest ? `<p class="fam-next">Study next: ${esc(r.weakest.title)}. Open the subject and work through that module's units, then try another mock.</p>` : ""}</section>
+  ${r.rows.map(x => `<details class="card mq-res"><summary><strong>Question ${x.n}</strong> · ${x.got}/${x.marks} marks ${x.answered ? "" : "· not answered"}</summary><p><em>${esc(mock.paper.questions[x.n - 1].prompt)}</em></p>${x.answered ? `<blockquote class="my-ans">${esc(mock.answers[x.n]).replace(/\n/g, "<br>")}</blockquote>${feedbackHTML(x.fb)}` : ""}</details>`).join("")}
+  <div class="actions"><button class="btn primary" data-l="mockAgain">Try a new paper</button><a class="btn" href="#/learn/${encodeURIComponent(s.id)}">Back to ${esc(s.name)}</a></div>
+  <p class="src">Marks are rubric estimates of how complete and well-reasoned each answer is. Ask your teacher to check accuracy against the mark scheme.</p>`;
+}
+function tick() {
+  if (!mock || mock.result) return stopTimer();
+  mock.left -= 1;
+  const el = document.getElementById("mockTimer"); if (el) { el.textContent = fmtTime(mock.left); el.classList.toggle("low", mock.left <= 300); if (mock.left === 300) ctx.say("Five minutes left."); }
+  if (mock.left <= 0) { mock.timedOut = true; finishMock(); }
+}
+function finishMock() {
+  stopTimer(); mock.left = Math.max(0, mock.left);
+  mock.result = L.markMock(mock.paper, mock.answers, unitFor);
+  const lr = learner(); lr.mocks ||= []; lr.mocks.push({ subject: mock.subject, pct: mock.result.pct, n: mock.paper.questions.length, at: new Date().toISOString() }); lr.mocks = lr.mocks.slice(-50);
+  S.save(); ctx.route(); window.scrollTo(0, 0); ctx.say(`Marked: ${mock.result.pct} percent.`);
 }

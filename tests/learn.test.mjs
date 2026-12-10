@@ -87,5 +87,26 @@ t("maths is pulled out of sentences for the preview", () => {
   assert.deepEqual(L.mathBits("I think powers are fun"), []);
   assert.deepEqual(L.mathBits("sqrt(16) = 4"), ["sqrt(16) = 4"]);
 });
+t("daily review: due after a day, spaced out by Got it, reset by Forgot", () => {
+  const s = cat.csec.subjects.find(x => x.name === "Mathematics"), id = s.units[0].id;
+  const day0 = new Date("2026-12-01T10:00:00Z");
+  const lr = { units: { [id]: { conf: 2, at: day0.toISOString() } } };
+  assert.equal(L.dueUnits(cat, lr, day0).due, 0);
+  assert.equal(L.dueUnits(cat, lr, new Date("2026-12-02T11:00:00Z")).due, 1);
+  const p1 = L.applyReview(lr.units[id], "got", new Date("2026-12-02T11:00:00Z"));
+  assert.equal(p1.rev.box, 1); assert.ok(p1.rev.due.startsWith("2026-12-05"));
+  const p2 = L.applyReview(p1, "forgot", new Date("2026-12-05T11:00:00Z"));
+  assert.equal(p2.rev.box, 0); assert.equal(p2.conf, 1);
+  assert.equal(L.applyReview(p1, "hard", new Date("2026-12-05T11:00:00Z")).rev.box, 1);
+});
+t("mock paper spreads questions across modules and marks by rubric", () => {
+  const s = cat.csec.subjects.find(x => x.name === "Mathematics"), paper = L.mockPaper(s, "csec", { questions: 6, seed: 42 });
+  assert.equal(paper.questions.length, 6); assert.ok(new Set(paper.questions.map(q => q.module)).size >= 5);
+  assert.ok(paper.minutes >= 15 && paper.totalMarks > 0);
+  const unitFor = q => L.studyUnit(s.units.find(u => u.id === q.id), "csec", s.name);
+  const blank = L.markMock(paper, {}, unitFor); assert.equal(blank.got, 0);
+  const full = L.markMock(paper, Object.fromEntries(paper.questions.map(q => [q.n, "Working: 2^3 = 8 because 2 × 2 × 2 = 8, so the power is 8. This means the numbers compute correctly, therefore the answer is right and complete with an example."])), unitFor);
+  assert.ok(full.got > 0 && full.pct <= 100 && full.weakest);
+});
 console.log(`learn: ${pass} passed, ${fail} failed`);
 if (fail) process.exit(1);

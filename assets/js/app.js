@@ -81,7 +81,7 @@ const DOORS = [
 ];
 const navLabel = r => (NAV.find(n => n[0] === r) || [])[1] || r;
 function renderChrome(route) {
-  const cur = route === "ai-news" ? "news" : ["unit", "diagnostic", "term"].includes(route) ? "learn" : route;
+  const cur = route === "ai-news" ? "news" : ["unit", "diagnostic", "term", "review", "mock"].includes(route) ? "learn" : route;
   const link = (r, label) => `<a href="#/${r}" ${r === cur ? 'aria-current="page"' : ""}>${esc(label)}</a>`;
   $("#nav").innerHTML = link("home", "Home") + DOORS.map(([door, rs]) => rs.length === 1
     ? `<a class="door-link" href="#/${rs[0]}" ${rs[0] === cur ? 'aria-current="page"' : ""}>${esc(door)}<span>${esc({ news: "Education and AI news", opportunities: "Scholarships and funding" }[rs[0]] || navLabel(rs[0]))}</span></a>`
@@ -730,7 +730,7 @@ const STATUS = [
   ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
   ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
   ["Scholarships & Funding", "Partial", "Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
-  ["Student Learning", "Built", "Learner Studio: CSEC, CAPE, CVQ, CCSLC, Jamaica, Trinidad and Tobago and Barbados tracks; study units from official objectives; placement check in every subject; instant rubric feedback (offline) and optional AI feedback; maths keyboard; five mastery levels confirmed by a parent or teacher; 13-week term planner with spaced look-backs; Family view and printable weekly report. Progress stays on the device. Not yet: teacher class view of learner progress."],
+  ["Student Learning", "Built", "Learner Studio: CSEC, CAPE, CVQ, CCSLC, Jamaica, Trinidad and Tobago and Barbados tracks; study units from official objectives; placement check in every subject; instant rubric feedback (offline) and optional AI feedback; maths keyboard; five mastery levels confirmed by a parent or teacher; 13-week term planner with spaced look-backs; daily 10-minute spaced review; read-aloud and voice answers; timed CSEC/CAPE mock exams with module breakdown; Family view and printable weekly report. Progress stays on the device. Not yet: teacher class view of learner progress."],
   ["JudgementLab", "Partial", "Four Caribbean scenarios, nine-step reasoning, reasoning-quality rubric. The full JudgementLab is developed separately."],
   ["Caribbean Knowledge", "Built", "77 attributed resources sorted by kind of source; educators can add their own."],
   ["Hurricane continuity", "Built", "Offline use after first visit; printable take-home learning packs from any lesson."],
@@ -1661,7 +1661,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { learn: LV.learnView, unit: LV.unitView, diagnostic: LV.diagnosticView, term: LV.termView, family: LV.familyView, support: supportView, admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { review: LV.reviewView, mock: LV.mockView, learn: LV.learnView, unit: LV.unitView, diagnostic: LV.diagnosticView, term: LV.termView, family: LV.familyView, support: supportView, admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";
