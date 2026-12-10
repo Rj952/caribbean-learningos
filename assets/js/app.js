@@ -1035,7 +1035,8 @@ const LP_LEVELS = ["Early childhood", "Primary", "Secondary", "Sixth form", "Tec
 let lp = { country: "JM", level: "Primary", subject: "", grade: "", q: "", picked: [], own: "", show: 40, plan: null, o: {} };
 const lpNat = (a, b) => String(a).localeCompare(String(b), undefined, { numeric: true });
 function lpObjectives() {
-  return allObjectives().filter(o => (o.jurisdiction || "") === lp.country && (o.level || "") === lp.level);
+  const tv = lp.level === "Technical and vocational"; /* CVQs are regional: show them for every country */
+  return allObjectives().filter(o => ((o.jurisdiction || "") === lp.country || (tv && o.jurisdiction === "CXC")) && (o.level || "") === lp.level);
 }
 function lpSubjects() {
   const set = new Map();
@@ -1043,7 +1044,8 @@ function lpSubjects() {
   SUBJECTS.filter(s => s.jurisdiction === lp.country && s.level === lp.level).forEach(s => { if (!set.has(s.subject)) set.set(s.subject, 0); });
   if (lp.level === "Technical and vocational") {
     const cn = LP_COUNTRIES.find(c => c[0] === lp.country)?.[1] || "";
-    (TVET.qualifications || []).filter(q => lp.country === "CXC" ? /CVQ|regional/i.test(q.framework + q.jurisdictions) : new RegExp(`${lp.country}\\b|${cn}|Regional`, "i").test(q.jurisdictions || "")).forEach(q => { const n = `${q.title} (${q.framework} Level ${q.level})`; if (!set.has(n)) set.set(n, 0); });
+    (TVET.qualifications || []).filter(q => lp.country === "CXC" ? /CVQ|regional/i.test(q.framework + q.jurisdictions) : new RegExp(`${lp.country}\\b|${cn}|Regional`, "i").test(q.jurisdictions || "")).forEach(q => { if (!set.has(q.title)) set.set(q.title, 0); });
+    SUBJECTS.filter(s => s.jurisdiction === "CXC" && s.level === lp.level).forEach(s => { if (!set.has(s.subject)) set.set(s.subject, 0); });
   }
   return [...set.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 }
