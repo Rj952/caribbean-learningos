@@ -1,5 +1,5 @@
 /* Caribbean LearningOS offline cache: the app's own files only. It never sees your saved work (that lives in localStorage). */
-const CACHE = "learningos-v20";
+const CACHE = "learningos-v21";
 const FILES = ["./", "index.html", "manifest.webmanifest", "assets/icon.svg", "assets/css/learningos.css",
   "assets/js/app.js", "assets/js/engine.js", "assets/js/data/strategies.js", "assets/js/data/misconceptions.js", "assets/js/data/atlas.js", "assets/js/data/library.js", "assets/js/data/edudata.js", "assets/js/data/tvet.js", "assets/js/data/exams.js", "assets/js/data/curriculum.js", "assets/js/data/funding.js", "assets/js/data/subjects.js", "assets/js/data/institutions.js", "assets/js/data/basemap.js", "assets/js/store.js", "assets/js/ai.js", "assets/js/docx.js", "assets/js/lessonplans.js", "assets/js/cloud.js", "assets/js/config.js", "assets/js/tools.js",
   "assets/fonts/gloock-400.woff2", "assets/fonts/atkinson-400-normal.woff2", "assets/fonts/atkinson-700-normal.woff2", "assets/fonts/atkinson-400-italic.woff2"];

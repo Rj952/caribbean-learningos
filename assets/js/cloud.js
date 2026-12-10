@@ -37,6 +37,7 @@ function friendly(d, status) {
   if (/email not confirmed/i.test(m)) return "Please confirm your email first: open the link we sent you.";
   if (/already registered|already been registered/i.test(m)) return "An account with this email already exists. Sign in instead.";
   if (/password should be|weak/i.test(m)) return "Please choose a longer password (at least 8 characters).";
+  if (/sending (confirmation|recovery|magic link) email|not authorized|email_address_not_authorized/i.test(m)) return "We couldn't send the email just now. Please try again later, or contact rohanjowallah@gmail.com.";
   if (/rate limit|too many/i.test(m) || status === 429) return "Too many attempts. Please wait a minute and try again.";
   return m || "Something went wrong (" + status + "). Please try again.";
 }
