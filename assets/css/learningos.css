@@ -294,6 +294,22 @@ label .hint { display: block; margin: 0; }
 .ex-objs { list-style: none; padding: 0; } .ex-objs li { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: .5rem 0; border-bottom: 1px dashed #e8d58a; flex-wrap: wrap; }
 .ex-objs li > span:first-child { flex: 1 1 24rem; }
 
+.gate { max-width: 46rem; margin: 1rem auto; border-top: 8px solid var(--sun); }
+.gate h1 { margin: .2rem 0 .4rem; } .gate .lede { font-size: 1.1rem; }
+.gate-list { list-style: none; padding: 0; margin: 1rem 0; } .gate-list li { padding: .45rem 0 .45rem 1.8rem; position: relative; }
+.gate-list li::before { content: "★"; position: absolute; left: .2rem; color: var(--blue); }
+.gate-mini { border-left: 8px solid var(--sun); }
+.acct-form { max-width: 34rem; display: flex; flex-direction: column; gap: .8rem; }
+.acct-form label { display: flex; flex-direction: column; gap: .3rem; font-weight: 700; }
+.acct-form label.check { flex-direction: row; align-items: center; font-weight: 400; gap: .5rem; }
+.acct-msg { min-height: 1.2rem; font-weight: 700; color: var(--navy); }
+.btn.google { background: #fff; color: #1f1f1f; border: 2px solid #c9cfe3; }
+.or { text-align: center; color: #555; margin: 0; } .or span { padding: 0 .6rem; }
+.linkish { background: none; border: 0; padding: 0; color: var(--blue); text-decoration: underline; cursor: pointer; font: inherit; }
+.btn.sun { background: var(--sun); color: var(--navy); border-color: var(--sun); }
+.pill.acct.on { background: var(--sun); color: var(--navy); text-decoration: none; font-weight: 700; }
+#acctChip a { text-decoration: none; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

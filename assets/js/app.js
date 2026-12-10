@@ -4,6 +4,7 @@ import * as S from "./store.js";
 import { PROVIDERS, callAI, validateSections, lessonPrompt, sectionPrompt, assessmentPrompt, tutorSystem } from "./ai.js";
 import { buildDocx } from "./docx.js";
 import * as LP from "./lessonplans.js";
+import * as C from "./cloud.js";
 import STRATEGIES, { accessed as accStrat } from "./data/strategies.js";
 import MISCONCEPTIONS from "./data/misconceptions.js";
 import ATLAS from "./data/atlas.js";
@@ -755,13 +756,15 @@ const newsSwitch = cur => `<nav class="news-switch" aria-label="Choose a news fe
 function newsView() {
   const b = live.briefing;
   if (!b) { loadLive().then(() => { if (location.hash.startsWith("#/news")) route(); }); }
-  const secs = (b?.sections || []).filter(s => !/^AI in/.test(s.name)).map(s => ({ ...s, items: (s.items || []).filter(notExpired).filter(freshNews) })).filter(s => s.items.length);
+  let secs = (b?.sections || []).filter(s => !/^AI in/.test(s.name)).map(s => ({ ...s, items: (s.items || []).filter(notExpired).filter(freshNews) })).filter(s => s.items.length);
+  const teaser = C.enabled() && !C.signedIn();
+  if (teaser) { const top = secs.flatMap(s => s.items).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3); secs = top.length ? [{ name: "Today's top stories", items: top }] : []; }
   return `${newsSwitch("news")}<header class="page-head"><div><p class="eyebrow">Education Briefing · refreshed every 24 hours · news from the last 5 days only${b?.edition ? ` · edition ${esc(fmtDay(b.edition))}` : ""}</p><h1>Education Briefing</h1>
     <p>What is happening in education across the Caribbean and the world: higher education, schools and TVET. Headlines link to the original publisher.</p></div></header>
     ${b?.digest?.length && secs.length ? `<section class="card principle"><h2>This edition</h2><ul>${b.digest.map(d => `<li>${esc(d)}</li>`).join("")}</ul>${b.nextUpdate ? `<p class="src">Next update: ${esc(fmtDay(b.nextUpdate))}</p>` : ""}</section>` : ""}
     ${secs.length ? secs.map(s => `<section class="card news"><h2>${esc(s.name)}</h2><ul class="headlines">${s.items.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a><span class="src">${esc(i.source)} · ${esc(fmtDay(i.date))}</span></li>`).join("")}</ul></section>`).join("")
       : `<section class="card"><p>${b ? "The first automated edition is being prepared. It appears here after the next daily update." : "Loading the latest briefing… (needs an internet connection)"}</p></section>`}
-    ${SUBSCRIBE}
+    ${teaser ? `<section class="card gate-mini"><h2>Read the full briefing</h2><p>Members get every Caribbean and global education story, the AI & Education News, and the daily email. It's free.</p><div class="actions"><a class="btn primary" href="#/account?next=news&mode=up">Create a free account</a><a class="btn" href="#/account?next=news">Sign in</a></div></section>` : SUBSCRIBE}
     <p class="src">${esc(b?.source || "Headlines from the GDELT open news index and publishers' RSS feeds: title, source, date and link only.")} Nothing older than 5 days is kept.</p>`;
 }
 
@@ -825,6 +828,104 @@ function caribMap(list, news) {
   </svg>`;
 }
 
+/* ----- Accounts: free sign-up connects educators; some areas are for members ----- */
+const MEMBERS_ONLY = new Set(["lessons", "ai-news", "opportunities", "tools", "plan", "differentiate", "assess", "analyse", "intervene", "coach", "judgement"]);
+const GATE_INFO = { lessons: "Lesson Plan Builder", "ai-news": "AI & Education News", opportunities: "Scholarships & Funding", tools: "Teacher Tools", plan: "Plan & Teach", differentiate: "Differentiate", assess: "Assessment Centre", analyse: "Analyse", intervene: "Intervention Centre", coach: "Learning Coach", judgement: "JudgementLab" };
+function gateView(name) {
+  return `<section class="gate card"><p class="eyebrow">Free account</p><h1>${esc(GATE_INFO[name] || "This area")} is for members</h1>
+    <p class="lede">Joining is free and takes a minute. It connects you with Caribbean educators and keeps your work safe on any device.</p>
+    <ul class="gate-list"><li><strong>Lesson Plan Builder</strong>: a ready plan for 3,400+ curriculum objectives, download as Word</li><li><strong>Saved everywhere</strong>: plans, assessments and class results follow you to any device</li><li><strong>Full news</strong>: Education and AI & Education news, refreshed daily</li><li><strong>Scholarships & Funding</strong>: current calls for teachers, students, classrooms and research</li><li><strong>Teacher tools</strong>: assessment, analysis, intervention and the Learning Coach</li></ul>
+    <div class="actions"><a class="btn primary big" href="#/account?next=${esc(name)}&mode=up">Create a free account</a><a class="btn big" href="#/account?next=${esc(name)}">I already have an account</a></div>
+    <p class="src">Still free to browse without an account: the Curriculum Explorer, Exams Hub, TVET Hub, Curriculum Atlas, Caribbean Institutions, Evidence Hub and Library. <a href="#/privacy">How we use your information</a>.</p></section>`;
+}
+function accountChip() {
+  const el = $("#acctChip"); if (!el) return;
+  if (!C.enabled()) { el.hidden = true; return; }
+  const u = C.user(); el.hidden = false;
+  el.innerHTML = u ? `<a class="pill acct on" href="#/account" title="Your account">${esc((u.user_metadata?.name || u.email || "Account").split(/[\s@]/)[0])}</a>` : `<a class="btn small sun" href="#/account">Sign in</a>`;
+}
+let acctMsg = "", acctBusy = false, recovering = false;
+function accountView(param, query) {
+  if (!C.enabled()) return `<header class="page-head"><div><h1>Accounts</h1><p>Accounts are being switched on. Everything still works on this device in the meantime.</p></div></header>`;
+  const next = query?.get("next") || "";
+  if (query?.get("mode") === "newpass" || recovering) return `<header class="page-head"><div><p class="eyebrow">Account</p><h1>Choose a new password</h1></div></header>
+    <form class="card acct-form" id="newPassForm"><label>New password<input name="password" type="password" minlength="8" required autocomplete="new-password"></label><button class="btn primary">Save password</button><p class="src" role="status">${esc(acctMsg)}</p></form>`;
+  if (C.signedIn()) {
+    const u = C.user() || {}, m = u.user_metadata || {};
+    return `<header class="page-head"><div><p class="eyebrow">Your account</p><h1>Welcome${m.name ? ", " + esc(m.name.split(" ")[0]) : ""}</h1><p>${esc(u.email || "")}</p></div></header>
+      <div class="two"><form class="card acct-form" id="profileForm"><h2>About you</h2>
+        <label>Name<input name="name" value="${esc(m.name || "")}" autocomplete="name"></label>
+        <label>Role<select name="role">${["Teacher", "Principal or school leader", "Lecturer or teacher educator", "Student teacher", "TVET instructor or assessor", "Student", "Parent", "Other"].map(r => opt(r, m.los_role)).join("")}</select></label>
+        <label>Country<select name="country">${["Jamaica", "Trinidad and Tobago", "Barbados", "Guyana", "Belize", "The Bahamas", "Saint Lucia", "Grenada", "St Vincent and the Grenadines", "Antigua and Barbuda", "Dominica", "St Kitts and Nevis", "Other"].map(r => opt(r, m.country)).join("")}</select></label>
+        <label>School or institution (optional)<input name="school" value="${esc(m.school || "")}"></label>
+        <button class="btn primary">Save</button><p class="src" role="status">${esc(acctMsg)}</p></form>
+      <section class="card"><h2>Your work</h2><p>Lesson plans, objectives, assessments, results and interventions are saved to your account and appear on any device where you sign in.</p>
+        <p class="src" id="syncState">${esc(syncNote)}</p>
+        <div class="actions"><button class="btn" data-act="syncNow">Sync now</button><button class="btn ghost" data-act="signOut">Sign out</button></div>
+        <p class="src">To delete your account and everything in it, email <a href="mailto:rohanjowallah@gmail.com?subject=Delete%20my%20LearningOS%20account">rohanjowallah@gmail.com</a> from this address. <a href="#/privacy">Privacy</a>.</p></section></div>`;
+  }
+  const up = query?.get("mode") === "up";
+  return `<header class="page-head"><div><p class="eyebrow">Free account</p><h1>${up ? "Create your free account" : "Sign in"}</h1><p>${up ? "Join Caribbean educators using LearningOS. It's free." : "Welcome back."}</p></div></header>
+    <form class="card acct-form" id="${up ? "signUpForm" : "signInForm"}" data-next="${esc(next)}">
+      ${C.googleOn() ? `<button type="button" class="btn big google" data-act="google">Continue with Google</button><p class="or"><span>or with email</span></p>` : ""}
+      ${up ? `<label>Your name<input name="name" required autocomplete="name"></label>
+        <div class="filters"><label>Role<select name="role">${["Teacher", "Principal or school leader", "Lecturer or teacher educator", "Student teacher", "TVET instructor or assessor", "Student", "Parent", "Other"].map(r => opt(r, "Teacher")).join("")}</select></label>
+        <label>Country<select name="country">${["Jamaica", "Trinidad and Tobago", "Barbados", "Guyana", "Belize", "The Bahamas", "Saint Lucia", "Grenada", "St Vincent and the Grenadines", "Antigua and Barbuda", "Dominica", "St Kitts and Nevis", "Other"].map(r => opt(r, "Jamaica")).join("")}</select></label></div>` : ""}
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Password${up ? " (at least 8 characters)" : ""}<input name="password" type="password" minlength="${up ? 8 : 1}" required autocomplete="${up ? "new-password" : "current-password"}"></label>
+      ${up ? `<label class="check"><input type="checkbox" name="agree" required> I agree to the <a href="#/privacy" target="_blank">privacy notice</a>.</label>` : ""}
+      <button class="btn primary big" ${acctBusy ? "disabled" : ""}>${up ? "Create free account" : "Sign in"}</button>
+      <p class="acct-msg" role="status">${esc(acctMsg)}</p>
+      <p class="src">${up ? `Already a member? <a href="#/account?next=${esc(next)}">Sign in</a>` : `New here? <a href="#/account?next=${esc(next)}&mode=up">Create a free account</a> · <button type="button" class="linkish" data-act="forgot">Forgot password?</button>`}</p></form>`;
+}
+function privacyView() {
+  return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>How we use your information</h1><p>Plain and short. Last updated 9 December 2026.</p></div></header>
+  <section class="card prose"><h2>What we collect</h2><ul><li>When you create an account: your name, email, role, country and (if you choose) your school.</li><li>Your work, if you are signed in: lesson plans, objectives, assessments, results and interventions you create, so they follow you to any device.</li><li>Which pages members open (page name and time only), so we know what helps and what to improve.</li></ul>
+  <h2>What we don't do</h2><ul><li>We don't sell or share your information with advertisers.</li><li>We don't put learners' names into anything we collect; please use initials or codes for learners in class data.</li><li>We don't track people who are not signed in.</li></ul>
+  <h2>Where it is kept</h2><p>Accounts and saved work are held by our database provider, Supabase, on servers in the United States. Each person's work can be read only by that person. Shared lesson plans can be opened by anyone with the link.</p>
+  <h2>Your choices</h2><ul><li>See and change your details on your account page.</li><li>Ask for a copy of your data, or for your account and everything in it to be deleted, by emailing <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a>.</li><li>You can keep using the open areas of the site without an account.</li></ul>
+  <p class="src">Caribbean LearningOS is created by Dr. Rohan Jowallah. Questions: <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a>.</p></section>`;
+}
+
+/* Sync: the workspace is pushed shortly after each change and pulled when a member signs in. */
+let syncNote = "", syncT = null, pulling = false;
+const syncable = st => { const { prefs, ...rest } = st; return rest; };
+S.onSave(st => { if (!C.signedIn() || pulling) return; clearTimeout(syncT); syncT = setTimeout(() => C.push(syncable(S.get())).then(() => { syncNote = "Saved to your account just now."; const e = $("#syncState"); if (e) e.textContent = syncNote; }).catch(() => { syncNote = "Couldn't reach your account; your work is safe on this device and will sync later."; }), 1500); });
+async function syncDown() {
+  if (!C.signedIn()) return;
+  try { pulling = true; const r = await C.pull(); if (r?.data) S.merge(r.data); pulling = false; await C.push(syncable(S.get())); syncNote = "Your work is synced."; }
+  catch { pulling = false; syncNote = "Couldn't reach your account; your work is safe on this device."; }
+}
+C.onChange(() => accountChip());
+document.addEventListener("submit", async e => {
+  const f = e.target; if (!["signUpForm", "signInForm", "profileForm", "newPassForm"].includes(f.id)) return;
+  e.preventDefault(); const d = Object.fromEntries(new FormData(f).entries()); acctMsg = ""; acctBusy = true;
+  const done = (m, go) => { acctBusy = false; acctMsg = m; if (go) location.hash = go; else route(); say(m); };
+  try {
+    if (f.id === "signUpForm") { const r = await C.signUp({ email: d.email.trim(), password: d.password, name: d.name.trim(), role: d.role, country: d.country });
+      if (r.signedIn) { await syncDown(); return done("Welcome! Your account is ready.", "#/" + (f.dataset.next || "lessons")); }
+      return done("Almost there: we've emailed you a link. Open it to confirm your account, then you're in."); }
+    if (f.id === "signInForm") { await C.signIn(d.email.trim(), d.password); await syncDown(); return done("Signed in.", "#/" + (f.dataset.next || "lessons")); }
+    if (f.id === "profileForm") { await C.saveProfile({ name: d.name, role: d.role, country: d.country, school: d.school }); const u = C.user(); if (u) u.user_metadata = { ...(u.user_metadata || {}), name: d.name, los_role: d.role, country: d.country, school: d.school }; return done("Saved."); }
+    if (f.id === "newPassForm") { await C.newPassword(d.password); recovering = false; return done("Password changed. You're signed in.", "#/account"); }
+  } catch (err) { done(err.message); }
+});
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const a = b.dataset.act;
+  if (a === "signOut") { await C.signOut(); say("Signed out."); location.hash = "#/home"; }
+  if (a === "syncNow") { await syncDown(); route(); say(syncNote); }
+  if (a === "google") C.google();
+  if (a === "forgot") { const em = $("#signInForm input[name=email]")?.value.trim(); if (!em) { acctMsg = "Type your email above, then press 'Forgot password?' again."; route(); return; }
+    try { await C.resetPassword(em); acctMsg = "If that email has an account, we've sent a link to reset the password."; } catch (err) { acctMsg = err.message; } route(); }
+  if (a === "lpShare") {
+    if (!C.signedIn()) { say("Sign in to share."); return; }
+    try { const bl = lpBlocksFromDom(); const id = await C.sharePlan(bl[0].text, bl); const url = location.origin + location.pathname + "#/lessons?shared=" + id;
+      try { await navigator.clipboard.writeText(url); say("Link copied. Send it to your colleague: they can open, edit and download the plan."); } catch { prompt("Copy this link and send it to your colleague:", url); } }
+    catch (err) { say("Couldn't share: " + err.message); }
+  }
+});
+
 /* ----- Lesson Plan Builder: choose objectives and options, or write your own; edit; download as Word ----- */
 const LP_COUNTRIES = [["JM", "Jamaica"], ["TT", "Trinidad and Tobago"], ["BB", "Barbados"], ["CXC", "Regional exams and CVQ (CSEC, CAPE, CVQ)"]];
 const LP_LEVELS = ["Early childhood", "Primary", "Secondary", "Sixth form", "Technical and vocational"];
@@ -887,7 +988,7 @@ function lpPlanHTML(p) {
   const blocks = p.blocks || LP.planToBlocks(p);
   return `<section class="card lp-plan" id="lpPlan" aria-live="polite"><p class="eyebrow">Lesson plan${p.familyLabel ? " · " + esc(p.familyLabel) : ""} · click any line or table cell to edit it</p>
     <h2 contenteditable="true" class="lp-title">${esc(blocks[0].text)}</h2>${lpBlocksHTML(blocks)}
-    <div class="actions"><button class="btn primary" data-act="lpDocx">Download as Word (.docx)</button><button class="btn" data-act="lpSave">Save to my lesson plans</button><button class="btn" data-act="lpShuffle">Try different activities</button><button class="btn ghost" data-act="lpPrint">Print</button></div>
+    <div class="actions"><button class="btn primary" data-act="lpDocx">Download as Word (.docx)</button><button class="btn" data-act="lpSave">Save to my lesson plans</button>${C.signedIn() ? `<button class="btn" data-act="lpShare">Share with a colleague</button>` : ""}<button class="btn" data-act="lpShuffle">Try different activities</button><button class="btn ghost" data-act="lpPrint">Print</button></div>
     <p class="src">About two pages. Opens in Word, Google Docs or LibreOffice. Your edits on this page are included in the download. Items marked [CHECK] need your confirmation.</p></section>`;
 }
 function lpBlocksFromDom() {
@@ -944,6 +1045,8 @@ function lpBody() {
     <p class="src">${total.toLocaleString()} curriculum objectives each give a ready lesson plan; with the lesson models, lengths, assessments and contexts there are over ${(Math.floor(P.combos / 1e6)).toLocaleString()} million combinations, and anything can be replaced with your own words.</p>`;
 }
 function lessonsView(param, query) {
+  const sh = query?.get("shared");
+  if (sh && lp.fromShare !== sh) { lp.fromShare = sh; C.sharedPlan(sh).then(p => { if (p) { lp.plan = { blocks: p.blocks, familyLabel: "shared by a colleague" }; lpRender(); $("#lpPlan")?.scrollIntoView({ block: "start" }); say("Shared lesson plan opened."); } else say("That shared plan could not be found."); }); }
   const id = query?.get("obj");
   if (id && lp.fromLink !== id) {
     const o = findObj(id);
@@ -1033,7 +1136,7 @@ function aboutView() {
     <li><strong>Every claim shows its source.</strong> Verified curriculum, research and AI output are always kept apart.</li>
     <li><strong>Caribbean first.</strong> Built from our curricula, our languages, our histories and our classrooms.</li>
     <li><strong>Every level counts</strong>, from early childhood to TVET, tertiary, adult and teacher education.</li>
-    <li><strong>Free and private.</strong> No accounts, no tracking; your work stays on your device.</li></ul>
+    <li><strong>Free and private.</strong> A free account keeps your work safe on any device; we never sell your information. <a href="#/privacy">Privacy</a>.</li></ul>
     <p class="sig">One Caribbean. Every classroom. Every learner.</p></section></div>
   <section class="research-band"><a href="#/levels"><span class="n">9</span> levels of education</a><a href="#/curriculum"><span class="n">${PACK.length}</span> curriculum objectives from official documents</a><a href="#/evidence"><span class="n">${STRATEGIES.length}</span> research-based strategies</a><a href="#/tvet"><span class="n">${(TVET.qualifications || []).length}</span> TVET qualifications</a></section>
   <section class="card"><h2>How it stays current</h2><p>Every 24 hours an automated update gathers education news and scholarship and funding calls, removes anything expired, and republishes the site. Curriculum, research and exam information carry the date they were checked and a link to the source.</p><p><a href="#/status">See what is built and what is coming</a>.</p></section>`;
@@ -1311,7 +1414,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";
@@ -1319,7 +1422,9 @@ function route() {
   const [name, param] = path.split("/");
   const fn = ROUTES[name] || home;
   renderChrome(ROUTES[name] ? name : "home");
-  view().innerHTML = fn(param ? decodeURIComponent(param) : "", new URLSearchParams(qs || ""));
+  const locked = C.enabled() && !C.signedIn() && MEMBERS_ONLY.has(name);
+  view().innerHTML = locked ? gateView(name) : fn(param ? decodeURIComponent(param) : "", new URLSearchParams(qs || ""));
+  C.visit(name || "home"); accountChip();
   fixLinks();
   const vids = !param ? videosFor(ROUTES[name] ? name : "home") : "";
   if (vids) { const head = view().querySelector(".page-head, .hero"); head ? head.insertAdjacentHTML("afterend", vids) : view().insertAdjacentHTML("afterbegin", vids); }
@@ -1636,6 +1741,9 @@ window.addEventListener("offline", () => renderChrome((location.hash.slice(2) ||
 
 applyPrefs();
 route.moved = false;
+try { const t = await C.handleReturn(); if (t === "recovery") { recovering = true; } else if (t) { await syncDown(); acctMsg = t === "signup" ? "Your email is confirmed. Welcome to Caribbean LearningOS!" : "Signed in."; } }
+catch (err) { acctMsg = err.message; }
+if (C.signedIn()) syncDown();
 route();
 loadLive().then(() => { if (live.videos && Object.values(live.videos).some(c => c && ytId(c.youtube))) route(); else fixLinks(); });
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

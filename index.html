@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; font-src 'self'; connect-src 'self' https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; font-src 'self'; connect-src 'self' https://*.supabase.co https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Caribbean LearningOS</title>
 <meta name="description" content="Caribbean LearningOS — a curriculum-aware teacher workspace for planning, teaching, assessing and intervening. One Caribbean. Every classroom. Every learner.">
@@ -22,7 +22,7 @@
     <span class="word"><span class="w1">Caribbean</span> <span class="w2">LearningOS</span><sup>™</sup></span>
   </a>
   <form id="siteSearch" class="site-search" role="search"><label class="sr-only" for="siteQ">Search LearningOS</label><input id="siteQ" name="q" type="search" placeholder="Search objectives, subjects, exams, strategies…" autocomplete="off"><button class="btn" aria-label="Search">Search</button></form>
-  <div class="status"><span id="netState" class="pill">Online</span><span id="aiState" class="pill"></span></div>
+  <div class="status"><span id="acctChip" hidden></span><span id="netState" class="pill">Online</span><span id="aiState" class="pill"></span></div>
   <button id="menu" class="btn menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 <nav aria-label="Improvement cycle" class="cycle-wrap"><ol id="cycle" class="cycle"></ol></nav>

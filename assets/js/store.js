@@ -18,9 +18,30 @@ function load() {
 
 export function get() { return state; }
 
+const hooks = new Set();
+export function onSave(fn) { hooks.add(fn); }
 export function save() {
+  hooks.forEach(f => { try { f(state); } catch { /* sync is best-effort */ } });
   try { localStorage.setItem(KEY, JSON.stringify(state)); return true; }
   catch (e) { return false; }
+}
+
+/* Combine this device's workspace with the copy saved in the teacher's account.
+ * Lists are joined by id (the newer copy of an item wins); nothing is thrown away. */
+export function merge(remote) {
+  if (!remote || typeof remote !== "object") return;
+  const stamp = x => String(x?.updated || x?.saved || x?.created || "");
+  for (const [k, v] of Object.entries(remote)) {
+    if (k === "prefs" || k === "profile") { state[k] = { ...(v || {}), ...(state[k] || {}) }; continue; }
+    if (Array.isArray(v)) {
+      const mine = Array.isArray(state[k]) ? state[k] : [];
+      const byId = new Map(mine.map(x => [x?.id, x]));
+      for (const x of v) { const m = byId.get(x?.id); if (!m || stamp(x) > stamp(m)) byId.set(x?.id, x); }
+      state[k] = [...byId.values()];
+    } else if (v && typeof v === "object") state[k] = { ...v, ...(state[k] || {}) };
+    else if (state[k] === undefined) state[k] = v;
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* full */ }
 }
 
 export function update(fn) { fn(state); return save(); }
