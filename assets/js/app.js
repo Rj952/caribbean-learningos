@@ -82,7 +82,7 @@ function renderChrome(route) {
   $("#nav").innerHTML = link("home", "Home") + DOORS.map(([door, rs]) => rs.length === 1
     ? `<a class="door-link" href="#/${rs[0]}" ${rs[0] === cur ? 'aria-current="page"' : ""}>${esc(door)}<span>${esc({ news: "Education and AI news", opportunities: "Scholarships and funding" }[rs[0]] || navLabel(rs[0]))}</span></a>`
     : `<details class="door" ${rs.includes(cur) ? "open" : ""}><summary>${esc(door)}</summary>${rs.map(r => link(r, navLabel(r))).join("")}</details>`).join("")
-    + `<div class="nav-foot">${link("about", "About")}${link("settings", "Settings")}${link("status", "Platform status")}</div>`;
+    + `<div class="nav-foot">${IS_ADMIN ? link("admin", "Admin") : ""}${link("about", "About")}${link("settings", "Settings")}${link("status", "Platform status")}</div>`;
   const stage = stageFor(route);
   $("#cycle").innerHTML = E.CYCLE.map((s, i) =>
     `<li class="${s === stage ? "on" : ""} ${s === openStage ? "open" : ""}"><button type="button" class="stage-btn" data-stage="${s}" aria-expanded="${s === openStage}" aria-controls="stagePanel"><span class="num">${i + 1}</span>${s}</button></li>`).join("");
@@ -852,6 +852,7 @@ function accountView(param, query) {
   if (query?.get("mode") === "newpass" || recovering) return `<header class="page-head"><div><p class="eyebrow">Account</p><h1>Choose a new password</h1></div></header>
     <form class="card acct-form" id="newPassForm"><label>New password<input name="password" type="password" minlength="8" required autocomplete="new-password"></label><button class="btn primary">Save password</button><p class="src" role="status">${esc(acctMsg)}</p></form>`;
   if (C.signedIn()) {
+    setTimeout(loadMyShared, 0);
     const u = C.user() || {}, m = u.user_metadata || {};
     return `<header class="page-head"><div><p class="eyebrow">Your account</p><h1>Welcome${m.name ? ", " + esc(m.name.split(" ")[0]) : ""}</h1><p>${esc(u.email || "")}</p></div></header>
       <div class="two"><form class="card acct-form" id="profileForm"><h2>About you</h2>
@@ -862,7 +863,8 @@ function accountView(param, query) {
         <button class="btn primary">Save</button><p class="src" role="status">${esc(acctMsg)}</p></form>
       <section class="card"><h2>Your work</h2><p>Lesson plans, objectives, assessments, results and interventions are saved to your account and appear on any device where you sign in.</p>
         <p class="src" id="syncState">${esc(syncNote)}</p>
-        <div class="actions"><button class="btn" data-act="syncNow">Sync now</button><button class="btn ghost" data-act="signOut">Sign out</button></div>
+        <div class="actions"><button class="btn" data-act="syncNow">Sync now</button><button class="btn ghost" data-act="signOut">Sign out</button>${IS_ADMIN ? `<a class="btn sun" href="#/admin">Admin</a>` : ""}</div>
+        <h3>Lesson plans you've shared</h3><div id="mySharedList"><p class="src">Loading…</p></div>
         <p class="src">To delete your account and everything in it, email <a href="mailto:rohanjowallah@gmail.com?subject=Delete%20my%20LearningOS%20account">rohanjowallah@gmail.com</a> from this address. <a href="#/privacy">Privacy</a>.</p></section></div>`;
   }
   const up = query?.get("mode") === "up";
@@ -879,6 +881,12 @@ function accountView(param, query) {
       <p class="acct-msg" role="status">${esc(acctMsg)}</p>
       <p class="src">${up ? `Already a member? <a href="#/account?next=${esc(next)}">Sign in</a>` : `New here? <a href="#/account?next=${esc(next)}&mode=up">Create a free account</a> · <button type="button" class="linkish" data-act="forgot">Forgot password?</button>`}</p></form>`;
 }
+async function loadMyShared() {
+  const el = $("#mySharedList"); if (!el) return;
+  try { const list = await C.myShared(); el.innerHTML = list.length ? `<ul class="lp-saved">${list.map(p => `<li><a href="#/lessons?shared=${esc(p.id)}">${esc(p.title)}</a> <span class="src">${esc(fmtDay(String(p.created_at).slice(0, 10)))}</span> <button class="btn small ghost danger" data-act="unshareMine" data-id="${esc(p.id)}">Stop sharing</button></li>`).join("")}</ul>` : `<p class="src">None yet. Use "Share with a colleague" on any lesson plan.</p>`; }
+  catch { el.innerHTML = `<p class="src">Couldn't load your shared plans.</p>`; }
+}
+document.addEventListener("click", async e => { const b = e.target.closest("[data-act=unshareMine]"); if (!b) return; if (!confirmInline(b, "Stop sharing this plan?")) return; try { await C.deleteShared(b.dataset.id); say("Sharing stopped."); loadMyShared(); } catch (err) { say(err.message); } });
 function privacyView() {
   return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>How we use your information</h1><p>Plain and short. Last updated 9 December 2026.</p></div></header>
   <section class="card prose"><h2>What we collect</h2><ul><li>When you create an account: your name, email, role, country and (if you choose) your school.</li><li>Your work, if you are signed in: lesson plans, objectives, assessments, results and interventions you create, so they follow you to any device.</li><li>Which pages members open (page name and time only), so we know what helps and what to improve.</li></ul>
@@ -922,10 +930,104 @@ document.addEventListener("click", async e => {
   if (a === "lpShare") {
     if (!C.signedIn()) { say("Sign in to share."); return; }
     try { const bl = lpBlocksFromDom(); const id = await C.sharePlan(bl[0].text, bl); const url = location.origin + location.pathname + "#/lessons?shared=" + id;
-      try { await navigator.clipboard.writeText(url); say("Link copied. Send it to your colleague: they can open, edit and download the plan."); } catch { prompt("Copy this link and send it to your colleague:", url); } }
+      try { await navigator.clipboard.writeText(url); say("Link copied. Send it to your colleague: they can open, edit and download the plan."); } catch { say("Copy this link and send it to your colleague: " + url); } }
     catch (err) { say("Couldn't share: " + err.message); }
   }
 });
+
+/* ----- Admin: members, activity and shared plans (only for accounts listed as admins) ----- */
+let IS_ADMIN = false, adminTab = "overview", adminQ = "", adminData = null, adminEdit = "";
+async function refreshAdmin() { IS_ADMIN = await C.isAdmin(); renderChrome(currentRoute()); }
+C.onChange(() => { if (C.signedIn()) refreshAdmin(); else IS_ADMIN = false; });
+if (C.signedIn()) refreshAdmin();
+const csvCell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+function adminView() {
+  if (!C.signedIn()) return `<header class="page-head"><div><h1>Admin</h1><p>Please <a href="#/account?next=admin">sign in</a> with the administrator account.</p></div></header>`;
+  setTimeout(loadAdmin, 0);
+  return `<header class="page-head"><div><p class="eyebrow">Administrator · private</p><h1>Admin</h1><p>Members, activity and shared lesson plans for Caribbean LearningOS. Only administrator accounts can open this page; the database refuses these requests from anyone else.</p></div></header>
+    <nav class="news-switch admin-tabs" aria-label="Admin sections">${[["overview", "Overview"], ["members", "Members"], ["shared", "Shared plans"], ["activity", "Activity"], ["privacy", "Data & privacy"]].map(([k, l]) => `<a href="#/admin" data-act="adminTab" data-tab="${k}" ${adminTab === k ? 'aria-current="page"' : ""}>${l}</a>`).join("")}</nav>
+    <div id="adminApp"><p class="src">Loading…</p></div>`;
+}
+async function loadAdmin(force) {
+  const el = $("#adminApp"); if (!el) return;
+  if (!(IS_ADMIN = await C.isAdmin())) { el.innerHTML = `<section class="card"><p>This account isn't an administrator.</p></section>`; return; }
+  try {
+    if (!adminData || force) {
+      const since = new Date(Date.now() - 30 * 864e5).toISOString();
+      const [members, visits, shared] = await Promise.all([C.adminMembers(), C.adminVisits(since), C.adminShared()]);
+      adminData = { members: members || [], visits: visits || [], shared: shared || [], at: new Date() };
+    }
+    el.innerHTML = adminBody();
+  } catch (err) { el.innerHTML = `<section class="card"><p>Couldn't load: ${esc(err.message)}</p></section>`; }
+}
+function adminBody() {
+  const { members, visits, shared } = adminData;
+  const byId = new Map(members.map(m => [m.id, m]));
+  const nameOf = id => byId.get(id)?.name || byId.get(id)?.email || "Member";
+  const count = (arr, f) => Object.entries(arr.reduce((a, x) => { const k = f(x) || "Not given"; a[k] = (a[k] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
+  const weekAgo = new Date(Date.now() - 7 * 864e5).toISOString();
+  const active = new Set(visits.map(v => v.user_id));
+  const vc = new Map(); visits.forEach(v => vc.set(v.user_id, (vc.get(v.user_id) || 0) + 1));
+  const bars = rows => `<ul class="bars">${rows.slice(0, 10).map(([k, n]) => `<li><span>${esc(k)}</span><b style="--w:${Math.max(4, Math.round(n / rows[0][1] * 100))}%">${n}</b></li>`).join("") || "<li>None yet</li>"}</ul>`;
+  const refresh = `<div class="actions"><button class="btn ghost" data-act="adminRefresh">Refresh</button><span class="src">Updated ${esc(adminData.at.toLocaleTimeString())}</span></div>`;
+  if (adminTab === "overview") return `${refresh}<div class="stat-row">
+      <div class="card stat"><span class="n">${members.length}</span>members</div><div class="card stat"><span class="n">${members.filter(m => m.created_at >= weekAgo).length}</span>joined this week</div>
+      <div class="card stat"><span class="n">${active.size}</span>active in 30 days</div><div class="card stat"><span class="n">${shared.length}</span>shared plans</div></div>
+    <div class="two"><section class="card"><h2>Members by country</h2>${bars(count(members, m => m.country))}</section><section class="card"><h2>Members by role</h2>${bars(count(members, m => m.role))}</section></div>
+    <section class="card"><h2>Most-used pages (last 30 days)</h2>${bars(count(visits, v => navLabel(v.page) || v.page))}</section>`;
+  if (adminTab === "members") {
+    const q = adminQ.toLowerCase();
+    const list = members.filter(m => !q || [m.name, m.email, m.role, m.country, m.school].join(" ").toLowerCase().includes(q));
+    return `${refresh}<form class="filters" id="adminSearch" role="search"><label class="grow">Search members<input name="q" type="search" value="${esc(adminQ)}" placeholder="Name, email, country, school…"></label><button type="button" class="btn" data-act="adminCsv">Download as spreadsheet (CSV)</button></form>
+      <div class="table-wrap"><table class="admin-table"><thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Role</th><th scope="col">Country</th><th scope="col">School</th><th scope="col">Joined</th><th scope="col">Last seen</th><th scope="col">Visits (30 days)</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody>
+      ${list.map(m => adminEdit === m.id ? `<tr class="editing"><td colspan="9"><form class="filters" id="adminEditForm" data-id="${esc(m.id)}">
+          <label>Name<input name="name" value="${esc(m.name || "")}"></label><label>Role<input name="role" value="${esc(m.role || "")}"></label><label>Country<input name="country" value="${esc(m.country || "")}"></label><label>School<input name="school" value="${esc(m.school || "")}"></label>
+          <div class="actions"><button class="btn primary">Save</button><button type="button" class="btn ghost" data-act="adminEditCancel">Cancel</button></div></form></td></tr>`
+        : `<tr><th scope="row">${esc(m.name || "—")}</th><td><a href="mailto:${esc(m.email || "")}">${esc(m.email || "")}</a></td><td>${esc(m.role || "")}</td><td>${esc(m.country || "")}</td><td>${esc(m.school || "")}</td><td>${esc(fmtDay(String(m.created_at).slice(0, 10)))}</td><td>${esc(fmtDay(String(m.last_seen).slice(0, 10)))}</td><td>${vc.get(m.id) || 0}</td>
+          <td class="actions small"><button class="btn small" data-act="adminEdit" data-id="${esc(m.id)}">Edit</button><button class="btn small ghost danger" data-act="adminRemove" data-id="${esc(m.id)}">Remove</button></td></tr>`).join("") || `<tr><td colspan="9">No members yet.</td></tr>`}</tbody></table></div>
+      <p class="src">"Remove" takes a member off this list. To close their sign-in completely, delete them in <a href="https://supabase.com/dashboard/project/yjtahynkggizwtuuuvuw/auth/users" target="_blank" rel="noopener noreferrer">Supabase → Authentication → Users</a>.</p>`;
+  }
+  if (adminTab === "shared") return `${refresh}<section class="card"><h2>Shared lesson plans (${shared.length})</h2><p class="src">Plans members have shared with colleagues. Anyone with a plan's link can open it; nobody can browse the list except you.</p>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Title</th><th scope="col">Shared by</th><th scope="col">Date</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody>
+      ${shared.map(p => `<tr><th scope="row"><a href="#/lessons?shared=${esc(p.id)}">${esc(p.title)}</a></th><td>${esc(nameOf(p.owner))}</td><td>${esc(fmtDay(String(p.created_at).slice(0, 10)))}</td><td class="actions small"><button class="btn small" data-act="adminCopyLink" data-id="${esc(p.id)}">Copy link</button><button class="btn small ghost danger" data-act="adminUnshare" data-id="${esc(p.id)}">Stop sharing</button></td></tr>`).join("") || `<tr><td colspan="4">No shared plans yet.</td></tr>`}</tbody></table></div></section>`;
+  if (adminTab === "activity") return `${refresh}<section class="card"><h2>Recent activity (last 30 days)</h2><p class="src">Page name and time only, for signed-in members.</p>
+      <div class="table-wrap"><table><thead><tr><th scope="col">When</th><th scope="col">Member</th><th scope="col">Page</th></tr></thead><tbody>${visits.slice(0, 150).map(v => `<tr><td>${esc(new Date(v.at).toLocaleString())}</td><td>${esc(nameOf(v.user_id))}</td><td>${esc(navLabel(v.page) || v.page)}</td></tr>`).join("") || `<tr><td colspan="3">No activity yet.</td></tr>`}</tbody></table></div></section>`;
+  return `<section class="card prose"><h2>What is stored, and who can see it</h2><ul>
+      <li><strong>Members list</strong> (name, email, role, country, school, dates): you, and each member for their own entry.</li>
+      <li><strong>Each member's work</strong> (lesson plans, assessments, class results): only that member. Not even the admin page can read it.</li>
+      <li><strong>Shared lesson plans</strong>: anyone with the link; members can stop sharing from their account page, and you can here.</li>
+      <li><strong>Activity</strong>: page names and times for signed-in members, visible only to you. Visitors who aren't signed in are not tracked.</li></ul>
+      <h2>When someone asks about their data</h2><ul><li><strong>"What do you hold about me?"</strong> Find them under Members; send them their row (Download as spreadsheet, then keep only their line).</li>
+      <li><strong>"Delete my account."</strong> Remove them here, then delete them in <a href="https://supabase.com/dashboard/project/yjtahynkggizwtuuuvuw/auth/users" target="_blank" rel="noopener noreferrer">Supabase → Users</a>; their saved work and shared plans are deleted with the account.</li></ul>
+      <p><a href="#/privacy">The privacy notice members see</a>.</p></section>`;
+}
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-act^=admin]"); if (!b) return;
+  const a = b.dataset.act, id = b.dataset.id;
+  if (a === "adminTab") { e.preventDefault(); adminTab = b.dataset.tab; adminEdit = ""; route(); return; }
+  if (a === "adminRefresh") { loadAdmin(true); return; }
+  if (a === "adminEdit") { adminEdit = id; $("#adminApp").innerHTML = adminBody(); return; }
+  if (a === "adminEditCancel") { adminEdit = ""; $("#adminApp").innerHTML = adminBody(); return; }
+  if (a === "adminRemove") { const m = adminData.members.find(x => x.id === id); if (!confirmInline(b, `Remove ${m?.name || m?.email || "this member"} from the list?`)) return;
+    try { await C.adminRemoveMember(id); say("Removed from the members list."); loadAdmin(true); } catch (err) { say("Couldn't remove: " + err.message); } return; }
+  if (a === "adminUnshare") { if (!confirmInline(b, "Stop sharing this plan? The link will stop working.")) return;
+    try { await C.deleteShared(id); say("Sharing stopped."); loadAdmin(true); } catch (err) { say("Couldn't stop sharing: " + err.message); } return; }
+  if (a === "adminCopyLink") { const url = location.origin + location.pathname + "#/lessons?shared=" + id; try { await navigator.clipboard.writeText(url); say("Link copied."); } catch { say(url); } return; }
+  if (a === "adminCsv") { const rows = [["Name", "Email", "Role", "Country", "School", "Joined", "Last seen"], ...adminData.members.map(m => [m.name, m.email, m.role, m.country, m.school, String(m.created_at).slice(0, 10), String(m.last_seen).slice(0, 10)])];
+    download("learningos-members-" + new Date().toISOString().slice(0, 10) + ".csv", new Blob([rows.map(r => r.map(csvCell).join(",")).join("\n")], { type: "text/csv" })); }
+});
+/* Two-step confirm on the button itself (no browser pop-ups): first click arms, second click acts. */
+function confirmInline(btn, msg) {
+  if (btn.dataset.armed === "1") return true;
+  btn.dataset.armed = "1"; const old = btn.textContent; btn.textContent = "Click again to confirm"; say(msg + " Click again to confirm.");
+  setTimeout(() => { btn.dataset.armed = ""; btn.textContent = old; }, 5000); return false;
+}
+document.addEventListener("submit", async e => {
+  if (e.target.id === "adminEditForm") { e.preventDefault(); const d = Object.fromEntries(new FormData(e.target).entries());
+    try { await C.adminUpdateMember(e.target.dataset.id, d); adminEdit = ""; say("Saved."); loadAdmin(true); } catch (err) { say("Couldn't save: " + err.message); } }
+  if (e.target.id === "adminSearch") e.preventDefault();
+});
+document.addEventListener("input", e => { if (e.target.closest?.("#adminSearch")) { adminQ = e.target.value; const pos = e.target.selectionStart; $("#adminApp").innerHTML = adminBody(); const i = $("#adminSearch input"); i.focus(); i.setSelectionRange(pos, pos); } });
 
 /* ----- Lesson Plan Builder: choose objectives and options, or write your own; edit; download as Word ----- */
 const LP_COUNTRIES = [["JM", "Jamaica"], ["TT", "Trinidad and Tobago"], ["BB", "Barbados"], ["CXC", "Regional exams and CVQ (CSEC, CAPE, CVQ)"]];
@@ -1415,7 +1517,7 @@ function atlas(param) {
 function notFound() { return `<section class="card"><h1>Not found</h1><p>That item does not exist on this device. <a href="#/home">Go home</a>.</p></section>`; }
 
 /* ---------- Router ---------- */
-const ROUTES = { account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
+const ROUTES = { admin: adminView, account: accountView, privacy: privacyView, lessons: lessonsView, "ai-news": aiNewsView, institutions: institutionsView, search: searchView, home, news: newsView, opportunities: oppsView, status: about, about: aboutView, levels, tvet: tvetView, exams: examsView, atlas, evidence, tools: toolsView, curriculum, plan, differentiate, assess, analyse, intervene, coach: coachView, judgement, library, settings };
 
 function route() {
   openStage = "";

@@ -310,6 +310,12 @@ label .hint { display: block; margin: 0; }
 .pill.acct.on { background: var(--sun); color: var(--navy); text-decoration: none; font-weight: 700; }
 #acctChip a { text-decoration: none; }
 
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem; margin: .8rem 0; }
+.stat { text-align: center; } .stat .n { display: block; font-family: "Gloock", serif; font-size: 2.4rem; color: var(--blue); }
+.bars { list-style: none; padding: 0; } .bars li { display: grid; grid-template-columns: 12rem 1fr; gap: .6rem; align-items: center; margin: .3rem 0; }
+.bars b { display: block; width: var(--w); background: var(--sun); color: var(--navy); padding: .15rem .4rem; border-radius: 6px; min-width: 2rem; }
+.admin-table td, .admin-table th { white-space: nowrap; } .admin-tabs { margin-top: .5rem; }
+
 /* Buttons and pills */
 .btn { display: inline-flex; align-items: center; gap: .3rem; font: 700 .95rem/1.2 var(--body); padding: .6rem 1rem; min-height: 44px; border-radius: 10px; border: 2px solid var(--blue); background: var(--card); color: var(--blue); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--sky); }

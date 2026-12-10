@@ -107,10 +107,20 @@ export async function sharePlan(title, blocks) {
   return r?.[0]?.id;
 }
 export async function sharedPlan(id) {
-  const h = { apikey: CLOUD.key }; if (session) h.Authorization = "Bearer " + session.access_token;
-  const r = await fetch(`${base()}/rest/v1/${T("shared_plans")}?id=eq.${encodeURIComponent(id)}&select=title,blocks,created_at`, { headers: h });
+  const h = { apikey: CLOUD.key, "Content-Type": "application/json" }; if (session) h.Authorization = "Bearer " + session.access_token;
+  const r = await fetch(`${base()}/rest/v1/rpc/${T("shared_plan")}`, { method: "POST", headers: h, body: JSON.stringify({ p_id: id }) });
   return r.ok ? (await r.json())[0] || null : null;
 }
+
+/* ---------- Admin (Dr. Jowallah). The database only answers these for accounts listed as admins. ---------- */
+export async function isAdmin() { if (!signedIn()) return false; try { return !!(await rest(`rpc/${T("is_admin")}`, { method: "POST", body: {} })); } catch { return false; } }
+export const adminMembers = () => rest(`${T("profiles")}?select=*&order=created_at.desc`);
+export const adminVisits = since => rest(`${T("visits")}?select=user_id,page,at&at=gte.${encodeURIComponent(since)}&order=at.desc&limit=5000`);
+export const adminShared = () => rest(`${T("shared_plans")}?select=id,title,owner,created_at&order=created_at.desc`);
+export const adminUpdateMember = (id, fields) => rest(`${T("profiles")}?id=eq.${id}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: fields });
+export const adminRemoveMember = id => rest(`${T("profiles")}?id=eq.${id}`, { method: "DELETE", headers: { Prefer: "return=minimal" } });
+export const deleteShared = id => rest(`${T("shared_plans")}?id=eq.${id}`, { method: "DELETE", headers: { Prefer: "return=minimal" } });
+export const myShared = () => { const u = user(); return u ? rest(`${T("shared_plans")}?select=id,title,created_at&owner=eq.${u.id}&order=created_at.desc`) : Promise.resolve([]); };
 
 /* Light usage record: which page a signed-in member opened (no content, no device fingerprinting). */
 const seen = new Set();
