@@ -683,6 +683,7 @@ const STATUS = [
   ["Exams Hub", "Built", "41 exams (PEP, SEA, BSSEE, CPEA, CSEC, CAPE, CVQ…): structures, examiner findings, official past-paper sources (links only)."],
   ["Education Briefing", "Built", "Caribbean and global education news, refreshed every 24 hours; RSS and email subscription; nothing older than 5 days kept."],
   ["Lesson Plan Builder", "Built", "A lesson plan for every curriculum objective (3,400+), all subjects and levels including TVET: choose objectives, lesson model, length, assessment, grouping, class and resources, or write your own; edit on the page; download as Word."],
+  ["Free accounts", "Built", "Free sign-up connects educators: members get the Lesson Plan Builder, full news, Scholarships & Funding and the teacher tools, with work saved across devices and lesson plans shareable with colleagues. Open areas stay free to browse without an account."],
   ["AI & Education News", "Built", "AI-in-education stories, Caribbean and global, refreshed every 24 hours; nothing older than 5 days kept."],
   ["Caribbean Institutions", "Built", "Universities and colleges with their positions in global and regional rankings, each linked to its source; a map with news from the last 5 days, refreshed every 24 hours."],
   ["Scholarships & Funding", "Partial", "Calls refreshed every 24 hours, sorted for teacher development, student degrees, classroom and research funding; expired calls and award news removed. Next: a researched directory of recurring programmes."],
