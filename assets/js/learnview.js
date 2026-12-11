@@ -60,7 +60,7 @@ export function learnView(param) {
   <section class="how-learn" aria-label="How the Learner Studio works">${[["1", "Find your level", "A quick placement check in any subject shows where to start."], ["2", "Study small units", "Each unit is one official objective, with steps, Caribbean examples and practice questions."], ["3", "Get instant feedback", "Check every answer against a clear rubric, even offline. Add AI feedback if your teacher allows it."], ["4", "Move up by mastery", "Five levels from Starting to Mastering, confirmed by a parent or teacher."]].map(([n, h, t]) => `<div><span class="hl-n">${n}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</section>
   <h2 id="learnTracks" class="sec-title">Choose your level</h2>
   <div class="track-grid">${Object.values(cat).map(t => `<a class="track-card tc-${esc(t.id)}" href="#/learn/${esc(t.id)}"><span class="tc-name">${esc(t.name)}</span><span class="tc-full">${esc(t.full)}</span><span class="tc-n"><strong>${t.subjects.length}</strong> subjects · <strong>${t.units.toLocaleString()}</strong> units</span></a>`).join("")}</div>
-  <p class="src">Every unit comes from a published curriculum or syllabus and links to its source and page. Practice questions and feedback are study aids, not official exam marks. Progress is saved on this device only.</p>`;
+  <p class="src">Every unit is based on a published curriculum or syllabus and links to its source and page. Where a document's wording is not openly licensed, the unit is written in our own words. Practice questions and feedback are study aids, not official exam marks. Progress is saved on this device only.</p>`;
 }
 function reviewCard() {
   const lr = learner(); if (!Object.keys(lr.units).length) return "";
@@ -113,7 +113,7 @@ export function unitView(id, query) {
   <header class="page-head unit-head"><div><p class="eyebrow">${esc(m.title)} · unit ${i + 1} of ${all.length}</p><h1>${esc(short(u.objective, 140))}</h1>
     <p class="chips"><span class="prov prov-research">From the official ${esc(t.name)} curriculum</span><span class="prov">Thinking skill: ${esc(u.bloom)}</span>${u.code ? `<span class="prov">${esc(u.code)}</span>` : ""}</p>
     <div class="actions">${speakBtn(u.objective + ". " + u.steps.map(x => x.h + ". " + x.t).join(" "), "Read this unit aloud")}</div>
-    <p class="src">Source: ${u.url ? `<a href="${esc(u.url)}" target="_blank" rel="noopener noreferrer">${esc(u.source)}</a>` : esc(u.source)}${u.page ? `, p. ${esc(u.page)}` : ""}</p></div></header>
+    <p class="src">Source: ${u.url ? `<a href="${esc(u.url)}" target="_blank" rel="noopener noreferrer">${esc(u.source)}</a>` : esc(u.source)}${u.page ? `, p. ${esc(u.page)}` : ""}${u.paraphrase ? ". In our own words; see the official document for the exact wording." : ""}</p></div></header>
   <ol class="study-steps">${u.steps.map((x, k) => `<li><span class="ss-n">${k + 1}</span><div><h2>${esc(x.h)}</h2><p>${esc(x.t)}</p></div></li>`).join("")}</ol>
   ${u.keyWords.length ? `<p class="kw">Key words: ${u.keyWords.map(k => `<span>${esc(k)}</span>`).join("")}</p>` : ""}
   ${u.misconception ? `<aside class="mis card"><h2>Watch out for this mistake</h2><p>${esc(u.misconception.text)}</p>${u.misconception.fix ? `<p><strong>How to fix it:</strong> ${esc(u.misconception.fix)}</p>` : ""}</aside>` : ""}

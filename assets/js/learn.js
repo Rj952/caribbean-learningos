@@ -132,7 +132,7 @@ export function studyUnit(o, track = "", subject = o.subject) {
   if (mis) checks.push({ kind: "Spot the error", q: `Some learners think this: "${mis.misconception}" What is wrong with that, and what is true instead?` });
   if (/^(csec|cape)$/.test(track)) checks.push({ kind: "Exam style", q: `Exam practice: in a short, well-organised answer (or a full worked solution), ${clause}. Aim for about 4 marks' worth of detail.` });
   return {
-    id: o.id, objective: o.text, code: o.code || "", source: o.source || "", page: o.page || "", url: o.url || "",
+    id: o.id, objective: o.text, code: o.code || "", source: o.source || "", page: o.page || "", url: o.url || "", paraphrase: !!o.paraphrase,
     bloom, bloomHelp: BLOOM_HELP[bloom] || BLOOM_HELP.Understand, family: fam, context: ctx, keyWords,
     steps: [
       { h: "Get the big idea", t: `Your goal: ${o.text.replace(/\.?$/, ".")} The action word tells you what you must be able to do: ${BLOOM_HELP[bloom] || BLOOM_HELP.Understand}.` },

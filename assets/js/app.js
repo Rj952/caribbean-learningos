@@ -307,7 +307,7 @@ function objCard(o) {
     <div class="obj-meta">${chip(o.status === "verified" ? "verified" : o.pack ? "sourced" : "unverified")}${o.starter ? '<span class="prov prov-check">Starter example</span>' : ""}
       <span>${esc(jName(o.jurisdiction))}</span><span>${esc(o.level)}</span><span>${esc(o.grade)}</span><span>${esc(o.subject)}</span>${o.strand ? `<span>${esc(o.strand)}</span>` : ""}</div>
     <p class="obj-text">${o.code ? `<strong>${esc(o.code)}</strong> ` : ""}${esc(o.text)}</p>
-    <p class="src">Source: ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.source || "document")}</a>` : esc(o.source || "not recorded")}${o.page ? ", p. " + esc(o.page) : ""}${o.version ? " · version " + esc(o.version) : ""}${o.reviewer ? " · checked by " + esc(o.reviewer) : ""}</p>
+    <p class="src">Source: ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.source || "document")}</a>` : esc(o.source || "not recorded")}${o.page ? ", p. " + esc(o.page) : ""}${o.version ? " · version " + esc(o.version) : ""}${o.reviewer ? " · checked by " + esc(o.reviewer) : ""}${o.paraphrase ? " · In our own words; see the official document for the exact wording." : ""}</p>
     <div class="actions small">
       <a class="btn primary" href="#/lessons?obj=${encodeURIComponent(o.id)}">Lesson plan</a>
       <a class="btn" href="#/plan/new?obj=${encodeURIComponent(o.id)}">Plan & Teach</a>
@@ -425,7 +425,7 @@ function lessonEditor(l) {
   <section class="card curric">
     <h2>Curriculum requirement ${chip(ov?.status === "verified" ? "verified" : ov?.pack ? "sourced" : "unverified")}</h2>
     <p class="obj-text">${ov ? (ov.code ? `<strong>${esc(ov.code)}</strong> ` : "") + esc(ov.text) : "No objective linked."}</p>
-    <p class="src">Source: ${esc(ov?.source || "not recorded")}${ov?.page ? ", p. " + esc(ov.page) : ""}. ${ov?.status === "verified" ? "" : ov?.pack ? "Taken from the official document named here; check the wording against the printed edition in use at your school." : "This objective has not been checked against an official document. Verify it before you rely on it."}</p>
+    <p class="src">Source: ${esc(ov?.source || "not recorded")}${ov?.page ? ", p. " + esc(ov.page) : ""}. ${ov?.status === "verified" ? "" : ov?.paraphrase ? "In our own words; see the official document for the exact wording." : ov?.pack ? "Taken from the official document named here; check the wording against the printed edition in use at your school." : "This objective has not been checked against an official document. Verify it before you rely on it."}</p>
     <div class="actions small"><a class="btn" href="#/differentiate/${esc(ov?.id || "")}">Differentiated activities</a><a class="btn" href="#/assess/new?obj=${esc(ov?.id || "")}">Create aligned assessment</a></div>
   </section>
   <div class="sections">
@@ -931,7 +931,7 @@ async function loadMyShared() {
 }
 document.addEventListener("click", async e => { const b = e.target.closest("[data-act=unshareMine]"); if (!b) return; if (!confirmInline(b, "Stop sharing this plan?")) return; try { await C.deleteShared(b.dataset.id); say("Sharing stopped."); loadMyShared(); } catch (err) { say(err.message); } });
 function privacyView() {
-  return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>Privacy and terms of use</h1><p>Plain and short. Last updated 9 December 2026.</p></div></header>
+  return `<header class="page-head"><div><p class="eyebrow">Privacy</p><h1>Privacy and terms of use</h1><p>Plain and short. Last updated 11 December 2026.</p></div></header>
   <section class="card prose"><h2>What we collect</h2><ul><li>When you create an account: your name, email, role, country and (if you choose) your school.</li><li>Your work, if you are signed in: lesson plans, objectives, assessments, results and interventions you create, so they follow you to any device.</li><li>Which pages members open (page name and time only), so we know what helps and what to improve.</li></ul>
   <h2>What we don't do</h2><ul><li>We don't sell or share your information with advertisers.</li><li>We don't put learners' names into anything we collect; please use initials or codes for learners in class data.</li><li>We don't track people who are not signed in.</li></ul>
   <h2>Where it is kept</h2><p>Accounts and saved work are held by our database provider, Supabase, on servers in the United States. Each person's work can be read only by that person. Shared lesson plans can be opened by anyone with the link.</p>
@@ -940,6 +940,14 @@ function privacyView() {
   <li>Curriculum objectives, examination information, scholarships, news and special educational needs guidance are summarised from public sources and may change; always check the official ministry, examination-body or funder document before relying on them.</li>
   <li>Nothing on this site is a diagnosis, clinical or psychological assessment, or medical, legal or financial advice.</li>
   <li>Use of the site is at your own discretion. Caribbean LearningOS and Dr. Rohan Jowallah accept no liability for loss or harm arising from its use, to the extent the law allows.</li></ul>
+  <h2 id="copyright">Copyright and acknowledgements</h2><ul>
+  <li><strong>Jamaica curriculum guides.</strong> Objectives from the Ministry of Education and Youth's curriculum guides and Civics guides keep their official wording. Those documents allow copying and sharing on condition that the source is acknowledged, and each objective names its source, page and link. We gratefully acknowledge the Ministry of Education and Youth, Jamaica.</li>
+  <li><strong>Other syllabuses and curricula.</strong> CXC syllabuses and the curriculum documents of Barbados and Trinidad and Tobago are protected by copyright. We do not copy their text. Each objective from those documents is written in our own words, labelled as such, and links to the official document for the exact wording. Unit titles and codes are kept only as short references so you can find the place in the original.</li>
+  <li><strong>Exams.</strong> No past-paper questions or mark schemes are reproduced. Practice questions are our own.</li>
+  <li><strong>News.</strong> We show only a headline, the source, the date and a link to the original story.</li>
+  <li><strong>Fonts and maps.</strong> Typefaces are used under the SIL Open Font License. The map outline uses Natural Earth data, which is in the public domain.</li>
+  <li>CXC, CSEC, CAPE and CVQ are names of the Caribbean Examinations Council, used here only to describe what a resource relates to. Caribbean LearningOS is independent and is not endorsed by any examination body or ministry.</li>
+  <li>If you own material on this site and believe it is used wrongly, email <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a> and we will review it promptly.</li></ul>
   <p class="src">Caribbean LearningOS is created by Dr. Rohan Jowallah. Questions: <a href="mailto:rohanjowallah@gmail.com">rohanjowallah@gmail.com</a>.</p></section>`;
 }
 
