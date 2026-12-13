@@ -1,156 +1,6 @@
 [
  {
   "jurisdiction": "JM",
-  "level": "Early childhood",
-  "grades": "Birth–3 years",
-  "subject": "Integrated early childhood curriculum",
-  "exam": "",
-  "documentTitle": "The Jamaica Early Childhood Curriculum Guide: Birth to Three is Key",
-  "url": "https://archive.ecc.gov.jm/ECCDocs/The%20Jamaica%20Early%20Childhood%20Curriculum%20Guide%20Birth%20to%20Three%20is%20Key.pdf",
-  "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided)."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Early childhood",
-  "grades": "Birth–3 years",
-  "subject": "Integrated early childhood curriculum (scope and sequence)",
-  "exam": "",
-  "documentTitle": "The Jamaica Early Childhood Curriculum Scope and Sequence – Birth to Three",
-  "url": "https://archive.ecc.gov.jm/ECCDocs/The%20Jamaica%20Early%20Childhood%20Curriculum%20Scope%20and%20Sequence%20Birth%20to%20Three.pdf",
-  "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided). Hosted on ECC archive subdomain."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Early childhood",
-  "grades": "Ages 4–5",
-  "subject": "Integrated early childhood curriculum",
-  "exam": "",
-  "documentTitle": "The Jamaica Early Childhood Curriculum Guide: Four and Five Getting Ready for Life",
-  "url": "https://archive.ecc.gov.jm/curricula",
-  "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided). ECC page for the guide; ECC curricula index: https://ecc.gov.jm/curricula"
- },
- {
-  "jurisdiction": "JM",
-  "level": "Early childhood",
-  "grades": "Ages 4–5",
-  "subject": "Integrated early childhood curriculum (scope and sequence)",
-  "exam": "",
-  "documentTitle": "Scope and Sequence for Children Four and Five Years",
-  "url": "https://ecc.gov.jm/html/ECCDocs/Scope%20and%20Sequence%20For%20Children%20Four%20and%20Five%20Years.pdf",
-  "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided). Termly checklists also published (e.g. Age 4 Term 1: https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf)."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Early childhood",
-  "grades": "Birth–5 years",
-  "subject": "Integrated early childhood curriculum (resource book)",
-  "exam": "",
-  "documentTitle": "The Jamaica Early Childhood Curriculum Resource Book: Birth to Five Years Old",
-  "url": "https://archive.ecc.gov.jm/ECCDocs/The%20Jamaica%20Early%20Childhood%20Curriculum%20Resource%20Book.pdf",
-  "notes": "Jamaica Early Childhood Commission curriculum (integrated, play-based; not subject-divided)."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 1",
-  "subject": "Integrated Studies",
-  "exam": "",
-  "documentTitle": "Grade 1 – National Standards Curriculum Guide – Integrated Studies/Language Arts/Mathematics",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/07/MOE-NSC-GRADE-1-Int.-Studies-Language-Math-Revised-Nov-2019.pdf",
-  "notes": "NSC Grades 1–3 integrate Language Arts, Mathematics and Integrated Studies (Integrated Studies carries science, social studies and creative/expressive content). MoEY mirror on moey.gov.jm/curriculum/. 2025–26 modified NSC per General Bulletin 141-2025."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 2",
-  "subject": "Integrated Studies",
-  "exam": "",
-  "documentTitle": "Grade 2 – National Standards Curriculum Guide – Integrated Studies/Language Arts/Mathematics",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2018/09/MOE-NSC-GRADE-2-Int.-Studies-Language-Math-FINAL.pdf",
-  "notes": "NSC Grades 1–3 integrate Language Arts, Mathematics and Integrated Studies (Integrated Studies carries science, social studies and creative/expressive content). MoEY mirror on moey.gov.jm/curriculum/. 2025–26 modified NSC per General Bulletin 141-2025."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Primary",
-  "grades": "Grade 3",
-  "subject": "Integrated Studies",
-  "exam": "",
-  "documentTitle": "Grade 3 – National Standards Curriculum Guide – Integrated Studies/Language Arts/Mathematics",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2018/09/MOE-NSC-GRADE-3-Int.-Studies-Language-Math-FINAL.pdf",
-  "notes": "NSC Grades 1–3 integrate Language Arts, Mathematics and Integrated Studies (Integrated Studies carries science, social studies and creative/expressive content). MoEY mirror on moey.gov.jm/curriculum/. 2025–26 modified NSC per General Bulletin 141-2025."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "English Language",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – English – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/NSC_English-Language-Version-2-Jan2020.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "Geography",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Geography – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/NSC_Geography-Final-Artwork-28.08.18.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "History",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – History – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/NSC_History-Grade-7-9-FINAL.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "French",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – French – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_French_Grades-7-9-FINAL.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "Integrated Science",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Integrated Science – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INTEGRATED-SCIENCE_Grades-7-9-Jan-2020.pdf",
-  "notes": "On the PEP page the thumbnail for this item links to the IT file; this is the DOWNLOAD link."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "Information Technology / ICT",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Information Technology – NSC",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_INFORMATION-TECHNOLOGY_Grades-7-9-Jan-2020.pdf",
-  "notes": ""
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–8",
-  "subject": "Integrated Science",
-  "exam": "",
-  "documentTitle": "Grade 7–8 – Science – APSE II",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/Integrated-Science-APSE-II-Feb-15.pdf",
-  "notes": "APSE = Alternative Pathways to Secondary Education differentiated version (APSE II/III)."
- },
- {
-  "jurisdiction": "JM",
   "level": "Secondary",
   "grades": "Grades 7–8",
   "subject": "English Language/Literature",
@@ -158,96 +8,6 @@
   "documentTitle": "Grade 7–8 – English Language/Literature – APSE II",
   "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/MOE-_NSC_APSE-II_Language_Grades7-8_Jan-11.pdf",
   "notes": "APSE = Alternative Pathways to Secondary Education differentiated version (APSE II/III)."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "English Language",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – English Language – APSE III",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/12/NSC_APSE-III_Language_Grades-7-9.pdf",
-  "notes": "APSE = Alternative Pathways to Secondary Education differentiated version (APSE II/III)."
- },
- {
-  "jurisdiction": "JM",
-  "level": "Secondary",
-  "grades": "Grades 7–9",
-  "subject": "Integrated Science",
-  "exam": "",
-  "documentTitle": "Grade 7–9 – Integrated Science – APSE III",
-  "url": "https://pep.moey.gov.jm/wp-content/uploads/2020/09/NSC-Integrated-Science-Grade-7-9-APSE-III-Jan7.pdf",
-  "notes": "APSE = Alternative Pathways to Secondary Education differentiated version (APSE II/III)."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Early childhood",
-  "grades": "Ages 3–4",
-  "subject": "Integrated ECCE curriculum (Wellness; Effective Communication; Citizenship/Belonging; Intellectual Empowerment; Aesthetic Expression)",
-  "exam": "",
-  "documentTitle": "National Early Childhood Care and Education Curriculum Guide: Nurturing Three and Four Year Old Children Towards the Ideal (2005, edited Sept 2013)",
-  "url": "https://storage.moe.gov.tt/corporate/2022/09/NATIONAL-CURRICULUM-GUIDE.pdf",
-  "notes": "Five strands rather than subjects. ECCE Division: https://ecce.moe.gov.tt/"
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Social Studies / Social Sciences",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Social Sciences guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/Social-Sciences-Curriculum-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Link text says Teacher's Guide; file name says Curriculum Guide."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Visual Arts",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Visual Arts Teacher's Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Visual-ArtsTeachers-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's guide under VAPA."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Dance",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Dance Teacher's Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Dance-Teachers-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's guide under VAPA."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Drama",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Drama Teacher's Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Drama-Teachers-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's guide under VAPA."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Music",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Music Teacher's Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/07/SCR-Music-Teachers-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Teacher's guide under VAPA."
- },
- {
-  "jurisdiction": "TT",
-  "level": "Secondary",
-  "grades": "Forms 1–3",
-  "subject": "Literacy support (cross-curricular)",
-  "exam": "",
-  "documentTitle": "NATIONAL LOWER SECONDARY Literacy Support Guide",
-  "url": "https://wpuploadstorageaccount.blob.core.windows.net/corporate/2022/08/NCSE-Literacy-Support-Guide.pdf",
-  "notes": "From MoE page https://www.moe.gov.tt/curriculumguidesforsecondaryschool/. Support guide, not a subject."
  },
  {
   "jurisdiction": "BB",
@@ -523,16 +283,6 @@
   "jurisdiction": "CXC",
   "level": "Secondary",
   "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Agricultural Science (Single Award and Double Award)",
-  "exam": "CSEC",
-  "documentTitle": "CXC subject page",
-  "url": "https://www.cxc.org/subject/agricultural-science-csec/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
   "subject": "Building Technology (Technical Proficiency)",
   "exam": "CSEC",
   "documentTitle": "Named as CSEC TVET subject on CXC CCSLC page; subject page/PDF not verified",
@@ -573,16 +323,6 @@
   "jurisdiction": "CXC",
   "level": "Secondary",
   "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "French",
-  "exam": "CSEC",
-  "documentTitle": "CXC Modern Languages subject page",
-  "url": "https://www.cxc.org/subject/modern-languages-csec/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
   "subject": "Portuguese",
   "exam": "CSEC",
   "documentTitle": "CXC Modern Languages subject page (Portuguese first sat 2022 per CXC subject report)",
@@ -597,16 +337,6 @@
   "exam": "CSEC",
   "documentTitle": "CXC subject page",
   "url": "https://www.cxc.org/subject/mechanical-engineering-technology/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Music",
-  "exam": "CSEC",
-  "documentTitle": "CXC subject page",
-  "url": "https://www.cxc.org/subject/music-csec/",
   "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
  },
  {
@@ -632,52 +362,12 @@
  {
   "jurisdiction": "CXC",
   "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Technical Drawing",
-  "exam": "CSEC",
-  "documentTitle": "CXC Syllabus Downloads page (no direct PDF verified); listed on CXC CSEC subject archive",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). Direct syllabus file not verified; CXC syllabus PDFs are linked from the Syllabus Downloads page and the CXC Learning Hub (login)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Theatre Arts",
-  "exam": "CSEC",
-  "documentTitle": "CSEC Theatre Arts Amended 2026",
-  "url": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Theatre-Arts-Amended-2026.pdf",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Visual Arts",
-  "exam": "CSEC",
-  "documentTitle": "CSEC Visual Arts Syllabus Amended 2026",
-  "url": "https://www.cxc.org/wp-content/uploads/2018/11/CSEC-Visual-Arts-Syllabus-Amended-2026.pdf",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
   "grades": "CCSLC (Forms 1–3 / Grades 7–9)",
   "subject": "Digital Literacy",
   "exam": "CCSLC",
   "documentTitle": "CCSLC examination page",
   "url": "https://www.cxc.org/examinations/ccslc/",
   "notes": "Group i CXC-developed. CCSLC also accepts CSEC TVET/business/creative subjects and other boards' qualifications (City & Guilds, HEART/NSTA, TVET Level 1) as electives per CXC CCSLC page."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CCSLC (Forms 1–3 / Grades 7–9)",
-  "subject": "French",
-  "exam": "CCSLC",
-  "documentTitle": "CXC Modern Languages (CCSLC) subject page",
-  "url": "https://www.cxc.org/subject/modern-languages-ccslc/",
-  "notes": "Group i Modern Languages. CCSLC also accepts CSEC TVET/business/creative subjects and other boards' qualifications (City & Guilds, HEART/NSTA, TVET Level 1) as electives per CXC CCSLC page."
  },
  {
   "jurisdiction": "CXC",
@@ -693,51 +383,11 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Agricultural Science",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). CXC Learning Hub syllabus (login): https://learninghub.cxc.org/LearningCentre/action/syllabus/selected_subject/65 . "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Animation and Game Design",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). Revised/amended syllabus for teaching from Sept 2023. "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Applied Mathematics",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). CXC Learning Hub syllabus (login): https://learninghub.cxc.org/LearningCentre/action/syllabus/selected_subject/69 . "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Art and Design",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
   "url": "https://www.cxc.org/syllabus-downloads/",
   "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). CXC Learning Hub syllabus (login): https://learninghub.cxc.org/LearningCentre/action/syllabus/selected_subject/71 . "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Building and Mechanical Engineering Drawing",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). Replaced Geometrical and Mechanical Engineering Drawing (GMED). "
  },
  {
   "jurisdiction": "CXC",
@@ -793,16 +443,6 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Environmental Science",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Financial Services Studies",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
@@ -823,27 +463,7 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "French",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Green Engineering",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "History",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
   "url": "https://www.cxc.org/syllabus-downloads/",
@@ -893,81 +513,11 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Management of Business",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). Revised/amended syllabus for teaching from Sept 2023. "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Performing Arts",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
   "url": "https://www.cxc.org/syllabus-downloads/",
   "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Pure Mathematics",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). CXC Learning Hub syllabus (login): https://learninghub.cxc.org/LearningCentre/action/syllabus/selected_subject/122 . "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Sociology",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Tourism",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). CXC Learning Hub syllabus (login): https://learninghub.cxc.org/LearningCentre/action/syllabus/selected_subject/128 . "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Primary",
-  "grades": "CPEA (end of primary, Grade 6)",
-  "subject": "Language",
-  "exam": "CPEA",
-  "documentTitle": "CXC CPEA examination page",
-  "url": "https://www.cxc.org/examinations/cpea/",
-  "notes": "CPEA assesses mathematical, language, civic and scientific literacies; four papers per CPEA May 2026 timetable (https://www.cxc.org/wp-content/uploads/2018/11/Timetable-CPEAMay2026-FINAL_27July2025.pdf). No public subject syllabus PDF found."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Primary",
-  "grades": "CPEA (end of primary, Grade 6)",
-  "subject": "Science",
-  "exam": "CPEA",
-  "documentTitle": "CXC CPEA examination page",
-  "url": "https://www.cxc.org/examinations/cpea/",
-  "notes": "CPEA assesses mathematical, language, civic and scientific literacies; four papers per CPEA May 2026 timetable (https://www.cxc.org/wp-content/uploads/2018/11/Timetable-CPEAMay2026-FINAL_27July2025.pdf). No public subject syllabus PDF found."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Agro-Food Processing",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1053,51 +603,11 @@
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
   "grades": "CVQ Level 2",
-  "subject": "Brick/Block-Laying and Rendering",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Building Construction Drafting",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
   "subject": "Butchery",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Camera Operations",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Carpentry",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1118,36 +628,6 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Commercial Food Preparation (Cookery)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Commercial Food Preparation (Stewarding)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Community Tourism",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1173,61 +653,11 @@
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
   "grades": "CVQ Level 2",
-  "subject": "Cosmetology",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Cricket Pitch and Field Maintenance",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Crop Production",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Crop Production (Grow Box Operations)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
   "subject": "Custom Services",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Customer Service",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1238,16 +668,6 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Data Operations",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1268,26 +688,6 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Early Childhood Development",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Electrical Installation",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1332,16 +732,6 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Fabric Design",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 1 and Level 2",
   "subject": "Fish Handling and Processing",
   "exam": "CVQ",
@@ -1382,92 +772,12 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Food and Beverage (Bar Service, Bartending)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 1",
   "subject": "Front Office (Uniform Services, Bellman)",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Furniture Finishing",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Furniture Making",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Garment Production",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "General Construction",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "General Cosmetology",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "General Office Administration (Office Clerk)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Health Screening",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1518,16 +828,6 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Instrumentation and Control",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1592,26 +892,6 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Lighting Operations",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Live Sound Engineering",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 1",
   "subject": "Livestock Rearing",
   "exam": "CVQ",
@@ -1632,42 +912,12 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Masonry",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 1",
   "subject": "Meat and Seafood Handling",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Mechanical Maintenance",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Metal Work Engineering",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1712,36 +962,6 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Motor Vehicle Chassis Systems",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Motor Vehicle Engine Systems",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Motor Vehicle Repairs (Cars and Light Trucks)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Motor Vehicle Steering and Suspension Systems",
   "exam": "CVQ",
@@ -1762,28 +982,8 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Musical Performance",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Nail Technology",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Nursery Care Services",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
@@ -1804,16 +1004,6 @@
   "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Outboard Boat Engine Repair",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Painting and Decorating",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
@@ -1852,16 +1042,6 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Plumbing",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 1",
   "subject": "Power Generation (Stand-By)",
   "exam": "CVQ",
@@ -1882,32 +1062,12 @@
  {
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Printing and Graphic Arts (Computer Graphic Arts)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Process Plant Operations",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Property and Facilities Maintenance (Building Maintenance)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -1948,26 +1108,6 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Small Appliance Repairs",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Small Engine Repairs",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  },
  {
   "jurisdiction": "CXC",
@@ -2023,26 +1163,6 @@
   "jurisdiction": "CXC",
   "level": "Technical and vocational",
   "grades": "CVQ Level 1",
-  "subject": "Technical Assistance in TV and Video Production",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
-  "subject": "Tree Crop Farming",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1",
   "subject": "Upholstery",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
@@ -2054,16 +1174,6 @@
   "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Wall and Ceiling Lining (Drywall Construction)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Wall and Floor Tiling",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
@@ -2088,15 +1198,5 @@
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
   "notes": "Occupational area listed on CXC CVQ page (Level 1). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 1 and Level 2",
-  "subject": "Welding",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 1 and Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
  }
 ]
