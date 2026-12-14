@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-13T02:09:03.383Z",
- "total": 775,
- "ok": 755,
+ "checked": "2026-12-14T02:03:07.248Z",
+ "total": 778,
+ "ok": 758,
  "fixed": 18,
  "dead": 2,
  "links": {
@@ -9,13 +9,13 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20261019125921/https://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf"
   },
-  "https://gov.gd/index.php/cpea": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20240626185543/https://www.gov.gd/index.php/cpea"
-  },
   "https://gov.gd/moe/": {
    "status": 404,
    "archive": "https://web.archive.org/web/20250706170555/https://www.gov.gd/moe"
+  },
+  "https://gov.gd/index.php/cpea": {
+   "status": 404,
+   "archive": "https://web.archive.org/web/20240626185543/https://www.gov.gd/index.php/cpea"
   },
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf": {
    "status": 404,
@@ -69,15 +69,15 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20261006015526/https://actt.org.tt/images/documents/NQF/NQF-TT_Abridged_Report_06Nov2025.pdf"
   },
-  "https://jtec.gov.jm/?p=2619": {
-   "status": 404,
-   "archive": ""
-  },
   "https://qualifications.jtec.gov.jm/qul/nctvet-nvq-level-5-in-electrical-inspection/": {
    "status": 404,
    "archive": "https://web.archive.org/web/20260713125051/https://qualifications.jtec.gov.jm/qul/nctvet-nvq-level-5-in-electrical-inspection/"
   },
   "https://www.oitcinterfor.org/node/4944": {
+   "status": 404,
+   "archive": ""
+  },
+  "https://jtec.gov.jm/?p=2619": {
    "status": 404,
    "archive": ""
   },
