@@ -1,13 +1,17 @@
 {
- "checked": "2026-12-14T02:03:07.248Z",
- "total": 778,
- "ok": 758,
+ "checked": "2026-12-15T07:49:10.601Z",
+ "total": 780,
+ "ok": 760,
  "fixed": 18,
  "dead": 2,
  "links": {
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf": {
    "status": 404,
    "archive": "https://web.archive.org/web/20261019125921/https://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf"
+  },
+  "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf": {
+   "status": 404,
+   "archive": "https://web.archive.org/web/20230314095300/http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf"
   },
   "https://gov.gd/moe/": {
    "status": 404,
@@ -16,10 +20,6 @@
   "https://gov.gd/index.php/cpea": {
    "status": 404,
    "archive": "https://web.archive.org/web/20240626185543/https://www.gov.gd/index.php/cpea"
-  },
-  "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20230314095300/http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf"
   },
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf": {
    "status": 404,
@@ -61,23 +61,23 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20261001190722/https://www.actt.org.tt/nqf-tt"
   },
-  "https://qualifications.jtec.gov.jm/qul/nctvet-nvq-j-level-5-in-human-resource-management/": {
+  "https://jtec.gov.jm/?p=2619": {
    "status": 404,
-   "archive": "https://web.archive.org/web/20250413074831/https://qualifications.jtec.gov.jm/qul/nctvet-nvq-j-level-5-in-human-resource-management/"
+   "archive": ""
   },
   "https://www.actt.org.tt/images/documents/NQF/NQF-TT_Abridged_Report_06Nov2025.pdf": {
    "status": 404,
    "archive": "https://web.archive.org/web/20261006015526/https://actt.org.tt/images/documents/NQF/NQF-TT_Abridged_Report_06Nov2025.pdf"
+  },
+  "https://qualifications.jtec.gov.jm/qul/nctvet-nvq-j-level-5-in-human-resource-management/": {
+   "status": 404,
+   "archive": "https://web.archive.org/web/20250413074831/https://qualifications.jtec.gov.jm/qul/nctvet-nvq-j-level-5-in-human-resource-management/"
   },
   "https://qualifications.jtec.gov.jm/qul/nctvet-nvq-level-5-in-electrical-inspection/": {
    "status": 404,
    "archive": "https://web.archive.org/web/20260713125051/https://qualifications.jtec.gov.jm/qul/nctvet-nvq-level-5-in-electrical-inspection/"
   },
   "https://www.oitcinterfor.org/node/4944": {
-   "status": 404,
-   "archive": ""
-  },
-  "https://jtec.gov.jm/?p=2619": {
    "status": 404,
    "archive": ""
   },
