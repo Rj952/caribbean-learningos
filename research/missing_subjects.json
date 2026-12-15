@@ -303,26 +303,6 @@
   "jurisdiction": "CXC",
   "level": "Secondary",
   "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Family and Resource Management",
-  "exam": "CSEC",
-  "documentTitle": "CXC Home Economics subject page",
-  "url": "https://www.cxc.org/subject/home-economics-csec/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Textiles, Clothing and Fashion",
-  "exam": "CSEC",
-  "documentTitle": "CXC Home Economics subject page",
-  "url": "https://www.cxc.org/subject/home-economics-csec/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
   "subject": "Portuguese",
   "exam": "CSEC",
   "documentTitle": "CXC Modern Languages subject page (Portuguese first sat 2022 per CXC subject report)",
@@ -433,16 +413,6 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Entrepreneurship",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). Revised/amended syllabus for teaching from Sept 2023. "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Financial Services Studies",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
@@ -468,16 +438,6 @@
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
   "url": "https://www.cxc.org/syllabus-downloads/",
   "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Integrated Mathematics",
-  "exam": "CAPE",
-  "documentTitle": "CXC subject page (revised syllabus for Sept 2023)",
-  "url": "https://www.cxc.org/subject/integrated-mathematics/",
-  "notes": "Single-unit subject. Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). Revised/amended syllabus for teaching from Sept 2023. "
  },
  {
   "jurisdiction": "CXC",
