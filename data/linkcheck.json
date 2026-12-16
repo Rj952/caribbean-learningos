@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T04:51:50.430Z",
+ "checked": "2026-12-16T20:01:42.243Z",
  "total": 780,
- "ok": 760,
- "fixed": 18,
+ "ok": 755,
+ "fixed": 23,
  "dead": 2,
  "links": {
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf": {
@@ -41,13 +41,33 @@
    "status": 410,
    "archive": "https://web.archive.org/web/20260717150807/https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-baptist-war/"
   },
+  "https://blog.nationalarchives.gov.uk/life-and-work-in-jamaica-in-1938-like-seeds-falling-on-a-stony-ground/": {
+   "status": 410,
+   "archive": "https://web.archive.org/web/20250707175047/https://blog.nationalarchives.gov.uk/life-and-work-in-jamaica-in-1938-like-seeds-falling-on-a-stony-ground/"
+  },
+  "https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865": {
+   "status": 410,
+   "archive": "https://web.archive.org/web/20250713210238/https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865/"
+  },
   "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/disturbance-tate-lyle-estate/": {
    "status": 410,
    "archive": "https://web.archive.org/web/20260714002331/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/disturbance-tate-lyle-estate/"
   },
+  "https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture": {
+   "status": 410,
+   "archive": "https://web.archive.org/web/20250520072728/https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture/"
+  },
+  "https://blog.nationalarchives.gov.uk/legacies-of-chinese-indenture-aboard-the-empire-windrush-in-1948/": {
+   "status": 410,
+   "archive": "https://web.archive.org/web/20250613133140/https://blog.nationalarchives.gov.uk/legacies-of-chinese-indenture-aboard-the-empire-windrush-in-1948/"
+  },
   "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/": {
    "status": 410,
    "archive": "https://web.archive.org/web/20260515111139/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/"
+  },
+  "https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm": {
+   "status": 410,
+   "archive": "https://web.archive.org/web/20220811230952/https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm"
   },
   "https://cxcsupport.freshdesk.com/support/solutions/articles/6000205250-what-is-the-cxc-learning-hub-": {
    "status": 404,
@@ -73,11 +93,11 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20260713125051/https://qualifications.jtec.gov.jm/qul/nctvet-nvq-level-5-in-electrical-inspection/"
   },
-  "https://www.oitcinterfor.org/node/4944": {
+  "https://jtec.gov.jm/?p=2619": {
    "status": 404,
    "archive": ""
   },
-  "https://jtec.gov.jm/?p=2619": {
+  "https://www.oitcinterfor.org/node/4944": {
    "status": 404,
    "archive": ""
   },
