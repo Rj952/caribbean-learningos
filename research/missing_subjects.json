@@ -283,50 +283,10 @@
   "jurisdiction": "CXC",
   "level": "Secondary",
   "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Building Technology (Technical Proficiency)",
-  "exam": "CSEC",
-  "documentTitle": "Named as CSEC TVET subject on CXC CCSLC page; subject page/PDF not verified",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). Direct syllabus file not verified; CXC syllabus PDFs are linked from the Syllabus Downloads page and the CXC Learning Hub (login)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Electrical and Electronic Technology (Technical Proficiency)",
-  "exam": "CSEC",
-  "documentTitle": "Named as CSEC TVET subject on CXC CCSLC page; subject page/PDF not verified",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). Direct syllabus file not verified; CXC syllabus PDFs are linked from the Syllabus Downloads page and the CXC Learning Hub (login)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
   "subject": "Portuguese",
   "exam": "CSEC",
   "documentTitle": "CXC Modern Languages subject page (Portuguese first sat 2022 per CXC subject report)",
   "url": "https://www.cxc.org/subject/modern-languages-csec/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Mechanical Engineering Technology (Technical Proficiency)",
-  "exam": "CSEC",
-  "documentTitle": "CXC subject page",
-  "url": "https://www.cxc.org/subject/mechanical-engineering-technology/",
-  "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Secondary",
-  "grades": "CSEC (Forms 4–5 / Grades 10–11)",
-  "subject": "Office Administration",
-  "exam": "CSEC",
-  "documentTitle": "CXC subject page (amended syllabus for Sept 2023 on Syllabus Downloads)",
-  "url": "https://www.cxc.org/subject/office-administration-csec/",
   "notes": "CXC states CSEC offers 33 subjects (28 General, 5 Technical Proficiency). "
  },
  {
