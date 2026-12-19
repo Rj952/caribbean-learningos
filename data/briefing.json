@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T16:20:19.266Z",
- "edition": "2026-12-18",
- "nextUpdate": "2026-12-19",
+ "updated": "2026-12-19T15:29:27.904Z",
+ "edition": "2026-12-19",
+ "nextUpdate": "2026-12-20",
  "digest": [
-  "49 education stories from the past 5 days across 5 areas.",
-  "Caribbean higher education: 12 stories; latest from Jamaica Gleaner.",
-  "Caribbean schools: 15 stories; latest from Google News.",
-  "Global higher education: 15 stories; latest from India Today.",
-  "AI in education: 5 stories; latest from UNESCO.",
+  "43 education stories from the past 5 days across 5 areas.",
+  "Caribbean higher education: 10 stories; latest from Jamaica Gleaner.",
+  "Caribbean schools: 15 stories; latest from Caribbean National Weekly.",
+  "Global higher education: 13 stories; latest from Times Higher Education.",
+  "AI in education: 3 stories; latest from BBC.",
   "AI in Caribbean education: 2 stories; latest from Antigua News."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
@@ -16,10 +16,10 @@
    "name": "Caribbean higher education",
    "items": [
     {
-     "title": "STEMpower Lab opens at UTech",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udFBXSEJEclVIRjB3N1pnUFEzVjZ1UzBVUElyTndpX3lrUWFXaXhjT3l5OGVjeDUzS09veUZZTE0teks2cWpWMHR1X0dvNGNkMlpxZEdvVmNlcVhNQllUcDdEX2p1VjNPVVpiZDdxc0s4aWlFYlpIejRMTDBOYm8?oc=5",
+     "title": "UWI London dinner raises funds for climate research",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzVYR2xfZjdpdFlRd0lzRDBpaGcyVXdBelpySlktVkg0RGZzck42V2gtcWp6azRnYW1SME42cUdYdl8wN185aVo3bzhoNno4TWRuZHRHQnMwMUQyLUJPZjNoRFBBZnA3Tnd0eTBHUWJDbl85OTFuZEtPc2trajV5aEl3MDhEdzJxTG1jazdQNlZmcl8wOFlIaGVUYnE?oc=5",
      "source": "Jamaica Gleaner",
-     "date": "2026-12-18"
+     "date": "2026-12-19"
     },
     {
      "title": "The Robin Foundation™ Appoints Mathan Kannayan Director of University Partnerships & Outreach - The Clarion-Ledger",
@@ -28,15 +28,21 @@
      "date": "2026-12-18"
     },
     {
-     "title": "UWI London dinner backs Caribbean climate scholars",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44c0FSb1l0VEtyYzEwRkpVcEF0QkphMG10R3BQRU1GRU9iUFQzSlZYUnh4djdnT0NqRXBZVzY2ZEZQQTBRWWVRVzk5U3k2NlozSXlvS3NMMktLakJ5c1ZGQWpn?oc=5",
-     "source": "SKNVibes",
-     "date": "2026-12-17"
+     "title": "STEMpower Lab opens at UTech",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udFBXSEJEclVIRjB3N1pnUFEzVjZ1UzBVUElyTndpX3lrUWFXaXhjT3l5OGVjeDUzS09veUZZTE0teks2cWpWMHR1X0dvNGNkMlpxZEdvVmNlcVhNQllUcDdEX2p1VjNPVVpiZDdxc0s4aWlFYlpIejRMTDBOYm8?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-18"
     },
     {
      "title": "Earth Today | Caribbean must take charge of climate future, says UWI professor",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDF6VkRBM3hoTTNNak82U3Qxdl82WXFCNWxqMDZETEFaVGRhaFFqVU5LYlQxd3ZzZnBlQzMzQm1OTGpTZjk1Yjl4RE5wMV9UNE0yVkNTU0t3em5MTXZkM0RnVTZPS3liU041cDhXeVJpUzRFcm9ib1REV2FpYTM4Yno5TnRpRm43REV4YW5OX18xV3poOFd5VTB5VFoyaURtT3lpZ1NpTzBMLWxNSmdObnI4cko3NDRsQUM0WFBn?oc=5",
      "source": "Jamaica Gleaner",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "UWI London dinner backs Caribbean climate scholars",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44c0FSb1l0VEtyYzEwRkpVcEF0QkphMG10R3BQRU1GRU9iUFQzSlZYUnh4djdnT0NqRXBZVzY2ZEZQQTBRWWVRVzk5U3k2NlozSXlvS3NMMktLakJ5c1ZGQWpn?oc=5",
+     "source": "SKNVibes",
      "date": "2026-12-17"
     },
     {
@@ -68,24 +74,6 @@
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeEpoX0JSZVBZRlF2bHhpSC1yb1dzTW1QNXE0aTVwSm1tZF9pT0pjV2R1cXZRbk5JWjk0b3h4X1JPdGxtR2gxa0Q4Tkh6Zzl3SlJDSEk0YklwcDRSVUlOV2djQjZHbFM4bnh6RVVIX2poa05TZ1lhYnpYNHN5SG5uTUpvenJvM3ZZN3B3Sk1ocTFUN0FHOTRBSkJUWUVuU01aVTNncTJPM2NWeFFNTzBoM1FodWtIR0RBZkdjQUNhVEZTTjhueUt3cDhLeWF5cFYxelg2MHNCbVNwMEZTMUVuTzdMS21VaGl6ZFFIakNFQlJmQUVuUVJKYkhidkp0VUxOWmVJ?oc=5",
      "source": "Guyana Chronicle",
      "date": "2026-12-15"
-    },
-    {
-     "title": "JMMB Foundation gives $1 million to help feed university students",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWGY5VmpCcDVud0J3STlseklBckJjMkdPeVUzUWV4SUJnZmdEY3pKMU1aazE0RWRQR2NMdzZzcTFSVXh0SndUNnV5VnpGUWMxVG1nd1VYWjYzMEdfdEQzelZXdThCX1piVzlyTGk0ZmxXdm9XSkgtNmp0dEt4THZfbXZMdDZ1RTJfSmc3bjJQb1VFU0s1RXNpWTJpdFhfUS1ldW1CQmJzOHp0UmxUbmhZ?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "SOAB Director Urges Caribbean Students to Follow Their Ambitions Rather Than Feel Obligated to Return Home",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcmlMOWxKN0dFQmQ4WXUyOENRbEFQODRnSUJxTTkzanY3a2NvcWZweTRXUDVtWEd5blBvZ2xONS1ISUpxT0xoTE1SaTlNWndNNnlqVDlfVTBaRXhQUTA3ZGp3dFhNeVNidG4zSVQtQzNFd3AxaFNCVU9Kb05DeGtiOFJSblA3VlpOUkNqaEZqdThvdlVwSEtNR1FyYkUyaWtTemV5TjdyVGZsRTNIV3pGTXJfQ0Rta0RVTmxxZXQ3NG5RMlAyRnZodGttejJhRHdqNjBuZXNodEk4TE9Mald2cUt2UUdnajA?oc=5",
-     "source": "Curaçao Chronicle",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "Byfield wants employers, HEART to help unlock jobs for deaf graduates",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1Y2ZTlYWDZyeDlJZFBKYlhLUzEtNTR5SEtOenZsUUZLM2haWFhYalgzS3ZPSXA3aFltRnhkZ012elM2aDBaeC1BZ3hvbk1tQkNFS2Ixd0QyM0hDb2c2NUt1cDB4UW1mREN2cy1Eclp5OUtMRzE0SGtLdEdYM28wcXdNNlNEaER2UU54bVcwaTZOR2ZGTlVsYmdVeEJpMldSVGY0U3lYWTZOSkFQT2JB?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-14"
     }
    ]
   },
@@ -93,13 +81,19 @@
    "name": "Caribbean schools",
    "items": [
     {
+     "title": "Broward County Public Schools achieves record-high 92.5% graduation rate",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1ZjYklPaGFzcHdWTDZRZDlselBkREZ2V3lSd2dYZ3lHSzZQbEhoeWhRdGRZT1ZqWFdSWEhCd2NONm5LUFVOZFVIbm1LaDJ4UUJqaU85bVpLODJLdWtseEFIWGJQYUstNk12Qnlpa2E4Y2NOZWJPQXdHNk9TRnp0TXdDRFhxSGZQMmpEbEpOUTlZdU0tSWY4VElMSFNONlk3dG5jbmVNYnprOElHcHVuNHNzRm5TV0U?oc=5",
+     "source": "Caribbean National Weekly",
+     "date": "2026-12-18"
+    },
+    {
      "title": "Caribbean Union of Teachers to help fund GTU strike; says gov’t snubs requests for talks - Demerara Waves Online News- Guyana",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVkE3WjRDdTVxXzRNRmRsanFnQzZJVTVacGFOTkktUXZyd3lZcGhEYmZtTk9SZEgxTEZyU3Y1a0x1WGRpVHY5RFJyanAzTW1CRWFzSHNwY2UtZ1Iyb3NkeTRqd1FHUlh3WExuNzVLdFFMcjN5S1MzTTZDNk54RnpDaHVhSEpfUzlsZVVjU1hfY1ZGV0R6LVR0N19HWFVPVU91SWhoUHVxbFFoaDJHdWU4dTllMkxqZlJLRGw3a1RJLVJCQ3I3S1FqbHpJT3ZudV9LYUNzMUd3Wlh1dw?oc=5",
      "source": "Google News",
      "date": "2026-12-18"
     },
     {
-     "title": "Caribbean Union of Teachers disappointed with Guyana Governmeng ignoring invitation to meet",
+     "title": "Caribbean Union of Teachers disappointed with Guyana Government ignoring invitation to meet",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmp0TXItaGt6S09sZU1kdktMMXRzb2pYVmVzNDVmZzBDbmpJbTAzT3h4XzM3NXR4NnlUZDY5MWR0b3RSTFk4S0NpdjI5ZGRRbmplTDR0RlBLVHQ0MjNCZGRNaTJtOTN2MHNweXNCNjRqV0JZT0cyTnloc3JhYXhnd09peEJvWVRGTS0yb2lHOUhuaGYzLXJ5S1k5U2l5UW5HMk50c0xDREtzRm1BMUtyeG9QSHBhN0JzVGZZYkUxYw?oc=5",
      "source": "News Source Guyana",
      "date": "2026-12-18"
@@ -114,6 +108,24 @@
      "title": "Integrity Corner Initiative Expanded to Four Primary Schools",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1dPYzZFWEY0Z18zZGRBbmZNOVloTm53dHJvMXM1UFZ3N2hkV3c3NE5id2IxSUpzMk9kTy0tTDJKb3phYk55NDN0SzhMbGhCWXk1X085ZVB3OXhPMDRZNFNaUUs1UktIbkVmUEE1TDZjbFViOEl1c0NOR0pnYXNDbGlSdDhpRDg?oc=5",
      "source": "Jamaica Information Service",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "CXC and the future of Caribbean education",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnVfUUJJb1MwdnNuVWM3WlY3c2RIUjJ2blIwSmh0dkpYVGUxZ0xUdWttVlpmTDY2REhRMDlNa05CR1VCYnZCNVJPQTV2TzU4OWlZZlBBZXJkLW05RFBvNzhSNG11cjQwSHlqbHhsa3BjZWRlMUUydEJIZmlrYThqQ1VpcUJOeFRQT3ZGU3V3eUNlRnZkOWRYSEJWd1F4RkE?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Tag: Caribbean Union of Teachers (CUT) - Demerara Waves Online News- Guyana",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWWJnNkVDNjJZSGM1UVAxOWsxTlppeDhZQV8yeU5USGZBdldFSW1lVGJGUldlLVlLcWpmOF9KNWprRnZILUJ1VldjUHVUTjBkS19JQm5HbkU3VXBVVU03Z1E3QVFKbmxRRXdhb2lsMA?oc=5",
+     "source": "Google News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "BUT Backs Call to Restore Payroll Funding for Guyana Teachers’ Union",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDZtSnNMdXZlUUkya1dkUUlnZ0hNME0xV1N3TFlRbklJd0RUaVF0NW5KRGEyODY0SkUzSDI3cWdhaTc1T2tkazQxT2wwUy11TEdpUXJra2dtRWJpUWd3UGlJS2s3ZjNPNXNRVmJ0M3RfWVFzYXlLeVhFNDAwS1p1ZzNCLUF1RHBXbGpRakZ4dEVoSmlKbnc2MGJTYnNncEZQTG9zQ0tvWEZwZHRWdzR2LQ?oc=5",
+     "source": "Starcom Network",
      "date": "2026-12-18"
     },
     {
@@ -135,12 +147,6 @@
      "date": "2026-12-17"
     },
     {
-     "title": "CXC and the future of Caribbean education",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnVfUUJJb1MwdnNuVWM3WlY3c2RIUjJ2blIwSmh0dkpYVGUxZ0xUdWttVlpmTDY2REhRMDlNa05CR1VCYnZCNVJPQTV2TzU4OWlZZlBBZXJkLW05RFBvNzhSNG11cjQwSHlqbHhsa3BjZWRlMUUydEJIZmlrYThqQ1VpcUJOeFRQT3ZGU3V3eUNlRnZkOWRYSEJWd1F4RkE?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-17"
-    },
-    {
      "title": "Educational Investments",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVU9ScTR6VHpFLUtqWDF4b3hwTmI3QVhmWHktVEpBaEpCOVRSSUx1M2M4bGQwWkU2cHFhWVQ4VnZCc2ROSTFZZ1R4VHlpMlpzcTQ5Sk1uMkE5dWEtY0ExY3dRREhSdkkzcG5DMDJuUlo?oc=5",
      "source": "Guyana Chronicle",
@@ -153,33 +159,15 @@
      "date": "2026-12-17"
     },
     {
-     "title": "National framework to address bullying and violence in schools to be ready before year-end",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPREVRaU92WHZMMWllYzdRNGJqVENnT3RsMEUxWVBHd1dSb3RPWUVTdzdxaTRQUVc5NjM4VU9BbmJ0cUZSb05jajJ3S3BmbTlORjdhdl9BeUt4akl5aXV3LVFtN2ZzUE9uRm5fVFhNaGlFU0l4ZEM2ZzlRZjlrQ0pmcXM3bENtaWR4OW9BZHk1c25ZTl9tcUFPMUJFbllfbzgtTDhQcEw1dkdvT3R2WGZrQUY0WTQ4WWQ2U0J5OHczQ3pNNlRlZDZYV0pn?oc=5",
-     "source": "Guyana Chronicle",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Caribbean Teachers’ Unions Meet in St. Lucia As Guyana Pay Dispute Continues",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWl8zclktbkZ4cExTb01faFNyN2JjMjlHZ01ZVnpCZVNVZ2l4MUFQdWlGZmhkaFR2S21nTFpqYlV3NEFuOXVnVkR4YmJTeXVfOElJTGNIMkxWakxOQ0MxSFBPdktmVnFneXlvVVpuUDZLRzFsYUJ4MzM0ZGFPXzZyQkVfNkp3azBvZ2VtcHh2c3Z1YlF6ZERFZ2FUQ1Nsd0tNY2pDdU54TGdzR1VVY0RqRGxQb29WWkItZGc?oc=5",
-     "source": "Starcom Network",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Gov’t sharpens focus on quality education with $183.6B investment",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUhoYnpWcnJ5bmYwVDhWRU11RTNnRnRVTzY4MEFOS1FFMmZyLWpBTTg1RFhhWGV4bWVTYXpBSmZfQmduX2EtVkdacUEtekRqd3JibmNiNHh4UzJrZi1vc2lNRFd3WklWUnp2dzRNeVlpVEZ1ODdLbDA3aFEzOWNjRF9WZVFUaHVUU1BYNDE2MnpOUnhlOThqQ3NXdEVqLWJqZGtwNUFB?oc=5",
-     "source": "Guyana Chronicle",
-     "date": "2026-12-16"
-    },
-    {
      "title": "Government will continue to honour agreed salary increases for teachers – Minister Parag",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkVSQVprNDZJZkJ6OVFNWHFhbV8wN0hVQ1VfWlBwY3c1UzVxWkU3eDVJU3lDN3NRc3V3M2d6YVloLUFJcHJWZktVR2xTSENCNlg3MGxfQTFUMGU3WTFiVUF4YTVLV1ItbmFYQ25DZFNMSFhhbDI4V3ViVC0yOFhBY25aQlRZaGprYzVEdmNqLUZNd3VFaHUtcEFzQUR6bDJBZUZ6azUtcDRRb2hnQklhN0NoWnFXbmNPbUxiYlIxSV9LNmFz?oc=5",
      "source": "Guyana Chronicle",
      "date": "2026-12-16"
     },
     {
-     "title": "Students skipping lessons to braid hair, says BUT",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRy1nbkJNMVBiUlRlSUdsMXp5SGx4TzlKakNQSU5CZG5RTHI5cDhLMUNQYm5xMEQ3VGZaaVRXYzVvWERSZXlHd1hjY25uSy01ek5qU1k2THFkT2VFYURGTkR3U25MOTBrVlZNWmpRbVBmM2dmZmdRMTNNaWJ5UzdFSzlPUExPS3V1azlHTXNB?oc=5",
-     "source": "Barbados Today",
+     "title": "Gov’t sharpens focus on quality education with $183.6B investment",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUhoYnpWcnJ5bmYwVDhWRU11RTNnRnRVTzY4MEFOS1FFMmZyLWpBTTg1RFhhWGV4bWVTYXpBSmZfQmduX2EtVkdacUEtekRqd3JibmNiNHh4UzJrZi1vc2lNRFd3WklWUnp2dzRNeVlpVEZ1ODdLbDA3aFEzOWNjRF9WZVFUaHVUU1BYNDE2MnpOUnhlOThqQ3NXdEVqLWJqZGtwNUFB?oc=5",
+     "source": "Guyana Chronicle",
      "date": "2026-12-16"
     }
    ]
@@ -192,20 +180,20 @@
    "name": "Global higher education",
    "items": [
     {
-     "title": "42% of Dubai's international students are Indians. What makes UAE so attractive?",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLUpZdDJiZGloU2pDdWN0eTJKNTFUUkJpNEp1XzlhWmc1QTNWY0tsOG9udWhBQUNPZy1Md2dwelpvZlJXZ2lFMExiOVlQWVF0VGZvM2tCdjRnd1BQMWlpd05uU0FLMmg5dGJXbzRfemhzRURjUkdxTU9jTHhtSEV4MlMzNkxqLS0zWkUtTXBkWEZRWmhyLTFXNFVpenR0Ty1aMFFNRmdRTTdEZnRWSFhjc1J3MS1walB0R3pXOFpkdDNDUEpEZ3BEYmlabkNPbUt3emNRR24wMUdSN0pGeDBpMjdCbmFqOS1vQ0xhdEZ30gHzAUFVX3lxTE9IeXhGclNBMTNVLUtKUkpLMlA1dWJETk1RRFVTcVBqc3ZFbGdoQkNZVXBOekhGZGZyMkQtMnIwd2NDcHJWYnctSHdlc1B0LWVwOEZyX1FXRXJndXVZQzFya2RBNjU0cVJsNVlGN1pWZ2J0Vy1sLXBjN0VMNHhRamt3dGxJYU9kTEx6RUxlNlIzbzZLeVJtSVlCVWp4OEhBdDZWTThzQ3ZZUy1YRzV0cTJoUURFRnU3WWVRU3dBRmVIOVE0Y0RYUlAzanNJanNGSnZPdmtBby1BaGtxWHdmdFJoMjltbWFuUHA1ZVN4UTk5QVNoRQ?oc=5",
-     "source": "India Today",
+     "title": "AI making staff and students ‘doubt own abilities’",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1paeFBfeDRDa0tpdEplTGhWcFpDdTdmaDZtVnhKNW5LUVJRLXc1NnVibU9PYXdPUmdyV2xPRDRrQkRNZndRaEdwUng3TmllVExzNGNHWkYyQ1liU1M4Z0pESFRqYUZwc0lTOVhlLW9kc2stNzN1RHp1QVlzMWpCUTBFYnNOeXNLUl94aThkUkswSVRP?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "AI and academic labour: more work for Mentor?",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5",
+     "source": "Times Higher Education",
      "date": "2026-12-18"
     },
     {
      "title": "Sector failed Jewish students and staff, royal commission finds",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkZEckpIUjhxY212d2hDaTR0bDdKeEMxTEJWLXJpS0NJSnNhMDhyc0FqbDc4XzVaRUNtM29oV2sxNTBwU3lrem5qUGNKdXdUNDNRcXVEeEtDZGpsV3NwaWkxY1NTS184ZWd2YkpJSFVmM2NXalo5X25fbnVWUkl6dHk4Z0NQLTh0QU1oZ0NzNTdia1YzMU5laVJiSmRuUjBpVW02TS1haw?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "AI and academic labour: more work for Mentor?",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-18"
     },
@@ -222,26 +210,20 @@
      "date": "2026-12-17"
     },
     {
-     "title": "Why universities must rethink search visibility for the AI era",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2dkOS1wSUFadEFqbkJFSWFRYnhFS2lGbGZ4aFZ4QmJCVFhubGJEaVBzbFVfRjl6bVlDanlaZGdiMzJBM3ZjX1JMb2RyX25iejBlN202V09hVXRqOWZJX0s2SkRaNU9QMzJ3UEVtZEtva2cyLWs2SnM3dTFCWGE3Y2V4MURBenZ6ZUFpOEk0N21BQ2dadGoxeUdJYzhtS2c?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-17"
-    },
-    {
      "title": "University of Tokyo rejected from excellence scheme again",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOW1EV0t2MEgzTjA4NjY3UVJPWnowcTAwVDJZZGlNN3BKWE5CY2RHSEsteHhhOXNPcV8xZHVITVF5UEZkNENPanFzU21EYmVVY1pQLTNnTXRhMzVqNFRWc0hEYmZrZndkcTlSaWcxN0ZMTG5PbGs2aWRsWjhXeUhZOUVja1N0NUpxa1lXcm8wMy1QQ0FWTUE?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-17"
     },
     {
-     "title": "Abdou Diouf: « Africa must build its own model of excellence in higher education »",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVElhMVV6YWNzLUxqTnFpU18zZGM5MlkwYjlEdzJLOFpVYmM5dFZDOVhkWHRVdVVqX0xWdUZnNGFCMmNsY3Jjdi1wQ3FUUlJ0RjFVUEpyNTh3UmpVS01tR0hNSE9xdGp1UGZlcVNoYmtIQ3FSRUVuQjRTU1VxRlhGbUdHaHhLcm03eUtzdVZNT1lFTlVMVWk1NXhIbnNEMy1hcjFpdkZsM1hMbGZlUUE?oc=5",
-     "source": "Africa News Agency",
+     "title": "Foundation years for degrees ‘needed now more than ever’",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVF2SHQ5blhDOEI0eUtNbmRpdWF4YVdQMWJKRlVqZm0yNlJXYUJKV045MkhYdWFyZzJwZ0dvV1F4T2h5dU9nZGpZcWdSdjVUd1BtQVRZX2tBVVVDMTZ1WkFVelZZNDVmSFRrSmFtbE4wNVdKRVZVaTdVMnJxMFVPcWxZQzFwYlgzU05sSHB4Tjk?oc=5",
+     "source": "Times Higher Education",
      "date": "2026-12-16"
     },
     {
-     "title": "Foundation years for degrees ‘needed now more than ever’",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVF2SHQ5blhDOEI0eUtNbmRpdWF4YVdQMWJKRlVqZm0yNlJXYUJKV045MkhYdWFyZzJwZ0dvV1F4T2h5dU9nZGpZcWdSdjVUd1BtQVRZX2tBVVVDMTZ1WkFVelZZNDVmSFRrSmFtbE4wNVdKRVZVaTdVMnJxMFVPcWxZQzFwYlgzU05sSHB4Tjk?oc=5",
+     "title": "Trabzon University",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXRhSXp4dmtFUlhnVnNVT21JZ2JKSWtESEZ2eUVTTkY5NTNMV1JueHBsRi1NVmd0cWFMR3A4aktTT1ltOTJRYW5HQ1ItQVAwdkV0eGVFeEwxaG1kN2FiM0hwMU5LcGRqcE1XbU03blBDY0RaN1puTXlpQXpQcmwtUEQwd1BCVW5y?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-16"
     },
@@ -264,12 +246,6 @@
      "date": "2026-12-15"
     },
     {
-     "title": "Galgotias University Breaks into the Global Top 350 in Times Higher Education Interdisciplinary Science Rankings 2027",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaUlqTm5wZ2poY3FZVU02Nm1rSmV3SXRjR3YzUExYM003NnFGa2FkcGpjTXlOUFJucFg5ZUlFT1U4d0djeG1SU3pEeWU2NE5nUTJUaDVqckZ0RmVaVDl1SFREQUt6NGFTc1A1aGRDUjVDNDFlcmVwTmt4RENnZXJJVzJoQzNld25nQWh4aEhEN0FBRGR3S0ZGT1I2ZDZ0T25wQ3U4Q29ERzI3OUVVeENwRVVfMDkzNzhKT0kwSm9UUTZUel9CZks0RmRsSnJGYUFJcl8zUWt0c1M2bUlXTzkzODJIREpJelQ3TVRRb2NiRFF6VDZhbmVN?oc=5",
-     "source": "Press Trust of India",
-     "date": "2026-12-15"
-    },
-    {
      "title": "Faces of 2026: who shaped higher education headlines this year",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmxOWHQxS0pHSlU0TTNoblJOTnBUaFdJWFRJZnpodE5RWTJlYmRiQVlpVzItWTNiczFvb2UybnNDemhmTHZ1dUVrZHVobEc1WEh2NkFieTdOVVBRbHVMUHBrYTI2X3FacF9BcGJyQnhINDM5b0IwSnJRZk5HUkp2dnVvMERSRE5yX1FFTHlqdkFHd3lQUEJLeVNvdXA?oc=5",
      "source": "Times Higher Education",
@@ -287,34 +263,22 @@
    "name": "AI in education",
    "items": [
     {
+     "title": "Pupils in NI use AI for work much less than global average, study finds",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YN05EMjVKZEljUEotUVBQNDMxa1k1RTZPeTZNb3lOdmF1M3hqWUpJS01JUmp0MEtpQjhRNjJORzkxdWxJUFBuRDlULUpEZ19qY05HUHNLa1RpSzg?oc=5",
+     "source": "BBC",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "UNESCO Brings AI EmpowerED to Malaysia’s Polytechnics and Community Colleges",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGkxVllvaUtIenpfLVh0UGFYcE1RYW5oV0pwZjNweHg1ajhOUzZLY1pRVTZxQUFIZHJQS09XNFVRNVBDSExXLUpCZ2VaSUhkRFh4UllJVUppdXpQQW9LOWZ1REtpeWVYSjRHSm40ZFEwU1JnNXRWOWIyZnlGMHNZNW5VT0pZQ2QxYkROQVhxZmllMmtKR2tHS19FUVZlUkFUUnd1ZmNUYl9FUU0?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-18"
+    },
+    {
      "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5",
      "source": "UNESCO",
      "date": "2026-12-17"
-    },
-    {
-     "title": "Zimbabwean billionaire Masiyiwa develops AI teacher to bring maths closer to African children",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUJVUnpZdWxYQnpadmsyODgyUk10NllhTTQtek9tS3ozVEVpWjZMZExxVlN0b1hZWEFCMmZwU3dhdlM0d2d4cWh4bnBSb1RTZ2xyYTZnNjJIM3lyWUVXSFN3V29tSUd1UC1Xd0JVU3N6UnVya1NFdmhVa2o5QXRWUjRMRnlJa3paanpYa0tNMGx2Q2kxaXJGUEU3OTF0M0NydFE2ZkJZVjgxTDBPRUE4OWJuUlY2ajl0VUEzZ1gwQUlSQ2VhdWo5cWlRcm9EUVE?oc=5",
-     "source": "African Insider",
-     "date": "2026-12-15"
-    },
-    {
-     "title": "From research to action: Education unions strengthen their response to Artificial Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5",
-     "source": "Education International",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "UMass Dartmouth funds 16 courses to teach students how to evaluate AI",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVA2eHE0ZmJMSWZtWUYxS3F4QmlPaFY4ckRuWlpqTTF3cjVBTHBOQXJtN2tBZmM3WllUcmdYOXV2ME50RGhZTnpyWUQyQzNGNkkxYVhSU204OTBiel9JZW92MlQ4TnU1MlZpUjZxREQ3cDg3R1BZeHdFU3picjI0UG9vajV6RUdtcjlXMmFkckZYbHJab3Q3SGdqTHJWNDF2M0w0eGRGb2wzdFBCQkpB?oc=5",
-     "source": "EdTech Innovation Hub",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "GES Pushes for AI Integration in Classrooms, Says Technology Must Not Replace Teachers",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hNVNBSFRYSDdZYmk2bUowbGtobFB6Ml9SdlNra0Roc294R2xnMWVOWjF0OS1Rc3ljSWxHcVd3WkFZUEVHcUNmQU5EZ0FUdzhIeVlNcFM1YVY2YUUzU1dfSUtqa9IBXEFVX3lxTE93MWZRd1RDaTdhdGxaMXRGSnA0ZWcyeC1uaXRBUDdZeVBlMm4wTTI4OVc1UnFtZm0yZFhUZHVZS0h5a0RPTGdvOFp2R2VhdmFxelhEZDNlaHNjYjdX?oc=5",
-     "source": "Modern Ghana",
-     "date": "2026-12-13"
     }
    ]
   },
