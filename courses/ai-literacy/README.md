@@ -11,26 +11,19 @@ refreshes every 24 hours.
 | Part | Where | What it does |
 | --- | --- | --- |
 | Course site | `index.html`, `assets/` | Single-page site: voyage chart, 8 ports (weeks), 12 interactive tools, logbook, completion record |
-| Course text | `assets/js/course-data.js` | Every word of the weekly content. Edit here. |
+| Public course data | `assets/js/course-data.js` | Titles, objectives, Week 1 preview, fees, payment links, standards alignment |
 | Interactive tools | `assets/js/widgets.js` | CRAFT Builder, ACRE Evaluator, CARE Decision Lab, SAMR sorter, AI Use Level Finder, UDL planner and more |
 | Live Pulse data | `data/pulse.json` | Rewritten daily by the workflow below |
 | Daily updater | `scripts/update_pulse.py` + `.github/workflows/daily-pulse.yml` | Pulls Google News (news, policy & legislation, practice) and OpenAlex (new research) every 24 hours; drops expired items |
 
-## Consultant check-ins (lighthouses)
+## Registration, payment and protected content
 
-Week 1 is open. Every later week opens only with a code that the consultant
-gives at a check-in. Only SHA-256 hashes of the codes are stored in the site.
-
-* New cohort, new codes: run `python3 scripts/make_codes.py`, keep the printed
-  codes private, and paste the printed hashes into `checkpointHashes` in
-  `assets/js/course-data.js`.
-* Participants press **Request my check-in**, which opens an email to the
-  consultant with their progress and reflection.
-
-The check-in codes are a soft gate. They stop casual skipping ahead, but a
-technically skilled person could read the page source. Keep the
-consultant-only materials (rubrics, facilitator notes, the full manual) out of
-this repository and share them at check-ins.
+* **Public:** course map, frameworks, standards alignment, Live Pulse, and a Week 1 preview (Watch and the first two Learn cards).
+* **Members only:** the full content of all eight weeks lives in the course database (Supabase project `crick-crack-db`, tables prefixed `alpl_`), never in this repository. Row-level security serves a week only to an **active** participant, and only after the consultant has recorded the previous check-in. Tested: unregistered, pending and anonymous users receive nothing; participants cannot activate themselves or record their own check-ins.
+* **Registration:** participants register at `#/account` (email and password). Their status starts as *pending*.
+* **Payment:** invoice or bank transfer by default. Add a Stripe Payment Link or PayPal link in `assets/js/course-data.js` → `payment` to show card or PayPal buttons. Set fees in `pricing`.
+* **Consultant desk** (`#/admin`, visible only to emails in `alpl_admins`): mark a participant *active* once paid, record payment references, tick check-ins (each opens the next week), and edit any week's content. Participants see the "Content updated" date on each week.
+* **Weekly updates:** edit a week in the consultant desk; changes reach participants immediately.
 
 ## Adding videos
 
@@ -40,7 +33,7 @@ shows a "video in production" panel.
 
 ## Where it runs now
 
-This copy lives inside the Caribbean LearningOS repository at `courses/ai-literacy/` and is served at **https://caribbeanlearningos.com/courses/ai-literacy/**. The LearningOS daily workflow (`.github/workflows/update.yml`) runs `courses/ai-literacy/scripts/update_pulse.py` every 24 hours and redeploys the site. The standalone instructions below apply if the course is moved to its own repository.
+This copy lives inside the Caribbean LearningOS repository at `courses/ai-literacy/` and is served at **https://caribbeanlearningos.com/courses/ai-literacy/**. The LearningOS daily workflow runs `courses/ai-literacy/scripts/update_pulse.py` every 24 hours and redeploys the site.
 
 ## Publishing on GitHub Pages (standalone)
 

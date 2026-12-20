@@ -229,3 +229,18 @@ textarea:focus,input:focus,select:focus{background:var(--white)}
 #toast{visibility:hidden;position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%) translateY(150%);background:var(--sun);color:var(--deep);border:3px solid var(--deep);box-shadow:5px 5px 0 var(--deep);padding:.7rem 1.2rem;font-weight:700;border-radius:var(--r);transition:transform .25s;z-index:50}
 #toast.show{visibility:visible;transform:translateX(-50%) translateY(0)}
 @media print{.topbar,.foot,.wk-rail,.btn{display:none!important}body{background:#fff}}
+
+/* registration, standards, consultant desk */
+.pill.ghostpill{background:var(--salt)}
+.regcta{display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:2rem}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
+.std{font:1.1rem var(--head);padding:.4rem .9rem;border:3px solid var(--deep);border-radius:var(--r);background:var(--salt);box-shadow:4px 4px 0 var(--cobalt)}
+.update-note{border-left:6px solid var(--sun);padding:.4rem .8rem;background:rgba(255,210,31,.12)}
+.learn-card.fade{opacity:.55;border-style:dashed;filter:blur(.4px)}
+.scroll{overflow-x:auto}
+.std-table td,.admin td{font-size:.95rem}
+.admin input,.admin select{padding:.3rem .5rem;font-size:.9rem;min-width:9rem}
+.ckgrid{display:flex;gap:.3rem;flex-wrap:wrap}
+.ck{display:inline-flex;flex-direction:column;align-items:center;margin:0;font-size:.8rem;font-weight:700}
+.ck input{width:22px;height:22px;accent-color:var(--cobalt)}
+input[type=email],input[type=password]{width:100%;font:1rem var(--body);padding:.6rem .7rem;border:3px solid var(--deep);border-radius:var(--r);background:var(--salt);color:var(--ink)}
