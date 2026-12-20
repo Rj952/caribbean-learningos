@@ -35,6 +35,14 @@ window.COURSE = {
     invoice: true      // institutions and bank transfer: invoice issued by the consultant
   },
 
+  /* The books behind the course (all by Dr. Rohan Jowallah). Add a "u" link to each when you want buyers sent to a store. */
+  books: [
+    { title: "AI Literacy, Pedagogy and Leadership: Faculty Development for Intelligent Learning Spaces", year: 2026, role: "This course is the companion to the book.", main: true, u: "" },
+    { title: "AI, Pedagogy and Inclusion: Shaping Pedagogy in a Changing World", year: 2025, role: "The foundation on inclusion and equity that this course builds on.", u: "" },
+    { title: "AI-Ready: A Complete Workforce Guide", year: 2026, role: "AI readiness for staff and the wider workforce.", u: "" },
+    { title: "Sovereign AI Governance for Education and Policy in the Global South", year: null, editor: true, role: "AI governance and policy for education in the Global South.", u: "" }
+  ],
+
   updateCycle: "Course content is reviewed and updated every week. The Live Pulse of news, research, policy and practice refreshes every 24 hours.",
 
   frameworks: [

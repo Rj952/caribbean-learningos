@@ -244,3 +244,19 @@ textarea:focus,input:focus,select:focus{background:var(--white)}
 .ck{display:inline-flex;flex-direction:column;align-items:center;margin:0;font-size:.8rem;font-weight:700}
 .ck input{width:22px;height:22px;accent-color:var(--cobalt)}
 input[type=email],input[type=password]{width:100%;font:1rem var(--body);padding:.6rem .7rem;border:3px solid var(--deep);border-radius:var(--r);background:var(--salt);color:var(--ink)}
+
+/* books */
+.books{background:var(--deep);color:var(--salt)}
+.book-main{display:grid;gap:2rem;align-items:center}
+@media(min-width:760px){.book-main{grid-template-columns:220px 1fr}}
+.book-main h2{color:var(--salt);font-size:clamp(1.6rem,3.4vw,2.4rem)}
+.book-main h2 a{color:var(--salt)}
+.cover{aspect-ratio:2/3;background:var(--sun);color:var(--deep);border:4px solid var(--salt);box-shadow:10px 10px 0 var(--cobalt);padding:1rem;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;background:var(--cobalt)}
+.cover b{font:1.35rem/1.1 var(--head);position:relative;z-index:1}
+.cover span{font-weight:700;letter-spacing:.1em}
+.cover i{font-style:normal;font-weight:700;font-size:.8rem;position:relative;z-index:1}
+.book-small{border:3px solid var(--sun);border-radius:var(--r);padding:1rem}
+.book-small b,.book-small a{color:var(--sun);font-family:var(--head);font-weight:400;font-size:1.15rem}
+.book-small small{display:block;color:var(--lagoon);font-weight:700}
+.book-small p{margin:.4rem 0 0;font-size:.95rem}

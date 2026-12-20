@@ -124,6 +124,14 @@
       ${voyageSVG()}
       <div class="legend"><span><i style="background:#FFD21F"></i>Complete</span><span><i style="background:#FFF4C9"></i>Open to you</span><span><i style="background:#19B4F0;border-style:dashed"></i>In the fog</span></div></div></section>
 
+    <section class="books"><div class="wrap">
+      <p class="kicker" style="color:var(--lagoon)">The book behind the course</p>
+      ${C.books.filter(b => b.main).map(b => `<div class="book-main"><div class="cover" aria-hidden="true"><span>${esc(b.year)}</span><b>AI Literacy, Pedagogy &amp; Leadership</b><i>Dr. Rohan Jowallah</i></div>
+        <div><h2>${b.u ? `<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.title)}</a>` : esc(b.title)}</h2><p>${esc(b.role)} The course and its frameworks, CRAFT, ACRE and CARE, are the original work of Dr. Rohan Jowallah and are taught only by him.</p></div></div>`).join("")}
+      <h3 style="font-size:1.5rem;color:var(--sun);margin-top:2rem">Also by Dr. Jowallah</h3>
+      <div class="grid g3">${C.books.filter(b => !b.main).map(b => `<div class="book-small"><b>${b.u ? `<a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.title)}</a>` : esc(b.title)}</b><small>${b.editor ? "Edited volume" : esc(b.year)}</small><p>${esc(b.role)}</p></div>`).join("")}</div>
+    </div></section>
+
     <section class="band-sun"><div class="wrap">
       <p class="kicker">The instruments on board</p><h2 style="font-size:clamp(2rem,4.5vw,3.2rem)">Four frameworks, one cycle</h2>
       <p style="max-width:62ch">CARE decides <i>whether</i>. CRAFT shapes the <i>request</i>. ACRE checks the <i>result</i>. SAMR judges the <i>impact</i> on learning.</p>
