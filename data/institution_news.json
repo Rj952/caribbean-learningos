@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-19T15:29:27.904Z",
+ "updated": "2026-12-20T15:42:52.088Z",
  "news": {
   "uwi": [
+   {
+    "title": "Dennis Minott | UWI Mona must end nuclear power charade",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVRpZm1aak1QaFhyQTVHTlhuVTZrTlowMG5UR2V1QnBHZmRDUlFTeFNKQmdNRkxlRTdkNDhCcmFDYVRPMFhfN3NURzhVSHZEMDRsaXpLX1NXWm15dmJleXp1MDhwd25sU0lpaHFSY0xfNVhKakhDVVdkV1dzVHh5akZzV0JaQThiYmw5d1BVRTc4UExCWjNXSFNMRVdqM1JvNFlHWG5B?oc=5",
+    "source": "Jamaica Gleaner",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "Eyes across campus - Drone, motorbike patrols boost UWI security",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHFmejhzVURULWg0cVBfOEJ0c0VaUHJLc2hZT28yOGtxRENkOHJXdmVZU3AtX0RSNGNBZl82Z2NEZG1MaF81ajdXNWZtbnFvTGZXWmNlUzJnc0VOUXgzU3AzeFkwQy1wNkwzem5yRkJzQ04yVXdsMV9EYlQ2QlUzSVlqNlpBMGlLQU04ZFdOYVRQYXgxZEV4aTNzazAtclNJMmpkRVFCTWtWaDMyUTJZ?oc=5",
+    "source": "Jamaica Gleaner",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "UWI philosopher discusses biblical archaeology",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeVBjUm5QXzQ5amZ2OENvNUFjd1pkRzZnZ3duVjQ0N0hqWDlMM0FLQ1B4SWNJa0o3YmcxNHpwX2p4d3h3S2R3ZU9pXzh5Ml9DbjdqQWNIejcwT0IyVjF0QkpwLUdyNUgwa0NKcjhqU3BNQmJtSnoyNXBWNGxRa2Jya18zMTNXNThFeXBianMyeGZWR25icUh2YWozNjlFT3ozOW5RaGVR?oc=5",
+    "source": "Trinidad Guardian",
+    "date": "2026-12-19"
+   },
    {
     "title": "UWI London dinner raises funds for climate research",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzVYR2xfZjdpdFlRd0lzRDBpaGcyVXdBelpySlktVkg0RGZzck42V2gtcWp6azRnYW1SME42cUdYdl8wN185aVo3bzhoNno4TWRuZHRHQnMwMUQyLUJPZjNoRFBBZnA3Tnd0eTBHUWJDbl85OTFuZEtPc2trajV5aEl3MDhEdzJxTG1jazdQNlZmcl8wOFlIaGVUYnE?oc=5",
@@ -9,21 +27,31 @@
     "date": "2026-12-19"
    },
    {
-    "title": "Earth Today | Caribbean must take charge of climate future, says UWI professor",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDF6VkRBM3hoTTNNak82U3Qxdl82WXFCNWxqMDZETEFaVGRhaFFqVU5LYlQxd3ZzZnBlQzMzQm1OTGpTZjk1Yjl4RE5wMV9UNE0yVkNTU0t3em5MTXZkM0RnVTZPS3liU041cDhXeVJpUzRFcm9ib1REV2FpYTM4Yno5TnRpRm43REV4YW5OX18xV3poOFd5VTB5VFoyaURtT3lpZ1NpTzBMLWxNSmdObnI4cko3NDRsQUM0WFBn?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-17"
-   },
-   {
     "title": "UWI London dinner backs Caribbean climate scholars",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44c0FSb1l0VEtyYzEwRkpVcEF0QkphMG10R3BQRU1GRU9iUFQzSlZYUnh4djdnT0NqRXBZVzY2ZEZQQTBRWWVRVzk5U3k2NlozSXlvS3NMMktLakJ5c1ZGQWpn?oc=5",
     "source": "SKNVibes",
     "date": "2026-12-17"
+   }
+  ],
+  "uwi-mona": [
+   {
+    "title": "Dennis Minott | UWI Mona must end nuclear power charade",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVRpZm1aak1QaFhyQTVHTlhuVTZrTlowMG5UR2V1QnBHZmRDUlFTeFNKQmdNRkxlRTdkNDhCcmFDYVRPMFhfN3NURzhVSHZEMDRsaXpLX1NXWm15dmJleXp1MDhwd25sU0lpaHFSY0xfNVhKakhDVVdkV1dzVHh5akZzV0JaQThiYmw5d1BVRTc4UExCWjNXSFNMRVdqM1JvNFlHWG5B?oc=5",
+    "source": "Jamaica Gleaner",
+    "date": "2026-12-20"
+   }
+  ],
+  "uwi-five-islands": [
+   {
+    "title": "UWI Five Islands Expansion to Begin as Early as January 2027",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUl9taFZaWUdhUlU0S2drZUxQSmtuQU1NQm9wXzl0cXNCQjlRaVpBNTRaa0xRc0s2Y1VzaXJCYVFnZ29RMHdEd29LXzlRVFJYQmM3TzFHTHU0d3B2WTUtQXpyNXlKdWpwZDFNcFVYZjNYVzdGV1V0ZXBBQ3lLd3otRkVkYmpVTW10X0FEY0xEY2Mza0k?oc=5",
+    "source": "Antigua News Room",
+    "date": "2026-12-16"
    },
    {
-    "title": "UWI, SUNY experts explore ways to strengthen Jamaica’s health and disaster resilience",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZlR1U0YzbUMxSVJMRjZpZEd1M0JkaFhpYXd3Y3dKcUZUWmxVQXRNSUFGZkVtRkIycVl4dUNyaWRiZjRJRkI3ZW42RF94R20xeTA4ZF82NXZMMlhZS0RBdy0tX2dqdnVWVGhQeXRjYVI1UXRCMW16UXRnZzZmZFdqc0tsQTFsVWVJOUxYVVNfWDFuR3VXaFlULWtRa2lCazk2Z3dISXl3QjBoN1g2dnpTM09jNHNveG16Mm44SWtFbEdjdGpXWk1BMDhxWmtVdjNvUjFzNk96bzdQTTRHWVpySw?oc=5",
-    "source": "Dominica News Online",
+    "title": "UWI Five Islands Enrolment Jumps 29% Following Free Tuition Announcement",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05yMUxOQUpfM2NrYnFvalAzekpPZWVUcktuYWloeEJhdnBFeXRZcXJCcjJEV2k2cWRmblhFSnN0X2dPT25yRDlkTXg1U2FQM3pNelI5b0FYUmtoZl9pMXNpZjZBY0VSNElyZEZtS3FlOUg3NWRhT0lNck5IQUpjaFFEY2R0Y292d2xIMzJtSW1TRk1LVms1SkJGV2ZCR3JldkE?oc=5",
+    "source": "Antigua News Room",
     "date": "2026-12-16"
    }
   ],
@@ -49,24 +77,18 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHU3bHAtUGp0MlJVeUJfZVJDbDdyRUdITVJ3QlBnOWdpUnh0SlVaTEFEcmNaZFJKcXJ4Sm43UFlScUpiUmFFNDRtcDJiRTVTSVpzakhLX2R4NU1wRm04LU8taWxubzJSWl9jR0F3bXE3UWo4bzhZSU5jbDJINnJuc0k4OHNEcjdhTVBoLWV2ei1WMDBkME1IeVRTTExMdEZWanNkQnFnc25FV3R0ZXVObFkxXzdBczF5enhFcFZB?oc=5",
     "source": "Jamaica Star",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Four firefighters injured while battling blaze at a manufacturing company on Shortwood Road, St. Andrew",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnJSa2lWT29uaUx2cDhOUzN4UjJmemg2N2VlUktZVzI5bjZrUlVzUWJSa2tYVE1WOV9XS29jTVFJbGpsdUdSZUx2azBSZkFvLWhFWFFZTEVHQzlVcmxPRy1kUU1VYmI5RFNDcVB6WUttcFlLR3JhX3hGQXRNSWtHSEFTWVFta1VxVjlIbFZibkQ5T3oyaE54Mks4VGFiTUxSam42VVBoVWlYLTc2WE5xQXhLdGpfZw?oc=5",
-    "source": "IRIE FM",
-    "date": "2026-12-15"
    }
   ],
   "moneague-jm": [
    {
-    "title": "Digicel gifts Moneague College $12m smart lab",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGgzZmZXN3pBWEJaSE1vNDl4TjJkYlFFWlQ5cDB0eEJrQnhKVF9WQ1VCNFlFTUdncU5rdlpUZkZGRVVTWjV2ZTVXTTkwcGJsZHVyRk03ZmQ4bmFMWDhMMmpBNEJmT05TenVibmY0eFZRRWpUaGlXRUdQckVSem9VVWR6dFF1SzJkMklmUk9yLUhlXzd1bThZNQ?oc=5",
+    "title": "Corporate Hands | Moneague College gets smart lab",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS09iVS1tS0tYNDNOZHFTd19tVHVDR0JFTXBKc0h6TG9GdjNHakdoUTRoNVlEejd1T28wdVAwVmlWdmtuSmFtNEZsX0diVEtoUTh1dVY2SUY4QzFXNDlrMHNIb1BJMFFxWXhnQlJRLUVSekROWUdpa2lnY1QwSHZKaGJ1d3V3M3A0ODUtanVGMmQyRzlkbUtMNHJZNWU?oc=5",
     "source": "Jamaica Gleaner",
     "date": "2026-12-17"
    },
    {
-    "title": "Corporate Hands | Moneague College gets smart lab",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS09iVS1tS0tYNDNOZHFTd19tVHVDR0JFTXBKc0h6TG9GdjNHakdoUTRoNVlEejd1T28wdVAwVmlWdmtuSmFtNEZsX0diVEtoUTh1dVY2SUY4QzFXNDlrMHNIb1BJMFFxWXhnQlJRLUVSekROWUdpa2lnY1QwSHZKaGJ1d3V3M3A0ODUtanVGMmQyRzlkbUtMNHJZNWU?oc=5",
+    "title": "Digicel gifts Moneague College $12m smart lab",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGgzZmZXN3pBWEJaSE1vNDl4TjJkYlFFWlQ5cDB0eEJrQnhKVF9WQ1VCNFlFTUdncU5rdlpUZkZGRVVTWjV2ZTVXTTkwcGJsZHVyRk03ZmQ4bmFMWDhMMmpBNEJmT05TenVibmY0eFZRRWpUaGlXRUdQckVSem9VVWR6dFF1SzJkMklmUk9yLUhlXzd1bThZNQ?oc=5",
     "source": "Jamaica Gleaner",
     "date": "2026-12-17"
    },
@@ -91,12 +113,6 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVUtDLTNBM2J3SUxGQmF2QWNsRkQ3eXo4OThJbTEyMjlUU19rdW5ZMnItRURsTTdwUU9hWkc3cXRib3NSTEZCcUhaLVBzVGQtMXlvV24wTWtfSW1kYXROREZsb1VLNU5SYUpGLVFIaUVHWl8zWUxKcG4yVkx3dWRjZmdVVnZLdTdZbHoxTXZNaVJWcFNO?oc=5",
     "source": "Elite Prospects",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Ufemia Usher retires after 36 years of shaping lives at Sacred Heart College",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeVUxamFfNGo2T1VWLTlqa1YxY2NRYjZNOVV6TGVDVzRJbFhCTC1qdTNmbG5tTVNTUlFDQndQeEx3TWc5ZGI5ZXJaNDVtVUQ4Q1VKNHdobVpIbDRkNVZpUVFJNG52NjUyenh3RU5nb3g4a1o2WUJmRlV4NFRDNzVOSU4wTWpDWlZjcmFLQkFQREZqZG5IVkxGUkxmOXFCU0Jwbk42eUFqekFBWmNseWhFeXVoUWlyTkRQODVNbHdlVUw?oc=5",
-    "source": "Belize News and Opinion on www.breakingbelizenews.com",
-    "date": "2026-12-14"
    }
   ],
   "bcc-bb": [
@@ -137,6 +153,12 @@
   ],
   "dsc-dm": [
    {
+    "title": "DSC’s Malisa Richards wins regional innovation award",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFpWcldzb1pVUnR6b0Q5MllJNVlWR1dOVXQ4RXBCazBfYVkxRTNIbVVzblcxaU5WZExhaGx5b2QyUkJDdWM0SVlZZHZfcGMwbXBXQ2xxd1FMQVE1aFBkYVFJSkdTUHdneGFKUV9iMDh3anhBT0hacmNxaWltVER1Smx6cDFXbE9tNS1vdQ?oc=5",
+    "source": "dominicanews.dm",
+    "date": "2026-12-20"
+   },
+   {
     "title": "Dominica State College restores Physics, continues Geography offering",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeUFMX1BnN252b0VoVHZONW53SVdLLVNnejFrRmM3UENTUDdiSklQbV9GQU4yV0dQNXYxTzQ5TTJBZzQ1QXNmaldjbS1CVUQ3WExRVDdYNmk0UjNkbHFlaHJkLTdJLXN5MkpLbTBqMUJvdEQxTl9aUFk1Nl9iVENPcGIwQmNVRjdYSEMxVmg1aVlIQmE4aWtZSnp5eHdqMUpfbk8xUkRyR0pXWUhkMWFqSE5yTG90VGJBOUhGU1RRY3V4TjVUbG5IdEEzMkc?oc=5",
     "source": "Dominica News Online",
@@ -149,12 +171,28 @@
     "date": "2026-12-18"
    }
   ],
+  "upr-pr": [
+   {
+    "title": "UPR Asks Staff to Turn Off Lights and Air Conditioning Amid Rising Electric Bills",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnpaUTVSamlUdzRDa3Q4VWdTb0ZSN3lPS1ZKUlRtek5TTlo1RHJWeHVTQVZlUS0tYzdXVFNrT1g3YS11c1VpSVlJNllGWEJyaGEwaVIzbTlUUWlWS1RYUW9VQXJmeWpXX2pDLTVJNDhVYmx3UGpleFpuYTBJSkZfampiLTlDbjFxRl9VRFUtRWw0NzFacnNMTWE2QjhRU1lHa2thMzJHRXFvcEVENVQyNg?oc=5",
+    "source": "NotiCel",
+    "date": "2026-12-17"
+   }
+  ],
   "unibe-do": [
    {
     "title": "PETA Praises Universidad Iberoamericana for Banning Cruel Near-Drowning Test on Animals",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGROLTdYWE80TG5GZDNvem8zcEtqdG1SUUoydzdwOW9QTkJtTXpCZHVfMHI3VXdNV29ZZ1JFTndKVW8zUktMSzQzX1I4Y0VDSTNrSERaSFZfY1Fza0lPOGc3Z2NNNVNIc0FNZjBKczVDczJfeXRPNFZjeGVxbnBid1gyd2VpcTFRSFRqQ1FTam4ybUxwZElFWXllYWs1aElsU2M2ZVdBZ3oyZHhzaGtJSFotblVRTGhSN1dYUjNWU0EzSlVmZUlxZw?oc=5",
     "source": "People for the Ethical Treatment of Animals (PETA)",
     "date": "2026-12-18"
+   }
+  ],
+  "uasd-do": [
+   {
+    "title": "Universidad Autónoma de Santo Domingo (UASD)",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejMzNVg5ejlfZXp3aUswaE14akRoc2JhZHpXNXNkM1I4Vk90QUVMTnNmWTUtMWxER1JXM2VTbGwzZmI3ei1heEkzVlVVNV9kUmFIcDJPTzdTV1V6di1uWDBRNUtBWF9oVnJ5SjF1ZHZKeGxHU3JlQVRQaVZaT2wzeW1Icw?oc=5",
+    "source": "De Último Minuto",
+    "date": "2026-12-20"
    }
   ],
   "ueh-ht": [
