@@ -25,8 +25,8 @@ window.COURSE = {
 
   /* Fees and payment. Leave a link empty to hide that option. */
   pricing: {
-    individual: "Fee on request",
-    institution: "Cohort licence on request",
+    individual: "Not offered: the course is for institutional cohorts",
+    institution: "Cohort licence quoted per pathway (minimum 2 participants)",
     note: "Fees cover all eight weeks, seven one-to-one or cohort check-ins, two facilitated workshops, the showcase review and a completion record."
   },
   payment: {
@@ -41,6 +41,25 @@ window.COURSE = {
     { title: "AI, Pedagogy and Inclusion: Shaping Pedagogy in a Changing World", year: 2025, role: "The foundation on inclusion and equity that this course builds on.", u: "" },
     { title: "AI-Ready: A Complete Workforce Guide", year: 2026, role: "AI readiness for staff and the wider workforce.", u: "" },
     { title: "Sovereign AI Governance for Education and Policy in the Global South", year: null, editor: true, role: "AI governance and policy for education in the Global South.", u: "" }
+  ],
+
+  /* Institution pathways: each institution chooses its level of improvement and its goals */
+  levels: [
+    { id: "foundations", name: "Foundations", weeks: [1, 2, 3], blurb: "Safe, confident everyday use: how AI works, CRAFT prompting and ACRE evaluation.", workshops: 1 },
+    { id: "practice", name: "Practice", weeks: [1, 2, 3, 4, 5, 6], blurb: "Ethical decisions, redesigned activities and assessments, inclusive design.", workshops: 1 },
+    { id: "leadership", name: "Leadership & Transformation", weeks: [1, 2, 3, 4, 5, 6, 7, 8], blurb: "The full voyage: implementation, governance, change leadership and a showcase.", workshops: 2 },
+    { id: "custom", name: "Custom pathway", weeks: [], blurb: "Choose the ports your institution needs. Dr. Jowallah will confirm the sequence.", workshops: 1 }
+  ],
+  goals: [
+    "Every participant can explain how generative AI works and where it fails",
+    "Every participant builds a tested CRAFT prompt library",
+    "AI-generated material is checked with ACRE before it reaches students",
+    "A department or programme AI use policy is drafted",
+    "At least one assessment per course is redesigned for the AI era",
+    "AI-supported activities meet Universal Design for Learning principles",
+    "Staff complete a documented AI literacy programme (e.g. for EU AI Act Article 4)",
+    "An institutional AI implementation plan with measures is in place",
+    "A community of practice continues after the course"
   ],
 
   updateCycle: "Course content is reviewed and updated every week. The Live Pulse of news, research, policy and practice refreshes every 24 hours.",

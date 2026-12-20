@@ -16,14 +16,15 @@ refreshes every 24 hours.
 | Live Pulse data | `data/pulse.json` | Rewritten daily by the workflow below |
 | Daily updater | `scripts/update_pulse.py` + `.github/workflows/daily-pulse.yml` | Pulls Google News (news, policy & legislation, practice) and OpenAlex (new research) every 24 hours; drops expired items |
 
-## Registration, payment and protected content
+## Institutions, cohorts and protected content
 
-* **Public:** course map, frameworks, standards alignment, Live Pulse, and a Week 1 preview (Watch and the first two Learn cards).
-* **Members only:** the full content of all eight weeks lives in the course database (Supabase project `crick-crack-db`, tables prefixed `alpl_`), never in this repository. Row-level security serves a week only to an **active** participant, and only after the consultant has recorded the previous check-in. Tested: unregistered, pending and anonymous users receive nothing; participants cannot activate themselves or record their own check-ins.
-* **Registration:** participants register at `#/account` (email and password). Their status starts as *pending*.
-* **Payment:** invoice or bank transfer by default. Add a Stripe Payment Link or PayPal link in `assets/js/course-data.js` → `payment` to show card or PayPal buttons. Set fees in `pricing`.
-* **Consultant desk** (`#/admin`, visible only to emails in `alpl_admins`): mark a participant *active* once paid, record payment references, tick check-ins (each opens the next week), and edit any week's content. Participants see the "Content updated" date on each week.
-* **Weekly updates:** edit a week in the consultant desk; changes reach participants immediately.
+The course is delivered only by Dr. Jowallah, to institutional cohorts (minimum 2 people). There is no individual sign-up.
+
+1. **Pathway Builder** (`#/institutions`): an institution chooses its level (Foundations, weeks 1-3; Practice, 1-6; Leadership & Transformation, 1-8; or custom weeks), its goals and cohort size, and sends an enquiry (stored in `alpl_enquiries`; falls back to email).
+2. **Consultant desk** (`#/admin`, only for emails in `alpl_admins`): turn an enquiry into a cohort (seats, level, weeks, goals, generated cohort code), activate it after the contract, tick cohort check-ins (each opens the next port in the pathway for every member), mark goals achieved, suspend members, and edit any week's content (weekly updates).
+3. **Members** join at `#/account` with the cohort code, then see their cohort dashboard: goals, progress and only the ports in their pathway.
+
+The full weekly content lives in Supabase (`crick-crack-db`, tables prefixed `alpl_`), never in this repository, and is served by row-level security only to members of an active cohort after the previous check-in.
 
 ## Adding videos
 
@@ -31,11 +32,7 @@ In `course-data.js`, put the YouTube video ID in a week's `video.youtube`
 (for `https://youtu.be/AbC123xyz`, the ID is `AbC123xyz`). Until then the week
 shows a "video in production" panel.
 
-## Where it runs now
-
-This copy lives inside the Caribbean LearningOS repository at `courses/ai-literacy/` and is served at **https://caribbeanlearningos.com/courses/ai-literacy/**. The LearningOS daily workflow runs `courses/ai-literacy/scripts/update_pulse.py` every 24 hours and redeploys the site.
-
-## Publishing on GitHub Pages (standalone)
+## Publishing on GitHub Pages
 
 1. Push this folder to a repository under the Rj952 account.
 2. Settings → Pages → Deploy from branch → `main` / root.

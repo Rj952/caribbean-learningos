@@ -236,7 +236,7 @@ textarea:focus,input:focus,select:focus{background:var(--white)}
 .badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
 .std{font:1.1rem var(--head);padding:.4rem .9rem;border:3px solid var(--deep);border-radius:var(--r);background:var(--salt);box-shadow:4px 4px 0 var(--cobalt)}
 .update-note{border-left:6px solid var(--sun);padding:.4rem .8rem;background:rgba(255,210,31,.12)}
-.learn-card.fade{opacity:.55;border-style:dashed;filter:blur(.4px)}
+.learn-card.fade{border-style:dashed;background:var(--salt);border-left-color:var(--mango)}
 .scroll{overflow-x:auto}
 .std-table td,.admin td{font-size:.95rem}
 .admin input,.admin select{padding:.3rem .5rem;font-size:.9rem;min-width:9rem}
@@ -260,3 +260,24 @@ input[type=email],input[type=password]{width:100%;font:1rem var(--body);padding:
 .book-small b,.book-small a{color:var(--sun);font-family:var(--head);font-weight:400;font-size:1.15rem}
 .book-small small{display:block;color:var(--lagoon);font-weight:700}
 .book-small p{margin:.4rem 0 0;font-size:.95rem}
+
+/* pathway builder */
+.levels{display:grid;gap:1rem}
+@media(min-width:760px){.levels{grid-template-columns:repeat(4,1fr)}}
+.level{position:relative;cursor:pointer;background:var(--white);border:4px solid var(--deep);border-radius:var(--r);padding:1rem;box-shadow:5px 5px 0 var(--deep);display:block;margin:0}
+.level input{position:absolute;opacity:0}
+.level:has(input:checked){background:var(--sun);box-shadow:8px 8px 0 var(--cobalt)}
+.level:has(input:focus-visible){outline:4px solid var(--mango);outline-offset:3px}
+.level h3{font-size:1.5rem;margin:0 0 .2rem}
+.level .wk{font-weight:700;color:var(--cobalt)}
+.goals{display:grid;gap:.4rem}
+@media(min-width:760px){.goals{grid-template-columns:1fr 1fr}}
+.goals label{font-weight:400;display:flex;gap:.5rem;align-items:flex-start;margin:0;padding:.5rem .6rem;border:2px solid var(--deep);border-radius:var(--r);background:var(--white)}
+.goals input{width:20px;height:20px;flex:none;accent-color:var(--cobalt);margin-top:.15rem}
+.wkpick{display:flex;gap:.4rem;flex-wrap:wrap}
+.wkpick label{margin:0;font-weight:700;display:inline-flex;gap:.3rem;align-items:center;border:2px solid var(--deep);border-radius:var(--r);padding:.3rem .6rem;background:var(--white)}
+.summary{position:sticky;top:90px}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin:0}
+.summary dt{font-weight:700}
+.summary dd{margin:0}
+input[type=number]{width:100%;font:1rem var(--body);padding:.6rem .7rem;border:3px solid var(--deep);border-radius:var(--r);background:var(--salt)}

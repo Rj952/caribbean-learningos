@@ -14,32 +14,34 @@
 
   /* ---------- course database + account ---------- */
   const sb = window.supabase && C.supabase ? window.supabase.createClient(C.supabase.url, C.supabase.key) : null;
-  const A = { session: null, enrol: null, checkins: new Set(), admin: false, content: {} };
-  const active = () => !!(A.enrol && A.enrol.status === "active");
-  const isOpen = n => A.admin || (active() && (n === 1 || A.checkins.has(n - 1)));
+  const A = { session: null, enrol: null, cohort: null, checkins: new Set(), admin: false, content: {} };
+  const active = () => !!(A.enrol && A.enrol.status === "active" && A.cohort && A.cohort.status === "active");
+  const pathWeeks = () => (A.cohort && A.cohort.weeks ? [...A.cohort.weeks].sort((a, b) => a - b) : []);
+  const prevWeek = n => { const w = pathWeeks().filter(x => x < n); return w.length ? w[w.length - 1] : null; };
+  const inPath = n => pathWeeks().includes(n);
+  const isOpen = n => A.admin || (active() && inPath(n) && (prevWeek(n) === null || A.checkins.has(prevWeek(n))));
   async function loadAccount() {
-    A.session = null; A.enrol = null; A.checkins = new Set(); A.admin = false; A.content = {};
+    A.session = null; A.enrol = null; A.cohort = null; A.checkins = new Set(); A.admin = false; A.content = {};
     if (!sb) return paintNav();
     const { data } = await sb.auth.getSession(); A.session = data.session;
     if (!A.session) return paintNav();
     const uid = A.session.user.id;
     let { data: e } = await sb.from("alpl_enrolments").select("*").eq("user_id", uid).maybeSingle();
-    if (!e) { // registration made before email confirmation: finish it now
-      const pend = S.get("pendingReg");
+    if (!e) { // account created before email confirmation: join the cohort now
+      const pend = S.get("pendingJoin");
       if (pend && pend.email && pend.email.toLowerCase() === (A.session.user.email || "").toLowerCase()) {
-        const r = await sb.from("alpl_enrolments").insert({ ...pend.row, user_id: uid, email: A.session.user.email }).select().maybeSingle();
-        if (!r.error) { e = r.data; S.set("pendingReg", null); }
+        const { data: msg } = await sb.rpc("alpl_join", { p_code: pend.code, p_name: pend.name, p_role: pend.role, p_country: pend.country });
+        if (msg === "ok") { S.set("pendingJoin", null); ({ data: e } = await sb.from("alpl_enrolments").select("*").eq("user_id", uid).maybeSingle()); }
       }
     }
     A.enrol = e || null;
-    const { data: c } = await sb.from("alpl_checkins").select("week").eq("user_id", uid);
-    (c || []).forEach(r => A.checkins.add(r.week));
+    if (A.enrol) { const { data: c } = await sb.rpc("alpl_my_cohort"); A.cohort = c || null; ((c && c.checkins) || []).forEach(w => A.checkins.add(w)); }
     const { data: adm } = await sb.rpc("alpl_is_admin"); A.admin = adm === true;
     paintNav();
   }
   function paintNav() {
     const a = document.getElementById("nav-account"); if (!a) return;
-    a.textContent = A.admin ? "Consultant desk" : A.session ? "My account" : "Register / Sign in";
+    a.textContent = A.admin ? "Consultant desk" : A.session ? "My cohort" : "Sign in";
     a.setAttribute("href", A.admin ? "#/admin" : "#/account");
   }
   async function weekContent(n) {
@@ -98,9 +100,9 @@
       <path d="${d}" fill="none" stroke="#071A5C" stroke-width="14" stroke-linecap="round" opacity=".6"/><path d="${d}" fill="none" stroke="#FFD21F" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
       ${houses}${ports}<text x="24" y="${H - 22}" font-size="14" fill="#FFF4C9">Lighthouses = check-ins with your consultant</text></svg>`;
   }
-  const registerCTA = () => `<div class="panel sun regcta"><div><p class="kicker">Enrolment</p><h3 style="font-size:1.8rem">Register to sail the full voyage</h3>
-      <p style="margin:.3rem 0">Individual: <b>${esc(C.pricing.individual)}</b> · Institutions: <b>${esc(C.pricing.institution)}</b></p><p class="hint" style="margin:0">${esc(C.pricing.note)}</p></div>
-      <a class="btn blue" href="#/account">Register now</a></div>`;
+  const registerCTA = () => `<div class="panel sun regcta"><div><p class="kicker">For institutions</p><h3 style="font-size:1.8rem">Build your institution's pathway</h3>
+      <p style="margin:.3rem 0">Choose your level of improvement and your goals. ${esc(C.pricing.institution)}.</p><p class="hint" style="margin:0">${esc(C.pricing.note)}</p></div>
+      <a class="btn blue" href="#/institutions">Start your pathway</a></div>`;
 
   async function home() {
     setNav("home");
@@ -109,9 +111,9 @@
     <section class="hero"><div class="sun" aria-hidden="true"></div><div class="wrap">
       <p class="kicker">An eight-week course for educators and academic leaders</p>
       <h1>From first prompt to <em>leading</em> <span class="mark-sun">AI in teaching</span></h1>
-      <p class="lede">${esc(C.strap)}. Hands-on and consultant-guided, aligned with EDUCAUSE, AAC&amp;U, OLC, UNESCO and other international frameworks, and kept current every week.</p>
-      <div class="actions"><a class="btn" href="#/week/${next.n}">${active() ? "Continue the voyage" : "Preview Port 1"}</a>${active() ? "" : `<a class="btn ghost" href="#/account">Register</a>`}<a class="btn ghost" href="#/pulse">Today's Live Pulse</a></div>
-      <div class="hero-stats"><div><b>8</b>ports (weeks)</div><div><b>7</b>consultant check-ins</div><div><b>Weekly</b>content updates</div><div><b>24h</b>Live Pulse</div></div>
+      <p class="lede">${esc(C.strap)}. Delivered by Dr. Jowallah to institutional cohorts, hands-on, aligned with EDUCAUSE, AAC&amp;U, OLC, UNESCO and other international frameworks, and kept current every week.</p>
+      <div class="actions"><a class="btn" href="#/week/${next.n}">${active() ? "Continue the voyage" : "Preview Port 1"}</a>${active() ? "" : `<a class="btn ghost" href="#/institutions">For institutions</a>`}<a class="btn ghost" href="#/pulse">Today's Live Pulse</a></div>
+      <div class="hero-stats"><div><b>8</b>ports (weeks)</div><div><b>2+</b>people per institutional cohort</div><div><b>Weekly</b>content updates</div><div><b>24h</b>Live Pulse</div></div>
     </div><svg class="wave" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 Q 150 0 300 50 T 600 50 T 900 50 T 1200 50 V90 H0Z" fill="#19B4F0"/></svg></section>
 
     <section class="chart-sec"><div class="wrap grid g2" style="align-items:center">
@@ -120,7 +122,7 @@
         <p class="update-note"><b>Always current.</b> ${esc(C.updateCycle)}</p></div>
       <div>${yt(C.introVideo.youtube, C.introVideo.title)}</div></div>
       <div class="wrap" style="margin-top:3rem"><p class="kicker">Your voyage chart</p><h2>Eight ports. A <span class="mark">lighthouse</span> between each.</h2>
-      <p style="max-width:62ch">Anyone may preview the first port. Registered participants explore each port in full; at every lighthouse your consultant reviews your work and opens the next port for you.</p>
+      <p style="max-width:62ch">Anyone may preview the first port. Institutional cohorts explore their chosen ports in full; at every lighthouse Dr. Jowallah reviews the cohort's work and opens the next port.</p>
       ${voyageSVG()}
       <div class="legend"><span><i style="background:#FFD21F"></i>Complete</span><span><i style="background:#FFF4C9"></i>Open to you</span><span><i style="background:#19B4F0;border-style:dashed"></i>In the fog</span></div></div></section>
 
@@ -146,7 +148,7 @@
     <section class="lh"><div class="wrap grid g2">
       <div><p class="kicker" style="color:var(--lagoon)">Why a consultant-guided course</p><h2>You never sail <span class="mark-sun">alone</span></h2>
         <p>AI changes too quickly, and every institution is too different, for a course to be followed blindly. At every lighthouse, Dr. Jowallah reviews your work, tailors the next port to your context, and answers the questions no website can.</p></div>
-      <ol><li><b>Register and enrol.</b> Your place is confirmed once your fee is received.</li><li><b>Explore the port.</b> Watch, learn, use the tools, discuss and reflect.</li><li><b>Check in.</b> One button sends your progress to your consultant.</li><li><b>Sail on.</b> After the check-in, the next port opens in your account.</li></ol>
+      <ol><li><b>Your institution builds its pathway.</b> A level of improvement, goals, and a cohort of two or more.</li><li><b>Explore the port.</b> Watch, learn, use the tools, discuss and reflect.</li><li><b>Check in.</b> One button sends your progress to your consultant.</li><li><b>Sail on.</b> After the check-in, the next port opens in your account.</li></ol>
     </div></section>
 
     <section><div class="wrap"><p class="kicker"><span class="beat" aria-hidden="true"></span>Live Pulse · refreshed every 24 hours</p>
@@ -159,28 +161,30 @@
   }
 
   /* ---------- week ---------- */
+  const nextOf = n => { const w = pathWeeks().filter(x => x > n); return w.length ? w[0] : null; };
   function lighthouse(n) {
-    const done = A.checkins.has(n), last = n === 8, name = (A.enrol && A.enrol.full_name) || "";
+    const done = A.checkins.has(n), last = !nextOf(n), name = (A.enrol && A.enrol.full_name) || "";
     const steps = STEPS.filter(s => doneSet(n)[s[0]]).map(s => s[1]).join(", ") || "none yet";
     const refl = (S.get("reflect.w" + n, "") || "").slice(0, 600);
     const subj = encodeURIComponent(`Check-in request · Week ${n} · AI Literacy, Pedagogy & Leadership`);
     const body = encodeURIComponent(`Dear Dr. Jowallah,\n\nI would like to book my Week ${n} check-in.\n\nName: ${name}\nSteps completed: ${steps}\n\nMy reflection so far:\n${refl || "(not yet written)"}\n\nQuestions I would like to discuss:\n\n\nThank you.`);
     return `<div class="lighthouse"><div class="beam" aria-hidden="true"></div>
       <p class="kicker" style="color:var(--lagoon)">Lighthouse ${n} · consultant check-in</p>
-      <h2 style="font-size:2rem">${done ? (last ? "Voyage complete" : "Check-in complete") : last ? "Your final check-in" : `Check in to sail on to Port ${n + 1}`}</h2>
-      ${done ? `<p>${last ? `<a style="color:var(--sun)" href="#/complete">Open your completion record</a>.` : `Port ${n + 1} is open. <a style="color:var(--sun)" href="#/week/${n + 1}">Continue to Week ${n + 1}</a>.`}</p>`
+      <h2 style="font-size:2rem">${done ? (last ? "Voyage complete" : "Check-in complete") : last ? "Your final check-in" : `Check in to sail on to Port ${nextOf(n)}`}</h2>
+      ${done ? `<p>${nextOf(n) ? `Port ${nextOf(n)} is open. <a style="color:var(--sun)" href="#/week/${nextOf(n)}">Continue to Week ${nextOf(n)}</a>.` : `<a style="color:var(--sun)" href="#/complete">Open your completion record</a>.`}</p>`
         : `<p>${esc((A.content[n] && A.content[n].checkin) || "")}</p><div class="row"><a class="btn" href="mailto:${C.consultantEmail}?subject=${subj}&body=${body}">Request my check-in</a></div>
-      <p class="hint" style="color:var(--salt)">After your check-in, Dr. Jowallah opens the next port in your account. Reload this page to see it. If the button does not open your email, write to ${esc(C.consultantEmail)}.</p>`}</div>`;
+      <p class="hint" style="color:var(--salt)">Check-ins are held with your cohort. Afterwards, Dr. Jowallah opens the next port for everyone in it. Reload this page to see it. If the button does not open your email, write to ${esc(C.consultantEmail)}.</p>`}</div>`;
   }
   function wall(n) {
     const signedIn = !!A.session, st = A.enrol && A.enrol.status;
     let h, p, cta;
-    if (!signedIn) { h = "You have reached the end of the free preview"; p = "Register to continue this port and sail the full eight-week voyage with your consultant."; cta = `<a class="btn" href="#/account">Register or sign in</a>`; }
-    else if (!A.enrol) { h = "Complete your registration"; p = "You are signed in, but your enrolment form is not finished."; cta = `<a class="btn" href="#/account">Finish registration</a>`; }
-    else if (st === "pending") { h = "Your place is reserved"; p = "Your enrolment opens as soon as your fee is confirmed. See your account for payment options."; cta = `<a class="btn" href="#/account">Payment and status</a>`; }
-    else if (st === "suspended") { h = "Access paused"; p = `Please contact ${esc(C.consultantEmail)}.`; cta = ""; }
+    if (!signedIn) { h = "You have reached the end of the free preview"; p = "The full course is delivered to institutional cohorts by Dr. Jowallah. Build your institution's pathway, or sign in if your cohort has already started."; cta = `<a class="btn" href="#/institutions">Build your pathway</a><a class="btn ghost" href="#/account">Sign in</a>`; }
+    else if (!A.enrol) { h = "Join your institution's cohort"; p = "You are signed in. Enter the cohort code from your institution's course lead to join."; cta = `<a class="btn" href="#/account">Enter cohort code</a>`; }
+    else if (st === "suspended" || (A.cohort && A.cohort.status === "closed")) { h = "Access paused"; p = `Please contact ${esc(C.consultantEmail)}.`; cta = ""; }
+    else if (!A.cohort || A.cohort.status !== "active") { h = "Your cohort has not started yet"; p = "Dr. Jowallah opens the course for your whole cohort when your institution's agreement is in place."; cta = `<a class="btn" href="#/account">My cohort</a>`; }
+    else if (!inPath(n) && n <= 8) { h = "This port is not in your institution's pathway"; p = "Your institution chose the ports that match its goals. Speak to your course lead or Dr. Jowallah to add it."; cta = `<a class="btn" href="#/account">See your pathway</a>`; }
     else if (n > 8) { h = "Your completion record opens after your final check-in"; p = "Book your Week 8 check-in to finish the voyage."; cta = `<a class="btn" href="#/week/8/checkin">Go to check-in 8</a>`; }
-    else { h = `Port ${n} opens after check-in ${n - 1}`; p = "Book your check-in from the previous port. Your consultant opens this port after you meet."; cta = `<a class="btn" href="#/week/${n - 1}/checkin">Go to check-in ${n - 1}</a>`; }
+    else { const pw = prevWeek(n); h = `Port ${n} opens after your cohort's check-in`; p = "Dr. Jowallah opens this port for the whole cohort after the check-in on the previous port."; cta = pw ? `<a class="btn" href="#/week/${pw}/checkin">Go to check-in ${pw}</a>` : ""; }
     return `<div class="lighthouse" style="margin:2rem 0"><div class="beam" aria-hidden="true"></div><p class="kicker" style="color:var(--lagoon)">Members only</p><h2 style="font-size:2rem">${h}</h2><p>${p}</p><div class="row">${cta}</div></div>`;
   }
 
@@ -244,55 +248,54 @@
   }
   main.addEventListener("change", onDone);
 
-  /* ---------- account: register, sign in, status ---------- */
+  /* ---------- account: sign in, join a cohort, cohort dashboard ---------- */
   function account() {
     setNav("account");
-    if (!sb) { main.innerHTML = `<div class="wrap" style="padding:3rem 0"><div class="empty">Registration is temporarily unavailable. Please email ${esc(C.consultantEmail)}.</div></div>`; return; }
+    if (!sb) { main.innerHTML = `<div class="wrap" style="padding:3rem 0"><div class="empty">Sign-in is temporarily unavailable. Please email ${esc(C.consultantEmail)}.</div></div>`; return; }
     if (A.session && A.enrol) return status();
     const signedIn = !!A.session;
-    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">Enrolment</p><h1>${signedIn ? "Finish your registration" : "Join the voyage"}</h1>
-      <p style="max-width:60ch">${esc(C.pricing.note)}</p><p>Individual: <b style="color:var(--sun)">${esc(C.pricing.individual)}</b> · Institutions: <b style="color:var(--sun)">${esc(C.pricing.institution)}</b></p></div></header>
+    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">Cohort members</p><h1>${signedIn ? "Join your cohort" : "Sign in or join your cohort"}</h1>
+      <p style="max-width:62ch">The course is delivered by Dr. Jowallah to institutional cohorts. Your institution's course lead gives you a cohort code. Institutions without a cohort yet can <a style="color:var(--sun)" href="#/institutions">build a pathway</a>.</p></div></header>
       <div class="wrap" style="padding:2.4rem 0 3rem"><div class="grid g2">
-      <div class="panel"><h2 style="font-size:1.9rem">${signedIn ? "Your details" : "Register"}</h2>
-        <form id="reg" novalidate>
-          <label for="r-name">Full name</label><input id="r-name" type="text" autocomplete="name" required>
-          ${signedIn ? "" : `<label for="r-email">Email</label><input id="r-email" type="email" autocomplete="email" required>
-          <label for="r-pass">Create a password <span class="hint">at least 10 characters</span></label><input id="r-pass" type="password" autocomplete="new-password" minlength="10" required>`}
-          <label for="r-inst">Institution or organisation</label><input id="r-inst" type="text" autocomplete="organization">
-          <label for="r-role">Your role</label><input id="r-role" type="text" placeholder="e.g. lecturer, instructional designer, head of department">
-          <label for="r-country">Country</label><input id="r-country" type="text" autocomplete="country-name">
-          <label for="r-plan">Enrolment type</label><select id="r-plan"><option value="individual">Individual</option><option value="institution">Part of an institutional cohort</option></select>
-          <label for="r-pay">How will you pay?</label><select id="r-pay">${C.payment.cardLink ? `<option value="card">Card</option>` : ""}${C.payment.paypalLink ? `<option value="paypal">PayPal</option>` : ""}${C.payment.invoice ? `<option value="invoice">Invoice or bank transfer</option>` : ""}</select>
-          <label class="check" style="margin-top:1rem;font-weight:400"><input type="checkbox" id="r-terms"> I agree to the course terms: the content is for my own professional learning and may not be copied, shared or reused.</label>
-          <div class="row"><button class="btn" type="submit">${signedIn ? "Complete registration" : "Register"}</button></div><p class="msg-r" aria-live="polite"></p>
-        </form></div>
+      <div class="panel"><h2 style="font-size:1.9rem">I have a cohort code</h2>
+        <form id="join" novalidate>
+          <label for="j-code">Cohort code</label><input id="j-code" type="text" autocomplete="off" spellcheck="false" style="text-transform:uppercase;letter-spacing:.08em">
+          <label for="j-name">Full name</label><input id="j-name" type="text" autocomplete="name">
+          ${signedIn ? "" : `<label for="j-email">Email</label><input id="j-email" type="email" autocomplete="email">
+          <label for="j-pass">Create a password <span class="hint">at least 10 characters</span></label><input id="j-pass" type="password" autocomplete="new-password" minlength="10">`}
+          <label for="j-role">Your role</label><input id="j-role" type="text" placeholder="e.g. lecturer, instructional designer, head of department">
+          <label for="j-country">Country</label><input id="j-country" type="text" autocomplete="country-name">
+          <label class="check" style="margin-top:1rem;font-weight:400"><input type="checkbox" id="j-terms"> I agree to the course terms: the course is taught only by Dr. Jowallah, and its content is for my own professional learning. I will not copy, share, teach or reuse it.</label>
+          <div class="row"><button class="btn" type="submit">Join my cohort</button></div><p class="msg-j" aria-live="polite"></p></form></div>
       ${signedIn ? `<div class="panel salt"><h2 style="font-size:1.6rem">Signed in</h2><p>${esc(A.session.user.email)}</p><button class="btn ghost small" id="out">Sign out</button></div>` : `
-      <div class="panel salt"><h2 style="font-size:1.9rem">Already registered?</h2>
+      <div class="panel salt"><h2 style="font-size:1.9rem">Already a member?</h2>
         <form id="login" novalidate><label for="l-email">Email</label><input id="l-email" type="email" autocomplete="email">
           <label for="l-pass">Password</label><input id="l-pass" type="password" autocomplete="current-password">
           <div class="row"><button class="btn blue" type="submit">Sign in</button><button class="btn ghost small" type="button" id="magic">Email me a sign-in link</button><button class="btn ghost small" type="button" id="forgot">Forgot password</button></div>
           <p class="msg-l" aria-live="polite"></p></form></div>`}
       </div></div>`;
     const v = id => { const el = document.getElementById(id); return el ? el.value.trim() : ""; };
-    const regMsg = main.querySelector(".msg-r");
-    document.getElementById("reg").addEventListener("submit", async e => {
+    const jm = main.querySelector(".msg-j");
+    document.getElementById("join").addEventListener("submit", async e => {
       e.preventDefault();
-      if (!v("r-name")) { regMsg.textContent = "Please enter your full name."; return; }
-      if (!document.getElementById("r-terms").checked) { regMsg.textContent = "Please agree to the course terms."; return; }
-      const row = { full_name: v("r-name"), institution: v("r-inst"), role: v("r-role"), country: v("r-country"), plan: v("r-plan"), payment_method: v("r-pay") || "invoice", consent_terms: true };
-      regMsg.textContent = "Working…";
+      const j = { code: v("j-code").toUpperCase(), name: v("j-name"), role: v("j-role"), country: v("j-country") };
+      if (j.code.length < 4) { jm.textContent = "Please enter your cohort code."; return; }
+      if (j.name.length < 2) { jm.textContent = "Please enter your full name."; return; }
+      if (!document.getElementById("j-terms").checked) { jm.textContent = "Please agree to the course terms."; return; }
+      jm.textContent = "Working…";
       if (!signedIn) {
-        const email = v("r-email"), pass = document.getElementById("r-pass").value;
-        if (!/^\S+@\S+\.\S+$/.test(email)) { regMsg.textContent = "Please enter a valid email."; return; }
-        if (pass.length < 10) { regMsg.textContent = "Your password needs at least 10 characters."; return; }
-        const { data, error } = await sb.auth.signUp({ email, password: pass, options: { emailRedirectTo: location.origin + location.pathname + "#/account", data: { full_name: row.full_name } } });
-        if (error) { regMsg.textContent = error.message; return; }
-        if (!data.session) { S.set("pendingReg", { email, row }); regMsg.textContent = "Almost done: check your email and confirm your address, then sign in here to complete your registration."; return; }
+        const email = v("j-email"), pass = document.getElementById("j-pass").value;
+        if (!/^\S+@\S+\.\S+$/.test(email)) { jm.textContent = "Please enter a valid email."; return; }
+        if (pass.length < 10) { jm.textContent = "Your password needs at least 10 characters."; return; }
+        const { data, error } = await sb.auth.signUp({ email, password: pass, options: { emailRedirectTo: location.origin + location.pathname + "#/account", data: { full_name: j.name } } });
+        if (error) { jm.textContent = error.message; return; }
+        if (!data.session) { S.set("pendingJoin", { email, ...j }); jm.textContent = "Almost done: confirm your email address from the message we sent, then sign in here. You will join your cohort automatically."; return; }
         A.session = data.session;
       }
-      const { error: e2 } = await sb.from("alpl_enrolments").insert({ ...row, user_id: A.session.user.id, email: A.session.user.email });
-      if (e2) { regMsg.textContent = "We could not save your registration: " + e2.message; return; }
-      toast("Registration received"); await loadAccount(); status();
+      const { data: msg, error } = await sb.rpc("alpl_join", { p_code: j.code, p_name: j.name, p_role: j.role, p_country: j.country });
+      if (error) { jm.textContent = "Joining is not available yet. Please contact " + C.consultantEmail + "."; return; }
+      if (msg !== "ok") { jm.textContent = msg; return; }
+      toast("Welcome aboard"); await loadAccount(); status();
     });
     if (!signedIn) {
       const lm = main.querySelector(".msg-l");
@@ -309,60 +312,172 @@
   async function signOut() { await sb.auth.signOut(); await loadAccount(); location.hash = "#/"; }
   function status() {
     setNav("account");
-    const e = A.enrol, st = e.status;
-    const pay = st !== "pending" ? "" : `<div class="panel sun"><h2 style="font-size:1.7rem">Complete your payment</h2>
-      <p>Your place is reserved. Access to the full course opens as soon as your fee is confirmed.</p>
-      <div class="row">${C.payment.cardLink ? `<a class="btn blue" href="${esc(C.payment.cardLink)}" target="_blank" rel="noopener">Pay by card</a>` : ""}${C.payment.paypalLink ? `<a class="btn" href="${esc(C.payment.paypalLink)}" target="_blank" rel="noopener">Pay with PayPal</a>` : ""}</div>
-      ${C.payment.invoice ? `<p><b>Invoice or bank transfer:</b> Dr. Jowallah will send an invoice to ${esc(e.email)}. Institutions may request a single invoice for a cohort.</p>` : ""}
-      <p class="hint">Questions about fees: ${esc(C.consultantEmail)}</p></div>`;
-    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">My account</p><h1>${esc(e.full_name)}</h1>
-      <p>Status: <span class="pill ${st === "active" ? "blue" : "mango"}">${st === "active" ? "Enrolled" : st === "pending" ? "Awaiting payment confirmation" : "Paused"}</span></p></div></header>
-      <div class="wrap" style="padding:2.4rem 0 3rem"><div class="grid g2">${pay}
-      <div class="panel"><h2 style="font-size:1.7rem">Your voyage</h2>${C.weeks.map(w => `<p style="margin:.25rem 0">${isOpen(w.n) ? "●" : "○"} <a href="#/week/${w.n}">Week ${w.n}: ${esc(w.title)}</a>${A.checkins.has(w.n) ? " · checked in" : ""}</p>`).join("")}
+    const e = A.enrol, c = A.cohort || {}, L = C.levels.find(l => l.id === c.level) || {};
+    const goals = c.goals || [], achieved = goals.filter(g => g.done).length;
+    const stLabel = c.status === "active" ? "Cohort active" : c.status === "closed" ? "Cohort closed" : "Cohort starting soon";
+    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">My cohort</p><h1>${esc(c.institution || e.institution || "")}</h1>
+      <p>${esc(e.full_name)} · <span class="pill ${c.status === "active" ? "blue" : "mango"}">${stLabel}</span> · ${esc(L.name || "")} pathway · ${esc(c.members || 0)} of ${esc(c.seats || 0)} members joined</p></div></header>
+      <div class="wrap" style="padding:2.4rem 0 3rem"><div class="grid g2">
+      <div class="panel sun"><h2 style="font-size:1.7rem">Our goals</h2><p class="hint">${achieved} of ${goals.length} achieved · confirmed by Dr. Jowallah</p>
+        ${goals.map(g => `<p style="margin:.35rem 0">${g.done ? "✔" : "○"} ${esc(g.text)}</p>`).join("") || "<p>Your goals are being agreed.</p>"}</div>
+      <div class="panel"><h2 style="font-size:1.7rem">Our pathway</h2>${pathWeeks().map(n => `<p style="margin:.25rem 0">${isOpen(n) ? "●" : "○"} <a href="#/week/${n}">Week ${n}: ${esc(C.weeks[n - 1].title)}</a>${A.checkins.has(n) ? " · checked in" : ""}</p>`).join("") || "<p>Your pathway is being set up.</p>"}
         <p class="hint" style="margin-top:1rem">${esc(C.updateCycle)}</p><button class="btn ghost small" id="out">Sign out</button></div></div></div>`;
     document.getElementById("out").onclick = signOut;
   }
 
   /* ---------- consultant desk ---------- */
+  const newCode = inst => { const base = (inst || "COHORT").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 6) || "COHORT"; const r = crypto.getRandomValues(new Uint32Array(1))[0] % 9000 + 1000; return base + "-" + r; };
   async function admin() {
     setNav("account");
     if (!A.admin) { main.innerHTML = `<div class="wrap" style="padding:3rem 0"><div class="empty">This page is for the course consultant. <a href="#/account">Sign in</a>.</div></div>`; return; }
-    const { data: rows } = await sb.from("alpl_enrolments").select("*").order("created_at", { ascending: false });
-    const { data: cks } = await sb.from("alpl_checkins").select("user_id,week");
-    const { data: wks } = await sb.from("alpl_weeks").select("week,updated_at").order("week");
-    const ck = new Set((cks || []).map(c => c.user_id + ":" + c.week));
-    const pend = (rows || []).filter(r => r.status === "pending").length;
-    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">Consultant desk</p><h1>Enrolments &amp; check-ins</h1>
-      <p><b style="color:var(--sun)">${(rows || []).length}</b> registered · <b style="color:var(--sun)">${pend}</b> awaiting payment confirmation</p></div></header>
-      <div class="wrap" style="padding:2rem 0 3rem">
-      <div class="tool"><h3>Participants</h3><p class="sub">Set status to <b>active</b> once payment is received. Tick a check-in after you meet: it opens the next week for that participant.</p>
-      <div class="scroll"><table class="vocab admin"><thead><tr><th scope="col">Participant</th><th scope="col">Plan · payment</th><th scope="col">Status</th><th scope="col">Check-ins</th></tr></thead><tbody>
-      ${(rows || []).map(r => `<tr data-u="${esc(r.user_id)}"><td><b>${esc(r.full_name)}</b><br><small>${esc(r.email)}</small><br><small>${esc([r.role, r.institution, r.country].filter(Boolean).join(" · "))}</small></td>
-        <td>${esc(r.plan)} · ${esc(r.payment_method || "")}<br><label class="sr" for="ref-${esc(r.user_id)}">Payment reference</label><input id="ref-${esc(r.user_id)}" type="text" data-ref="1" value="${esc(r.payment_ref || "")}" placeholder="Payment ref"></td>
-        <td><select data-status="1" aria-label="Status for ${esc(r.full_name)}">${["pending", "active", "suspended"].map(s => `<option ${r.status === s ? "selected" : ""}>${s}</option>`).join("")}</select></td>
-        <td><div class="ckgrid">${[1, 2, 3, 4, 5, 6, 7, 8].map(w => `<label class="ck"><input type="checkbox" data-ck="${w}" ${ck.has(r.user_id + ":" + w) ? "checked" : ""}><span>${w}</span></label>`).join("")}</div></td></tr>`).join("") || `<tr><td colspan="4">No registrations yet.</td></tr>`}
-      </tbody></table></div></div>
+    const [{ data: enq, error: enqErr }, { data: cos }, { data: mem }, { data: cks }, { data: wks }] = await Promise.all([
+      sb.from("alpl_enquiries").select("*").order("created_at", { ascending: false }),
+      sb.from("alpl_cohorts").select("*").order("created_at", { ascending: false }),
+      sb.from("alpl_enrolments").select("user_id,full_name,email,role,status,cohort_id"),
+      sb.from("alpl_cohort_checkins").select("cohort_id,week"),
+      sb.from("alpl_weeks").select("week,updated_at").order("week")]);
+    const ck = new Set((cks || []).map(c => c.cohort_id + ":" + c.week));
+    const lvName = id => (C.levels.find(l => l.id === id) || {}).name || id;
+    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">Consultant desk</p><h1>Institutions &amp; cohorts</h1>
+      <p><b style="color:var(--sun)">${(enq || []).filter(x => x.status === "new").length}</b> new enquiries · <b style="color:var(--sun)">${(cos || []).filter(x => x.status === "active").length}</b> active cohorts · <b style="color:var(--sun)">${(mem || []).length}</b> members</p></div></header>
+      <div class="wrap" id="desk" style="padding:2rem 0 3rem">
+      ${enqErr ? `<div class="empty">The institution tables are not set up yet. Approve the pending database change.</div>` : ""}
+      <div class="tool"><h3>Enquiries from the Pathway Builder</h3><div class="scroll"><table class="vocab admin"><thead><tr><th scope="col">Institution</th><th scope="col">Pathway</th><th scope="col">Goals</th><th scope="col">Status</th><th scope="col"></th></tr></thead><tbody>
+      ${(enq || []).map(q => `<tr data-q="${esc(q.id)}"><td><b>${esc(q.institution)}</b><br><small>${esc(q.contact_name)} · ${esc(q.role || "")}<br><a href="mailto:${esc(q.email)}">${esc(q.email)}</a> · ${esc(q.country || "")}</small><br><small>${fmtDate(q.created_at)}</small></td>
+        <td>${esc(lvName(q.level))}<br><small>Weeks ${esc((q.weeks || []).join(", "))} · ${esc(q.cohort_size)} people · ${esc(q.start_when || "")}</small>${q.message ? `<br><small>${esc(q.message)}</small>` : ""}</td>
+        <td><small>${(q.goals || []).map(esc).join("<br>")}</small></td>
+        <td><select data-qs="1" aria-label="Enquiry status">${["new", "in_discussion", "contracted", "declined"].map(s => `<option ${q.status === s ? "selected" : ""} value="${s}">${s.replace("_", " ")}</option>`).join("")}</select></td>
+        <td><button class="btn small" data-mk="${esc(q.id)}">Create cohort</button></td></tr>`).join("") || `<tr><td colspan="5">No enquiries yet.</td></tr>`}</tbody></table></div></div>
+
+      <div class="tool" id="newco"><h3>New cohort</h3><form id="cf" class="grid g2" novalidate>
+        <div><label for="c-inst">Institution</label><input id="c-inst" type="text"></div>
+        <div><label for="c-seats">Seats <span class="hint">minimum 2</span></label><input id="c-seats" type="number" min="2" value="2"></div>
+        <div><label for="c-level">Level</label><select id="c-level">${C.levels.map(l => `<option value="${l.id}">${esc(l.name)}</option>`).join("")}</select></div>
+        <div><label for="c-weeks">Weeks <span class="hint">comma-separated</span></label><input id="c-weeks" type="text" value="1,2,3,4,5,6"></div>
+        <div style="grid-column:1/-1"><label for="c-goals">Goals <span class="hint">one per line</span></label><textarea id="c-goals" rows="4"></textarea></div>
+        <input type="hidden" id="c-enq"><div class="row" style="grid-column:1/-1"><button class="btn" type="submit">Create cohort and code</button><span class="cfm" aria-live="polite"></span></div></form></div>
+
+      ${(cos || []).map(c => { const m = (mem || []).filter(x => x.cohort_id === c.id); return `<div class="tool" data-co="${esc(c.id)}"><h3>${esc(c.institution)} <span class="pill">${esc(c.code)}</span></h3>
+        <p class="sub">${esc(lvName(c.level))} · weeks ${esc(c.weeks.join(", "))} · ${m.length} of ${c.seats} seats used</p>
+        <div class="row"><label for="cs-${esc(c.id)}" style="margin:0">Cohort status</label><select id="cs-${esc(c.id)}" data-cs="1">${["pending", "active", "closed"].map(s => `<option ${c.status === s ? "selected" : ""}>${s}</option>`).join("")}</select>
+          <label for="seat-${esc(c.id)}" style="margin:0">Seats</label><input id="seat-${esc(c.id)}" type="number" min="2" value="${c.seats}" data-seats="1" style="width:6rem"></div>
+        <p style="margin:1rem 0 .3rem"><b>Check-ins</b> <span class="hint">tick after you meet the cohort; it opens the next port for all members</span></p>
+        <div class="ckgrid">${[...c.weeks].sort((a, b) => a - b).map(w => `<label class="ck"><input type="checkbox" data-ck="${w}" ${ck.has(c.id + ":" + w) ? "checked" : ""}><span>${w}</span></label>`).join("")}</div>
+        <p style="margin:1rem 0 .3rem"><b>Goals</b> <span class="hint">tick when achieved; members see progress</span></p>
+        ${(c.goals || []).map((g, i) => `<label class="check" style="font-weight:400;display:flex"><input type="checkbox" data-goal="${i}" ${g.done ? "checked" : ""}> ${esc(g.text)}</label>`).join("") || "<p class='hint'>No goals set.</p>"}
+        <details style="margin-top:1rem"><summary><b>Members (${m.length})</b></summary>${m.map(x => `<p style="margin:.3rem 0" data-u="${esc(x.user_id)}">${esc(x.full_name)} · <small>${esc(x.email)} · ${esc(x.role || "")}</small> <select data-ms="1" aria-label="Member status">${["active", "suspended"].map(s => `<option ${x.status === s ? "selected" : ""}>${s}</option>`).join("")}</select></p>`).join("") || "<p>No members yet. Give the institution's course lead the code above.</p>"}</details></div>`; }).join("")}
+
       <div class="tool"><h3>Weekly content update <span class="pill">Members-only content</span></h3>
-        <p class="sub">Choose a week, edit its content and save. Participants see the change at once, with the update date shown.</p>
+        <p class="sub">Choose a week, edit its content and save. Members see the change at once, with the update date shown.</p>
         <label for="cw">Week</label><select id="cw">${(wks || []).map(w => `<option value="${w.week}">Week ${w.week} · updated ${fmtDate(w.updated_at)}</option>`).join("")}</select>
         <label for="cj">Content (JSON)</label><textarea id="cj" rows="18" spellcheck="false" style="font-family:monospace;font-size:.85rem"></textarea>
         <div class="row"><button class="btn" id="csave">Save this week</button><span class="cmsg" aria-live="polite"></span></div></div>
       <p><button class="btn ghost small" id="out">Sign out</button></p></div>`;
     document.getElementById("out").onclick = signOut;
-    main.querySelector("tbody").addEventListener("change", async e => {
-      const tr = e.target.closest("tr[data-u]"); if (!tr) return; const u = tr.dataset.u;
-      if (e.target.dataset.status) { const st = e.target.value; const { error } = await sb.from("alpl_enrolments").update({ status: st, approved_at: st === "active" ? new Date().toISOString() : null }).eq("user_id", u); toast(error ? error.message : "Status saved"); }
-      if (e.target.dataset.ref) { const { error } = await sb.from("alpl_enrolments").update({ payment_ref: e.target.value }).eq("user_id", u); toast(error ? error.message : "Reference saved"); }
-      if (e.target.dataset.ck) { const w = +e.target.dataset.ck; const { error } = e.target.checked ? await sb.from("alpl_checkins").insert({ user_id: u, week: w }) : await sb.from("alpl_checkins").delete().eq("user_id", u).eq("week", w); toast(error ? error.message : e.target.checked ? (w < 8 ? `Check-in ${w} recorded — Week ${w + 1} open` : "Final check-in recorded") : `Check-in ${w} removed`); }
+    const val = id => document.getElementById(id).value.trim();
+    // enquiries
+    const desk = document.getElementById("desk");
+    desk.addEventListener("change", async e => {
+      const t = e.target;
+      if (t.dataset.qs) { const id = t.closest("tr").dataset.q; const { error } = await sb.from("alpl_enquiries").update({ status: t.value }).eq("id", id); toast(error ? error.message : "Enquiry updated"); return; }
+      const box = t.closest("[data-co]"); if (!box) return; const co = box.dataset.co;
+      if (t.dataset.cs) { const { error } = await sb.from("alpl_cohorts").update({ status: t.value }).eq("id", co); toast(error ? error.message : `Cohort ${t.value}`); }
+      if (t.dataset.seats) { const { error } = await sb.from("alpl_cohorts").update({ seats: Math.max(2, +t.value || 2) }).eq("id", co); toast(error ? error.message : "Seats saved"); }
+      if (t.dataset.ck) { const w = +t.dataset.ck; const { error } = t.checked ? await sb.from("alpl_cohort_checkins").insert({ cohort_id: co, week: w }) : await sb.from("alpl_cohort_checkins").delete().eq("cohort_id", co).eq("week", w); toast(error ? error.message : t.checked ? `Check-in ${w} recorded` : `Check-in ${w} removed`); }
+      if (t.dataset.goal !== undefined) { const c = (cos || []).find(x => x.id === co); c.goals[+t.dataset.goal].done = t.checked; const { error } = await sb.from("alpl_cohorts").update({ goals: c.goals }).eq("id", co); toast(error ? error.message : "Goal updated"); }
+      if (t.dataset.ms) { const u = t.closest("[data-u]").dataset.u; const { error } = await sb.from("alpl_enrolments").update({ status: t.value }).eq("user_id", u); toast(error ? error.message : "Member updated"); }
     });
+    desk.addEventListener("click", e => {
+      const id = e.target.dataset.mk; if (!id) return; const q = (enq || []).find(x => x.id === id); if (!q) return;
+      document.getElementById("c-inst").value = q.institution; document.getElementById("c-seats").value = q.cohort_size; document.getElementById("c-level").value = q.level;
+      document.getElementById("c-weeks").value = (q.weeks || []).join(","); document.getElementById("c-goals").value = (q.goals || []).join("\n"); document.getElementById("c-enq").value = q.id;
+      document.getElementById("newco").scrollIntoView();
+    });
+    document.getElementById("c-level").onchange = e => { const L = C.levels.find(l => l.id === e.target.value); if (L && L.weeks.length) document.getElementById("c-weeks").value = L.weeks.join(","); };
+    document.getElementById("cf").addEventListener("submit", async e => {
+      e.preventDefault(); const fm = main.querySelector(".cfm");
+      const weeks = [...new Set(val("c-weeks").split(/[^0-9]+/).map(Number).filter(n => n >= 1 && n <= 8))].sort((a, b) => a - b);
+      if (val("c-inst").length < 2 || !weeks.length) { fm.textContent = "Add the institution and at least one week."; return; }
+      const row = { institution: val("c-inst"), seats: Math.max(2, +val("c-seats") || 2), level: val("c-level"), weeks, goals: val("c-goals").split("\n").map(x => x.trim()).filter(Boolean).map(text => ({ text, done: false })), code: newCode(val("c-inst")), enquiry_id: val("c-enq") || null };
+      const { error } = await sb.from("alpl_cohorts").insert(row);
+      if (error) { fm.textContent = error.message; return; }
+      if (row.enquiry_id) await sb.from("alpl_enquiries").update({ status: "contracted" }).eq("id", row.enquiry_id);
+      toast(`Cohort created · code ${row.code}`); admin();
+    });
+    // content editor
     const cw = document.getElementById("cw"), cj = document.getElementById("cj"), cm = main.querySelector(".cmsg");
     const loadW = async () => { const { data } = await sb.from("alpl_weeks").select("content").eq("week", +cw.value).maybeSingle(); cj.value = data ? JSON.stringify(data.content, null, 2) : ""; cm.textContent = ""; };
     cw.onchange = loadW; if (cw.value) await loadW();
     document.getElementById("csave").onclick = async () => {
       let obj; try { obj = JSON.parse(cj.value); } catch (x) { cm.textContent = "That is not valid JSON: " + x.message; return; }
       const { error } = await sb.from("alpl_weeks").update({ content: obj }).eq("week", +cw.value);
-      cm.textContent = error ? error.message : "Saved. Participants now see the updated week."; A.content = {};
+      cm.textContent = error ? error.message : "Saved. Members now see the updated week."; A.content = {};
     };
+  }
+
+  /* ---------- institutions: pathway builder ---------- */
+  function institutions() {
+    setNav("institutions");
+    const d = S.get("pathway", { level: "practice", weeks: [], goals: [], size: 2 });
+    main.innerHTML = `<header class="pulse-head"><div class="wrap"><p class="kicker" style="color:var(--lagoon)">For institutions</p><h1>Build your institution's pathway</h1>
+      <p style="max-width:64ch">The course is delivered by Dr. Jowallah to institutional cohorts of two or more. Your institution decides the level of improvement it wants and the goals it is working towards; the cohort then works towards them together, with a check-in at every stage.</p></div></header>
+      <div class="wrap" style="padding:2.4rem 0 3rem"><div class="wk-layout" style="padding:0;grid-template-columns:minmax(0,1fr)">
+      <form id="pw" novalidate>
+        <h2 style="font-size:2rem">1. Choose your level of improvement</h2>
+        <div class="levels" role="radiogroup" aria-label="Level of improvement">${C.levels.map(l => `<label class="level"><input type="radio" name="lv" value="${l.id}" ${d.level === l.id ? "checked" : ""}><h3>${esc(l.name)}</h3><div class="wk">${l.weeks.length ? "Weeks " + l.weeks[0] + "–" + l.weeks[l.weeks.length - 1] : "You choose the weeks"}</div><p style="margin:.4rem 0 0">${esc(l.blurb)}</p></label>`).join("")}</div>
+        <div id="custom" style="margin-top:1rem" ${d.level === "custom" ? "" : "hidden"}><p><b>Choose your ports</b></p><div class="wkpick">${C.weeks.map(w => `<label><input type="checkbox" data-wk="${w.n}" ${d.weeks.includes(w.n) ? "checked" : ""}> ${w.n}. ${esc(w.title)}</label>`).join("")}</div></div>
+        <h2 style="font-size:2rem;margin-top:2.4rem">2. Choose the goals you are working towards</h2>
+        <div class="goals">${C.goals.map((g, i) => `<label><input type="checkbox" data-goal="${i}" ${d.goals.includes(i) ? "checked" : ""}> ${esc(g)}</label>`).join("")}</div>
+        <label for="pw-own">Your own goal <span class="hint">optional</span></label><input id="pw-own" type="text" value="${esc(d.own || "")}">
+        <h2 style="font-size:2rem;margin-top:2.4rem">3. Your cohort and contact</h2>
+        <div class="grid g2">
+          <div><label for="pw-size">Cohort size <span class="hint">minimum 2</span></label><input id="pw-size" type="number" min="2" max="500" value="${esc(d.size || 2)}"></div>
+          <div><label for="pw-when">Preferred start</label><input id="pw-when" type="text" placeholder="e.g. next semester" value="${esc(d.when || "")}"></div>
+          <div><label for="pw-inst">Institution</label><input id="pw-inst" type="text" autocomplete="organization" value="${esc(d.inst || "")}"></div>
+          <div><label for="pw-country">Country</label><input id="pw-country" type="text" autocomplete="country-name" value="${esc(d.country || "")}"></div>
+          <div><label for="pw-name">Your name</label><input id="pw-name" type="text" autocomplete="name" value="${esc(d.name || "")}"></div>
+          <div><label for="pw-role">Your role</label><input id="pw-role" type="text" value="${esc(d.role || "")}"></div>
+          <div><label for="pw-email">Email</label><input id="pw-email" type="email" autocomplete="email" value="${esc(d.email || "")}"></div>
+        </div>
+        <label for="pw-msg">Anything Dr. Jowallah should know <span class="hint">optional</span></label><textarea id="pw-msg" rows="4">${esc(d.msg || "")}</textarea>
+        <div class="panel deep summary" style="margin-top:2rem" aria-live="polite"></div>
+        <div class="row"><button class="btn" type="submit">Send my pathway to Dr. Jowallah</button></div><p class="msg-p" aria-live="polite"></p>
+      </form></div></div>`;
+    const f = document.getElementById("pw"), sum = main.querySelector(".summary"), msg = main.querySelector(".msg-p");
+    const val = id => document.getElementById(id).value.trim();
+    const state = () => {
+      const level = (f.querySelector("input[name=lv]:checked") || {}).value || "practice";
+      const L = C.levels.find(l => l.id === level);
+      const weeks = level === "custom" ? [...f.querySelectorAll("[data-wk]:checked")].map(x => +x.dataset.wk) : L.weeks;
+      const goals = [...f.querySelectorAll("[data-goal]:checked")].map(x => +x.dataset.goal);
+      return { level, L, weeks, goals, own: val("pw-own"), size: Math.max(2, +val("pw-size") || 2), when: val("pw-when"), inst: val("pw-inst"), country: val("pw-country"), name: val("pw-name"), role: val("pw-role"), email: val("pw-email"), msg: val("pw-msg") };
+    };
+    const paint = () => {
+      const st = state(); document.getElementById("custom").hidden = st.level !== "custom";
+      S.set("pathway", { ...st, L: undefined });
+      const gl = st.goals.map(i => C.goals[i]).concat(st.own ? [st.own] : []);
+      sum.innerHTML = `<h3 style="font-size:1.6rem">Your pathway at a glance</h3><dl>
+        <dt>Level</dt><dd>${esc(st.L.name)}</dd>
+        <dt>Ports</dt><dd>${st.weeks.length ? st.weeks.map(n => esc(C.weeks[n - 1].title)).join(" · ") : "Choose at least one port"}</dd>
+        <dt>Check-ins</dt><dd>${st.weeks.length} with Dr. Jowallah, one after each port</dd>
+        <dt>Live sessions</dt><dd>${st.L.workshops} facilitated workshop${st.L.workshops > 1 ? "s" : ""}${st.level === "leadership" ? " and a showcase review" : ""}</dd>
+        <dt>Cohort</dt><dd>${st.size} participants</dd>
+        <dt>Goals</dt><dd>${gl.length ? gl.map(esc).join("; ") : "Choose at least one goal"}</dd></dl>`;
+    };
+    f.addEventListener("input", paint); f.addEventListener("change", paint); paint();
+    f.addEventListener("submit", async e => {
+      e.preventDefault(); const st = state();
+      if (!st.weeks.length) { msg.textContent = "Please choose at least one port."; return; }
+      if (!st.goals.length && !st.own) { msg.textContent = "Please choose at least one goal."; return; }
+      if (st.inst.length < 2 || st.name.length < 2 || !/^\S+@\S+\.\S+$/.test(st.email)) { msg.textContent = "Please add your institution, your name and a valid email."; return; }
+      const goals = st.goals.map(i => C.goals[i]).concat(st.own ? [st.own] : []);
+      msg.textContent = "Sending…";
+      let saved = false;
+      if (sb) { const { error } = await sb.from("alpl_enquiries").insert({ institution: st.inst, contact_name: st.name, email: st.email, role: st.role, country: st.country, cohort_size: st.size, level: st.level, weeks: st.weeks, goals, start_when: st.when, message: st.msg }); saved = !error; }
+      if (saved) { msg.textContent = "Thank you. Your pathway has been sent. Dr. Jowallah will reply by email to agree your cohort and contract."; toast("Pathway sent"); return; }
+      const body = encodeURIComponent(`Institution: ${st.inst}\nContact: ${st.name} (${st.role})\nEmail: ${st.email}\nCountry: ${st.country}\nCohort size: ${st.size}\nLevel: ${st.L.name}\nPorts: ${st.weeks.join(", ")}\nGoals:\n- ${goals.join("\n- ")}\nPreferred start: ${st.when}\n\n${st.msg}`);
+      msg.innerHTML = `Almost there: <a href="mailto:${esc(C.consultantEmail)}?subject=${encodeURIComponent("Institutional pathway enquiry · " + st.inst)}&body=${body}">send your pathway by email</a> to ${esc(C.consultantEmail)}.`;
+    });
   }
 
   /* ---------- other pages ---------- */
@@ -423,10 +538,11 @@
   }
   function complete() {
     setNav("");
-    if (!(active() && A.checkins.has(8))) { main.innerHTML = `<div class="wrap" style="padding:3rem 0">${wall(9)}</div>`; return; }
+    const lastW = pathWeeks().slice(-1)[0];
+    if (!(active() && lastW && A.checkins.has(lastW))) { main.innerHTML = `<div class="wrap" style="padding:3rem 0">${wall(9)}</div>`; return; }
     main.innerHTML = `<div class="wrap" style="padding:3rem 0"><div class="cert"><div class="stamp" style="position:absolute;right:24px;top:24px">Voyage complete</div>
       <p class="kicker">Completion record</p><h1>AI Literacy, Pedagogy &amp; Leadership</h1><p>This records that</p>
-      <p class="name">${esc(A.enrol.full_name)}</p><p>completed all eight ports and seven consultant check-ins.</p>
+      <p class="name">${esc(A.enrol.full_name)}</p><p>of ${esc(A.cohort.institution)} completed the ${esc((C.levels.find(l => l.id === A.cohort.level) || {}).name || "")} pathway: ${pathWeeks().length} ports, each with a consultant check-in.</p>
       <p style="margin-top:2rem"><b>Dr. Rohan Jowallah, Ed.D., FHEA</b><br>Course designer and consultant</p></div>
       <p class="row"><button class="btn" id="prt">Print or save as PDF</button></p><p class="hint">A formal certificate is issued by your consultant.</p></div>`;
     document.getElementById("prt").onclick = () => window.print();
@@ -439,6 +555,7 @@
     if (p[0] === "pulse") return pulsePage();
     if (p[0] === "frameworks") return frameworks();
     if (p[0] === "standards") return standards();
+    if (p[0] === "institutions") return institutions();
     if (p[0] === "journal") return journal();
     if (p[0] === "account") return account();
     if (p[0] === "admin") return admin();
