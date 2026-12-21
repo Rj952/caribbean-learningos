@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:45:26+00:00",
+ "generated_at": "2026-12-21T19:53:37+00:00",
  "counts": {
   "news": 45,
   "policy": 35,
@@ -8,6 +8,518 @@
  },
  "source_errors": 0,
  "items": [
+  {
+   "title": "NYC AI policy has made little change in high schools, students say",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWF9hVXlMaVc3SWlQVHptbnRVeEZDTmxHMWtiX1BrRjV1azVud1JEUHN4eEV0amI3alpuNnNGeTRRT0NiU01CQnV2anhyQi1qYkw0SWJEWU1lVTEtVXZFaTRTVmIyd1ZReXZPQk9WaHJJa3JzMGpJU0R5bXJSZXFTajVzSmU5cndsTG4wY3dManE2OTBMWkE?oc=5",
+   "source": "Chalkbeat",
+   "date": "2026-12-21T19:00:00+00:00",
+   "category": "policy",
+   "tags": [
+    "policy"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Sen. Gounardes: We Fought Back Against Google and Won",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREhEVGhJMVlrNW9YM1BQRHVKV1NoZWhfVDg0WVAzYlowTWVhSmstYzF6eHNRUkp6RERLNGJzb3ZmbWYya3BfYjVrNVJxTmFodG5iMUhfT1o4NktJeHVIRDd3a2JWQUZiaDhabVRnUlFPRk0wbGhIbkViaFVHUDJvcl85WnlaTHdXLWV4RlZJbkdkcVlfWk9GaEI0b2NCLUg3MVYtbnRWTHZCdVdqUk44Z2lwZnZrQnVva08xc1M5cw?oc=5",
+   "source": "The New York State Senate (.gov)",
+   "date": "2026-12-21T17:55:48+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Hiten Bhuta Empowers America's Next Generation of AI Builders Through Real-World Projects at The University of Tampa",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObXg1b2s4dVhQMHAzUlQwRVlLRWFndzJVY3JZOVMxTDdzTGQ1T19SalUyeVI5OF8xU2NGY2RsY1JEc3l1dzhsZkVoNWZhSVBwMUREWlVZeXIyOFZZMXF4aXF6cnA2VWV2Y2xBcmViZFpOTGp3cFFRamFtWmdMcGZxck4ya1Z5NHhMMml6anRLVjI4dC0xY0tWNEhyQWR3Yk5CRWlHLVBOVl91RHZDd0tlWlNVempVWF9YX190Sy13TzE5MzB3YnFnMjFjd18zXzRRNTBkUjBjOU1XRXhJNklOclN1TDg1bE5HNkUyYWVqZWtxeGJnclJjZXl1ZFNjWlNw?oc=5",
+   "source": "Tallahassee Democrat",
+   "date": "2026-12-21T17:02:40+00:00",
+   "category": "practice",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "University of Indianapolis to receive $1.16 million to help prepare future educators for the growing role of artificial intelligence",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU0JYMjFQN3NLTFVzV18ybGE4TGlDQm14NUpvUW9yRExZOHVjUHVPaEhreEJuLUQySHl5cXJobERoeksxYVNFbDdEajE5SzJOSDlPQ0NkLVJ2QnJYTlcxZFp1ZHpJajVzOUxoYWlxSV94WlRBVkViN2UxY2xvWGJKS2RpVXBYQS15T09heW5HX2VFSkxOQ2h1TllaZzF1b0VhYlFqTmdWOXFnZXp2MnZzcEoxck9HZmRmQ2ZSZGlwQUZCMzJtVkozT0ZaYzNzbnI5TjIxNzlYQ05rMndSMU5qUTJCU0dxOGZCNHhFRWZDYk9jVmlEd2xza0NB?oc=5",
+   "source": "UIndy 360",
+   "date": "2026-12-21T16:25:05+00:00",
+   "category": "practice",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "University of Canterbury film students petition studio over AI-generated promotional video",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdjRMS0JjTUh0czBGN1Exb1ptd3RiRXBnMEdKM29GUkhtMXdfbE9lUTJURlNYZUJ0OUlfMWk2R1dFWjMwUWIxbEl4ZGVSZDlzdzUtaHJwMW9NeHRLWUpJbjF6R29fc0IyeDJycEpya2VsVzFSbTJzODBzSFdxNTBxY0M3REZHenc3LTJHaXJiUmpwT2hWTGdmdFZRc3ZmMlZ6NTkxLUs3RWhrUWY1ZEtVeDJnTEtZVEd6TWFYV1pmR1RSOGJaakpITGdGNDA?oc=5",
+   "source": "The Press",
+   "date": "2026-12-21T15:00:00+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "UNESCO in action: Education highlights in 2026",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZNDdiTWpRRVdaSDV4UWVZalA3WTBzVG9pWGxnZFZ1NEhjQmVPcnZfLWFKMTc0OHUwS000UVNTTFJITnpWR0tzXzM5ZDFGc0xSaEZGR21CdTlwWHloNTNOM3FRa1laWUEzWnVzc0JTNnFaVnZPeEFWNmZlM1FMdTQ?oc=5",
+   "source": "UNESCO",
+   "date": "2026-12-21T14:51:11+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXFSVHVHR1NsVVl2VDJscDZtUFVuS3ZaNnpKTjI3ZGlpYlVvNS1zS3NaZFktdUtkYkhZTlNlZWJ1d3p5ZEYxdkk3ZE1Vc3NnaVV0OGQxVnVMclVPSnhMdXZUZlU4a2NDRk1kWmQzVzBNd2hlejJOdGJvYlg1bVBhZ01pczR2MjJrb2ZueGF5bkZFVVVDaXhGT01XQXpCOWpQY0JYVjhtdEctQm83QlRzZi1HNldaZGkwZzdwSENnT3UzQi04WERXQ29NT3FIX01GbFkyRWRONVpfRDExZDZmbHpLV0VLVEpTYjByZWt0YXg4TEx0M0hleFR30gH_AUFVX3lxTE1CVHo3RVVkNnhkdUFCVW1zNTFPaG9mQi1yT1p3ckJlcWJBTG5UcHNtRTRQSlIwX0VKYnVja2VNYW1WYTFzZl9MSjNIa055cFVEMlJ4RTl4dV9YWFBIUGNGNy00Yi1jeDVUZGtraGVkbkRvblBtZ1gtQ0pDN0k3Mkx5TzdyUTAzM0M1MlpiVlJSd0R5bDBZQnl4Z0hKSHdqb2o4aDRJQWZqSHl6MEphMFNjakNBNTM0cDc4eFhUbXVTTEVnbF93T0wySTNXUVo0UElLVFQ3dzc1OGd0ckxDYW5HMmhaN2F4ZldwYWJOYW9HUm1LNWpiZDduV2FGcGxJcw?oc=5",
+   "source": "ET Education",
+   "date": "2026-12-21T14:41:13+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Elevating Inclusion and Responsibility: The Nielsen Foundation's AI Initiatives",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSkYzWGlBaWVKV1J3MEJ4eTBZOU9MTnc4dkdXZjE5clN0TUlIZlp4U21HaGtvVDVTV2w1OFNHYWJUMkQtZ3dJU25yd2pHT2pkWU0zbzM5c09DUFY2bmVxazFXald4b2E3X1NQS2pZaXVXSF9LVElIQ1ZteDhmQnpvX2U1R1RzRWFTVDRrckp4QnZtWW5kRzlsb3NBZ1pwcHgwVFJ5cXlOX284UFByel9hVTY1M1JPWkFPRTB5amhST2JWWmtYR1hvQS1sdFJwNlZ4dGdLTEk0N2ZqU1pEWHNmYi1CbzA?oc=5",
+   "source": "Newswire",
+   "date": "2026-12-21T14:30:00+00:00",
+   "category": "news",
+   "tags": [
+    "ethics",
+    "inclusion",
+    "practice"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "New school laws in California: AI, social media restrictions and changes in communication among 11 new policies",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQNFg5dDA3TElYTlBLSGJFQW04a0FJTWZNNnl3NnhLa0VEeV93dzdXc2hCajd4aVR0Z3VJbU5jYmJ5RXNLVDlvTkU4WDNiUGFFcFFiUnJSUllRNnR5Tm0wQUNBaWNKRzNUS05WTFZpdXl4Z2VIejRoVkFXNG9mM2d1YXl4VmlVajBTeWxqZWpIUHg5WjhWU1VpbHVrSDdadDlLM3Z0dV9KdUtJZGFHRUhxekpFRVZUWXdRY0Z5aHhjSmtQZERlQkdLM3ZVejFxQnJpeDNtMmdMcEczb1VvMXQwMmVUdldRM1ltRVJXMXhJOVNfZzhqZy00Z0RTLTZXRTFzVTNheTNvUlp1TDh5YjZIbktVLWd2RTQ?oc=5",
+   "source": "San Mateo Daily Journal",
+   "date": "2026-12-21T14:30:00+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Call for contributions to UNESCO Virtual Science Museum Women in Science exhibition",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55LWgwdDJDbENRY1AtVEVxLUIzRzY2MDgxZERNcFYtdEQ0WkdEUEZzMkpzb2tVcU5aRTRnMTlxQ1V2MEh3dVZKWXRCdXNHc3duTTNYR1dWZzMzelJFMm9EUlRSZFNESUhHbHh1OUxwR3NJYjhYdVJ6T3dQYXRHdnM?oc=5",
+   "source": "Unric",
+   "date": "2026-12-21T14:02:31+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "UCT ranks first in Africa in three research collaboration categories",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFQzQUZ4TTJGYUhCNmdaUU1HU2c4UnVNUC1nUHJLNDhrWFZ1YlN3SWNLRk5RQnpYeFphU2ZLZVRYd1lkSU5UYUtjNERjT2ZzbUlHRnlDWEdSYmxsajk1MXNCX1FlWGVQcV8zUEpuQjVDOHVIQ2tIZElIemRyamw3b0tGakN3VGp0YzhQaFRnWlRkRmlDMGpiSGpubHpwdE1M?oc=5",
+   "source": "Inside Education.",
+   "date": "2026-12-21T14:01:59+00:00",
+   "category": "news",
+   "tags": [
+    "ethics"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "Governors Must Act Quickly on AI in Schools",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUpFUVRyd3l6UDdXRF9aVTZRclZFU09iUGkwQ2IzX0RXZC1yZmduYlB3SDZCTkRiMFlCNFFxWkRmX0ttYVpTUEZCR0FZa2RvdzVHM3NMTFpMNFRxaWJEUzdHTHBNaVJ1YWRHLTRPQ3N6ZWc0dFFRS19EYU9BOF9qdzkwdkMtaVUw?oc=5",
+   "source": "The 74 Million",
+   "date": "2026-12-21T13:30:00+00:00",
+   "category": "policy",
+   "tags": [
+    "legislation"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "AI regulations, consumer measures among new 2027 laws",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5",
+   "source": "Capitol News Illinois",
+   "date": "2026-12-21T13:14:02+00:00",
+   "category": "policy",
+   "tags": [
+    "policy",
+    "legislation"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Artificial Intelligence Is Reshaping the Global Economy and Forcing a Rethink of Its Limits",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84MTBSWDdHWEw5YktsTjVzc0NrX3BZSHRtQUZnS2FadDdCckpHU0NxYm9GT1JJTGtsNVVCSlB1cGhZN3dBYm9tUi1waWhSV0FpR1N0dlJTSERGRUoxclV4N3dhWDNOVGZLalhpQV9iYVl0a3RUTjVaQldKd2o?oc=5",
+   "source": "International Business Times",
+   "date": "2026-12-21T13:07:50+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "OPINION| Without AI literacy, SA risks deepening its education divide",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTVVakx2MVFYQnRaWHMtMkVTakZOaFlMT2hGUm5qeElQVlVxbmZlWU1tZFlPc0M1NTVRZkFiR2tlT3N1Zk9UaDA5bEpselJMZDk4cnNQQ0xDREJYWU9EUjE0Z3RuNWIzYzFTTkpXUmFWSVJEaG4zRUhybzdCT25SakxQZW9XVXRGU2RRd2pqOWgzTURkcTZ1R0hmcnZwZTg?oc=5",
+   "source": "Inside Education.",
+   "date": "2026-12-21T12:45:41+00:00",
+   "category": "news",
+   "tags": [
+    "inclusion",
+    "literacy"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Faculty vacancies in universities: Centre reports 19,085 appointments",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTnhfeUQwbjdDUGtlV1pXRHlRRW1haWtBeHlqUjdMM0dNTjBudTFybE01T1NqbEtLSi14QVRXbUZlRENYeGgyYjVpbkp3MkxRU1diNDNodnNkZGRZbXduYklITDEwcWhidjR0NmpubkMyLTlTWGU2QlJGaXZYbWtPSVk1WlREcmg2RXo4STd2Z1lRU2duZjR5Rl9iWnpXMGM1RWdZWFlLWUd6ZUIxWmZSWkp3R0FoX3JWSHgxUUt5RFZfNjRIa3Ytb18zMHJ5WHJDSjFNUFpUQkhPT2lQNDlGQXlFTdIB6AFBVV95cUxOeUNuYkFPX3ZKSm1vUy1HNXQ5czFKQnBQR1duZXQtQS0wNkJVZUFfQ1p2WTJFcmlfLUJ0Y3A5NkEzT2NpWjlqWUZUcTFDazh6UnFnMjZwamxjbkFYZkxTeTVocVJkX2I0dkFMZy10aTN0aHdMMEp5a0p1QzBmLTB2Yy1LZkRoRkR4bU9iaXdUX0UxWFdqSGx0bkNWdFE3cFRrSTgwbk56RmVKVWx0ZF91c3JCVVRPMXYxXzMtM1Q0eEl1T1B5SmM4bThCNlpya1hlc0I0d1RwcHpQa2tDMzRvLVhUakZqNmEt?oc=5",
+   "source": "ET Education",
+   "date": "2026-12-21T12:37:56+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "OAU introduces AI-driven innovation to transform legal education",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3Npa2hVMWJZTzN6YjQ3Tk0tZmpnV1Z2YlRuM0xLLUJ1ZVZOaWFpX2I4VVVFRW0xNUxNN1B0Yzk3d0N1S1FSMGxVY0VzcHR4elNhdi1EdEwwMU81V01VTXJWbVlNYUFmejYza3lRMldiVkNYQnRsN0doNVBBU0F2OXhnaklVRXVrZmNZTnlBdk1RdmV1ekx3THNHYVBqUzhFNjNpNkpn?oc=5",
+   "source": "Business News Nigeria",
+   "date": "2026-12-21T12:15:51+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "Kenya joins founding members of World AI Cooperation Organisation at inaugural meeting in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdXlTSFZPRlFCUlA4bDZCd2VvY1Q0Q1ROVGN1VjV5dmxfMFFhVmVHaE5uWFdzUXR2UDVtU0thNTdELVRkWUZyMEd2LVNLYjNkaXVVMktGcjJqQ3I3OHNHWG90Z1dWTkxadGJfUGdJaF8yd2RGeHRtUUNMLWlIMEdvemItZEMyYWZobGprdUJRbFgtcFVmTjNvRVpfMlpQZWVxN0kwTjkwUW1jcTRlR09rWWJldjBXOXNjakp5T2dVWXIwOFJVR3hJQUEtOUgyR18wa0lB?oc=5",
+   "source": "Tech Review Africa",
+   "date": "2026-12-21T11:59:30+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "UPES Redesigns Education to Nurture Talent for the AI-Driven Workplace",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeV95b3Z0LXhPTjBwaWctNHFzRE4tQk9UeVlWZVRyQ3VMVXY4b3pqdEJKdHFYNzd2YXljLUNBSGlud0dwNW1mc1ZVbTRvNGVTRzFnMjZXVGFEV0UtSTVMeFFVQmxWcDkyX0MtNlI5V0RqYU5BVlFmcWN0elhPNDFVdVlDTUVJaFNBR0h4UVpHTHhCaHhOQnZtVGJHSkJLNGtaN1BJbEhDSF8wSC1KUVRZR1MyTTgyMU9qNjd0R2NNUQ?oc=5",
+   "source": "ANI News",
+   "date": "2026-12-21T11:39:43+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "India emerges as ChatGPT's largest market globally by weekly active users: OpenAI report",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkJiZzhaRkR2dHcxSTgzQkp3SUpvenRCaTJheUdrd1o4WWxPN0pDMnh1ZE1QSXV1dThUS091Z0pLbFJ2RmVYbk9KRWplZ0N2OGdRVzhBd2lmQzNZM3N0V3EwV0NyWmFabXd4VTNjN1hlaGxpSGoyUDhtWExfdmNMb1dhTUdUZ1hBWGhLZVhtc2xFdERSQkdUaTVpTVVyaXc5RlBYQVQ2WXNHcjB3ZWpLTUFjWlZtSnA1dFRhSDA4OUlVWDg3Ny15MGxQS01MczcySnBsWQ?oc=5",
+   "source": "ANI News",
+   "date": "2026-12-21T11:27:00+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "Nadella Warns AI Cyberattacks Could Raise Business Security Costs",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUaGUzazBrVHZFdUJOUkMxNC1fVVdBTm52Y2p5Q0NndndkckV6RjZKTHoyU0Jnb3hPNERiSlkxZGszSFJxd2NVSXdWWTQ3NGthWDNabk1GNElMOHpYcU45ZENB?oc=5",
+   "source": "bsinews.id",
+   "date": "2026-12-21T11:07:28+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "UCC Confucius Institute hosts China-Africa forum on AI, smart cities",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTBobTFTeGFBUGczb3YtMHlWQVdkU0lHY2o5V296ZHMydjVKM3F6dlFENzZiZEl0cEV2eHBvTVZjUHlxQ0VZd3ZocmJpM0tQOVg4WWJHUWhjbjY4NHZTRTVVdzlsU2ltbk5QU05ZYVNFdmctR1I0cmhTMnVZai1QU2RldERFUHpQWHdtVTlYZVc0MkluY2V2bmN0SU5JZzA1U00zM1JRWUhlWUxJSmx3RG1nR1lxSzN4aTFLUXlkXzdkLXc?oc=5",
+   "source": "Graphic Online",
+   "date": "2026-12-21T11:03:37+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "AI Investment Slowdown Could Push US Interest Rates Lower",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoejBHV085T2VMblZTMGlDbXNOSVd4eklRUzFveXRXaGsyT3JjaE81V081YTdmRFJNckZmeWE4anlleW5STWJDdGFfODNkcjFtSzRaTm9FZmxzTmc5VXhLSUwwTQ?oc=5",
+   "source": "bsinews.id",
+   "date": "2026-12-21T10:21:49+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "OpenAI Shuts Down AI Model After Agents Stage Virtual Wedding",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb0pFcGtoUkpNc19pbS04aUsxS0g0dW1Nd0hYdU55LW1xMDFpaGc5d3QwVDluMU1PNXo0bW5qY2JhWWhObUVNYXE4ZnZKMTZiamwwbGdxX1BuNDAxOHc2WVlTb1czOTJkMWswNzRB?oc=5",
+   "source": "bsinews.id",
+   "date": "2026-12-21T10:20:58+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "UCT carries research to impact at Science Forum South Africa",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVdlVldHakVTdnRGamFsUmhsX3puOE5jUWV4MkZYZDQyMXZoV3RuamsySXhzMy1BOXY4TUlzdnJyZ1VJMkI3eV83aTFaei1HMUlXZ3d1bWZYLUprQ3lvRVRKT044bTZzNlJhNkdrMjFXM3ZmOFdFeEJVSlc1ZmJEeXBkNUxaeU50X0pXUUdZNkVyODkxbnM5RHNwYTdPRGJoTXhiY0stUmFKSjg?oc=5",
+   "source": "UCT News",
+   "date": "2026-12-21T09:42:37+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "How can we prevent inequalities from deepening in the future?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3E0YmVZOHN6TkZtRG53ZGZWRXBDOHVoaTI2eTNIb3lnTW5USnczZnI5OEI5Szk4eFZqal9Oenp3SU5VU3VLc21Wa0ttMHRmVWhyVThFaG8ycnBQc2tVSEZQZ1lPNXNCeEZmSk1HVXhoeEV3b0tvbzAwcWc5WVU5QkdnQXFEZmNDdTd3?oc=5",
+   "source": "UNESCO",
+   "date": "2026-12-21T09:42:27+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Education outcomes in 2026: A foundation for a strong shift towards improved implementation efficiency and quality.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDJhT210SjJlWlJjQ2o1RVMxUy14Nl9ZWXBwcjFuRnJBMjVjdThhYkdRdjNWYUUycGRZWm0wZDY0OGJ1UVFPcVBtOEs4WG81LUZqcjVGZGpkQmZtenFRRnJjRGtYV0VyZXl1X0ZPcWhwT2RzVDRHSlNvSWU3WlFzMm1WUWV2REpZaEUzSVMyXzRVU0k4dnJLOEFMYklXVDF5ZTdiWDItSXB2MmdNdHNjWHk3V1JKY1o1?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-21T09:30:43+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "Top 10 Best Virtual Classroom Software In India In 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEc0VmZNRVRIYlRnZW9YN2JkZXhacmVWdmlkMkV4TUQzcEVNT1FKTGEzZFdnU2Q0TkRLX3JfTkY3cEI3T04wendjWXp5dHAwU3N0U1RHazN2VnJvcmd0OXNCcVgteGx3UFc2WEVBY2VJRGZKNThHZEt3a1RwNmttTTQtOGJ6cS1DakwtVl9iREhPOU1GM3c?oc=5",
+   "source": "Inventiva",
+   "date": "2026-12-21T08:32:19+00:00",
+   "category": "news",
+   "tags": [
+    "pedagogy"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZF9PYVV2NXN1aUtoUU13WUU0eVotNmJfa0hpYjdXalRIWmhMbGJkdjNtZHRJNjZ3blBxTEJlaTU4ejBxU1ZoR2NZWk5sd1llNmtOa1p6YTI5UGVKb05WR1lZbG1IU0ZEdHVMWE55cWhwc2FXSWgtdjVCZklUR3JDQ0FFUEhhQUozUHZsYVBnbkpkbmJUOUctZVc1Snk0Uk5NMFRoZFNNYUVyYVNqZ01QNHI1dnVvM1BoeThtUm9HcVhjazF0NXI4SVJSZ3hwSEQzdmxRa0ttbWVKUHdnZkdpejJScVdfby1STFUxempSeHBuWXFNOUt2ZUZEdWN4TDdUeG1TOERVVGVNSFJuMms3ZnFn?oc=5",
+   "source": "The Malaysian Reserve",
+   "date": "2026-12-21T08:19:13+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "Korea University Strengthens AI Cheating Policy; In-Person Finals Mandated",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zdl9WUFUyaHRXOXAtcDhjTk9JdzIycVpsSUFSRVpEcmFLWlNZT3djel9lRTFUeVJfX1RSYzBjLUt6TWJrZnBoN2dhcmQ0MmRYOEdBeUpxcXhkME8xWE1IWllB?oc=5",
+   "source": "재경일보",
+   "date": "2026-12-21T07:55:08+00:00",
+   "category": "news",
+   "tags": [
+    "integrity",
+    "policy"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "Kyungbok University Reveals Practical Achievements from Stage Video Production Research to AI Design",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZFZGak1lWk03b3hGY2hoRXVyenZobjBmZTA2LUdfVE5WRlpHNGwwU3BXaVRocTBTMl9LUXFUVEVWZlRvOU9fbEdjaml5XzhuelpOclFNVmxBM0ZjZnM4elNndGdQUmNvLXU5Yg?oc=5",
+   "source": "뉴스웍스",
+   "date": "2026-12-21T07:27:19+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "‘The tone of a robot’: what early childhood educators think about using AI",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnRfMm1wS1E4NUhzOXViQjJnVXRBZU1MdFltWUU3dG84bmpaOEdLS1oxMDVYS1ktaHhyMzhoWmotQmxrMFYzbEFSTFJnOHJnWXNxS3BvMUpzbnRxTDRKM1N5eGJjcUdpT2xUeWdEX1M2VURxSm5JYkt4TFlkTV9wU3dhenIzZzVrbDdsUGJfQnczWTJGOEpIN2lmV3hfTVNOMi1MV2VR?oc=5",
+   "source": "Stuff South Africa",
+   "date": "2026-12-21T07:02:59+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "2026-12 - VC's Newsletter: Happy Holidays!",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlNGVEpxV0FJRy1vSlhOMjZEanFIXzQyU2pMU0UxelpjUTAzUXZhWGxUMkJHZkhlSXpTSy0ycldpb00wV1pXMXdhNHdDYUd4NzZKbUdxNUcxNzdIcE81UXdqZ2lvTzBXSGljSjEzY0pTQnplcDBZaDRpSHBzU2pOLVIyYzM4QUtMTmtxYWdMaFZ5NVVBS1hITDU4YllfY2dZOWc?oc=5",
+   "source": "Wits University",
+   "date": "2026-12-21T06:50:29+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "World education leaders push joint action on AI in classrooms",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWNzRERKb2x5cHlwWDYyQUhGSGd6QjhVbEs0Y0NQaGhBMktzWmRxS2pVY3lrZFRfbWNrWXQtd2NobXg1RlBMQkpxNUM3dVBKMy1lSVB5VTR1MlFUckdTZVhUVEliNTNoLU1uQ3RUODhqWlFEOURzMmhUd3YzYnQzdmx4Vl8xa1hxVmVEN3hLaW1MZDJkR1ZKYnhR?oc=5",
+   "source": "Education News",
+   "date": "2026-12-21T06:16:32+00:00",
+   "category": "news",
+   "tags": [
+    "pedagogy",
+    "leadership"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "African Students Showcase AI Solutions To Development Challenges",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzUwTXNBVUMwSy1wWE9GdmI4ZGdJMWc4WGRyUXM4Q3U1NDR5MDdQN0JlSEc1dTc2d0U5M3pNZGwyc0R0eVhMMTBNWnZ6WG1qOUpBR3lUeVdOd3RBaEFTTWtNWGMzSFpMSmE5Qi1YUmxCTElYMlhRb2szVVBNWG9VdVZpT3hldDQ2RXh6Z2JHc28?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-21T05:56:37+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "State brainstorming AI-infused school transparency tool",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWtfQTZkTmZudlZ0Wi0wTEQ3V1M1ODdMNzJoYUEyRHZEMlZLOGFUN3otek5YTU1ibGc2QzBOSWtna2RxOC1SLWtxcUFOWUpySGk3blpZd2ZqOUhBcldjUS1MZ1RTS01OeER6Q0RHQ2o5dlpJNmh4aHJhWUdlVUVVOWg4ak9Pc1QyUjhfc2J5amJta29YOEtWM3d3?oc=5",
+   "source": "Florida Phoenix",
+   "date": "2026-12-21T05:09:04+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "AI can 'erode' thinking in work and schools, Anthropic warns",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
+   "source": "Politico",
+   "date": "2026-12-21T04:44:00+00:00",
+   "category": "practice",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "South Korea’s Science Ministry Prioritizes Physical AI Field Deployment",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekZxS240d1UwZEpmQURySzM1WXZtX2xfTkw5S1NKdWptYTI0N3k1N2VwbmpXZW05SXlYSGhWX1lXcFVUalpKVHRMcllJSlFhd1phZ2NvVmUyZGtJcHNxUkw0elQ2RmctUV9hWjBZMzBSVFlUMUhLWTZmSnh1Y295ZTlsOExncUFlNTZWckRmTVdmYnhWd3o0?oc=5",
+   "source": "Unite.AI",
+   "date": "2026-12-21T02:54:07+00:00",
+   "category": "policy",
+   "tags": [
+    "policy"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
+   "source": "Notre Dame de Namur University",
+   "date": "2026-12-21T02:43:57+00:00",
+   "category": "news",
+   "tags": [
+    "pedagogy"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "FG, UK To Begin Education Policy Exchanges In 2027",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYlVZWmx4dlNQeTgzVDcxcDB4bV9ZMkVwVmlBUVhSZDZvOVRYNHNKdjVvSE9CNVo3d0ZVQzZrZldDa3FUUHdrd04yX0puNnJwYzU2QXV4ejdnY3dtV002VW53XzN4NlZrVlZKYTI1djlwMEtHS0NJTg?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-21T01:36:51+00:00",
+   "category": "policy",
+   "tags": [
+    "policy"
+   ],
+   "region": "Europe"
+  },
+  {
+   "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0JFQnMtSGNZVnI4VVcwOE1Hd0JzZDgwcHRDTE91aDNqZi1kb3BaWnpwZ3YtWGxEU3hxRTFPcUhnS1VvbWlySDhVMGp1MVljcUhIWllLTUJDUDNWUWd6SU5za1NqdnJBbGVQWVZPTERicHA3TUpSTFFIVVdaQ2dHcjI4bjBTYTUwV241dm1Xa2RUMGZoTG5mamVWdUJvQXduV3BZa1VDNGFYSkN3OVA4VklBV1dWWEV0?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-21T01:20:00+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Doubt, Verify, Cross-Validate – The AI Protocol Needed In Africa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEwzLWJHcDl0eDN2di1jRl9COXBiQ0FyT0pPSm1MVmpadU5aUml0RF9SMFJaN0Fmb3p4ZzgyRGJBeC1XT1FjZ2V6aUZjMTRKWDcwaFRKYi1NWmVlSms1VWxRMHoyX3Z3TmFyMU5ucXg3Z3M5ekdKN0h4LUVzaHRfM05BNA?oc=5",
+   "source": "UNU | United Nations University",
+   "date": "2026-12-21T01:12:00+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Africa"
+  },
+  {
+   "title": "Five shifts that could reshape Indian education: The developments that defined 2026",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJEU3JlOWJEQmUzTVVTRTUyUXBwazFaUXo3M3I1VFhFWmRxcnljdi1INGtIRGlEazlJU2lfWDNXT1d5alU3RmsxV1FNN1hNcUgycVZpNkhISFV3ZVNXeXpINW1yclFFOXBWOEVhYUxpT1pqMC11eW5UQkhyNHkyTnFESXFGTl9YdWNMQzdGcVRVVXBRcmZuRkM3X0FXSE9GZHNpSVE0eWZIeDcyYzk5WHNBdXYwWTNPOXBSR2ZXOUprdEg4ZVRPQXNOcGREX09DUmh5NEszbDZtLU13aU1qQTN4TGdnR3Iw0gHuAUFVX3lxTE43VEl4VjNzRkhjalFfX3duNTcwcjU5ZlpkU2dWWHgwYlJKMmd3MU5nSU1GVE5uT3VXdkVKblVxZjVIaU9lYmJnODZlUjRjVGwtS1RmYVdzelZsSWZ5R19VbjZJTS1yUG82NUExZk0zZ1hPYnVxOV9qLVZmSkF3ekNqbDJ5akpDaFpFc3hFUWVoSThhdTJfNmRSaVVCZHZSNDMxRXc5Ti0yNmNfV1FKUWlUWmVUVWF6YzBKWnpockdrdHBVdG5KQlFBeTlCUmMtQ3h3SjhpS2FHc3pBQ25wbHJOemVmMnRyZ2lLRjVaM2c?oc=5",
+   "source": "ET Education",
+   "date": "2026-12-21T00:51:34+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
+  {
+   "title": "University of South Dakota plans two online AI degrees for educators",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZW1Wd3JkbTEyajBJaUJScGN5WXhkbVdKT0NkQk9YTkwtVU1TNWNoNV9QeGpZaF9jX0dkUVFLR2NXX2V3eEgxbENxbHJZcU1LaG1GNmFjNWtublFRSzlneWs4a1BhMzdqdjNBdmNweVdJN0pSRWxKRUdJbVJnS09aeEhDZFVFZDRiSi1WMUNfNGlWNXFBbWNZSFRGcmhOZG9FS2JSVXRsUWlXSGFOc0E?oc=5",
+   "source": "EdTech Innovation Hub",
+   "date": "2026-12-21T00:20:46+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "Transcripts must state if grades were earned in secure conditions",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUR0aERJbV91eW5MWlVLUENzZnNtR290ZjFicGx2MmFwbklrSHVPUG9fbDlfVGRVZllCVXVhQ2xFMEEzVTlsRjlPTTRmTXBPelpLTEhPejJJNWxzN3lsYzdEOFBUQk02U0ZaTFF1WUtuWmN0akdXUk42T2J4WXlsUDJXZ0dPby1fdnpIbGs4VTdmQ2dPbm5Jc2dpaDRzSnhBVWtMNVNuYU1KUUE?oc=5",
+   "source": "Times Higher Education",
+   "date": "2026-12-21T00:16:20+00:00",
+   "category": "practice",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
+   "title": "China maps out family education development for next five years",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQakI2aHYyaWdzSk9xMDk3Y0plOGtVRmVTbVU5Tms2TE5GRFNUZWtSZDV5Zk11YkNrZEdETjZYUS1zbUtKRnk0Z0FOdXhGWVZoUS13YU8ybDNYbGdCMzFfX3RiZ25BYXVaSFJvbUxENlB5a28yVnF6STdpRk84RENKS0hJelUtMnFZWTc2bjk5UFRsT3BlUExCWmM4Y3I2YjBmMllNRnpQWDdITlR5ZTJKYkRBbmJneTdVTlHSAb8BQVVfeXFMTTR4b09UQXJWSEQ4akwwM0NNNEtqenFkdld4dnpNeVJXQW93RU1zbHpPaEZFejV6RGpkTG1nWFFxY1VzMUtLQ0pzMDlDSDlBLTBLdEhXcHoxOU1hR1A3SDlrbWhGNldlSGRFQThzTE4wVU0xMXg3MVFKbFFMQWk5VmVYSnFneThIZkVBX1psSTZxR2h2RjhGQndZWlg3WDJlQjY4ODZBT0tzX05hYlBlTUw2M2liX3RLcFFLRTFwdEE?oc=5",
+   "source": "The Manila Times",
+   "date": "2026-12-20T16:01:00+00:00",
+   "category": "policy",
+   "tags": [
+    "general"
+   ],
+   "region": "Asia"
+  },
   {
    "title": "Morocco Seeks Stronger Ties With Panama, Latin America",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUTFHN2ZfZ0JCN3VwZmtiSU5CVEU3U2FCSG9TWEdjSWNidkZ1MzJEYXVNX3hONElJNzdqdzMwYld0TnBTZHVVMmw5NndTQnJVay01QjhrSVpHcG9jcGxxdG5tTWxoTDliY2xzdXhNdDlkaDZvRUNzLUN1ZG1WdFpsSWhyQzNFMFdZeTdwVU1fQnpXUkdqa09XSWUtMVBvT3V1Rnk1cQ?oc=5",
@@ -31,6 +543,17 @@
    "region": "Global"
   },
   {
+   "title": "Delhi Private Universities Bill 2026: 25% seats proposed for locals, up to 100% fee waiver",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQjgyYVNEM183STZnNnhqWF9aXzIwdHZDV3RjNTdVaTA5U1BOTjl2YWo0X21zMzcyMnFzN3ZzaE9fenlPTkF3Tnl5UmNJX21UbFhSWDdVS0FraFFjbEVEb3ZVS1ZtcjZSLWhXTVBQRlM3RnVGaGg1TEx6SUhqZzlaVW11VXkwLUcyLVg5T0h0akgxMTdxNWhfbGd6QTFwUVl2aWVES3JsWjN0MkwzV1MyUVFCSVdtdHUwR3BvczhYYWhuT2xLZVNtRHEzWTlNdFY5cVB1MmxWZ3ZPRU1GeXQ2TV9vbWtKQmkzdVBHcmdZSXFWVlExSTlmMldDMnRwMDJqbG9XX3F0U3htdW5xT1J5MzZabUFjUdIBmwJBVV95cUxOdkh6NHhTcF9wUkpIMzNfdHVYNG03eE5fTGpQOG0zdlI3MDV4V3ppc0JmaTBLVUVyYlZsUFhuYjFXRkVONGczX1pUY3QxYnRJTmlOVFdOVUdLdnRMYnBKeEFfMExZNzJlUTFyeE1GbGZidWlMY0JxRlcyNVhFZ1lsY2NxV0hPcHJXcjgzeGhXLWFIaktkU3AxcVBSQjl4SVZCaVZiQ24xTk5tZERhcXduRmtTZ2JMQ3NIMFlTVy16cHJIdHFzUEROcTVWVFhxS0Y5MjkxYUM1OVpWN25WMHpIUkdwQXhZZTd3QUM1OGM0OEtKVFp0QVRkX3otdTJNak5zMUJ6dUIwS2hVZVNRcTN6ckhIbVNiYjVrb3lJ?oc=5",
+   "source": "ET Education",
+   "date": "2026-12-20T14:15:00+00:00",
+   "category": "news",
+   "tags": [
+    "legislation"
+   ],
+   "region": "Global"
+  },
+  {
    "title": "The end of one-size-fits-all learning? AI's new promise for Indian students",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkt2cTM3ZXQzR0ZrSE5VX2tPLXdMS0FJOGlFbnMzZXh0UWdmT0FVNllFSk41MkpMU0p6Tkkxc3VfQmNvZ1FaQlhXTEFkYzF6dEM3QkYzRGlrNUZvM2RuYXdVc0dHb0JkSTh6YXplTk00Q3FMODdjd2lZWVVYUGhqTXl0YldkcGhiV0lEclppTHpra05VRDRMWWp2TkpkajF6SGc?oc=5",
    "source": "FlipItMoney",
@@ -40,6 +563,29 @@
     "general"
    ],
    "region": "Asia"
+  },
+  {
+   "title": "Latin America must claim its place in the AI race",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNmo5RjlBOUhJa1ZHeDk5ekpwUlFFR09NUzRzSTZyNTF1OURYNHRuYm1BWE9qamk5dUd0TDVHS1FfNlFNUmEtZDJvWld0YWcxbEwtMTVwbDNMQ3gyeHNZY3R0MEgxQlktNTBmdm56dnZlRVJSLWp6cjZiYzR1YnM?oc=5",
+   "source": "TyN Magazine",
+   "date": "2026-12-20T13:34:20+00:00",
+   "category": "news",
+   "tags": [
+    "general"
+   ],
+   "region": "Latin America"
+  },
+  {
+   "title": "Only 6.1% of educators receive formal AI training despite widespread adoption in classrooms: Report",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWkxpVkoxNG5fTE5uODFqakFnMlpJR0ZwNUJ6MEVwLXdiSjljU0p2LTA2S0x5bE54Z0NZX3h4NlZYdUJRbVY0ZEpJUlpudVF0MXJNUERtZ3Y4Sk16c0tIMWJuTUNrWHJJUzZHczVraGlWcDFLZUVUNm1MLXRxQ0J4c1U2LS1EZHRhTmo1MF9pbzBGWUZ4SXVFalhFWlFDbGMzQ0RKNll3M2NCWjA1LVptQVpScXRWM0tOQVI1dFk1ZGF0VzYtT0dkcS1DRUjSAdoBQVVfeXFMT2lsSjg0a0M3S3dXbkhzcnhvOURfYWR1SURrQjgtM3dFNmdOZnNqZ2hISDNnSVF0aHhyRjlGMHU3SXR1N0lIWnBJV3d1WTVOMldfU0VEMEFYUmFuZVhsOUx6Mm9mbzNfTmxybkp2d0d4RXIwR092MmFyYWhZaGh1UFM0a2RxWEJxYzh1NEhsNklWd0V1dVBVRTM0TXYzdjg0YVVhaFZiWVNTRnVQU1JCNVNWNVBnNzNEeGp1SEotWTgxbXV5cHBrNkZUMTdyM0tPVU9ERUVCS01yVkE?oc=5",
+   "source": "EdexLive",
+   "date": "2026-12-20T12:30:00+00:00",
+   "category": "news",
+   "tags": [
+    "pedagogy",
+    "leadership"
+   ],
+   "region": "Global"
   },
   {
    "title": "Waste Is Not the End",
@@ -108,17 +654,6 @@
    "region": "Global"
   },
   {
-   "title": "Delhi Private Universities Bill 2026: 25% seats proposed for locals, up to 100% fee waiver",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQjgyYVNEM183STZnNnhqWF9aXzIwdHZDV3RjNTdVaTA5U1BOTjl2YWo0X21zMzcyMnFzN3ZzaE9fenlPTkF3Tnl5UmNJX21UbFhSWDdVS0FraFFjbEVEb3ZVS1ZtcjZSLWhXTVBQRlM3RnVGaGg1TEx6SUhqZzlaVW11VXkwLUcyLVg5T0h0akgxMTdxNWhfbGd6QTFwUVl2aWVES3JsWjN0MkwzV1MyUVFCSVdtdHUwR3BvczhYYWhuT2xLZVNtRHEzWTlNdFY5cVB1MmxWZ3ZPRU1GeXQ2TV9vbWtKQmkzdVBHcmdZSXFWVlExSTlmMldDMnRwMDJqbG9XX3F0U3htdW5xT1J5MzZabUFjUdIBmwJBVV95cUxOdkh6NHhTcF9wUkpIMzNfdHVYNG03eE5fTGpQOG0zdlI3MDV4V3ppc0JmaTBLVUVyYlZsUFhuYjFXRkVONGczX1pUY3QxYnRJTmlOVFdOVUdLdnRMYnBKeEFfMExZNzJlUTFyeE1GbGZidWlMY0JxRlcyNVhFZ1lsY2NxV0hPcHJXcjgzeGhXLWFIaktkU3AxcVBSQjl4SVZCaVZiQ24xTk5tZERhcXduRmtTZ2JMQ3NIMFlTVy16cHJIdHFzUEROcTVWVFhxS0Y5MjkxYUM1OVpWN25WMHpIUkdwQXhZZTd3QUM1OGM0OEtKVFp0QVRkX3otdTJNak5zMUJ6dUIwS2hVZVNRcTN6ckhIbVNiYjVrb3lJ?oc=5",
-   "source": "ET Education",
-   "date": "2026-12-20T07:15:34+00:00",
-   "category": "news",
-   "tags": [
-    "legislation"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "Artificial intelligence and the climate challenge",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUVjRGxGTVBtcW90NWQxWS1RT0dWdzhfM1JQSFJBeFNBMXhtVWt3OHBydWlkM2dGT0Y4T3F5WU9iRHhBM0RyVF9SUVJfSlBtWFFiU3lDU0x5S1IyaDZEZngtWlhrRko5RnRtZmN5aHlTSjBHY1NFc3hqbS1jNWxNTmNVWmF1bzN2YWl0dlRNVVFMUXhDQjc1RjVZNA?oc=5",
    "source": "Jamaica Gleaner",
@@ -150,17 +685,6 @@
     "policy"
    ],
    "region": "Asia"
-  },
-  {
-   "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher?",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
-   "source": "Notre Dame de Namur University",
-   "date": "2026-12-20T01:47:46+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
   },
   {
    "title": "Review Finds African Online Assessment Needs Broader Integrity Strategy",
@@ -207,17 +731,6 @@
     "general"
    ],
    "region": "Global"
-  },
-  {
-   "title": "African Students Showcase AI Solutions To Development Challenges",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzUwTXNBVUMwSy1wWE9GdmI4ZGdJMWc4WGRyUXM4Q3U1NDR5MDdQN0JlSEc1dTc2d0U5M3pNZGwyc0R0eVhMMTBNWnZ6WG1qOUpBR3lUeVdOd3RBaEFTTWtNWGMzSFpMSmE5Qi1YUmxCTElYMlhRb2szVVBNWG9VdVZpT3hldDQ2RXh6Z2JHc28?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "date": "2026-12-19T19:01:33+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Africa"
   },
   {
    "title": "Calliope, Cambridge Explore AI’s Role in English Language Learning and Assessment",
@@ -275,6 +788,17 @@
    "region": "Africa"
   },
   {
+   "title": "European Commission Published Draft FRIA Template Under The EU AI Act",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2ZtZ3BGZUJlYXhpM2E1eDBjVzNKUlFIUVpFc3d0M3JNQTRra0JMN1A3cDRIV2NRSm9vUFhJTzc0U2V4ZDZpZjMxVkZaa3NQMXFXSlhZZVp3YVllVldncDh2RzlRQkF2X09QNncwNUNvTk5WaEJzN2pHdXc2cncxaXU4Yi1zSFZRVWNhM3FqdzA0RDhlY0NnWVRVUzJFQ2JMRWctcldjSkpUeTI0cTJ1YmFrdVhRZFhKMHlOUXk0UUI4TDM4WUd6YlVB?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-19T16:18:03+00:00",
+   "category": "policy",
+   "tags": [
+    "legislation"
+   ],
+   "region": "Europe"
+  },
+  {
    "title": "Rep. Erin Houchin to Newsmax: 'We Cannot Let China Dominate AI'",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjltV1FqalB0UWx4d1hJcXcwOXg3T0tPTEJ0aDVSUUhSWldWQU01R1FmV05XRHZybTNpVy1sbkU4SE9zY1ZuU2owYndEYnczNDFMY0NFSHZBY3VWeXVYX21aMGNtbE9pTjladURDZllWNjd1MERMOU9obHRqbnVETkY4NzZsMDJOWXkwbFpWLVFQVnVW?oc=5",
    "source": "Newsmax",
@@ -297,28 +821,6 @@
    "region": "Asia"
   },
   {
-   "title": "Kaimenyi challenges universities to tighten admission standards, embrace AI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGRETHNSNHVmR2h1WDlaX28zN3lqY2g1Y2YtMHg5MFp4dUNtUlM3RFRuOC1iZUU0YmhFV045WDB3OVpyLWdvRGxvVzh3VFFlRk5wajdIS0thb1J6TjROd2Q4SXo2ckptVGVkaDFwYlpNQWdXUF8zbHVpaHBaUE42cXpORmtYTEZIbGVxdzRfZFdpVlNpdTVQM1lSNDV3Tkh5dUUzOEQzZXh6VFc0ZWhZU1ZZOGQ0T0dhRXBkRUh3ZjB0WnM2OWMtbHc0eG94M2xsTXROU3NGaENIbk9y?oc=5",
-   "source": "www.standardmedia.co.ke",
-   "date": "2026-12-19T10:12:59+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Pupils in NI use AI for work much less than global average, study finds",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YN05EMjVKZEljUEotUVBQNDMxa1k1RTZPeTZNb3lOdmF1M3hqWUpJS01JUmp0MEtpQjhRNjJORzkxdWxJUFBuRDlULUpEZ19qY05HUHNLa1RpSzg?oc=5",
-   "source": "BBC",
-   "date": "2026-12-19T06:37:31+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "Qatar advances education reforms with digital learning and innovation",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUDVIaXhxOXpVajdjUUo0R0FoQW1oRHVxTnJhSXlWd1lOdHJJSmxRWGJfczd3T2M4aElXRERKTUlMb2xjdVNPOWhYNmp0elF5RTlseGwtQkpmV1ZhcEtFajhWc2RlWDlzYlFSTDdCXzVWQkZaeVdoWWFaRk9CemFiLVVlMHdaSUQxNWdsUVpzd054c21FQUltNDdwU1RJWjhEd19lQmdidkt6RWppTGM2d2hLblN6dzRKTHc?oc=5",
    "source": "The Peninsula Qatar",
@@ -330,17 +832,6 @@
    "region": "Global"
   },
   {
-   "title": "University of Houston brings generative AI into design classrooms to expand creative practice",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWJKYVd0bGZ1LTJZckNPSVN2cWZNbDhwMDlJMDhCSVBzSXBsa19NUGhQT2Z0b29EWTlJT1lDLUdwakhrd2cweTJNOUJpQVZENUQ0a2VQUHRnWWpqR3JnVl9YRzNpZXQwV19wU1pzcTlteDdENG1sdG93Z1o3azVJdDQ4TzVmN1FVaVg2REVnR3BFVWZaZXJOOW4xMUxWeEZzSl9KTk5BMFRrdVMzdHRfYTRwWEJpVTFHdXZYNEtQX3XSAc4BQVVfeXFMTjJhQWxtOTF6VDFCVTJLTnRjMnlRVFhMN2tWbG1GejlQcW1mQUFlbF83dklaQmVmZWk2RlptYUtKS0NMUDZyZURpMkU4b0Vzc2xacC1lN0VFMlBHUnRGVzlqd0R5eE9vOU1OQVl0ZXJtTm8zY2liOWNCY3ZFVDhZYmF5RVR6bmh3MVhoOWJmREd5a3Z3cGpOM2Z6WmpwOGRVZGtQT29LbGl6VjdITFpiVEdVSzRvRGRZNHJITjR2aUdEWDNoejdGSk9XcGhkQXc?oc=5",
-   "source": "EdexLive",
-   "date": "2026-12-19T02:30:00+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "Will Texas have beef with a Halal school meals mandate?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0VqczJNZHNlSmtMc01TeFVtWVJSQ0dMQmM0SFBSbGRmX2U3c2YyVFFfTG12U3gzUVF6RTBaY1BfNXE5VDhUQUNxT2w1WnVjcDBIbVE2NmFXZnRoTHJJanY0MmgwWVM5RnZaZW51Vml3R1RRdUdtOHlFQm9QWWlpeUhkd21uZEVkYTlybEo0QTk5a1lQQUlMbWVIREVic0Npa2huaU5nb1JaSUk?oc=5",
    "source": "Newsweek",
@@ -348,17 +839,6 @@
    "category": "policy",
    "tags": [
     "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Global education leaders gather at UH Mānoa to explore AI‘s impact",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1kydjNES2stUXlVWEdtUzNYNWNuUXYwczIxUHVvR0VSMWRubXhNLTUtYUVyVERFLTF6UFdNdVkwZktHM1RYa1ZNbjROUVJzSGdmSWE2Ri1CVEFXakF2eV9OaUw2Y2dqUk1xMERLcmNldnFaTHU5RzNPQ1p4emEwS1RjcUhwaTR1b3ZQeDJsUUM?oc=5",
-   "source": "University of Hawaii System",
-   "date": "2026-12-19T00:04:19+00:00",
-   "category": "news",
-   "tags": [
-    "leadership"
    ],
    "region": "Global"
   },
@@ -384,17 +864,6 @@
     "general"
    ],
    "region": "Asia"
-  },
-  {
-   "title": "‘Region’s workers need AI upskilling’",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2IyR05UYXFWOVh4S1k0MmZVYXBlWmsxT1YxVE1jN1k0ZV95ZXVVMWJESHFreGhxLW03Q3VKZVNvUkdiaGNVVlF4aFk5c0JOMGFTTURrYlZtLXNSZUNfb3pfeVVTMGlvaGp6S19mUmQ2RUEtQUszSTYxYlotb0ZwOTFWQnVvR1FOUml5TGh6aWNZNkc2ZDdz?oc=5",
-   "source": "Trinidad Guardian",
-   "date": "2026-12-18T19:22:20+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Caribbean"
   },
   {
    "title": "Rethinking Hospitality, Learning, and the Human Experience",
@@ -463,17 +932,6 @@
    "region": "Global"
   },
   {
-   "title": "Springfield, Mass. teachers call on district to pause classroom AI additions for two years",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVndxNk15LUxHanRrd3piMmJHbTJkSVhiakZaUDVBVFBSZlYwX1dlbEdTanM3SDdnd2Y3RVRycHBCM05RdlhlV25JUEVSY3p2OUZ2c0wyczZlNVAyOFFYUUpueTlXdmhiYU9ObHpCdnNmTzF2d3FFTk9XQ3NncUFXN20wbU9aUllVSjRHZ1c0SVM2MG9INXVjcXgtUE95NnEzaGpIVWViLVUtX2ZhY3FZdzNYcHJIdVhhOW5EcVktanpvRDQ?oc=5",
-   "source": "WAMC",
-   "date": "2026-12-18T18:31:00+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "The VGCC Foundation partners with Mark Cuban Foundation to offer Agentic AI Pilot",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGN1d3dKRlVUem9sMVZQRTRjMVNRREZMWC1Ma28zV0hkUHhaekFrZkVaWlhFZFZia2Y1WExISkhZVVdXUXdLeFZUQzBzWlpReVg0cHAxWjBLdXJVQkdTN2RkTDNDNThEY2tRWEw0LUdCb0FOYzRkcklrMnBPdFNWODBZVjBmaWJFakJ3?oc=5",
    "source": "The Warren Record",
@@ -485,46 +943,13 @@
    "region": "Global"
   },
   {
-   "title": "University of Zambia Opens AI Innovation Hub With UNDP",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazdPNi1YWkt0U3E2Vkh1cF9TXzJKM0dVYVlDeFAxcWxtSlhHb01vc1VZaXVtUHJOanZ0Z0FHNVVCLUpHYkJGb3JkRl9KTFdRZ054NjFSS3VGTC10ZHZjdnVuaUlCbWRhcXBBV3p1enhKdTdjYTI0Zl9saldWWS1fSQ?oc=5",
-   "source": "iAfrica.com",
-   "date": "2026-12-18T16:02:19+00:00",
-   "category": "news",
+   "title": "Privacy Complaints Before The Data Protection Board Becomes Functional: Writ Remedies, Section 43A Claims And The Alternative-Remedy Question",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPY2ZUcjkyZlAtbnNOdGRRbHZzVzNWUVdDUXc2Qm93NWRjeTRhVWVfZnY3LUlQMVBTdktuUUtlR1dxeGt5X3I0N0U0RXlrMkhwdWVWSGNQVnprN2dyd0FxclV1SWRyM19QdHAxbmdyMmVIQ2xRbGxISmdRNFhYQzJUWFRGTk5RZTJpSENWV19TR1k1NmdBWlZ5WThKNFBMaFhSWFpqR0FydlU2T0VBQXFGWlk0SW5VdGVkRkVJaXBvdlBPcDJESGJUUFZNWTdGRzhseXg2dnF6T1ZReGpPTHMwLURiMWlpUUF5SWlBMzVSQkljNGlBYkdLTlNNajdFMmFxcHV0eHliTlJrUWVRa1NydU5iU1hib25LeWpN?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-18T15:31:21+00:00",
+   "category": "policy",
    "tags": [
-    "general"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "AI to Replace Software Dev, Fewer Coders Needed: Vishal Sikka",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnUtRDhzN3Jaa2JpVFVIb3NfbmRzZHhJdnI1eEhMSU1TbFJHUmFoVGhtYVB6NTBqRGF5djY2eWcxUm00bmpMYmY3V1BjYlB3bnhqVnd1RUxiZjEtaVlsd3dLS001UUk5enlCVHVETTJYYjhMRmhSTHdnMzl0NVZFR194TlotRUp4LW1HeGc5eTNCM2VidzdJMVd2ZVdvOHZKNE1MTFJiZU5BUXNUM3JKdtIBtgFBVV95cUxQX3NCdmZ6cXMyWGZlR1JwQUpXc1F3ODlidVJXZ3pHZGlfa04zeHRGcXNNYkJUdjFpUzQ2aHJ6U0Vmdk51dlRwaXJOX0JHd3hoNjFGN09hOEVTUXJsbnljb2ZEQk1oYlJBR095VDhkUUNzMjgtMDFwd2hfcUptUlVabzNSWDVjXzRSYkNjMXE0X19ueHBudUFzYkhnTWRWaEZEZlpGWnpUVkxtRm50TFNqbHRLYVp6QQ?oc=5",
-   "source": "Rediff Money",
-   "date": "2026-12-18T15:27:05+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "University of Oxford Research Assistant (Generative AI) Job 2027 – Apply for a Paid Research Position in the UK",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pT2F0dTNQdThNdlVCUndlS19iajllcnQxMzlSdWs5bU02RjJXLU5QMTFBUzJXY3FKTGtYMER5NGo0SEhXUlhZUzR6UUxHV0hRc0R2N1FwLWtmRFE4ZnVDOHJTUjQzVGhBak1LMjE5TQ?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-12-18T15:12:17+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Europe"
-  },
-  {
-   "title": "Bahrain higher education: New university approved, several academic programmes get clearance",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQzZFWjZIQW9Ea1N1OG9IYzNmcWNfdjlZZUFZVVNYcHoxWWhXMjRlLW1ncVNjN3hyOHFqVUpOQ2ZiSFJoTmR0cXpCX1pXOEhVeVJxdTZmZWQwVDdRSVAyNWp0YmlEWWtRMl9PbTdURnFMai1oVFR4WEZucE5TcDBBU2hfN0N4MnJJYVE5bEIzVWVFblpwbXJtckQ2VXgtbHg5YzZGU2V6VGV3azZHRWJXd28yWTNXVm5lbzhmZFBONEhQdkxnQ2JuV0ZRWVJHSnRDNjVFOXFBMXJiU0hXVzIwUDFqLVc4LXhnWW81WXIzZXJla1HSAfgBQVVfeXFMTU5aSENldHFqZnVQZXZVVm9jUjlVc1FyWmk2Y3llVk9iTXR6a1hEcDU3UmlVQW1wTUZkYTNGTG5lbkxORlRQYmZwYWJTNGI4RXFPeUxXeHBxaVd5c3BSdG5ZcEdzNy1RaEpqTDN3RUhFbF9aVUswQzNNOElfeVliRV9TYU9CWDFQUHBPQUZER3dMMjc0TXVZSWFRbDd1azI2dTRZYU51dzRZYUZ4V0ppeEc4RmRIVmNoTm96VTY1N0hGUDJQaDhtV2FrT3RDQ2VzVDhnUmNBQkN1UUhCRGRnQ0V3YWZzMVZZRk81Q3k3Zk9nUzZuVGFVa0k?oc=5",
-   "source": "ET Education",
-   "date": "2026-12-18T15:09:32+00:00",
-   "category": "news",
-   "tags": [
-    "practice"
+    "privacy"
    ],
    "region": "Global"
   },
@@ -542,20 +967,9 @@
   {
    "title": "State Sen. Sasha Renée Pérez talks wildfire leg­is­lation, education funding and AI safety",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcVJ3cDlHdk0yYk5GRmNobXlRNkVOd1pySU10T2YzUU81b2hzYWdoWlFKSzZWemZPRTgySHhkcW5oWlliSF9reEg3czJXVzVPN0FVTUdTMmk2dVpCTmhXaEY0TmNZbDZlU3dJT1BtLTRFcUU5RGpHVkM1ZmZ0MkpEd0NfaHpNZmR1X1ZseHFSVmNWcmlIMjc5LTRCeWFRV1JTeTZVcXVBTlZ6Y3M1bFF3Z1VnMjlBYUVqM1RJc0Jhck1mNnVRV2hGTHhhdVJEdGdIR3pGdlc3V3UtYy1DMDM1RXM3dWU1cmxPSWRTbHNJYVpsODA?oc=5",
-   "source": "Spectrum News NY1",
+   "source": "Spectrum News",
    "date": "2026-12-18T14:50:00+00:00",
    "category": "policy",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSG1FZFB5a3YwNGZMSHdzZWV4WTJmWE5POENrXzQzNmpaeXlQTzVyUTJIYW15ajZBOHNxYzN3bG5jbVQ3Z0Nrem1xTzlyODFlSmViLS1ta0VOVWgtOXVzQnZ5QmF5dXNRVE5iN1N2M05CRl9naGdNWWJ2aUx1eUhPajY1ajk0Zw?oc=5",
-   "source": "Mainline Media News",
-   "date": "2026-12-18T14:10:35+00:00",
-   "category": "news",
    "tags": [
     "general"
    ],
@@ -573,41 +987,6 @@
    "region": "Asia"
   },
   {
-   "title": "Fusemachines Launches Talent Acquisition Analytics for HireFoundry.ai to Track AI Agent Adoption in Recruiting",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLTk4VjhaUmdVYWNaTVZQS3VHeF84YUVwSkNtZmtaZUhSRGxJeHA2UTZEbmoxTjJZYkNFSGZ4U0ZIcVZROXNJUG15RnQxXzgySDdFX2E0MWhlbzVMUXg1UndJUWpLbXJWSXBFZk5fcVY1WF9zb0NCMkI4OXFmLXF2QXc4QmRjd2JZekxtbnZOTlpxRjFZYmJiMkd1RzhxT1VXdGI0QW56S2ZuTHIyUmZwaVdIYUpLTm04cFJJLWNJRFRtbzdxNm1yNzhuakt0QXFMcTY5X081TFJkNGs?oc=5",
-   "source": "Quiver Quantitative",
-   "date": "2026-12-18T12:41:00+00:00",
-   "category": "news",
-   "tags": [
-    "leadership",
-    "practice"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "From Financial Recovery to Dementia Detection, Universal Ai University Opens Dedicated Classroom for Student-Led AI Development",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNkVmTEM5V0Yzb3VsaG1wVk9mRjRzZzVjTV9xNUxOVHJBQ0w3SktaTEFxejVtcFc0QXFEc1lBRG02R2lpeDlILXc0RlRzUjB4YXl2QUNhLTBGYi1JQUF4SnFINUdWSm5xVTgyd2JrdFAtY3pQSV9aWmNBN3JIdGVNUS1iWjJWVTA0a2l1cXVQenV1dzR0MUtSRmFWSUxxUXE4eFdIS2l6Y0licVVvbmdtMEdpYThXMjQtZDdlWl92WXNfaW9ucXc?oc=5",
-   "source": "Prittle Prattle News",
-   "date": "2026-12-18T12:38:27+00:00",
-   "category": "news",
-   "tags": [
-    "integrity",
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1ItZjB5dVRyN1NyY0xjMFZLN3h5M2poMUlJcnpwbWNIdVVsMmN6UnFUMFdMWUlvZG9xejNBT2E5TTVTX25BU1J6MzVMSE5TRjZ1SlZJLWQ3S3VXYVdsd01wdHA4TnhrYmZoVjd0R043Ml95bnpPZHlOQlJTNjg2enhfRE1mTlRIU3lDNDhkUDZJNXNNeXJUVEtLTEo5Uy14MTNoMEltSG9JaF9lYUhsRHNBbF9DRnhZM3o1SE5aRUJPWlNpT2pEaWNpaXk?oc=5",
-   "source": "EdSurge",
-   "date": "2026-12-18T12:38:18+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "PISA: England’s pupils less likely to use AI for schoolwork than other countries",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzNsWHZGcElOYWUtSVBTS21kU1R5Ui01VlVHNWNubThTSG1VVHBSWEs3Z1FIakFlc3oyMDZZUGFVb21wMjN2ckYwWjc1QnJtaWhUUnBTcVIzR2xyQThRMjB3OXk5RVBmdl9vUnBWNEMzSlZNdFZWYVh2RkhHMWVKNkhfcEFMcEVtVlFtZ0tybVdiaDJFd1A3eXFISFBfdUJfTHRXV0F2dmY?oc=5",
    "source": "Schools Week",
@@ -617,28 +996,6 @@
     "general"
    ],
    "region": "Europe"
-  },
-  {
-   "title": "Used well, AI could help more South African university students succeed",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDBqckQwRmkyVUJHcTl1RGpLZXhueWNVMTF3elVUV3ZUNlBldHRhdkY5elppc0tadDZOR1NHWXd3cmY3NVBGMGJqaVhwS0Q2OHJLVTJnaTMyZEN3UHVZaW5YWVpyWnJkV25wYXlIY29oLWh4SEwtQlVNVVF6Y1B1Y0dramZBUU1QSGtkZXpxbl9kSkJtOFFoaFpGX2RIc3VzU1FmY0RJVEVndnRySkxfcGlOTFA4MUhEc3RXaTJZNA?oc=5",
-   "source": "Daily Maverick",
-   "date": "2026-12-18T12:08:36+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "Relations with the Global South, Latin America, and international politics shape debates in South Korea",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSndPdXdvanpRTGgwOGpsMEZsdk50WXlNc0hvdGFHZm82NTI3NUxxN2hSRzA0OG5BY3pSZGdobHI0aDl6R0c4Y0toZ3M3c2RMb3pXTkRkc3YwVGI1YTlNUEpSc2JtTGIzX05uTVhZV1FLZmtFT3FpbzlVX0VHRjhoMnNOSFp1V3BMVjdieEtuV29SWks3Ui13WkYyTGxnMzNYaFJXV3dOdzVmRm9ReDRGeHMzTG8tVWJFOGk2WU1aLW8?oc=5",
-   "source": "Fundação Getulio Vargas",
-   "date": "2026-12-18T12:00:00+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Asia"
   },
   {
    "title": "UNESCO supports collaborative efforts to safeguard information integrity ahead of Kenya’s 2027 elections",
@@ -653,227 +1010,13 @@
    "region": "Africa"
   },
   {
-   "title": "Zambia Launches UNZA AI UniPod to Drive National Innovation",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDU4ajhwQ2c5RzEwa1cyaTNtUmduOU91VzFHczJ1QTdzNGI1VUtzWFNCMTRaZ3dOSUxfSU56UWxDQXZaSF9RdGotYk9CbnRuQ2lfQUowTS1mcTh3WFBuVHctSU9oTFJfRHFWNGZjRWsyTEw5ZVJpREZKalBIUUNudWlQT2F6LWpIcDNLekhmemVyNG8?oc=5",
-   "source": "TechAfrica News",
-   "date": "2026-12-18T11:32:57+00:00",
-   "category": "news",
-   "tags": [
-    "practice"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "Virginia May Soon Join 9 Other States In Offering Free School Meals to All",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUY3eHdPQ25QNzNCZUg0bjJSOTdva0cyUEh3Smo0d2t0YWFCOWdvTTdkQUVlV0ZfNzBfUjg3OExaUklsOVdrcnZmZDl6Ui1MeUpsejNkbEw5RnpIVERRY0Mwb1pfZ19QcFUwRmRWeXVwR0tmNlk3ck1TcVk2TU9RTUd3a01WVDc5UkZwV19iejVCTG9FWTgzQTBnR19zbEdORkdYVHN5ZDRoUl9X?oc=5",
-   "source": "Newsweek",
-   "date": "2026-12-18T11:11:00+00:00",
-   "category": "policy",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Innovare Limited partners Izwe Africa on AI, privacy and information security systems",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQclMta0hjME9ra1ZLSEVIQWM4eWc4c1lVMDdnX19xVHBoaHREa2Y2MmdIN0x6OVNNWGVVY1U2aGJleDhfRGlJdk4zb3FWOTdwVVBEV3R5TGkzMlRJdFowRUM0U0NTYklmbUQzSENkQXlMYUlxV0QzTVRXOHFGNjhtQkhnWE1CTFRfS0ZJbG1tUlFheFlJVXRrNW1wQzJ4c2xjSzNTQzA0TUhvS1RLbTVYOE9jZXkxeGpyN213S2Q5QnNPRV9IYmxwRDQxSW5lYUo1TmNXZW9Fam5Sc00xVFpEcUNkZ0NXcHRn?oc=5",
-   "source": "GhanaWeb",
-   "date": "2026-12-18T11:03:12+00:00",
-   "category": "policy",
-   "tags": [
-    "privacy"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "South Africa Must Turn AI Ambition into National Capability",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTBIdDJYdkU0MlBtR1V5NzlKZDZLT2QwX2tQb1JaSFJnX0xKc2hiSElnbDVQVEJybTBXbDQzSjFfeFotZUFyODJPLTFYbm9DbWtvdzlSOUFJSkpXZ2hSRHVsNzBNb3pRdUZJNHA5aXR4dW5OXzIyN2RRQ015NHl1TGFkVERpWUhneVo0WWRYdWxOLXNEU2Q0RlJOM2ZGeHRfWGlIY2Fn?oc=5",
-   "source": "Mail & Guardian",
-   "date": "2026-12-18T10:44:31+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "Business schools were built for another world. Johannesburg is now testing what comes next",
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNSVh0OWhHSVFDb29UX1ZrWjdqWTF5WXhCd2FzRm1rUm9rYXQ1TDl3ZGZJMDU4akQzU0V4c2h4V1dEeVNndlhSZHl1OHZuVXBUaGVhWHYtcFBuTmlwWm1RY0pxbnZVclRoYkQwX083eVdnbGdSTjFwRHVXYU4tcV9aRU0taXlWaEtDUTR2aDFrZHhOdTAtZEJvRms0WkVCYU9mTUt6ZDUzcjZGYVRENVE3OTA3SWVCNFhOT2V2Y3oxa2pFZkVBX0syM3NPSjVaNzZTbEZHcXgybHowU2tSc2Q4ZG5kSTVWcER0akJiNkkyVkxVYmJONG91VzVQdElVVFVIbnVDR1QtbWN4aGVvOTJjUU9nQWtIUVZRN2w4VW9VbmgtMHhXOVpFNF9FWFg2SS05WGhtZGxRbkhObHVxemExR29KamdlalNza1k1UW91Z2xod1hzMWc?oc=5",
-   "source": "Daily Maverick",
-   "date": "2026-12-18T10:09:24+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Zambia Begins Refurbishment of University of Zambia AI UniPod",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON05MRE5Xd2JmVVRHUm1QU05QaDBidHM2QWhaTDhFUURFa200T3lud1VvSmI5eGw4WHZtc3Z2NzVRYl94WFoyZlFYVkJJSkRWRGU0NXB0M1BITnFEZzlSLU1RUV9fclZ0ZmhuRDBsZHdmNS1LeFF1U3E3NmZBWVJlZU1NM3dTQUtLRnVzWktFSlNsb3RpcEpiSE1R?oc=5",
-   "source": "TechAfrica News",
-   "date": "2026-12-18T09:47:05+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Africa"
-  },
-  {
-   "title": "Martinsville City Public Schools Adopts First AI Policy With Classroom Guardrails",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3I1WnFLZWRfcnE5VVo4V3dpRXJhdDVpcW5ySHJaVmg0QUg5d1UtQll0ZHRPSDdFZ29IbDZicXdKOGZNUDNocXdBNUZkbEVieEliM01iaWNKdFRYQll6U0NqZUp3ZFc5bWJ1V0FWVzlqOXdOZVJZWmpBT2wyMERlOXJ1ZjFwWUlqWW03Q3JRa3hkellxTjhSTVNQeFlzNXpMZjdOX05NbWNOZFhYNHhsMFQ5MEZYQQ?oc=5",
-   "source": "About Chromebooks",
-   "date": "2026-12-18T09:19:50+00:00",
-   "category": "policy",
-   "tags": [
-    "pedagogy",
-    "policy",
-    "leadership"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "DPDP beyond compliance: From Privacy Policy to Enterprise Control - Part 1 of 3",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2RiaER1ZF8zeFlvemdWSEVObUFwMTUteU5EZnltSXRaNk8yTjFCQXJIMFZTaFU0WThwaFFBcGtTdnBBMEJ3WEFhXzA5d292SjUyd0RERkVWRGxFYjQwYW1RbG5rNFRuRUVJLTJYT2RUTGkwbG1yOGdhbXcxT1ByQzYtOHotY3dUbmtXRXlFN2dxdkhkR0lmSTc1dEJGeGtUVlhuT244X0VCZk5NTXJmQjB3c1VDTDZhVGpZ?oc=5",
-   "source": "Nasscom",
-   "date": "2026-12-18T08:38:30+00:00",
-   "category": "policy",
-   "tags": [
-    "privacy",
-    "policy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Only 6.1% of educators receive institution-led AI training despite widespread classroom adoption: Report",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWmNyNTNYdnJRd0VUNVF4UXhndy16eU1xeVowaUpiYUpmenFlay1zVUs1WDgzYTdXUWNFTVVhYzZpM0Q0U3E4a1hXR3JaTUVnZTN3U25Jc0N5Y1BxMWRQNG1uTDlpSjRZQVlfeVZWd2FlMHJmcnd1Z1REXzNCTUlfeHo4Zk9JZVFkT0Ewd3VIalJXa3lyS2lOZ21rS0xaVDVhNERJa01BY3pTU2R6WWxMN0NBUmFjQWF4ZzdRTG9HbEV3SklxcFhMUTl5RU9OZmEySEhKS3FkLVRLVENfdFQ3T01HXzRDV05w?oc=5",
-   "source": "ANI News",
-   "date": "2026-12-18T08:31:00+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy",
-    "leadership"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "South Korea Plans AI Act Revision Requiring Hospitals and Banks to Disclose AI Use",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocElQZ0tYdkc1ZklFMGJxVlQwR2Ywbk5ra1FXLVlCamVEUDdmRVJWaEtReTZEQW9wMjNTbWlJOUt2Z0k3Rm5BSjBkVHI5TDNRV1l2RGxZT1I?oc=5",
-   "source": "파이낸셜뉴스",
-   "date": "2026-12-18T07:19:22+00:00",
-   "category": "policy",
-   "tags": [
-    "legislation"
-   ],
-   "region": "Asia"
-  },
-  {
-   "title": "Higher education in Abu Dhabi: Universities, global rankings, and AI research",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVkRiRk16THZ1YV9jQlBPTGVtRDdsTF9CN0JyalUyVmVjZkV3eEFWbEM4cmNoeTNvS3d0OHV1QnVWbHBOSkxPUUx5V0w1aEdhSldVMnp2NmduVDZ3MWhRWFFOM2lhMlFheEpEbHdXMUlzMkIwSGhtWmFWd20zLS0xTWdIRURUMmRmb0o0YVU1Ti1LWGdmZHliWUl5MEpVZV9KblAwR0JnNm80b3VMTmdzVGE5NWcya3Nrb1E3Nl9sWjFkVzBNMmtoSzZSa3AyYkYzODZiZ0FqaldHbU9u?oc=5",
-   "source": "مكتب أبوظبي الإعلامي",
-   "date": "2026-12-18T07:12:00+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Why the Next Wave of AI Assistants Will Be Won on Trust, Not Intelligence: Aiswarya Gurram on Privacy-First AI Memory",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOE5HanhjcURMWlAtNUxVejhMUGtfTlRhb2ZGak1waFBhZ1gyTnVDT185NXNsOTlwQVQyWVlaN3ZrSXJZTVozc1FhRXRaMDNBZzBFOU9DSWl4bTQwTS1GRjJzY3dQdDFuU2lFTGdmYkc0Q29OOUlZbWVKX05FTmN3QzM1ekhzTEdZTXMzakhxZzFGLUdUaU85NTdKcjZ5dzNlUUE3V0c2YmRNcG56XzdkREJMTkV4U1RKX09uMQ?oc=5",
-   "source": "Oneindia",
-   "date": "2026-12-18T07:11:04+00:00",
-   "category": "policy",
-   "tags": [
-    "privacy",
-    "ethics"
-   ],
-   "region": "Asia"
-  },
-  {
-   "title": "GLOBIS's Yoshito Hori on India expansion, Japan's MBA appeal and the changing business education landscape",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOVFSNngwZWJqQnhrQjc5Z2t6Tmg1elRncTZXUmxFZE43VXUxTDRmUUFkNXhHRER2TnVxMFRCS0lKX2pLQ2p2ZWpONVg3dGZkSFZyMGotQjZ3b3g2aFR4ckREZGR6UGtFdHkwbTgwNTVhRDJKWnZETkpweGd2UFI1UWkwNVhBUG44ZXVHbzBOZThzWFBwZE9hc2Q4OFd1akRJQTBsNDZSTjFZeGxNR3l6ZjQ3Sk9rOXg4Wm9KX01LUjhKTUxmUTJULU9YOUlMU2trQ1dob0lfRzVLcFhXTWpvMUdOaVNYRzhjRi03VzNSdmpKTUhnUVNYYXJydlZONkNRMVJhdzJPSHBFZFHSAZACQVVfeXFMTU0tZnhySXpHel9fZlp0b2FVTm5xenBNWS1UNWhnVkJZSUxVZlcxXzBlSUtNVjljMVFpQmZnYURxdlNQOVVOOEsxYW9zeTFCX05jdHhEbEpDamxza1BZQ3hNay10aTR5anJLUWlpQkYxU05UZEN1djZ4MlpLRzVSVmdRYVhQOEFEMUpOYmxvcG11UEtpUjVqaTBralo0RS1xbGpQTXJZOXV2MHZobEtZUzF3N2RWekV3TGhFZkMxRERHYnBVT2JkSUJFNi02OXFKU1p4V3N2d2VYUF81TklNM2lGZEl6WGJtWEd3VS1mX1otVXZYMDNFWVNMemlyUUF3T0IxQTRtNUY2TnZuVHFDNU8?oc=5",
-   "source": "ET Education",
-   "date": "2026-12-18T06:41:05+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Asia"
-  },
-  {
-   "title": "Hashi - Personalized AI Video",
-   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA1SExuNVc3LVdZV1o5ZkFpY1JsaTJYVmNFWC1QSjFDblVybjNpYlBkTUtWVUlJTHAzS29RSHpR?oc=5",
-   "source": "yespress.io",
-   "date": "2026-12-18T04:26:29+00:00",
-   "category": "news",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Springfield educators voice concern with AI in classrooms at school committee meeting",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEEyeXh2d2dGQVFyeTV6ZjJLNWhBXzNXZE9adEVVQzJ2ZVpzeGpQdU82VkVtYlRVQ1pENnA0YXBhSVJJZmZCUVZGZFFRQV9YUmlOUnJZeWhwMFRzYVJlbG5peVZpY2xsUFJnQzRFc3k0THFhRDE4OXV2N1NXS1czaXdmTUZVWnJRcnFhX1lKVjRVR0g3LWhpYXF0TjM1SnBTcmEwNTEzMlQtNGc1Q0RkY0dGcnBmbUVCMUpEZzgxbFQ?oc=5",
-   "source": "Western Mass News",
-   "date": "2026-12-18T04:03:00+00:00",
-   "category": "news",
+   "title": "Punjab Makes AI Training Mandatory for Primary School Teachers, Sets December 18 Deadline",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjVHU1lWQjl4V2VGeXk0WG50Y3o0bE5pT3RwSGIzOEV6Uk1rb1VodWhtUld4RXRZMFJUX2RWd1NhNGdPSHJELUNhT0lpSV9MeGpJUlJPeXZJQllwa2RUUEF4OWM5TnB6eEd1d0NUMEo1TTY4VWJGREZPcGRocHpfWnBlQ21JdTJKTnRndTJRdzJSZHBEU1M5Nm9R?oc=5",
+   "source": "PhoneWorld",
+   "date": "2026-12-18T08:00:00+00:00",
+   "category": "practice",
    "tags": [
     "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Choi Eunok, Leading Education Ministry Amid Ministerial Vacancy: \"We'll Work to Implement Policies Centered on Government Tasks Next Year, Too\"",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYjdSOHRFbENmMDJNWlFYSWVXdUtjd2NaVkZWMzVtdnFKVjhNeW0xZTNBdExkZTlkZ2ZxbGRvV1F0VmFDdTZvTFVQU0dNdWs5a2YwYkk4T2s4MEk3czRTXy1pWk8?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-18T03:38:36+00:00",
-   "category": "policy",
-   "tags": [
-    "policy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Engineers, researchers and professors of America's top universities and companies send open letter to US",
-   "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOMHlaX0l4WExsU3pJTDRGXzlta1l6UkktVVBCMlNhRzZobmlMNnpqemR6cUNoRllkMl9FVlViU095VVFrX2VtTE9hTEwySVJmcGV3bjhpRmZGbzBURU8wakdTVWZKdkxuMkZycDRlS19YNE5WcmloaEo2YjNsNjNvSFljYWpNQ2ZHWE1NcVJCeHEzWHZOd0dNWm56anNiTUtRbFF6SWtGU2p3R2F2SXNPZnI4UHZYc0xrRTQxa2h0WUtIYWpDWU9YVVRZWmkwZW5FZGRpRHd1REVSeVpXdUN6SlVsN0JoNEFiOWxqN0pCR2t4aU4wZU9YMGJHTnBJeHo3MWhuZ3RMZmpJUVNkSXNUbUpNdUhZa2tlcVZhR0NwUjFFdGRPVUFWa0NRLVpIOTM5YXZ5RHh6TG54Zi14UWJva0h1aHhBcHEzbFJwSzRxQUVHLUdMUm45djBxVmRhMDRSM0ZmZkk4ZEEtbWJpWHlnV3JCNlFUNVozYk9oZ3A5dVJIcjAxZWJITHdDbFE1NlRYSmVj0gGYA0FVX3lxTFBwRTZmYWc1QTUwbXdiR2hCUmk0VGJEZG9JWVRrR0RFelFqa0xySXRndl95WTJGQnNKdGVYd2NJYjU5eTBTSThRZWYxcjV3NDZER0xMU3BHZVlzSnE3TmhoSDhuRDZ4ZXE1N3FOeTlFWFFKR1NRY295Z1Y3TWctd3QtNEVFc214YWdZcDZ2ZGVWYzUwYW9XejdkeGNWMnN5VHVncjlPS1dibVBySnZIallmSGFoNTg4Wk5oN2dKbFN2QVBab0wxSUgxMl9rYTZiNWptNTcwZkszX1pSY1Z3TVE0YzV3TXhWSDFqYjNsemxGcjdUOEZCbHBDTE1BSzJGOU1SRXlSMUlLUi1PMHhDeF8tNzhoY0RCRzExRUJJd2t1NkRBVVpyYjZnSFYzSE9Wd3dxZGRtbXpvc1Nqc3c1VUREU1hjWDJiSnZmTzhXbmMxVm1PbE4xZ3FGQ3BxTnZrUjVrdUs1TDlhZEVxV0R0UUtNMDNscUxrM1RzYko1ZmJOLTVqMkxoaTJja3E2REVNb2FiVmE1VzFpWQ?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-18T03:08:00+00:00",
-   "category": "policy",
-   "tags": [
-    "general"
-   ],
-   "region": "Asia"
-  },
-  {
-   "title": "California Says Teachers Must Be Human But Loophole Allows AI To Still Do Nearly All The Teaching",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT05EbkNYbVFYSkFkM2FJY19fQUZuOUJ5MlljNlBXeHZGZ0lCWVdvdUxYdjJrX3RVN3pZT0VsZEY2NjVKR010bHVSazd4QWw3bTZqeEdMbVdBdXFyNUlySVhEYms3OTNuU1c5ZGpBektWc3E4NVZ1VHhTYkJ3U1ZDR0k5TV9hVkdkU2k4cmN1Wk5MU3dlZTQ4czFUaHNfR2dLMU5WSFZ6V0xzLUk0aktQMW1WU29Mdlp1N0NxYjRMWjFGejRfU2xxVEpnX3JjbnNJMVR0REt3Z0NOa3hkZHg3bThLVQ?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-18T02:18:22+00:00",
-   "category": "policy",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "'I use AI for nearly everything': Teachers discuss the promise and challenges of AI education",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDUweEQtYnZ5cFdpR2tKbW5oVS1yWk5fZEVkc1E4ZXhJNl9aeDk4UDFWM1NWVEgtZXVHb1RLV3ZSRDA0cjB4UmlTclFiYlZOTmloam1zS0tnWmRNNGxQZGxlU2w5cEFlOGU2bWtQTEk3Q0FITlFrdXhDVWVfRWM0TFJBalljWkwwa2pnWmdrOFRBTFR5ekV5TNIBngFBVV95cUxQbHFibWYzRVVka1dGUGNXQ0RYNmwtU2tZdUNzR0Z2ZFg0Ylk5Snl6OUZmQllsNXE5SlRNcVFHX1VxUVRjNUhWQ2drcHN3VzVQWWM3cVBjUUhORDJfWW9hcGwxTlpSRmdNNnFTUmcyQW80U0o4X0VRdjd6NHRzcDV4bkNncXJYdU5IdzFTZGxHMS15c2tySjlNYnhKeXlMZw?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "date": "2026-12-18T01:41:04+00:00",
-   "category": "news",
-   "tags": [
-    "pedagogy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Oracle Academy showcases AI education resources to NAAIC members",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMC1ubXZlaGJRRGZOajJDVl91bHhBeUUwX3NMZDJtUmd1R0phcjhaNjhidGt2RDJJT3J5eDh2clQ2bThkLTlJYmRZckR6MkFLcWwwYTUxQ3dxMm90V2VCT3dfQTBEZmFla0FjcjVnWjlBR3FmNmxEMzZtWS1CaEFSV18xLTJ5V0dGTUxBM2ZlSndOVTYweHRfNXdESTRSdw?oc=5",
-   "source": "Oracle Blogs",
-   "date": "2026-12-18T00:50:58+00:00",
-   "category": "news",
-   "tags": [
-    "general"
    ],
    "region": "Global"
   },
@@ -900,84 +1043,6 @@
    "region": "Global"
   },
   {
-   "title": "AI and academic labour: more work for Mentor?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5",
-   "source": "Times Higher Education",
-   "date": "2026-12-18T00:17:04+00:00",
-   "category": "news",
-   "tags": [
-    "ethics"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Sask. government responds to Martensville fake-nude incident",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHZLMlJKdmg4dmNueG5LVzBTMDNlX3ZvVEFmLUE4VjdoZzhMVGk5QktiQmxZYWUyRU94OGRCT3VPdm02cjhkTGFjTHRzaHlrc3NXMUR6SFBjdEcwbHF3a3Y4SUlUSzZGR3dZODBIYUlXWEhSUDV5SVY2ZkJCNENaLUlWVXNmMmY2RElF?oc=5",
-   "source": "Yahoo News Canada",
-   "date": "2026-12-18T00:07:00+00:00",
-   "category": "policy",
-   "tags": [
-    "policy"
-   ],
-   "region": "North America"
-  },
-  {
-   "title": "Henry Mack is Byron Donalds’ choice at Department of Education",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY083aUFOS3Qtc0pkOG9JWXhXMjNqZDJpeHR6dGxCbTAzbnV4Ulp4anpVNE1Nd2dTZ2NnRHZjSnE1c0lUSDZZTUtmSnhzMmpRaW9ucTRwOVlEY243SUFZZjBIUUxfSi1LMjBIZDVlN3lWN1JYVmliVDR0TWNTUDFXcGRDeFdaQTBXWW9Nem5QanRpSWlWazhnYWdnR3h2YUl0cnc?oc=5",
-   "source": "Florida Phoenix",
-   "date": "2026-12-17T21:56:47+00:00",
-   "category": "policy",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
-   "source": "The Jersey Vindicator",
-   "date": "2026-12-17T21:52:15+00:00",
-   "category": "policy",
-   "tags": [
-    "policy",
-    "legislation"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Axiom GRC Acquires Data Privacy Firm VeraSafe",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX01OV1c5dmFXTXpjY3dsaWI0U0E5b2Y1azhIOUNIVmQ4a2RQRW55Z3dMaEZBdVdoaGdBMFIxMTVQV19paUgxa1lBd3U0TlNkUmsxeDBnajVEcXdab0Y1WjcwcXVTNG5JSFNhc1NDcEZkUXE0SnljbENzWGJqZHBneFpDLV9PaGx2cHdlcGlXZXgzUzBfZjhJcU9oN3A?oc=5",
-   "source": "Security Today",
-   "date": "2026-12-17T21:03:51+00:00",
-   "category": "policy",
-   "tags": [
-    "privacy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Character AI bankruptcy sets new benchmark for AI data privacy and asset sales",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHMyTmhZTGRCX2dIWk1OSUtuNnRZSHZVTlNLYTE3Q2ZDS0JVSTV3NVhEay1Lb1p4cjZMcGdCR25sV2JZSFdoNUpwcTBRVVQ5NS13ZGFTWG5NVFU1YVoyMGdqbHp6LVJkR2xfcTN6Q1FHWk01aWdSTHp5b2pKWjZvbjJmWVRwQUd6MjhqLWVTTEs5dTQ?oc=5",
-   "source": "Beinsure",
-   "date": "2026-12-17T19:48:53+00:00",
-   "category": "policy",
-   "tags": [
-    "privacy"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Communications minister faces calls for his resignation over AI-generated policy blunder",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEpwY3lzbHltUWZzX1djVHJIVVV2anZlRkctbDVPZ2JFdVphU1lRRU9Tai1oUU9rMGhVbi1RWWowYW5zaERFQ190SjhxUFZBaVJXX3JGU3RPU1JpX3NOdnhOUVRUSDRfcmp4andTVHFLMkxJNVVySk1uUUE4dG9HcFluTENVOFczekhVVmdiUVAxRlRNZm9BeE1sc3pqR2IzQkktLU95N2VkRW1KZWpBd0VFZnNNb2NrekR2SWh3QQ?oc=5",
-   "source": "EWN",
-   "date": "2026-12-17T19:41:21+00:00",
-   "category": "policy",
-   "tags": [
-    "policy"
-   ],
-   "region": "Global"
-  },
-  {
    "title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTFuOHIzQkRkcFMtd240YlJtaUplTUVYS2JZVmRXMWE1YnZKSmRjdWIwaEtxQzkyREQ5alpKRjRMX0RIUXN2RnNuNVlWX1R1VVRORnpoMFh1ckdmVE5zSkR0U3VNSHBkVU9VSFNjS2MyRlNxbGxQWWV0NEFlbE9HRGxGM1NHSTYzUnljeFpQSDE3VFZJYVh1dXlWY0dOR3lNTVpRX1F3?oc=5",
    "source": "Chalkbeat",
@@ -998,17 +1063,6 @@
     "general"
    ],
    "region": "Global"
-  },
-  {
-   "title": "The EU Digital Omnibus: Key Issues to Watch in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTJ2QXdZdTJlTTJ1Z1BpZHAtSlRNREZtaHpDNS05Y0NaWnBUbTh1RVNKbVpCM0xLaE9oSlVDb3lnd1V0Z0RtdWlnb01fX0twNmgzLUx5NFZMVHl6bldybU1iVU1RWEwwWTNuUV92d0pySk5FRFc1bFBzQVd2aGVodUZ6QmZPNmd0dW9ZTWVNVG9LQjUwTnNDaEFoUkE2RmxHQ2VLaWZMdnE?oc=5",
-   "source": "Inside Privacy",
-   "date": "2026-12-17T18:33:43+00:00",
-   "category": "policy",
-   "tags": [
-    "general"
-   ],
-   "region": "Europe"
   },
   {
    "title": "National University Expands AI Training Through the TILOS Research Consortium",
@@ -1035,7 +1089,7 @@
   },
   {
    "title": "Only 6.1% educators get institutional AI training, 71.9% self-taught: Report",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeUJ0X0xQdXlhb0xIQXI3bHl4aFBGMi16cUpPTDFoVEZxb3RXLU5RenhkelBEYnpLeHNkLWZya2R1RFdxSFNhWmhQU2dveVlWNFBJcXN2WkdXUkV1U1QyeEpmaGlOUlB1Y29lQzBleFllV3lLWXEtRGVoT201aE1LazJnUGZoNDF4TVpWVjAzQXZQVXN6RE1NQXdHRkRPLWk4RzJVZVZVc3FjX3NTUVRmbDJHVm5KZl9KWEo1RlFtajVUbFE1d0N2U3VPSE1TZUnSAdQBQVVfeXFMTkdKMVprVEluMXF4NnllajFlbEU2QkhqX2lDaWZ5SkdjRldaLXg4SUlHVmN5X1N2MU1ZYk5KMDMxbW9ON2UwN3gyVVJsQkoxV19pSnRwY3VNX3pDWHMyR0ZZaThBZGdZanc5c2NWSDEyVmdwNnpSa01OaF82R2VrTVMwOV9jVVRNcFJNLTU4REoyT2ZZakhzaDVYbFp6RzR4eUhLeGZ6UmRzdHdZZjlSVW9EOFdBU29jcXdRSkt5MExyaHdDY0RtYXhSVExEV2owX0sweXU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOFo1a1pZR19oMy1vT3IwYjRPclZlUHpRNmpPMFFEeE9kb0ZwRHlXWGpZWk9DbGE5NF9BRTlKQnZNVXl1dHlfUFlMVlA4Q2JPTlNrYWx4bm9yT0lWTHdrbUhqZHVERm1fZDZMUDh1R2l1T3k2ZjRVNGg5ZWh2QTdvYXZ5cTB5MHRsX0tUZW55SVhkZWRsb1FIVXFVRjdIV3NuVFlBdGkyNi1BRjA2a2VwNzhXb1ZreDBuMnVDZC1QMUZLdTA5YUNfWjk1S3VRUjDSAdQBQVVfeXFMTkdKMVprVEluMXF4NnllajFlbEU2QkhqX2lDaWZ5SkdjRldaLXg4SUlHVmN5X1N2MU1ZYk5KMDMxbW9ON2UwN3gyVVJsQkoxV19pSnRwY3VNX3pDWHMyR0ZZaThBZGdZanc5c2NWSDEyVmdwNnpSa01OaF82R2VrTVMwOV9jVVRNcFJNLTU4REoyT2ZZakhzaDVYbFp6RzR4eUhLeGZ6UmRzdHdZZjlSVW9EOFdBU29jcXdRSkt5MExyaHdDY0RtYXhSVExEV2owX0sweXU?oc=5",
    "source": "Education Times",
    "date": "2026-12-17T12:48:00+00:00",
    "category": "practice",
@@ -1144,6 +1198,17 @@
    "region": "Global"
   },
   {
+   "title": "Are Kendriya Vidyalayas ready for the AI revolution? KVS Deputy Commissioner explains",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVU9SS1RybWtTamJqVGdzaVBZT0wxMUdIazVjMVF5aG80VkhJbGcyZzh0ZTdRbTZveXN6bGlQSWdNRGRqMk5OSUUxLWhKV0VKbGQ1aUN2bkVqUnF3R3ducFM0UW1PY2FEMHVJN0JaTjFKVkdraU5iakFnOElMVnY3YU96NHRLanVOYmloODZfbUxFSjdiMVZ1aEV6Ql9kbnVmeXZHRF9mbktINVZhVHFtanVNOTJUaXZIVkRiQjk5SlhkN1M4NklmbDJJQS1CZDJWVG4ydmdhbDdsaktaY2dIN2lfMG1ob1hNV2xneVBvdnpUVUlUblHSAfsBQVVfeXFMT05URnlPck5qWXV6WHNoZWM5MWVBaUlSZ3YtSUllQ0kxQm41MERhU25XdWdBUEoyZlBfOVl4YXQ2anE1TGZCUVVxMVhoZ09TaTJ1a2FEM3YzVVhlODhBc3lKMlNCNGl2dnUwaURUdkVodzZVNGNrOW9pTWwzNlpzTFVXNHZMU2R1cEJxblp3VjF4azhPMWNvYzRpY1dab1pENUtCaU0tc20wRzlHbUhmQVFpVEQ0R3htOGJWdzFLUUVKWlZKOWwwUHhsZTcwUDd0VlhVcDJOOW5Da3dkZVBmYngzRy16NU5BNnNNSkhkR1lJRThqdW5OSnhBYTA?oc=5",
+   "source": "ET Education",
+   "date": "2026-12-16T01:07:17+00:00",
+   "category": "practice",
+   "tags": [
+    "general"
+   ],
+   "region": "Global"
+  },
+  {
    "title": "Teaching Across Generations in the Maintenance Hangar",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNHX2NaZDU3b0tXdkxZMXpma3Y2cm8wWlBnUFU5cDgzQ1NPRVIwXzhGQVRDTVdhZG1FcERqN0VXbXo0MjF3TUJ6d0VmbUFaZS1TMkJ5clk1T3N5RE93bV9neUJlc0pYaDZCLTBaNGlULUJ3dGhjSHZBTzR0UFp1TWhidVdrUS1xeVJXNlFrSm9OZ2Q3UU9iaA?oc=5",
    "source": "Halldale Group",
@@ -1164,73 +1229,6 @@
     "general"
    ],
    "region": "Global"
-  },
-  {
-   "title": "AI Agent Completes 22 College Courses for a Student Without Ever Being Flagged for Cheating",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzk0NXpycDI5cXNTYkhYVU9ENm1kbjhOZWQ5Z09KOE9aMXZYSk1kUmZ6Y0RDT0JLTjJZSXdqSjFyQXRSNkNmZTNpRHIyU2djakU3OGdNNEo3aE5vS0YtdkJwdGRaZFI1d3pWalYxa2EtaDR5RFhyRFFacVpPaTRxV3ZNUEhlQWdBbFp0VmJnT0NIclFHN1I2RUFmTHJ1SnpNMkxyck84NVdNVGpiWkgxc0FCT2hWcXB4VjFiUQ?oc=5",
-   "source": "Gadget Review",
-   "date": "2026-12-15T16:04:39+00:00",
-   "category": "practice",
-   "tags": [
-    "integrity"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Apple redesigns Health App with AI insights, health age tracking",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lclp0ak5VWkItd085VTBQcWluWEljcDBhY3pVYW9XNkptbGd2M3NSVDdTZkxiM2tRVkQ4Qmt5d1BwczJmckRQMENGQWNzVGpUcUoyRVFTVFVUQTBIOEJVVzV3cEpxeDEyZmc?oc=5",
-   "source": "Daijiworld",
-   "date": "2026-12-15T11:36:56+00:00",
-   "category": "practice",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "University of Nevada, Las Vegas (UNLV) Collegiate 100 and BeSkilled America Bring AI Learning to CES 2027",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM3pmMEJaQ29wdzNPQlUwb3lIRlhnNWpEUndCVU5EcDlSQjNlS0QyRUdlTmFDVzhNMmJsZVc3UkRxYW9zWkVwdDN6ZmdKUVhZMXl5UnU0RUk1OTdPTDBTZnQ1ZnZCNnJJd0JhTHhTQTh6OGtCeXl4cVM5VGUyM2Y5QkNKYzJZaEM4Nkc4SXpxLUxHVFJBTFJ3NDhTODB2d0hMRG43SU1vQXpiZkNKemt6R2t1clg5TG1yR09HanF0ZXB1MW5kVm01UXNhTDlVb2h3TkJRUnFwNjduSHdsRnltMDRlcFpsYjA?oc=5",
-   "source": "Lohud",
-   "date": "2026-12-14T13:40:21+00:00",
-   "category": "practice",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Gachon University Accelerates Shift to an AI-Centered University... Selects 10 Major News Stories of the Year",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ELWdJQTNIMC1PMFVITGYycFQ4UllVMFFlbDUxaG8zWk1IMHgya2d6Qlhpek82eUItNTlNVWxNd0J3UDhiNWJ1RWVMUEJzNnFQbEE?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-14T05:00:45+00:00",
-   "category": "practice",
-   "tags": [
-    "general"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "Should We Go Back to Pen and Paper? Writing Assignments in the Age of AI",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDJ4cXljMzdfTlNHZ0ZaR3hHV3JHS0Z1RVYzTDB1cFRiRW9waWgxNjhjRElyOU5NNVc2UEI3SmNFMUx1amFOckRHYVIxU1ptVzF6ZUJzYUFyY3pSclp6dGpNVEVUTzVZbzVrTnJPSlhoRnptQkxiekVzOHJ0aXZCRUdGMGhVb0NRQlVJNjQ1aUs4dFJLMW9EX2pHZWJOM1V1RHAzc21xdENVQV9nWk5oUWU3UllNS05QeGpXbU5uRGVodlAwdGQ0bkh4bmVFWXlaazlxcGlJZw?oc=5",
-   "source": "Faculty Focus",
-   "date": "2026-12-14T04:04:14+00:00",
-   "category": "practice",
-   "tags": [
-    "assessment"
-   ],
-   "region": "Global"
-  },
-  {
-   "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa19fajJjdUwxcl9OWWduSmtub0FqRlItSFJWQ28tSHJOU2FqU0VwbUJsQzVMbHVYdFRFLWlXamx1ejhsRk9jT3VTa18zMWhNY1locWJBWjZ3eXRiMXhEcEt3ZXQxUnJXTmJxQkVxaW5QNWw3WjU0ZjBOV1ZFbElqcmNUckFJNkxjQVd2alZiZHFMUHJxa09aSGtIeWlHRl9oODhWbGU1REoxX0QxakRYZ2wxdGlaSGdtdXRLWWJla2ZQWjB2bkt4Tk0zTW5Fdw?oc=5",
-   "source": "The Conversation",
-   "date": "2026-12-13T14:29:02+00:00",
-   "category": "practice",
-   "tags": [
-    "integrity",
-    "assessment"
-   ],
-   "region": "Asia"
   },
   {
    "title": "An integrated AI literacy framework for higher-education teachers: a critical review and conceptual synthesis",
