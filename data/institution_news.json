@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T19:50:55.307Z",
+ "updated": "2026-12-22T17:35:33.876Z",
  "news": {
   "uwi": [
+   {
+    "title": "UWI investigates cybersecurity alert, says no confirmed impact to systems or data",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHFFTU1RUTFybElSR2xiZXlXOEt6M3VoOHNfekYxZjRzam95UmJjOGZXNW1yWHBLVHZ5NTB2YlZjTnZEaS0ydGlhaHh1bUYxekhvM1RKZnF2cXFEcTlEVk1KUEt4U3NvbXZDV2QzY3d3UHNkd1cxTUl3d0Itc09KVWlaM0NWS2ZveGxFMVJNbEF1US1MN0RLUnFhSFR4MzloRExaWTN0UlBabjhWWGZXYjJSTU54Qk5fanZxYkkxXzBZbFhX?oc=5",
+    "source": "Caribbean National Weekly",
+    "date": "2026-12-22"
+   },
    {
     "title": "UWI – London Benefit Dinner Raises Funds for Caribbean Climate Research",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN21PSnR0Nm4yWG1Zak5KeWNYbzJad0pXVlBTOEswajU4VHg4cWV4VmpPdndhMGFRM25yc29za25jUlJTZWZTcUcxU2lfYlJYNzdUVUVpQ2FRQndQRHR5anBtU1NwZDY3dlpZekdUSmI2RU1sdkpjcmxRQjZDOGNwZHl6RFcwUnIxX055ZlRZMHhYNVpIbVlkU1N3?oc=5",
@@ -15,20 +21,14 @@
     "date": "2026-12-21"
    },
    {
-    "title": "Dennis Minott | UWI Mona must end nuclear power charade",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVRpZm1aak1QaFhyQTVHTlhuVTZrTlowMG5UR2V1QnBHZmRDUlFTeFNKQmdNRkxlRTdkNDhCcmFDYVRPMFhfN3NURzhVSHZEMDRsaXpLX1NXWm15dmJleXp1MDhwd25sU0lpaHFSY0xfNVhKakhDVVdkV1dzVHh5akZzV0JaQThiYmw5d1BVRTc4UExCWjNXSFNMRVdqM1JvNFlHWG5B?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-20"
-   },
-   {
     "title": "UWI business students participate in AI-supported simulations",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
     "source": "Trinidad Guardian",
     "date": "2026-12-20"
    },
    {
-    "title": "Eyes across campus - Drone, motorbike patrols boost UWI security",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHFmejhzVURULWg0cVBfOEJ0c0VaUHJLc2hZT28yOGtxRENkOHJXdmVZU3AtX0RSNGNBZl82Z2NEZG1MaF81ajdXNWZtbnFvTGZXWmNlUzJnc0VOUXgzU3AzeFkwQy1wNkwzem5yRkJzQ04yVXdsMV9EYlQ2QlUzSVlqNlpBMGlLQU04ZFdOYVRQYXgxZEV4aTNzazAtclNJMmpkRVFCTWtWaDMyUTJZ?oc=5",
+    "title": "Dennis Minott | UWI Mona must end nuclear power charade",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVRpZm1aak1QaFhyQTVHTlhuVTZrTlowMG5UR2V1QnBHZmRDUlFTeFNKQmdNRkxlRTdkNDhCcmFDYVRPMFhfN3NURzhVSHZEMDRsaXpLX1NXWm15dmJleXp1MDhwd25sU0lpaHFSY0xfNVhKakhDVVdkV1dzVHh5akZzV0JaQThiYmw5d1BVRTc4UExCWjNXSFNMRVdqM1JvNFlHWG5B?oc=5",
     "source": "Jamaica Gleaner",
     "date": "2026-12-20"
    }
@@ -47,7 +47,21 @@
     "date": "2026-12-20"
    }
   ],
+  "uwi-five-islands": [
+   {
+    "title": "Paula Lee Earns UWI Five Islands Award Nomination for Inspiring and Uplifting Others",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTRiM0cwRHJMQklnbktwRHB5VFpoQVVWYjB4Sjd6SWMzQXZzV3RoTVU0VDdqR1hNUWtEalZreEZjeVVDOS1iZDVWaEczcnF5U0RPdzZfUHpDeTVheVF0dmFiUU1MWEtzM21FNXk2MDdKeTNGcllSUGFERHB4UW5hcjg4cEEwWHBQZkxHZl9rdFVPb3MwR0xfTmhEWl9iT1UyRGZKSVdJaUZ2YTJvSVA5dmJGbw?oc=5",
+    "source": "Antigua News Room",
+    "date": "2026-12-22"
+   }
+  ],
   "utech-jm": [
+   {
+    "title": "UTech opens STEM labs to primary, high-school students",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUxTa2cxcVNYaWhVWW9mc1p3Zm1WSUlpOENzNURMeXdiOUxjOE5MSHZYSjZXaUxIeGc1aF9EWDd2YThtd19nQUFyRkRtN3NmNzE0N1V6QTNhWnpON0xBUHB4S242ZFZKRnduUFFXSlhUR20wWUt2a2V4SVJHQUlJVGpaeDg4Z3R0dmR6aFhiZXJla0VEeFk5ZjZNQ3p3X2Iz?oc=5",
+    "source": "Jamaica Gleaner",
+    "date": "2026-12-22"
+   },
    {
     "title": "STEMpower Lab opens at UTech",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udFBXSEJEclVIRjB3N1pnUFEzVjZ1UzBVUElyTndpX3lrUWFXaXhjT3l5OGVjeDUzS09veUZZTE0teks2cWpWMHR1X0dvNGNkMlpxZEdvVmNlcVhNQllUcDdEX2p1VjNPVVpiZDdxc0s4aWlFYlpIejRMTDBOYm8?oc=5",
@@ -55,62 +69,12 @@
     "date": "2026-12-18"
    }
   ],
-  "moneague-jm": [
-   {
-    "title": "Corporate Hands | Moneague College gets smart lab",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS09iVS1tS0tYNDNOZHFTd19tVHVDR0JFTXBKc0h6TG9GdjNHakdoUTRoNVlEejd1T28wdVAwVmlWdmtuSmFtNEZsX0diVEtoUTh1dVY2SUY4QzFXNDlrMHNIb1BJMFFxWXhnQlJRLUVSekROWUdpa2lnY1QwSHZKaGJ1d3V3M3A0ODUtanVGMmQyRzlkbUtMNHJZNWU?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Digicel gifts Moneague College $12m smart lab",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGgzZmZXN3pBWEJaSE1vNDl4TjJkYlFFWlQ5cDB0eEJrQnhKVF9WQ1VCNFlFTUdncU5rdlpUZkZGRVVTWjV2ZTVXTTkwcGJsZHVyRk03ZmQ4bmFMWDhMMmpBNEJmT05TenVibmY0eFZRRWpUaGlXRUdQckVSem9VVWR6dFF1SzJkMklmUk9yLUhlXzd1bThZNQ?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "MONEAGUE COLLEGE GETS DIGICEL SMART LAB",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0ekR2Q2R1ekJSTmt4NW9aZTdkNWNBd1Q4V1c4Q1BiV1o3OExqN2tXLVdUSzZSOFF0ZS1LcDBzUGVwMGVsYlVyT0g4STNMSVc0UlBSOFRsQ1Z3ZFBmWWlMSWVGeUJ3M2FZV2J0dkJDRGt5R05rTTUyLV9R?oc=5",
-    "source": "North Coast Times Jamaica",
-    "date": "2026-12-16"
-   }
-  ],
-  "bethlehem-jm": [
-   {
-    "title": "d&b audiotechnik performs in Bethlehem College",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGIzRk9KX2dMbnFOaVpCZlJwRDhrYm16N1hGMVhNSS0wNzA3LXB5RHI4ZzVJdXhmU09QbTdnWWFrQkVfTS1NNl9lNXh2c1p3RnRBZk9qUkJwZ01aOGhpMG9WRU5uNTZBX1dUczNUZEtPSjhxOTFOclljUjAwb3dlNnZIbURFTHpyRmE2Q0w2bW03UQ?oc=5",
-    "source": "Pro AVL Asia",
-    "date": "2026-12-17"
-   }
-  ],
-  "heart-cit-jm": [
-   {
-    "title": "Sudbury Sacred Heart College",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVUtDLTNBM2J3SUxGQmF2QWNsRkQ3eXo4OThJbTEyMjlUU19rdW5ZMnItRURsTTdwUU9hWkc3cXRib3NSTEZCcUhaLVBzVGQtMXlvV24wTWtfSW1kYXROREZsb1VLNU5SYUpGLVFIaUVHWl8zWUxKcG4yVkx3dWRjZmdVVnZLdTdZbHoxTXZNaVJWcFNO?oc=5",
-    "source": "Elite Prospects",
-    "date": "2026-12-17"
-   }
-  ],
   "bcc-bb": [
-   {
-    "title": "New BCC performance Hall to Help Discover Emerging Talent",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMGxMc1FLOGZzc3h3OXVSWThTOVd0R1lkNWZYQktoT2x3Q01KQ1E5ZUNSN0V2SVFaYnhBempTazhLT05wcVVyZFYwbnF2TWY3NXpCdjA2UFUwV01BdjVIUXJZOTFZOGJ5TXEtN2IwMjJ3ekJ2NlRXTmVTNDhkTHhPWUFPUC1NTjB2SXpndjRxOWhjQzV1czBxUXhjQkM4d1YwdjRN?oc=5",
-    "source": "Starcom Network",
-    "date": "2026-12-17"
-   },
    {
     "title": "BCC Expands With Introduction of Dental Assistant Clinical Program",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejlmVVplQU5MUzZqQ01ISFZuSDBUQVBmVUFLQnNJR3VGaUxvREhkVTBFT2pSX0lmNVk5Zl8wR0g2dUZubmVLS2ZYZXFmSk13Rm5uaC1Oai1BWEJuUnFwSVhQazhvbklCbU9QWmlyLXk3VHViS19scmxxUklDcEV1b28wSzBkU04xOEFzdFdfd1h3dWx0YUllb2xyQjBEZXZiWHZfMVJZTmtlTFhER3M0?oc=5",
     "source": "Starcom Network",
     "date": "2026-12-17"
-   }
-  ],
-  "ub-bz": [
-   {
-    "title": "University of Belize congratulates Dr. Dez Avila on Research publication",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVlHOUxHdlNHZ0lfSWhTNEdJQjR5QUEtWHdTWXp3X1RVVjhCNWtXNXM1bHd1djFKMTU4VEQyWmNMbTdaekJESjlsWF9JUHN2V1VRTktfYWlraGlWTUpMRjZKSThpRjlHWEdFaVdPMUF1djlQMlRRTk1jVTFUVFVEYkp4SDJVU0hKSnJyNmpYZ1VBQVY0ZDdEYzlrM1gwMU92eDRWTDBjakJPTDZTalF2WFd0R01EZWdzYXc?oc=5",
-    "source": "Belize News and Opinion on www.breakingbelizenews.com",
-    "date": "2026-12-16"
    }
   ],
   "salcc-lc": [
@@ -122,6 +86,12 @@
    }
   ],
   "dsc-dm": [
+   {
+    "title": "Dominica State College to place greater emphasis on technical and vocational training",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQWhlTk82Nl9FeGtEdHFtX3lnR1gxektlY2I0M09rM3J3Z3Znd3Q3cXRveFdzTlNJUDE4ZTN3NmNPV1FFYzhPWnRzRTVXUEdQbTVDbHJFZjVxa3NBNHJsTEhNSThyMmxDRUttWElEeGluWHVTM0F6bGIwRXdvX0dJVzJvNUVrUE53VGk4ZmFDaFdQWDFaZi1KYjlSR3UwVHlSYVp3UW1nSGY0T2FpVFA0UzhYNjNKVktqcTdUZElJYXBWZ1VPQkVNTzNLZGhRZ05Xd1VaSldxTzNlM1JJZ3l4bWFnSQ?oc=5",
+    "source": "Dominica News Online",
+    "date": "2026-12-22"
+   },
    {
     "title": "Dominica State College restores Physics and continues Geography for 2026/2027 - Q95FM",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUczd0d5ZkdKdVNTdk9ocUR2WWRWZUlKcEQ1SGJHQW1MU19BaVZ1Mm1pOXhjMTNwdUsweGRGVWtyRmVJOXE0bzhObEh3OWV4NU5hd0JBU1ZDYndPUUJIUFVDSlpPUTB4ZEtWdlZvcFp1X2pQalZ2VUJYNXlRYnM2NW14NEZiT19MNlctZENFNmFSbnpwcHh1QjFDU3dIYmhua2RwM29n?oc=5",
@@ -149,14 +119,26 @@
   ],
   "upr-pr": [
    {
+    "title": "#223 University of Puerto Rico, Mayaguez",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdXFBNEJjcEZtUzNtNGNpZFg5ekp2OEc4RjltOHVnQjNzNGdUZEZydVhJVTM0RmpkYWJ5Zy1FQTlXemFqcFJmTzM3dVNTdlFyV2tNbUE2ZUxnRW9uRjRaaENscEpNMmZPUmZDckVWeHNzWFh5aGc?oc=5",
+    "source": "Forbes",
+    "date": "2026-12-22"
+   },
+   {
     "title": "UPR approves new regulations for office overseeing university transformation",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVNQTG15aS1ObTY5eWFNRWxZUFpsbXQxcUNLRk03S01nOWU0N2RGS2NEendqY0R5ZVVVajJsNHNMd0ZqVkE1dTZ5MXpweVZvV3oxUFlWcUNjWTJHeDdYLTlSNTZPNjR2Y3FUamRXLXBlZTB0NTNQd2k5N1Bad3dqQ3IxeGlzcFBLVGtmeEFnQUFCWENWMTZfVlhBWjVjU0U1NDR1dGV3akhyUFZacU1JMEExQTk?oc=5",
     "source": "San Juan Daily Star",
     "date": "2026-12-21"
    },
    {
+    "title": "UPR Professors Turn In Grades on Paper as a Sign of Protest",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1J5YldfRDJNWW9iYWdTQ3I1UG81bncwcE53YUNLaV9uRnNnRTg5VDZ5VVZzSGdXdWNvWGljWGk0MHRqOHNfVWUwdi1jeXNMb25QSDljRnpVUGtsSlZYaHZwVmFJcUlvdFBCZUdLUWdORW5BaUF3MURnelhCR2h2U2lRZmxhTXVkVS05a19ENFJyODdoRGxZU1lWSjVaTmtadXQ5TkdJa2JyZ00?oc=5",
+    "source": "NotiCel",
+    "date": "2026-12-21"
+   },
+   {
     "title": "UPR Presidency Has Evaluated Only Two of Five Candidates for Chancellor",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYXYwREVKdnJLSGUtZ3ZuV2RwMGJ2ZnZpS05OV3hZLVNYU1k3RXFBbDhkOU9sNmdjTWlFdUZ6cm5sN09URDFUZVJheHZmLUtPdGliX05wczJ6WlhOMWVPV1hNU3k4MWJEUm5DZTRIVmhyczV2V2hZNmFvYWJBZkZUNjV5WnBTcEtTNzRMWUZLOFhKSGVseHVReHlhNjBUSm05V1NrUUlpVmV5MTFuUnJDR2pfRFoxU2tLcFRxOEtmcUFpYnd2WGVhaVZHMGZpRDdXbFVF?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmxKaUZ0SDZTR3NRYjFlaUVnY09JLXhWSGpaVVEtQms4NHpsdmUydTBVR2tjdUtqMEJ5QkJQNzdBSUdBS1plOFJnQ0Q3Z21qejdpRG03RUU4cVJ0czBnNmdUaHlxSlc1SG5nMzh6MDBucktST2lUN3NGdHFiRzZEbmI1bUZjT0VVZVFtVWxXNGVIOVhHa1d5THBmamlQTV9LZ2MtRklOSzNoeE9yeURNV0otY2RlQQ?oc=5",
     "source": "NotiCel",
     "date": "2026-12-18"
    }
@@ -178,12 +160,6 @@
    }
   ],
   "ueh-ht": [
-   {
-    "title": "iciHaiti - UEH : Creation of the Student Solidarity Fund",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVE1RVNEVmhSRXJzUGFpa0ZHakNUVFUweVNwUi13TzZyMWhmR3NGOW5BcDhNWG5nRC1HUzJkVDFNaEl5STA4bk1udDV0eWpMRmx6UGtHdnV1NEFSd3p1N2JfMmlrZkFyRTBQSkYxSnc2eXdDekdrcG90bVFmV3lxTXhSTXR2UV8zMnBRdkZ6SmdqQkJScl9FSmNLTkE?oc=5",
-    "source": "IciHaiti.com",
-    "date": "2026-12-17"
-   },
    {
     "title": "The UEH announces the creation of a solidarity fund for students in difficulty",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNG1KQmd4U3k2UXgzbWxfQkhGWEhza0xtczdOZ1Z4YmhReDJJOVcyQ0VtaFVNWmcxeThZYkZjWVJkbVJWNkpMcDVtQ3dUVHBqblpZTjhTQlIwcHEtV1B5ZVpEVU1mWkNINlNQTHBuUEhnQ0VyYmFrem5HOUVMdTRXRWNZZDFjVXJvWVNuTjE1Y1JQWjRxczY0THM4UnppazN6RkdKRmI1V25VdVZUbm0yZzdFMHZZelZfR1VGSGpEOA?oc=5",

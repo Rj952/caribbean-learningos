@@ -1,4 +1,4 @@
-# Link check — 2026-12-21
+# Link check — 2026-12-22
 
 788 outside links checked. 763 work. 23 were dead and now point to an Internet Archive copy. 2 are dead with no saved copy and are shown as unavailable in the app.
 
@@ -19,11 +19,11 @@
 - https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/ → https://web.archive.org/web/20220521064545/https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/
 - https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-baptist-war/ → https://web.archive.org/web/20260717150807/https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-baptist-war/
 - https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/disturbance-tate-lyle-estate/ → https://web.archive.org/web/20260714002331/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/disturbance-tate-lyle-estate/
-- https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865 → https://web.archive.org/web/20250713210238/https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865/
 - https://blog.nationalarchives.gov.uk/life-and-work-in-jamaica-in-1938-like-seeds-falling-on-a-stony-ground/ → https://web.archive.org/web/20250707175047/https://blog.nationalarchives.gov.uk/life-and-work-in-jamaica-in-1938-like-seeds-falling-on-a-stony-ground/
+- https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865 → https://web.archive.org/web/20250713210238/https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865/
 - https://blog.nationalarchives.gov.uk/legacies-of-chinese-indenture-aboard-the-empire-windrush-in-1948/ → https://web.archive.org/web/20250613133140/https://blog.nationalarchives.gov.uk/legacies-of-chinese-indenture-aboard-the-empire-windrush-in-1948/
-- https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture → https://web.archive.org/web/20250520072728/https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture/
 - https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/ → https://web.archive.org/web/20260515111139/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/
+- https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture → https://web.archive.org/web/20250520072728/https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture/
 - https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm → https://web.archive.org/web/20220811230952/https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm
 - https://cxcsupport.freshdesk.com/support/solutions/articles/6000205250-what-is-the-cxc-learning-hub- → https://web.archive.org/web/20250206114808/https://cxcsupport.freshdesk.com/support/solutions/articles/6000205250-what-is-the-cxc-learning-hub-
 - https://www.uvu.edu/global-intercultural/docs/gi_articles/gay.pdf → https://web.archive.org/web/20240728215316/https://www.uvu.edu/global-intercultural/docs/gi_articles/gay.pdf
@@ -38,30 +38,26 @@
 - http://www.moecst.gov.bz/wp-content/uploads/2023/07/National-Curriculum-Framework-1_230705_151333.pdf (503)
 - https://www.gov.vc/index.php/media-center/2576-caribbean-primary-exit-assessment-cpea-2022 (no answer)
 - http://www.education.gov.vc/education/ (no answer)
-- https://shivaboys.edu.tt/docs/CAPE-Computer-Science-Syllabus-Eff.-2022.pdf (no answer)
 - https://shivaboys.edu.tt/docs/CAPE-Accounting-Syllabus-Revised.pdf (no answer)
+- https://shivaboys.edu.tt/docs/CAPE-Computer-Science-Syllabus-Eff.-2022.pdf (no answer)
 - https://www.academiclinkedu.com/onewebmedia/CAPE%C2%AE%20Law%20Syllabus,%20Specimen%20Paper,%20Mark%20Scheme%20and%20Subject%20Reports.pdf (no answer)
-- https://jamaica-gleaner.com/article/news/20260716/cxc-phase-out-traditional-sba-most-csec-cape-subjects-amid-ai-concerns (no answer)
 - https://learninghub.cxc.org/ (no answer)
-- https://www.ascothigh.edu.jm/uploads/dcentre/Syllabus/communication_studies_syllabus.pdf (no answer)
-- https://ascothigh.edu.jm/uploads/dcentre/Syllabus/9780230482005.pdf (no answer)
 - https://www.mes.gov.bb/News/Latest/National-Development-Scholarships-2024.aspx (no answer)
-- https://ascothigh.edu.jm/lib/tinymce/source/CAPE%20Integrated%20Mathematics%20Syllabus.pdf (no answer)
 - https://gracekennedy.com/?p=920 (502)
 - https://www.docsouth.unc.edu/neh/prince/prince.html (no answer)
 - https://islandluminous.fiu.edu/mission1.htm (no answer)
 - https://b.asp.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf (no answer)
+- https://radiojamaicanewsonline.com/local/passes-for-csec-maths-and-english-a-decline-regionally (no answer)
 - https://culturalequity.org/initiatives/repatriation/eastern-caribbean-1962 (no answer)
 - https://uwiseismic.com/ (no answer)
 - https://www.caribbeanclimate.bz/ (no answer)
 - https://caricom.org/treaties/revised-treaty-of-chaguaramas-establishing-the-caricom-including-csme/ (no answer)
-- https://www.pucpr.edu (no answer)
-- https://nlj.gov.jm/?p=26097 (no answer)
 - https://www.migrationdataportal.org/de/node/75556 (503)
 - https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/ecosystem.aspx (no answer)
 - https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/makechange.aspx (no answer)
-- https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/circulatory.aspx (no answer)
 - https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/daynight.aspx (no answer)
+- https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/circulatory.aspx (no answer)
 - https://caricom.org/wp-content/uploads/Final-CQF-for-Member-States.pdf (no answer)
-- https://www.hawaii.edu/spcl03/pace/11-book%20review.htm (no answer)
+- https://jamaica-gleaner.com/article/commentary/20260227/editorial-heart-skills (no answer)
+- https://radiojamaicanewsonline.com/local/govt-announces-bridge-training-programme-to-boost-hurricane-recovery-efforts (no answer)
 - https://mlss.gov.jm/news/caricom-skills-certificate-widening-access-to-employment-opportunities/ (no answer)
