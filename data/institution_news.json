@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-22T17:35:33.876Z",
+ "updated": "2026-12-23T17:25:03.701Z",
  "news": {
   "uwi": [
+   {
+    "title": "Nine-month bond for UWI theft",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQnA5OFpTcE1ZR0tJMGRZUHl5Sm9xeU1SYUxiYnlCZDlUeC1EM2dKZTZOR1B2YnJqa19tWl9wUkRKdkw5cExIc3JqVnFnN3hQazJvaTE3U0dDRHdVMG4zckdYODdQRGFtTmt2UE5ibTZkY3RB?oc=5",
+    "source": "Barbados Today",
+    "date": "2026-12-23"
+   },
    {
     "title": "UWI investigates cybersecurity alert, says no confirmed impact to systems or data",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHFFTU1RUTFybElSR2xiZXlXOEt6M3VoOHNfekYxZjRzam95UmJjOGZXNW1yWHBLVHZ5NTB2YlZjTnZEaS0ydGlhaHh1bUYxekhvM1RKZnF2cXFEcTlEVk1KUEt4U3NvbXZDV2QzY3d3UHNkd1cxTUl3d0Itc09KVWlaM0NWS2ZveGxFMVJNbEF1US1MN0RLUnFhSFR4MzloRExaWTN0UlBabjhWWGZXYjJSTU54Qk5fanZxYkkxXzBZbFhX?oc=5",
     "source": "Caribbean National Weekly",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "UWI business students participate in AI-supported simulations",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
+    "source": "Trinidad Guardian",
     "date": "2026-12-22"
    },
    {
@@ -19,18 +31,6 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmVmbldYSVpxbnRJZHpKZzV6WnFhcnNKZDl4dHZZcFFDb2RidFdncUdIVDBmSlpYRWNQYnJUM0MxQk9VSzdTeFd3Q1pMdkNPeXNXYjdVamQxWE01UGxjSWhGYlJGcmdib24zTWVOcndsMG9XdThGWGNOeG1EOUlBdVRNaGhkbGdnZFlFMVdvd2VpdEU4MjlQc1NhamxsMzVB?oc=5",
     "source": "Jamaica Observer",
     "date": "2026-12-21"
-   },
-   {
-    "title": "UWI business students participate in AI-supported simulations",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
-    "source": "Trinidad Guardian",
-    "date": "2026-12-20"
-   },
-   {
-    "title": "Dennis Minott | UWI Mona must end nuclear power charade",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVRpZm1aak1QaFhyQTVHTlhuVTZrTlowMG5UR2V1QnBHZmRDUlFTeFNKQmdNRkxlRTdkNDhCcmFDYVRPMFhfN3NURzhVSHZEMDRsaXpLX1NXWm15dmJleXp1MDhwd25sU0lpaHFSY0xfNVhKakhDVVdkV1dzVHh5akZzV0JaQThiYmw5d1BVRTc4UExCWjNXSFNMRVdqM1JvNFlHWG5B?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-20"
    }
   ],
   "uwi-mona": [
@@ -50,8 +50,8 @@
   "uwi-five-islands": [
    {
     "title": "Paula Lee Earns UWI Five Islands Award Nomination for Inspiring and Uplifting Others",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTRiM0cwRHJMQklnbktwRHB5VFpoQVVWYjB4Sjd6SWMzQXZzV3RoTVU0VDdqR1hNUWtEalZreEZjeVVDOS1iZDVWaEczcnF5U0RPdzZfUHpDeTVheVF0dmFiUU1MWEtzM21FNXk2MDdKeTNGcllSUGFERHB4UW5hcjg4cEEwWHBQZkxHZl9rdFVPb3MwR0xfTmhEWl9iT1UyRGZKSVdJaUZ2YTJvSVA5dmJGbw?oc=5",
-    "source": "Antigua News Room",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0gwQXdOUldrUmZ2OEZoLUFwOWJzVG1RcWdMcXVBNFpvbVB0bkhJeG5VN1FRSkFMcTU4bDJPNndJVFNLUXMtaVMzYm40WDE1NzVIb3ZNcUhrNlpSYkpReG44Vi05WHlnOEd5cnN6TjB2SXRXMGdIZlhUaVJ6RGVPb2IwOWM4RmlsUDFXWWxzeXZhM0JNY3pLR0tMSFpqYl9CaVFfNF9BQ0FUOUFuRWlyUEtfQ2xFMlk?oc=5",
+    "source": "Antigua News",
     "date": "2026-12-22"
    }
   ],
@@ -61,20 +61,22 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUxTa2cxcVNYaWhVWW9mc1p3Zm1WSUlpOENzNURMeXdiOUxjOE5MSHZYSjZXaUxIeGc1aF9EWDd2YThtd19nQUFyRkRtN3NmNzE0N1V6QTNhWnpON0xBUHB4S242ZFZKRnduUFFXSlhUR20wWUt2a2V4SVJHQUlJVGpaeDg4Z3R0dmR6aFhiZXJla0VEeFk5ZjZNQ3p3X2Iz?oc=5",
     "source": "Jamaica Gleaner",
     "date": "2026-12-22"
-   },
-   {
-    "title": "STEMpower Lab opens at UTech",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udFBXSEJEclVIRjB3N1pnUFEzVjZ1UzBVUElyTndpX3lrUWFXaXhjT3l5OGVjeDUzS09veUZZTE0teks2cWpWMHR1X0dvNGNkMlpxZEdvVmNlcVhNQllUcDdEX2p1VjNPVVpiZDdxc0s4aWlFYlpIejRMTDBOYm8?oc=5",
-    "source": "Jamaica Gleaner",
-    "date": "2026-12-18"
    }
   ],
-  "bcc-bb": [
+  "emc-jm": [
    {
-    "title": "BCC Expands With Introduction of Dental Assistant Clinical Program",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejlmVVplQU5MUzZqQ01ISFZuSDBUQVBmVUFLQnNJR3VGaUxvREhkVTBFT2pSX0lmNVk5Zl8wR0g2dUZubmVLS2ZYZXFmSk13Rm5uaC1Oai1BWEJuUnFwSVhQazhvbklCbU9QWmlyLXk3VHViS19scmxxUklDcEV1b28wSzBkU04xOEFzdFdfd1h3dWx0YUllb2xyQjBEZXZiWHZfMVJZTmtlTFhER3M0?oc=5",
-    "source": "Starcom Network",
-    "date": "2026-12-17"
+    "title": "VP Records Support for Recording Studio at Edna Manley College Praised by Gussie Clarke",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEhZbUpJWGdjQzdJbGpVVVFNWW92aGlFTkEzYVhULVcwUFVqaVlETU5xNVB1bmpOVERLaDdZWlY0TV9iU1J0bTM4MTdxUDlNVXRiRllabDUwWkJ1UGlucGJEWXBGSjk2aDNSNHI3YmpCSHpKVWp1UG1yR0FrdTBrYWJIT1J1Z244dThPczVsY1VweXBKbUZQY2pIQy1HdUFrUjVEdnlLV0RnNnNUbXVlOFJn?oc=5",
+    "source": "NY Carib News",
+    "date": "2026-12-23"
+   }
+  ],
+  "moneague-jm": [
+   {
+    "title": "HUNDREDS TO BENEFIT FROM SMART LAB AT MONEAGUE COLLEGE",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONG1sVDNwWS0wcUN1Q0RRTTZmbTlrWlJ1bktPbWlCaS01YlFwNV9SR2VRMWVyVUl4bUNoUmZoZUE0OVlDNzNYOWdyaEdkNVJZeTNyVlZ5QkpHRFVGVU1UOHFRSFpNSmc4aHRVMndkYnAtdFJsbUV5MWczRDhiX3BSRmNncHZTZl9XOGUxbTBR?oc=5",
+    "source": "North Coast Times Jamaica",
+    "date": "2026-12-22"
    }
   ],
   "salcc-lc": [
@@ -109,12 +111,14 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeUFMX1BnN252b0VoVHZONW53SVdLLVNnejFrRmM3UENTUDdiSklQbV9GQU4yV0dQNXYxTzQ5TTJBZzQ1QXNmaldjbS1CVUQ3WExRVDdYNmk0UjNkbHFlaHJkLTdJLXN5MkpLbTBqMUJvdEQxTl9aUFk1Nl9iVENPcGIwQmNVRjdYSEMxVmg1aVlIQmE4aWtZSnp5eHdqMUpfbk8xUkRyR0pXWUhkMWFqSE5yTG90VGJBOUhGU1RRY3V4TjVUbG5IdEEzMkc?oc=5",
     "source": "Dominica News Online",
     "date": "2026-12-18"
-   },
+   }
+  ],
+  "uvi-vi": [
    {
-    "title": "DSC’s Malisa Richards receives regional Innovation Impact Award",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlZwTmJSRXA3M1M3YlNWTHpPMjZRd2Izb1E0X2dSdlJYNHZvb1FRekRwaE1qaFQtUHRYNXdKSmwzRUhXelM5LW1nTVB5NkE4RE5aN1pXUFEyRENudU5CTUoyRWJLSEJQQndFam9NdzhmdkpMenBtNm13NmRSWUw0SzBKWUsyYlVLN2Z4Yy1UajNpaVd5SFBlaDR3cWx0VGFPMUl0Mm5PYTFYd1o1Z0c3TXNwUVcxZUowanJzTmhsRzJ6aEda?oc=5",
-    "source": "Dominica News Online",
-    "date": "2026-12-18"
+    "title": "Governor Bryan Congratulates Lieutenant Governor Roach on Naming of UVI Free Tuition Program in His Honor",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFFKSkxRM0NadjJRcmtwbkc4TUVMNTVHekpUbnlHS2xRNjkxUVJtMjU0QmZ0alZvSWc5bnlvTkpoaEFqdGJ4SUR4Z0x4RThrdEgxd05SbmVrVkFfcER6S29sdlZmenlBSFozRHJLSWtQb1NoX0NtUlJWQkhUNnd0QzlWcG5BMGhNUXB4aWFUNXF0UnB2R3lLUkdvcDBzdDJJLWlYMzVpeExmRnBmQkRwcmJ2blVvOGhCUW52bU1lcG51WjQ?oc=5",
+    "source": "Government of the United States Virgin Islands (.gov)",
+    "date": "2026-12-22"
    }
   ],
   "upr-pr": [
@@ -135,12 +139,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1J5YldfRDJNWW9iYWdTQ3I1UG81bncwcE53YUNLaV9uRnNnRTg5VDZ5VVZzSGdXdWNvWGljWGk0MHRqOHNfVWUwdi1jeXNMb25QSDljRnpVUGtsSlZYaHZwVmFJcUlvdFBCZUdLUWdORW5BaUF3MURnelhCR2h2U2lRZmxhTXVkVS05a19ENFJyODdoRGxZU1lWSjVaTmtadXQ5TkdJa2JyZ00?oc=5",
     "source": "NotiCel",
     "date": "2026-12-21"
-   },
-   {
-    "title": "UPR Presidency Has Evaluated Only Two of Five Candidates for Chancellor",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmxKaUZ0SDZTR3NRYjFlaUVnY09JLXhWSGpaVVEtQms4NHpsdmUydTBVR2tjdUtqMEJ5QkJQNzdBSUdBS1plOFJnQ0Q3Z21qejdpRG03RUU4cVJ0czBnNmdUaHlxSlc1SG5nMzh6MDBucktST2lUN3NGdHFiRzZEbmI1bUZjT0VVZVFtVWxXNGVIOVhHa1d5THBmamlQTV9LZ2MtRklOSzNoeE9yeURNV0otY2RlQQ?oc=5",
-    "source": "NotiCel",
-    "date": "2026-12-18"
    }
   ],
   "unibe-do": [
@@ -157,14 +155,6 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejMzNVg5ejlfZXp3aUswaE14akRoc2JhZHpXNXNkM1I4Vk90QUVMTnNmWTUtMWxER1JXM2VTbGwzZmI3ei1heEkzVlVVNV9kUmFIcDJPTzdTV1V6di1uWDBRNUtBWF9oVnJ5SjF1ZHZKeGxHU3JlQVRQaVZaT2wzeW1Icw?oc=5",
     "source": "De Último Minuto",
     "date": "2026-12-20"
-   }
-  ],
-  "ueh-ht": [
-   {
-    "title": "The UEH announces the creation of a solidarity fund for students in difficulty",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNG1KQmd4U3k2UXgzbWxfQkhGWEhza0xtczdOZ1Z4YmhReDJJOVcyQ0VtaFVNWmcxeThZYkZjWVJkbVJWNkpMcDVtQ3dUVHBqblpZTjhTQlIwcHEtV1B5ZVpEVU1mWkNINlNQTHBuUEhnQ0VyYmFrem5HOUVMdTRXRWNZZDFjVXJvWVNuTjE1Y1JQWjRxczY0THM4UnppazN6RkdKRmI1V25VdVZUbm0yZzdFMHZZelZfR1VGSGpEOA?oc=5",
-    "source": "lenouvelliste.com",
-    "date": "2026-12-17"
    }
   ]
  }

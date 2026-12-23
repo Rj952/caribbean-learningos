@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-22T17:35:33.876Z",
- "edition": "2026-12-22",
- "nextUpdate": "2026-12-23",
+ "updated": "2026-12-23T17:25:03.701Z",
+ "edition": "2026-12-23",
+ "nextUpdate": "2026-12-24",
  "digest": [
-  "34 education stories from the past 5 days across 4 areas.",
-  "Caribbean higher education: 12 stories; latest from Caribbean National Weekly.",
-  "Caribbean schools: 7 stories; latest from News Source Guyana.",
-  "Global higher education: 12 stories; latest from Forbes India.",
+  "37 education stories from the past 5 days across 5 areas.",
+  "Caribbean higher education: 13 stories; latest from Bushwick Daily.",
+  "Caribbean schools: 5 stories; latest from News Source Guyana.",
+  "TVET and skills: 1 stories; latest from Trinidad Guardian.",
+  "Global higher education: 15 stories; latest from UNESCO.",
   "AI in education: 3 stories; latest from Indian Television Dot Com."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
@@ -14,6 +15,30 @@
   {
    "name": "Caribbean higher education",
    "items": [
+    {
+     "title": "Bangladeshi University Alumni Mark 55th Victory Day at Jamaica Performing Arts Center",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMU1vVGhZSjRKc3VzOUhnR0J4c29qRTZINTNkcnFBeWdhNVVqM084QzdQQWgyNi1jRERtOENoemdhdVgydUVhRnBXOHJ2dUVoSXNZNDYxNDZFbUs4N2ZMZUlLR3BLTjh6WnM3UUZYaTdiNmlGWHZsQXNEZjZFMjRCZFQ1T1ZaVHRWVk9TLXp3YnFsNWsxakI2c3huVnNKb0hJVjJ3T3RxSlMyUQ?oc=5",
+     "source": "Bushwick Daily",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "More Than 2,000 Caribbean Students Receive Guidance on Pursuing Higher Education in the Netherlands",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR2lWV3VvaWR4TXhGLWlTNjBTd2tjOUMxcEc4dmtLUGdIc3p5QWRwSFFPN3Q4VzNYTXZ6NVh2UzZFUG5UTFFkQ2pmTHNBYjhSVEQ2Zm5ocEtQb3dYZHo4RWI3anE1N1d0OGNoa2hNdDh6MDV3TlpFMl81QUpPS3VxbUNtYk9acHpzVkw1R3ZjNkRDei15WDExaEhFUDdZb1JITnh3RWNuY1ZJZF9mdXVHbGREd3F5c2JOQTBOZVQ1a0pUb2hkWG1Kd0ZvVHg2VXA3SEY4QlRTZXo4Zw?oc=5",
+     "source": "Curaçao Chronicle",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Nine-month bond for UWI theft",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQnA5OFpTcE1ZR0tJMGRZUHl5Sm9xeU1SYUxiYnlCZDlUeC1EM2dKZTZOR1B2YnJqa19tWl9wUkRKdkw5cExIc3JqVnFnN3hQazJvaTE3U0dDRHdVMG4zckdYODdQRGFtTmt2UE5ibTZkY3RB?oc=5",
+     "source": "Barbados Today",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "St. John’s faculty union criticizes university’s cuts to graduate programs",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3R0Sms1dlBKdzNVMVRJQ3ZDZFJ6RUdsM190UUEwQTE0SmcxXzJpOWtSUlJMVUdrU1N6TEZUd2N3Ml9ZckxKUUFjS2FPdnlJTDAzM1k3SlNrQXFzaV9LVkk5TmliaTNtbE9paTlOMzVjZlkteFdkWk9fdEg1VGxTR2VKdFdSVTNrSFlwbmhJdWlnRFdEX0xMaHpyNHhHakIzUGVXaEx3?oc=5",
+     "source": "Bushwick Daily",
+     "date": "2026-12-23"
+    },
     {
      "title": "UWI investigates cybersecurity alert, says no confirmed impact to systems or data",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHFFTU1RUTFybElSR2xiZXlXOEt6M3VoOHNfekYxZjRzam95UmJjOGZXNW1yWHBLVHZ5NTB2YlZjTnZEaS0ydGlhaHh1bUYxekhvM1RKZnF2cXFEcTlEVk1KUEt4U3NvbXZDV2QzY3d3UHNkd1cxTUl3d0Itc09KVWlaM0NWS2ZveGxFMVJNbEF1US1MN0RLUnFhSFR4MzloRExaWTN0UlBabjhWWGZXYjJSTU54Qk5fanZxYkkxXzBZbFhX?oc=5",
@@ -27,6 +52,12 @@
      "date": "2026-12-22"
     },
     {
+     "title": "UWI business students participate in AI-supported simulations",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-22"
+    },
+    {
      "title": "UWI – London Benefit Dinner Raises Funds for Caribbean Climate Research",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN21PSnR0Nm4yWG1Zak5KeWNYbzJad0pXVlBTOEswajU4VHg4cWV4VmpPdndhMGFRM25yc29za25jUlJTZWZTcUcxU2lfYlJYNzdUVUVpQ2FRQndQRHR5anBtU1NwZDY3dlpZekdUSmI2RU1sdkpjcmxRQjZDOGNwZHl6RFcwUnIxX055ZlRZMHhYNVpIbVlkU1N3?oc=5",
      "source": "NY Carib News",
@@ -37,12 +68,6 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmVmbldYSVpxbnRJZHpKZzV6WnFhcnNKZDl4dHZZcFFDb2RidFdncUdIVDBmSlpYRWNQYnJUM0MxQk9VSzdTeFd3Q1pMdkNPeXNXYjdVamQxWE01UGxjSWhGYlJGcmdib24zTWVOcndsMG9XdThGWGNOeG1EOUlBdVRNaGhkbGdnZFlFMVdvd2VpdEU4MjlQc1NhamxsMzVB?oc=5",
      "source": "Jamaica Observer",
      "date": "2026-12-21"
-    },
-    {
-     "title": "UWI business students participate in AI-supported simulations",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-20"
     },
     {
      "title": "Dennis Minott | UWI Mona must end nuclear power charade",
@@ -63,28 +88,10 @@
      "date": "2026-12-19"
     },
     {
-     "title": "UWI philosopher discusses biblical archaeology",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeVBjUm5QXzQ5amZ2OENvNUFjd1pkRzZnZ3duVjQ0N0hqWDlMM0FLQ1B4SWNJa0o3YmcxNHpwX2p4d3h3S2R3ZU9pXzh5Ml9DbjdqQWNIejcwT0IyVjF0QkpwLUdyNUgwa0NKcjhqU3BNQmJtSnoyNXBWNGxRa2Jya18zMTNXNThFeXBianMyeGZWR25icUh2YWozNjlFT3ozOW5RaGVR?oc=5",
-     "source": "Trinidad Guardian",
+     "title": "Cambridge University chancellor denies misconduct allegations",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWtYaUxJUGllNmhyZ2hWaU8xVHRpc3JCaUlGRkFaQ2l6ZXVqZlZlaV9Vdy02RmlvRUVKaVMyTmJaMXdudGxnYm9oWmx2dXdvRUcta05BQk51WnNtWU9Fb01pVWxiNGhHOHVlVWszODdvNzhOaXJlOVlvc0hjU0x3b3lqamY4bjZJM0pEcldlQWVFMW4xdWVneGpwSjBIUndKYlBQT1E4VGU?oc=5",
+     "source": "Jamaica Observer",
      "date": "2026-12-19"
-    },
-    {
-     "title": "STEMpower Lab opens at UTech",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udFBXSEJEclVIRjB3N1pnUFEzVjZ1UzBVUElyTndpX3lrUWFXaXhjT3l5OGVjeDUzS09veUZZTE0teks2cWpWMHR1X0dvNGNkMlpxZEdvVmNlcVhNQllUcDdEX2p1VjNPVVpiZDdxc0s4aWlFYlpIejRMTDBOYm8?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "The Robin Foundation™ Appoints Mathan Kannayan Director of University Partnerships & Outreach",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzF6cWtsOVM5OExkNDFQcEdrbEtQNTlaWDBqOUdjeEcxRFViVXJUeUoxZWF0aTZOVEFwYnp6b1ExTDFPaWUyVFRYSW5NVVNrOWZFTkU0bXE2QUxkdGxxajE5RWR5blV6cld0aGhTX2NoUk5PMzktdV81TEs5QWU2elVMbmNDcnlOQTMyNWtpamxsZXd3VlFhNDdTQVM3RWtJaGc5NmM0SUNzb00ybXctYXBmUklMVzdlencycXNPUURZdmxwTzA2b1kyWFJxTXhuVl94Z2RvVFphVG9oV2lVSHZYMVZ3cmc?oc=5",
-     "source": "The Des Moines Register",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "UWI London dinner backs Caribbean climate scholars",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44c0FSb1l0VEtyYzEwRkpVcEF0QkphMG10R3BQRU1GRU9iUFQzSlZYUnh4djdnT0NqRXBZVzY2ZEZQQTBRWWVRVzk5U3k2NlozSXlvS3NMMktLakJ5c1ZGQWpn?oc=5",
-     "source": "SKNVibes",
-     "date": "2026-12-17"
     }
    ]
   },
@@ -95,6 +102,12 @@
      "title": "Survey in schools finds worrying trend of students and vaping in Guyana",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDJxelA5ZUJPVWNrQ0p2ZXdSUm1HVmw3ald4OFAzMW9GMnpmR1VMR2d4M1pvRWxQS19pSWpuNnhIWjM4b2NGWXhLOWRzRmJCUS1hM1FkQkRvelNOQV96X3BUcVZLUTZBYjJVTDdOQzhRRjhveEk0Q2FoQjFRdHV5N2pVanpqNXNRLVlyZ1NUQzVNaHQ1cGRKNkZyTi1maW1ZRVQ2Qg?oc=5",
      "source": "News Source Guyana",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Teachers’ Service Commission to speed up long-running suspension cases, says Blackman",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEFIYk84TGJ6YTczaUVOLVE1VzJncUdSNmJJVkp6R3FEWjkxNEdNb3dpLWdfZ2tOdU12V3ZzQ1B5a291T3E3dmRpeW05TzdES3lyU0ItQzhrbVBIZjZ0NnF3R0tveFlybnludmwzbnBFaTZnRjFSQzBjWHNubUFzVVN2YklfbmpzakJ6UUF0Wk5aZmZ1ay1TVlFSWjZNdG1YUnFFSXdwR0pZZExUQzgway1YVGo1VGluUkx1Zg?oc=5",
+     "source": "Barbados Today",
      "date": "2026-12-22"
     },
     {
@@ -110,38 +123,63 @@
      "date": "2026-12-21"
     },
     {
-     "title": "Inclusion without support: Are we failing our children and our teachers?",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZERHazNyWnJ2TmVYdk1pZ3A3M1F2QnpGclVBbnc0empMWjVXbTQ1Zm02MzdDWHJzUG5XemRObkJCeTUwYXhxNFVnZEthM0h5dFA3QjdrRGF2Z3BwMVgtdmpkR082blpqV0FSZnc3U0tITnRVMUxYekltZGRWRGMxT2dqNlV2TGpFNVNDNVBlY3BtR3FfNGtKUWNRWmZxdkJncmxVZHlaQzBhY2toMVVQUG1IZ1E4Q0V1Y3NN?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-21"
-    },
-    {
      "title": "‘CXC is Caribbean’s most important organisation,’ says JEF president",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkxDQ3pvdVpDU3VjWWFsWENqc3NVbThYcy1wbW5feG9hZFdRZDJ0d2xMd0Rqa1FJWWRpalNkNDY0Skk5N2hDUmptTVNLbGJaSVNZeGFXaEpSQlhBR0NvS3lXUHhKcVZDOXAxdzUzZ0w2dkgwWDkzUmdRbjZrS2Zib0E5Z3IzcldiSmlOOF9KVXBxc2NQbTB1SHlWdnRqRG8tQ0E?oc=5",
      "source": "Jamaica Observer",
      "date": "2026-12-20"
-    },
-    {
-     "title": "Chase’s Academic Foundation dethroned as Naparima, Excelsior set up KFC International Schools final",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWNHdzdqaHF0dHdqd2pid29HY1J3TE9yZ2lRT215NENyR3Npa0lOendubjJIVHV5NWYzYmx0SW9KenRUMHEwb09ZN0tjLXdDRF9BeWl4bS0tX0trU1l6NUdlZ21zUXd2X2Q4X0lqWjV2R04wNmpEcWRYYTJ0UnE2WHEwQTRLRmlHbjVlSXhKV19OMlBlNnNYWHRLRmk0TGlnU0pEdGlVWWczX1NOalZzTDNHel9KdnlsLTJjRnBpZnp1M2hUb2ZvWGVEbzF0YUpMLTJ3?oc=5",
-     "source": "Guyana Chronicle",
-     "date": "2026-12-20"
-    },
-    {
-     "title": "Teachers Groups Concerned About Suspension Of Merl Grove Principal",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZy1VSHZKYXNwSWJhcnQ2SFI2bG9hT1hrYXRJSTJzY3VEcFpma0ZDcEdqakI3NjRZalJRRHdVTzhIN3R0ODc5dHNJNjVvUHlQeDhfbTA3QWxUSkZNM0kxN2dOU2kzMFVrZ3lwbktfY0x3ZTJlX0NZanRmejFCSG5WYjg3RXppVDFLMHViaF9fXzVlSlM4SjlnRS0tWm9MVHBTSm1LY1R2cFh3Vkk?oc=5",
-     "source": "Radio Jamaica News Online",
-     "date": "2026-12-19"
     }
    ]
   },
   {
    "name": "TVET and skills",
-   "items": []
+   "items": [
+    {
+     "title": "Industrial revival requires skills training, economists say",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0VRVHVLSHlzUDF2S1d3dW9KYzlsdjFxWUNscE4wT2tadmV5aGtfSzVPSnlOS1Ixc2RvMHB4RTdHZHlOLTdnQnN4ZVcxaTlBU1VfQTFVbGs0QnBvNW9xSnhlX1NONFRGSVRaRFdSb0xRMFhQZDFDQ1BoN2lBNXFTZ2VINXNKYjFycjlLMGhtVnBoTHhjRVB2Y2RvQTZQWlVNLWlDUjVCSVNJWldoZzBWQml6SlZoVEk?oc=5",
+     "source": "Trinidad Guardian",
+     "date": "2026-12-18"
+    }
+   ]
   },
   {
    "name": "Global higher education",
    "items": [
+    {
+     "title": "UNESCO IESALC provides technical assistance for Venezuela’s national consultation on a new Law on University Education",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRHFaUWJQenNKUWZKQmNVaDVwYXZqb21KNjVsV2xMb0dvT3ZhVUFrZS0tNi05SDB4Xzdza2p2dlhxSGhBQS13bkhqek5YdnZVQjJBbVRSb0RxZDFqVDVTOVZoRlU0RzBSR19VUDlMSy01OHZGU3pNZnVCMmprTjVuZ1JSMTlCbkpxbGVUY2d1LWlQUDZielk1UmFmamF1Z3I1NmZVcmNtMC1KOWFxbF8wWDQwNGk1MDQ3X2N0Q0puVjFDaEZUS25VVkRCTHpuWV9PQ044?oc=5",
+     "source": "UNESCO",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Research Article - Following the Baobab: Seeding growth in Australia–Africa higher education and research collaboration",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc093ZjE1cUtBZ25jQmZZVDQ3ZmlVcllhWmFlSVFjTFNFTm5kN0MyRUJYeUJTSGNJR0p1d0VDTHRJUlp5bXJVLXVkX3hBenRWbHdPQ3BsNU1zVzNXY2RsOWUzd29Zc0lYMEUyVDJQQW1NUW1kQ3FkekJSTVFTNklMQm9XTnM1andfRlNaNjNOUGl0ZThnN3ZnREJWQm5IdXNCS3QwajkzSnYzeElWcFMwdzBHZEJtQlk0Q2doQkdRdnFTMnkwZ3FvZmI3bHZtU1RLbndHV2M3VlVwZkZmMXFHRHlSVmFLM1hpbi1xS0E2d0d2dGdZY3E2WU1TSVkxa0ZyYVdwV2FpWVZ1Zw?oc=5",
+     "source": "Commonwealth Round Table",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "UK university surpluses will be ‘short-lived’ as student visa crisis bites",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1E2eDc2ek83QlRBOElrM3AzZTZUSk9aRHdpb09Rc1lZaHFJc1U2aGJUdlJteGdsSERIdTZCeFphaF9TN19DTlY5U2pxV1Q2eWpBNGpjeGh3cUViVE9aRmhWSWxtaGZ2VEl3cTFzUkZJbkVCUkdRUkdZLUwtOXZ6c1A1OEc0UlFqa0xOMU84YjVqMUZBZ2hRaGFscWRQQQ?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "The state of AI in higher education – US professor concerns",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9waTRudkZ4aE1CYzQxRTlHVTdmWHhFbV9YVmxsdzZmdmlGbEVMakZla1BYVmdyLXN3TlhJQ0x6YkdrM3Q5Um9fZUVzazduWF80R2cydEVVRXJUVjI0RVZjRE0zQzdJNWNVbnNjMTdzQ2paNWl6d1hv?oc=5",
+     "source": "University World News",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Changes in the law won’t guarantee students freedom",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMkZOY2VWbmRTYVM1VURnSW5YdjBjLS13bDBUV2h0TVZCOGhUSTVzS2pfNm9DekdYeTFaMjNLWl9rSVEwOTltLVk5MF8yODhZMThueEZsZmFWQ0xFaVNnMkllV2lOcmhzRS0zS2J4ZFhTbGJxTWU0?oc=5",
+     "source": "University World News",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Don’t get too attached to your university. Grow something for you",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTNiZ3V0NmpLbDZfSFlWbU40Zy0yZUFKVDhvVURsSTZpekNiWHN4UkZTb01ieFAtWjZkSTFGQ0Q5ZjZzLVFSQlZhRkk3Ymk0VmFRak9Qc2tqanQyM01YdGJzUzVRdF9UNERUNkQ3anZCd01sNTdjTlZCM1IzaVJqYlFCVWxuWmdBTGg1WFVQM3lPUEk5cGgxSjAxUkU3SlFGN0xj?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-23"
+    },
     {
      "title": "Westford Learn: Redefining access to higher education through flexible, career-focused learning",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWnhDLWJHVUlTVXdUSFFkdG5ZX3ROR29JX25qR2FGUjhCT005QU4tZTJMd055Q2V4Mmk3eFkyRHM3M3VDQmxUMjk2cERZVUdoNWU2YmFRV3hLT1A2c3pfSnZoeDVDRnJLWENDcDRFeEplc0RaR0VDM0U3WHBmajdaZnpEVTU0d0tKNXFBOFlKN0xUQS1mTWtoVVhWMDBKRlRla0J2Vjc0eVY0dGNWQk9JN1VOR0pndWtQUHMyVW4wQUJwVkdOazl6dVFJYlQyc0hGTE1QNHA2NEllSFJ5ajRRN3FMUnpyZHZkQWI1NFl4Qm3SAfYBQVVfeXFMTXFlTzRCeUNJT3Z2dk54LTNPT0pubGU3UldWVHVPdUVQX0EtNzZiUWZKR3k1MUZoSWZiN2VtZUpsQXRFa2x3NS15d2g3X0h3Mmc1MEd4eFg2aTc1RFpGRV9jRnJJWWt5QjV4aUZkUXJ1OG4zZmRnQ29GREJqWGwyYUloOEh6SnFjejlvOWFTMEZaQTVOaVZEMC1lSGJNVjVKZUFxNmNHY1RUaTlhd0VieHBRM3FIU0tqdHdqcGRjVDV4RFRjQWlqTktFYk40eV95RnR0UU1vdmYxWFprQjJGYmo4amZRUzhTNVRlbUxlU05RU2hucllR?oc=5",
@@ -167,14 +205,20 @@
      "date": "2026-12-22"
     },
     {
-     "title": "NSW rejects calls to intervene in university governance",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3JuWGY3cXdjazRpbFlETEFMaW9ZVDItVHlhTFB2TWlTb3hON21JcG9ZZnhSMko3U3hlRnkzaFFuVUdUSS1STzhFd0dxZWl4OHc4MkRBNE13em5EMl9PTDc1YWYwQlItUXM4aE54eFFkTTI1VUt2NUMwMTlYMFh4Und5cHJEVE5KYm0tdFhEd2laa2lsa0E?oc=5",
+     "title": "Demand for sub-degree qualifications ‘not fully understood’",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0gyOENSQVNxYmNibnBjNUdGdWxhUTRBSTZ2VW1xc3VFd1UtdV9YSHY1R2pxeHh1Q0l3dFNLbFlwYXdJVXdoejl5aktKaVpxeWJWMkkwRGJvaUdfQjRLNUZCLUxUTDB3TXBCR0RYTWxUMmEzV21YeW9yT0Y4bWlEUndJS1RpSDNadEI2eFN6MlZWa1N0ZjVZVTVjdw?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-21"
     },
     {
-     "title": "Demand for sub-degree qualifications ‘not fully understood’",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0gyOENSQVNxYmNibnBjNUdGdWxhUTRBSTZ2VW1xc3VFd1UtdV9YSHY1R2pxeHh1Q0l3dFNLbFlwYXdJVXdoejl5aktKaVpxeWJWMkkwRGJvaUdfQjRLNUZCLUxUTDB3TXBCR0RYTWxUMmEzV21YeW9yT0Y4bWlEUndJS1RpSDNadEI2eFN6MlZWa1N0ZjVZVTVjdw?oc=5",
+     "title": "How to teach students to stress-test AI-generated code",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenhVbGJ6Z0Q0ZVRvTS1xNElyU01sQkVKNmJRYUlWT1AzN1JYekdQZXFFTmtZcUNJejVTRVlQNkxhNGlfa1l2NnRVTlNTcG13SXJYNW9rWUVMc0c4YnBXVWdHenhVMkxBcVNxMDJpUFI0VE85MF9LSkJGa0k3cE9PV291ZGNEMDBSeWNURm5fczVCaFEx?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "NSW rejects calls to intervene in university governance",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3JuWGY3cXdjazRpbFlETEFMaW9ZVDItVHlhTFB2TWlTb3hON21JcG9ZZnhSMko3U3hlRnkzaFFuVUdUSS1STzhFd0dxZWl4OHc4MkRBNE13em5EMl9PTDc1YWYwQlItUXM4aE54eFFkTTI1VUt2NUMwMTlYMFh4Und5cHJEVE5KYm0tdFhEd2laa2lsa0E?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-21"
     },
@@ -186,33 +230,9 @@
     },
     {
      "title": "Public policy is now a big draw for Indian students, says Ranjan Daniels of UChicago’s Harris School",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0lXaHRLaDd3cWUyN3hZWi1lQlI1MGZFeDZBMDhrX2Y2Ymx6R19LSjdwYnJqd2RBOHJQd05HQ1pHTU9tRE1PRHRPUjVqR2dUX2xDNlpaWTRHaFpWLUZmcEpOb0hLbnlpWFhhYWE4V3NqbEktVmNJMmxNNmNITmVHV3NHQXVIN0lJU3p3NjgxQjFHOTBFM19TNl9Pa1ljS0QzRFJ1dXBUbmFySDI3ZER4OGdfT1RnY2J5YnpKc1FVNlJXR2J0THlfQWdVVFUwTkFrRTN6OFpvZU9Tdm0zTDRNXw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0d4UUFmZ0NnWkE5ZVp2UUJZanh4S28xYlBOSzJ3Nl9nWEVLQWxzQ0JLbEQxbENCbF9HT1BpUjIza3dFejV4aGtEWUR6ZzVUWTRhelJVTENUckZJMkE0N2ExYkI2T3dVWWxwQmNpY0xZTnBSR0lNdlYzOUZvbTdIMVRXbTZxUWg5T1h4ZkNIWDA2cEtyVG9jU0s3OUk5YWlYNC1kUGpjY21nUUxnWTNIclZpMk5WMFZsSlJpQVMyd09tRWFUSTdIWnI5NmZUNVc0OFpmR2JxbW0wWG5w?oc=5",
      "source": "New India Abroad",
      "date": "2026-12-20"
-    },
-    {
-     "title": "AI making staff and students ‘doubt own abilities’",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1paeFBfeDRDa0tpdEplTGhWcFpDdTdmaDZtVnhKNW5LUVJRLXc1NnVibU9PYXdPUmdyV2xPRDRrQkRNZndRaEdwUng3TmllVExzNGNHWkYyQ1liU1M4Z0pESFRqYUZwc0lTOVhlLW9kc2stNzN1RHp1QVlzMWpCUTBFYnNOeXNLUl94aThkUkswSVRP?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-19"
-    },
-    {
-     "title": "42% of Dubai's international students are Indians. What makes UAE so attractive?",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLUpZdDJiZGloU2pDdWN0eTJKNTFUUkJpNEp1XzlhWmc1QTNWY0tsOG9udWhBQUNPZy1Md2dwelpvZlJXZ2lFMExiOVlQWVF0VGZvM2tCdjRnd1BQMWlpd05uU0FLMmg5dGJXbzRfemhzRURjUkdxTU9jTHhtSEV4MlMzNkxqLS0zWkUtTXBkWEZRWmhyLTFXNFVpenR0Ty1aMFFNRmdRTTdEZnRWSFhjc1J3MS1walB0R3pXOFpkdDNDUEpEZ3BEYmlabkNPbUt3emNRR24wMUdSN0pGeDBpMjdCbmFqOS1vQ0xhdEZ30gHzAUFVX3lxTE9IeXhGclNBMTNVLUtKUkpLMlA1dWJETk1RRFVTcVBqc3ZFbGdoQkNZVXBOekhGZGZyMkQtMnIwd2NDcHJWYnctSHdlc1B0LWVwOEZyX1FXRXJndXVZQzFya2RBNjU0cVJsNVlGN1pWZ2J0Vy1sLXBjN0VMNHhRamt3dGxJYU9kTEx6RUxlNlIzbzZLeVJtSVlCVWp4OEhBdDZWTThzQ3ZZUy1YRzV0cTJoUURFRnU3WWVRU3dBRmVIOVE0Y0RYUlAzanNJanNGSnZPdmtBby1BaGtxWHdmdFJoMjltbWFuUHA1ZVN4UTk5QVNoRQ?oc=5",
-     "source": "India Today",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "AI and academic labour: more work for Mentor?",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjduTGlOMWhQT0d0MHc5blZZOElMdERBbnJsOVljd1ZfN3EwZ3RPekFZdEFGN1dGRk5oUmRZcVRlX09TbTM3VV9pYTlSWkpIcUI4Xy1jSVh5cUVTY2tQZG1uTjRJMDdGdmFlanBaZHJyQ2lHSGJ3c3hXS1RRS2wtMklvMFZfcGtFS3F1SQ?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Sector failed Jewish students and staff, Royal Commission finds",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkZEckpIUjhxY212d2hDaTR0bDdKeEMxTEJWLXJpS0NJSnNhMDhyc0FqbDc4XzVaRUNtM29oV2sxNTBwU3lrem5qUGNKdXdUNDNRcXVEeEtDZGpsV3NwaWkxY1NTS184ZWd2YkpJSFVmM2NXalo5X25fbnVWUkl6dHk4Z0NQLTh0QU1oZ0NzNTdia1YzMU5laVJiSmRuUjBpVW02TS1haw?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-18"
     }
    ]
   },
