@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-23T17:25:03.701Z",
+ "updated": "2026-12-24T17:19:42.659Z",
  "news": {
   "uwi": [
    {
+    "title": "UWI schooled",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWbTBETlRuV0tLV0daV2cydnFNd1NDWVlVa3ladThJUUV0ZjVpRm9ZQTNCUGYxZEpobjV6bndRVVlhdnN1VVhtdF80QlB5SUdWVnVtdGJZclVrU2ptcTdqQUlPZlZ6bFU?oc=5",
+    "source": "Jamaica Observer",
+    "date": "2026-12-24"
+   },
+   {
     "title": "Nine-month bond for UWI theft",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQnA5OFpTcE1ZR0tJMGRZUHl5Sm9xeU1SYUxiYnlCZDlUeC1EM2dKZTZOR1B2YnJqa19tWl9wUkRKdkw5cExIc3JqVnFnN3hQazJvaTE3U0dDRHdVMG4zckdYODdQRGFtTmt2UE5ibTZkY3RB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tMXJFbTMxSWdRT0FUdzQ2NW5jMTBmNk5mdHR5WVg1eXBXUXRZN05iRGRPdUhPMUJ2bnZnVFNiaHNCcHBKeUFuV3p3?oc=5",
     "source": "Barbados Today",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "UWI climate expert wants multi-sector approach to expected hazards in 2027",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ2ZFYkc4TmlBUENzaXVYYUtJSnNiMUxWZVJYdUczby1YS09XcVJlUEN0alJScmRlLUc0WU53VmJYSUpVY0p5MkpVOTdFWHEtTFJWeFFIaGFUUVY1RUZqT3U2TGt0UmQtaEdOSXZaY0dDTVQxcHNlVF9rVm16SDhGd00yVm9EN2J0UTd1Z0Z0Tm9NZnhlMDFjdlNaZ2hFNnJacU9TNkpHUDI?oc=5",
+    "source": "nationwideradiojm.com",
     "date": "2026-12-23"
    },
    {
@@ -19,18 +31,6 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
     "source": "Trinidad Guardian",
     "date": "2026-12-22"
-   },
-   {
-    "title": "UWI – London Benefit Dinner Raises Funds for Caribbean Climate Research",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN21PSnR0Nm4yWG1Zak5KeWNYbzJad0pXVlBTOEswajU4VHg4cWV4VmpPdndhMGFRM25yc29za25jUlJTZWZTcUcxU2lfYlJYNzdUVUVpQ2FRQndQRHR5anBtU1NwZDY3dlpZekdUSmI2RU1sdkpjcmxRQjZDOGNwZHl6RFcwUnIxX055ZlRZMHhYNVpIbVlkU1N3?oc=5",
-    "source": "NY Carib News",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Campus Elite, Red Bull Jamaica bring Silent Run to UWI Mona",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmVmbldYSVpxbnRJZHpKZzV6WnFhcnNKZDl4dHZZcFFDb2RidFdncUdIVDBmSlpYRWNQYnJUM0MxQk9VSzdTeFd3Q1pMdkNPeXNXYjdVamQxWE01UGxjSWhGYlJGcmdib24zTWVOcndsMG9XdThGWGNOeG1EOUlBdVRNaGhkbGdnZFlFMVdvd2VpdEU4MjlQc1NhamxsMzVB?oc=5",
-    "source": "Jamaica Observer",
-    "date": "2026-12-21"
    }
   ],
   "uwi-mona": [
@@ -79,14 +79,6 @@
     "date": "2026-12-22"
    }
   ],
-  "salcc-lc": [
-   {
-    "title": "Building Confidence Through Mathematics: JICA Volunteer Makes Lasting Impact at SALCC",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmdfSFpYNGktR1dVa1c4cEYtRkVnbG5nZEw3NFYyVUgtNWFEM0g2eXF4OFpWUlN3ZXMzN3A2ZzNmSHc4a3NVTDZWbkhXcUI1RThfV2NCZlZPZWdOS1pYd0t1NEUyb0ZnZGJzOFdnSmZaUTVIbC0tREpBY1VmTGExZ0d4M09fS0M4MDFiQVltdWxJb2pLTXcxdEY3N096Vmx2UkVpNVhieEhCQ2lLejZIcWJ6UXhJclIz?oc=5",
-    "source": "The Voice St. Lucia News",
-    "date": "2026-12-19"
-   }
-  ],
   "dsc-dm": [
    {
     "title": "Dominica State College to place greater emphasis on technical and vocational training",
@@ -105,29 +97,9 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFpWcldzb1pVUnR6b0Q5MllJNVlWR1dOVXQ4RXBCazBfYVkxRTNIbVVzblcxaU5WZExhaGx5b2QyUkJDdWM0SVlZZHZfcGMwbXBXQ2xxd1FMQVE1aFBkYVFJSkdTUHdneGFKUV9iMDh3anhBT0hacmNxaWltVER1Smx6cDFXbE9tNS1vdQ?oc=5",
     "source": "dominicanews.dm",
     "date": "2026-12-20"
-   },
-   {
-    "title": "Dominica State College restores Physics, continues Geography offering",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeUFMX1BnN252b0VoVHZONW53SVdLLVNnejFrRmM3UENTUDdiSklQbV9GQU4yV0dQNXYxTzQ5TTJBZzQ1QXNmaldjbS1CVUQ3WExRVDdYNmk0UjNkbHFlaHJkLTdJLXN5MkpLbTBqMUJvdEQxTl9aUFk1Nl9iVENPcGIwQmNVRjdYSEMxVmg1aVlIQmE4aWtZSnp5eHdqMUpfbk8xUkRyR0pXWUhkMWFqSE5yTG90VGJBOUhGU1RRY3V4TjVUbG5IdEEzMkc?oc=5",
-    "source": "Dominica News Online",
-    "date": "2026-12-18"
-   }
-  ],
-  "uvi-vi": [
-   {
-    "title": "Governor Bryan Congratulates Lieutenant Governor Roach on Naming of UVI Free Tuition Program in His Honor",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFFKSkxRM0NadjJRcmtwbkc4TUVMNTVHekpUbnlHS2xRNjkxUVJtMjU0QmZ0alZvSWc5bnlvTkpoaEFqdGJ4SUR4Z0x4RThrdEgxd05SbmVrVkFfcER6S29sdlZmenlBSFozRHJLSWtQb1NoX0NtUlJWQkhUNnd0QzlWcG5BMGhNUXB4aWFUNXF0UnB2R3lLUkdvcDBzdDJJLWlYMzVpeExmRnBmQkRwcmJ2blVvOGhCUW52bU1lcG51WjQ?oc=5",
-    "source": "Government of the United States Virgin Islands (.gov)",
-    "date": "2026-12-22"
    }
   ],
   "upr-pr": [
-   {
-    "title": "#223 University of Puerto Rico, Mayaguez",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdXFBNEJjcEZtUzNtNGNpZFg5ekp2OEc4RjltOHVnQjNzNGdUZEZydVhJVTM0RmpkYWJ5Zy1FQTlXemFqcFJmTzM3dVNTdlFyV2tNbUE2ZUxnRW9uRjRaaENscEpNMmZPUmZDckVWeHNzWFh5aGc?oc=5",
-    "source": "Forbes",
-    "date": "2026-12-22"
-   },
    {
     "title": "UPR approves new regulations for office overseeing university transformation",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVNQTG15aS1ObTY5eWFNRWxZUFpsbXQxcUNLRk03S01nOWU0N2RGS2NEendqY0R5ZVVVajJsNHNMd0ZqVkE1dTZ5MXpweVZvV3oxUFlWcUNjWTJHeDdYLTlSNTZPNjR2Y3FUamRXLXBlZTB0NTNQd2k5N1Bad3dqQ3IxeGlzcFBLVGtmeEFnQUFCWENWMTZfVlhBWjVjU0U1NDR1dGV3akhyUFZacU1JMEExQTk?oc=5",
@@ -139,22 +111,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1J5YldfRDJNWW9iYWdTQ3I1UG81bncwcE53YUNLaV9uRnNnRTg5VDZ5VVZzSGdXdWNvWGljWGk0MHRqOHNfVWUwdi1jeXNMb25QSDljRnpVUGtsSlZYaHZwVmFJcUlvdFBCZUdLUWdORW5BaUF3MURnelhCR2h2U2lRZmxhTXVkVS05a19ENFJyODdoRGxZU1lWSjVaTmtadXQ5TkdJa2JyZ00?oc=5",
     "source": "NotiCel",
     "date": "2026-12-21"
-   }
-  ],
-  "unibe-do": [
-   {
-    "title": "PETA Praises Universidad Iberoamericana for Banning Cruel Near-Drowning Test on Animals",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGROLTdYWE80TG5GZDNvem8zcEtqdG1SUUoydzdwOW9QTkJtTXpCZHVfMHI3VXdNV29ZZ1JFTndKVW8zUktMSzQzX1I4Y0VDSTNrSERaSFZfY1Fza0lPOGc3Z2NNNVNIc0FNZjBKczVDczJfeXRPNFZjeGVxbnBid1gyd2VpcTFRSFRqQ1FTam4ybUxwZElFWXllYWs1aElsU2M2ZVdBZ3oyZHhzaGtJSFotblVRTGhSN1dYUjNWU0EzSlVmZUlxZw?oc=5",
-    "source": "People for the Ethical Treatment of Animals (PETA)",
-    "date": "2026-12-18"
-   }
-  ],
-  "uasd-do": [
-   {
-    "title": "Universidad Autónoma de Santo Domingo (UASD)",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejMzNVg5ejlfZXp3aUswaE14akRoc2JhZHpXNXNkM1I4Vk90QUVMTnNmWTUtMWxER1JXM2VTbGwzZmI3ei1heEkzVlVVNV9kUmFIcDJPTzdTV1V6di1uWDBRNUtBWF9oVnJ5SjF1ZHZKeGxHU3JlQVRQaVZaT2wzeW1Icw?oc=5",
-    "source": "De Último Minuto",
-    "date": "2026-12-20"
    }
   ]
  }
