@@ -323,16 +323,6 @@
   "jurisdiction": "CXC",
   "level": "Sixth form",
   "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Electrical and Electronic Engineering Technology",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
   "subject": "Financial Services Studies",
   "exam": "CAPE",
   "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
@@ -347,26 +337,6 @@
   "exam": "CAPE",
   "documentTitle": "CXC subject page",
   "url": "https://www.cxc.org/subject/food-and-nutrition-cape/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Green Engineering",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
-  "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Sixth form",
-  "grades": "CAPE (Lower and Upper Sixth / Grades 12–13)",
-  "subject": "Logistics and Supply Chain Operations",
-  "exam": "CAPE",
-  "documentTitle": "CXC Syllabus Downloads (subject listed; direct PDF not verified)",
-  "url": "https://www.cxc.org/syllabus-downloads/",
   "notes": "Two units (Unit 1 and Unit 2). Subject list verified against CXC CAPE May–June 2026 timetable (36 subjects). "
  },
  {
@@ -394,36 +364,6 @@
   "level": "Technical and vocational",
   "grades": "CVQ Level 2",
   "subject": "Allied Health (Health Care Assistance, Patient Care)",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Amenity Horticulture",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Aquaculture Grow Out Operations",
-  "exam": "CVQ",
-  "documentTitle": "CXC CVQ examination page (occupational standards listing)",
-  "url": "https://www.cxc.org/examinations/cvq/",
-  "notes": "Occupational area listed on CXC CVQ page (Level 2). Standards are regional occupational standards; no per-area PDF URL captured. Handbooks: 'CXC CVQ – Handbook 2020 Certification' and 'CVQ FAQs General Information Handbook 2020' (linked from same page)."
- },
- {
-  "jurisdiction": "CXC",
-  "level": "Technical and vocational",
-  "grades": "CVQ Level 2",
-  "subject": "Audio & Visual Editing Operations",
   "exam": "CVQ",
   "documentTitle": "CXC CVQ examination page (occupational standards listing)",
   "url": "https://www.cxc.org/examinations/cvq/",
