@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-29T18:07:33.555Z",
- "edition": "2026-12-29",
- "nextUpdate": "2026-12-30",
+ "updated": "2026-12-30T17:43:16.291Z",
+ "edition": "2026-12-30",
+ "nextUpdate": "2026-12-31",
  "digest": [
-  "29 education stories from the past 5 days across 5 areas.",
-  "Caribbean higher education: 10 stories; latest from Trackalerts.com.",
-  "Caribbean schools: 12 stories; latest from Black Enterprise.",
-  "Global higher education: 4 stories; latest from Times Higher Education.",
-  "AI in education: 2 stories; latest from EdTech Innovation Hub.",
-  "AI in Caribbean education: 1 stories; latest from Trinidad Guardian."
+  "30 education stories from the past 5 days across 4 areas.",
+  "Caribbean higher education: 10 stories; latest from South Carolina Daily Gazette.",
+  "Caribbean schools: 13 stories; latest from Jamaica Gleaner.",
+  "Global higher education: 5 stories; latest from India Today.",
+  "AI in education: 2 stories; latest from EdTech Innovation Hub."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
  "sections": [
@@ -16,9 +15,33 @@
    "name": "Caribbean higher education",
    "items": [
     {
+     "title": "Clemson students studied on this small Caribbean island. Under a new agreement, they could return.",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVEw5eVd0b084QUtveEsteHlQX3E3V0ZIcG1oZi1JVFR4dTZYdG1Wbmg1ZkdRa1lqX2toWHVqd2g0VlNhdUFVZk56SGRPYnIzNFo0R3FUQzFiQmNRWHlxZ3RMdDVSa1BfWGhYd3BkMkpOaEVQZThOSDlnZm1ZZ3NZNFJZWnRwX3V3UzZpempWa0JKcnZwcWpTQ1Z2Vkt3TkJzQlBWQjc4dm5yamZHb251RjktT19PU0ZUbDVtZUtmYzl0WE9WNEdUaVdsT1loQlk?oc=5",
+     "source": "South Carolina Daily Gazette",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Caribbean nations evacuate students from Cuba after U.S. strikes",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMW9YWEd1XzlWRVd1NmRPdEg2MEdrU1B4d0MzU0pnZWo3cGZQT3B3ZEVVNGs4WUxYcEM0LXEyRmY2SGtUeHlfOXBROWNiMU1FU1EwM1VfaXVQSW1mOGp6VVFjV3psajRPVUo3OGpieWhiRTJKcDNCaFZMNXlRVnlRbGFpT1hITWJsTmhLdVJOM0hvVXRkY1lkdWZqcGtFRVNpeEdTUnY0Q3Axd9IBrwFBVV95cUxQQlAzeHphNVhaeW5aeGMwcjctT3ZJSWYtVTVCYlNCT2lVdjlxVV9QUHhYOVBRVG1aTVBJeGZlNnpVMW9BQkFtbDM4V1RrdWtXbWNpUUQ1VjZpY09MSWVSbzNmbkVhN09TeU5JenBSTF83cFBxWk51R0ItcF9xWlJDVlZ4RXhHakt5M1lZSUN6RDRtSG1paHl1Wk9WNXhNb3U2NzRubGdlRXdPX1cydFJF?oc=5",
+     "source": "upi",
+     "date": "2026-12-30"
+    },
+    {
      "title": "Barbados’ Aniya Nurse earns full San Diego State scholarship",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkRWbVducnRuWVRxRlAyeUNlazI4V0JVLUlpbVFEM0gyMGtueDRkQkNSLU53dEVmbVZLVGhSTkM5WmE5UThpZ0Q2RkQ2eW9VUnZfN0hDX0pvM1o2Wkd6bW9BNDREWnhhazBIY3VQQzI3SFRlYXZqYVRObkstZVJyNWNxVHhKeE5lZGJrWg?oc=5",
      "source": "Trackalerts.com",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "UWI Cave Hill may take in Barbados’s Cuba students – minister",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3RDRnl4QkROZ01DWXNJb2FKLWZ6bHM5RC1sREdvT0pCZDZUWVdpTmZzbWR3Y1dtNXRTbm1nWXdVYmx2SDBnako1enBQel9FY1RzZzIxVHA0eDViRGJ2N1FCVF9hbmFCSkVBOTNSRGlQOVhzU0xtOWYtaTRnTXdtMG9SUzNWVUNSU2luNHNyX0p0RlFBaElwTmJMaw?oc=5",
+     "source": "Barbados Today",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Jamaican Students Worried About Academic Future Should They Leave Cuba",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVFwM0RQSDV3dF9UUVdTSUJ4QzFqXzdSNFZfZS16cWRuem5rZi1TeERsM09mdEw3YVZpUFd4dUFLd1l5MUd0WDdjVHQ4Rk1kT184SEoxWS1Vby10OVRNQ2ZrUW9wWGtJR3AyRkE0SzJJNVNiY2x6cl9wVy1uRW45QS1VZHc0Ym5JUFJMR29Sc1hrSFV4TXZXakRGdWJkMFU1X18xcXZfaUR4bDExU2x0LQ?oc=5",
+     "source": "Radio Jamaica News Online",
      "date": "2026-12-29"
     },
     {
@@ -28,45 +51,21 @@
      "date": "2026-12-29"
     },
     {
+     "title": "Guyana – Universities Make Mark In Global System",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoNHZqcFRPQkZURGlxaFoxeUtGY242azRFU3VOQ1JfcWNkaFhQblMwVi1oQ2hlVDJZWXV3V0p5dnhIUTNpZFFvZmppNWNkVGZMR1ZtRmNaenNiaFlydGpXel9UN3BhRGs5d2tZbXYyaEU4QXRFY29HZjA3TQ?oc=5",
+     "source": "NY Carib News",
+     "date": "2026-12-28"
+    },
+    {
      "title": "Caricom governments rush students from Cuba",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBicDNaQjJVZXp1NDQ2bHU1LWlRSGt2U01KR2FWX29lTmk4N3l4d3kyQmZJQzNxQ05aYkJ3SFlIQ2ttWlhRSkxaTlFLQklMQ2JPZHhmd2tqSERuX043VnFZMzM4TmJVeWU1WG1EQjBMdGoxdEloeXdtWQ?oc=5",
      "source": "Caribbean Life News",
      "date": "2026-12-28"
     },
     {
-     "title": "Some Jamaican Students In Cuba Concerned About Prospects For Completing Their Studies",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTBrM3lRTG5aRE1HVUVOb3A3eEhCaUFzanBqSHIxa1NCWFdKQlo5TlZHdE0wS3kwaldieDZTSmVxdkRnaUVDd3VfMWNtS0pRdmtaN2VaZkhmdWd1LVg1cVRQelRURWNOd0FjRG5IaEdZV0k2Yzk1UkN1Zm1Sa2pBUHFrcE5rVkNNRXFGRUFKLVpGeHAyaV92dlpEbTYwdURyNjdzQUl5MTg2cmF6RF92clI2bENieTZFRTZyRUUtZWZnM1FI?oc=5",
-     "source": "Radio Jamaica News Online",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "UWI, British release carbon pricing report",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzVXOW5WcjlRdXVONVJpekoxREVYcERLNzkwd3JEZ0ZWaHJsZ0ZRbzE4QVk3ejNrLV9vRzhTeC1ienZmOW9FQ3ZHOUFLOVBGLU8zaHBNWXc5NzhVYTRHRHZtWldwbExXU2Z0RWxCM0JIM0xuZXlrNlNRRTdYVGtINmE1OXBYQUZkcDcxODFGellISk9rN3EySEptSmo2SEE?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-27"
-    },
-    {
      "title": "TTFA, UWI sign four-year MOU",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSjJpQzVfNUpXbEFVRlBvNVZSM05faURBRG9WQzYtdUZsTW9Pd0V5ekstM01JaDc3RFpMSEtWMFlxV3BkQWV4MTBuWDRJVEpLbnJvcWdic0Jja1Y0MFVyQ3gzbElEMkd5TVMzOU5nWXZ6Sm8yS3FlbzFnQnVjWVkwUDg2RWVHWVNySEE?oc=5",
      "source": "Trinidad Guardian",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "UWI dance students bring culture to life",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOTR3MnIzWmRmTk5CZ1FJQ0lMTVA0bHo4ZFhFd1pHcm5UenlWMW4zY2tJaTdSdkViakRoLWpXcnU1VDFsbzdoTGlEVFFTc2dodElsaUlGOGdNM3czUVNFeE1fdmVxRlgtd3dVTk5Ga3V2RnpVSFdUa2JNSDlUcXlqb09tOGRpVGd3TUp5Y0VzOGJTVGVLRXBpWjBSNDNLZw?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "University student crowned Miss Central Trinidad",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFRxV2pCVi0zS1pGdUdCd2xndm1jLVctQjFqenVqa09mSDJIRlRuZm1mSjlfRUpwcmtsWGtSX1g5b3UzX0lLcEl5YlB0S0wtY3lZRWtuUTkwOXJJd2Z2cEtadjA4TlJzLUdXMFdkY1J4X0JSeldmdEd3RV82ZFY2RFZtWFlYdkJnMV9uWUNuNi1BVlR2dWJyUHQ2RG5HWVV2N09sZDJ0ams?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "T&T nationals safe in Cuba, 3 students to return home",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFRrRXpmTTFHQ2xUOEZEVXVXOC1naG5OXzBtYmo0VXNtOWtQVDhHUEN3LUhnQzFKLVpia0FxWkNMSGM1NmFYSXFQT2UxSngyX05SQjI0dlBOTEZqeHNYWUpadGtLakZPZGhsWXZzOG1JamF3UDAtRWNZMVAxdTBlWTJfS3dDYmF6TGxxX0JmbEJZQll6dU9wTmlZZ1R4QkozZEVUMkhMUUpfbUFwVTBFTzJOUGMwNzBFYXUzOTBMS3dIM0E3Vm14MEtzVjlVU3FfTkF3ZEhhRdIB3AFBVV95cUxNNDdHc1lKeGFrNzE3b0tQNnBNVVBkRUJFSzVqTldpNlMtZ3VVcnJSd0pfd0RySTFlX2JUbWJ5ZXgxMldGZ0RpTkJ2M09jQWVldHJIZVRhOGlQdGlSUDczTGcwRTNqUGVib19lLXY2LTJybVR5eGV3ZWJIMEY0WlRidzNFTnNjdVJ6a2QtdzdTSGNMOUxZTmw1NEFTOGoxQzh3Zk51R1VEUmJKR1d4ei1LOWlScVhvUTZiR1lUN1FhX3Z3N0sxR0VNMXlFenlWZjJrUTEyQXRud0dNeEdK?oc=5",
-     "source": "Trinidad Express Newspapers",
      "date": "2026-12-27"
     },
     {
@@ -81,15 +80,21 @@
    "name": "Caribbean schools",
    "items": [
     {
+     "title": "Block donates 100 laptops to five Jamaican high schools",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelM5U2FVZXRuU2FkeFQyRHYtQmxaaGl5MzEzbjJiM0lubEtRb1hvRUxBMVdrd1Q1U2EtaExoOHUtTUhFaGtBamtqWGhmSXMxenhwbWUySVZqbmdsd1BoYkxMVVBfdnFnaHRnVjVVNk9vSVdnbzVuUmRvazFtVGVzR2Z1aS0wQnM3a0MxMXl6UGoxREZPVHRRbDZjS0JmTkhlVkVv?oc=5",
+     "source": "Jamaica Gleaner",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "How Better School Leadership Could Reshape Education and Economic Opportunities in Guyana",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOVQtNWV6UVJuQ0t0MU5iZ21Vb2phY2ZEZDdaQ2hzelRlQjhYMHJwbUhOR2JNSnRma2V0WmdXbHhfM0hILThSSUxTc3FuZmMtVkNoSTRmMXZKMHpmX19lTVllN21LYWpYRzdJbWo0Z1ltRHZQU0JPZ1RmVkFJZ1FkZW5GM3BSQU9vMm9lajY4aUNQazRNY2FET09CSy03OTNzN0pTdlV6MDJ5ZXN2Um1XTms0ZG5xek4wU0k4VVVhN2hMdlBKWnJob3dkM3Yxb09XT1N1QWZRVzlJVU8z0gHiAUFVX3lxTE5xNmt5cjhjU1FRVHFOUGZMRzZRR2p2dFlwSTB2dm9mQnZaUjVuM24wbkZoNDAwQWMwVkdMNEpLLUxoM2xpano4T3FoUXhYUFJXN2FTdUZmcFBnNmFjUktWWU9FbThZUTEyVmt6aUFtSzJyWGliRVFNSVhVUWlpdXAyM1NicEZmM1NXLTZwYklIRGdkSHhCaEp3N2M3NU1LQ19weS1RQjMxU0s5a0h6TnFsTzdPd21GdW90d0lFbnhpeU1EQlpRMThPYVpYenBXMXVOVl80MzVTSXVHdE5VWnVsNFE?oc=5",
+     "source": "Devdiscourse",
+     "date": "2026-12-30"
+    },
+    {
      "title": "Jamaican Businesswoman Leads Effort To Restore School’s Water Supply",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVgtaEp3N3ZZMl9lZC0yekJhamVFWExza1F3cFg3WXNiejhPZ2J2NWlOOGZWWVd0VDZEQ2Y4TFZjNExCLVZUSlVnalA2OVlJdnRNU0lHWGVRUDYzTERuTUM1Y1c3cHV2VkZfYzVtMXF2bGdyaW53Z2FwMGpMQ1hSMUpQd2pPSWlTZFlmd1c1MmFxNko3UC16eGpqdDJ0dVVK?oc=5",
      "source": "Black Enterprise",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "This Jamaican Teen Just Made History With a Top Caribbean CSEC Achievement",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFd3VmlqOEkxTFVZbFpxWk1neFI3cWZkcFVpUUJ0aC11V3g4alMwSV9IUW1FOXYzTVNIaHJYRFdwdXFxU21OUl9RNXh5eUw1NHpiVHd4aUdvVEtpeWtyX0FFNmFQNVVteWl1TEw1LXNUX3B2WXBpVjFEN0dmN0dDM1hEdXZDNWVYVHo4Q3Fodi01R3Z2ZURWMnAzdlVEQQ?oc=5",
-     "source": "Jamaicans.com",
      "date": "2026-12-29"
     },
     {
@@ -99,9 +104,9 @@
      "date": "2026-12-29"
     },
     {
-     "title": "Guyana Brings Over 130 Participants Together to Discuss Safer, More Inclusive Schools",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcUw0emJ6NWt5M2RrVDYyaTdudjNwazQ3NUl0VWNUMDMyOWJLLVVnbDl2R3NDZlpSd1BIaHBqanN5eUdjX25ldU1qZ2pCOEMwaDRYdXBRaloxSnI1Wk5TNERkU1Q3a29tOFF3dHNjRWlkMmo2VXN1VFVoc1VoYlA1Q01NbzRoY1FmNG9WbEVDUzhNeUlTNnBrUzZKMTJOT01mbFBCeE80U1hXQ2h0VHI5R0lFVjJheHl2V3JyR3VEdzJ5cDg2X0p2SGFwQXJfa3A3SnBWX1RB0gHbAUFVX3lxTFBiVmVnQkZzdjhLM1JMTEYzY2VYVWpXblRLZzc1M19wZkNKNGxsWUlNV3dSQWJ6R3ZrZnNBdE5Vc0RjbTZrdFFVRjdPdElhZkZDS0VYa20xTWo3cUU1aExyVW95bDRBVHNYY1JrZXNZTDFxa2VQOE1zSXk3RUxSa3FIanY5V3VRcUJpeVdDWGN1VnJVek5rQ1hVUnhQT242ZzdYQ1RHNDAzeF9Jd3FMVnAwZTZtVTRucTVXdWM1cnFEc3FIY0huSEowQVNoTkJXUTM5R0FUT0JXNUJ5dw?oc=5",
-     "source": "Devdiscourse",
+     "title": "This Jamaican Teen Just Made History With a Top Caribbean CSEC Achievement",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFd3VmlqOEkxTFVZbFpxWk1neFI3cWZkcFVpUUJ0aC11V3g4alMwSV9IUW1FOXYzTVNIaHJYRFdwdXFxU21OUl9RNXh5eUw1NHpiVHd4aUdvVEtpeWtyX0FFNmFQNVVteWl1TEw1LXNUX3B2WXBpVjFEN0dmN0dDM1hEdXZDNWVYVHo4Q3Fodi01R3Z2ZURWMnAzdlVEQQ?oc=5",
+     "source": "Jamaicans.com",
      "date": "2026-12-29"
     },
     {
@@ -111,21 +116,21 @@
      "date": "2026-12-29"
     },
     {
-     "title": "M3.6 earthquake strikes near CARIBBEAN SEA",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXJOQVpBeUZaX19fMWc0c29XYk9mc0V1VVY3eDdEeldfZ09od1FkT2o5c2xjZTRPSFVnaXVJbDFxbHYtT0lIVHJnTHRoTV9aTkZ6RzBxV3pmUG9CMXNrbHp2NkNRYU1HU0U4OXV5WmNMNDByaXJXVVo2RTVzb0dKbnhLNGNFcnhGRDRn?oc=5",
-     "source": "cedarnews.net",
+     "title": "OPPORTUNITIES FOR STUDENT TEACHERS",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NRDRmOFVwNTJPakRxeE5rX09pN1AwOXVEelltOUtxdThMeXI1Ylh0Um1FNEJGYjB4WXdOYU1Ybk8yX3FFREdXbnZJOTM1TkktR0FHUjg3S1RjR3hoek82Z2hrNWktQk54ZjZxQU0wTzhfRmc?oc=5",
+     "source": "North Coast Times Jamaica",
      "date": "2026-12-29"
-    },
-    {
-     "title": "BUT demands results from education reform",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlVneG1XMmxXUlBMdENQa2FJT1NRZWs1RjVXUFpaYmpBS1dwLU5SYXlvaDZQMUs3STEtRnFMVzJlVkc0bFh3eDVUVDRfY0c1LU1XUU1KZnBBZklteHFRb2VnMGM0SVRmRnJ5ZDhTdV9mVXl5dzhRZ2ZHQTlqRHVYMk1tcEw?oc=5",
-     "source": "Barbados Today",
-     "date": "2026-12-28"
     },
     {
      "title": "Education Ministry steps up targeted push to close learning gaps",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZjWGhzLWJHZXV3VUptVUJKZDdEd1VEUEFyVHNQekd4Tzl0c0RETFE2bWMtMTQzUWhHLVBVZmJtYjVXWjlERWZ6Qnk1NXJyRDNQSDhjOGo1Qy1iVmp0S1RzYVRKN0tDcFV0ZURzNk1CMFl5SmNybUxWcERPOVVZX28wdXl6TE9GMWtsREp6Q1NadGRKdllMdmRQRDNsdjVHRk00UFFLd25na00?oc=5",
      "source": "Jamaica Gleaner",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "BUT demands results from education reform",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlVneG1XMmxXUlBMdENQa2FJT1NRZWs1RjVXUFpaYmpBS1dwLU5SYXlvaDZQMUs3STEtRnFMVzJlVkc0bFh3eDVUVDRfY0c1LU1XUU1KZnBBZklteHFRb2VnMGM0SVRmRnJ5ZDhTdV9mVXl5dzhRZ2ZHQTlqRHVYMk1tcEw?oc=5",
+     "source": "Barbados Today",
      "date": "2026-12-28"
     },
     {
@@ -161,6 +166,12 @@
   {
    "name": "Global higher education",
    "items": [
+    {
+     "title": "Australia introduces new student visa rule for International students changing Universities from July 2027",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2lKcVEwMnVBVjdwcWlweTNsN2tEY3BRcHFtNmZSdkUxcHBsdF9wR2dadGFxY21rcXlxbGxJYlg1aDZhbjF5blR4TEE0Y3N4cVlVTzd1UmhlNWQ5NGhNVG9sZ2lSMEJoUmlFMTRtMGQ3aFhWc0Y0SFZ6NnJTQktfT0h2NHVlTFItQllDR0VqdmFXRWQ0dEVfbUdNNDRNYVhJdFZaRTdqTVAtaXhaSmRMWGh4ZzJDbFpqeFRvN2Fuam9nYmZVbzdjYVVHZmo1V2VESkd6ekJDQ0FUQW9scXdkdWRWN0p4a0ZaU19PU2tFaE5ldw?oc=5",
+     "source": "India Today",
+     "date": "2026-12-30"
+    },
     {
      "title": "How integrated thinking can rebuild public trust in higher education",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpVSmhvTVJ4VkU5Nk5ycVBRRHUtWkxTRWtzT3NlbHlyZUpyLVNxMGhTNVVuNGRXZWhXUS1DZ1Q4UUhNVUdLRWZZZkRZdlBXY0lsRkNYRGI0ZEFMWlVtRnNEMmMzal9YTGZxNHgxQ2RIek54VXBCMlNPSjQ2NFlDYXdWaVZVOWFZcVdOZWFHY25GaFJqZW5Od0g3VHB6WGtZQjZOUHNYWEJMSnF5WHc?oc=5",
@@ -206,14 +217,7 @@
   },
   {
    "name": "AI in Caribbean education",
-   "items": [
-    {
-     "title": "UWI business students participate in AI-supported simulations",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1JIakh1UzUwU0R3R1ZwUmNsemZkNGh6dDdsamQwZGhjQTJqbFU0X1dIQzQydVhRbWVicmZOOFVWWTlqUG44MGxiMjFFWG9vcXBPYVphbVh3eVpCN0lodzN6S1A4RWZNQ01GdjRJTVpvdXBYam9xUWFxMlJhWEEyalNEelhjYnFRX21wbUstYXpYWFAxRG9feDNlS2NCR3BjaFNWVV9UU0Q2X3YwMDVva3lzcnh2dWxhd3c?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-25"
-    }
-   ]
+   "items": []
   }
  ]
 }
