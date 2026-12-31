@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-30T17:43:16.291Z",
- "edition": "2026-12-30",
- "nextUpdate": "2026-12-31",
+ "updated": "2026-12-31T17:56:29.908Z",
+ "edition": "2026-12-31",
+ "nextUpdate": "2027-01-01",
  "digest": [
-  "30 education stories from the past 5 days across 4 areas.",
-  "Caribbean higher education: 10 stories; latest from South Carolina Daily Gazette.",
-  "Caribbean schools: 13 stories; latest from Jamaica Gleaner.",
-  "Global higher education: 5 stories; latest from India Today.",
-  "AI in education: 2 stories; latest from EdTech Innovation Hub."
+  "30 education stories from the past 5 days across 5 areas.",
+  "Caribbean higher education: 10 stories; latest from Guyana Chronicle.",
+  "Caribbean schools: 11 stories; latest from Jamaica Gleaner.",
+  "TVET and skills: 1 stories; latest from Guyana Chronicle.",
+  "Global higher education: 6 stories; latest from Times Higher Education.",
+  "AI in education: 2 stories; latest from UNESCO Institute for Lifelong Learning."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
  "sections": [
   {
    "name": "Caribbean higher education",
    "items": [
+    {
+     "title": "UG must address concerns over examination arrangements for online postgraduate students",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaElGZEt1UktFTnJleWJ2U1l1RzhJSG15cTE2OVdobVlkam5rMXlNUWlybks2OGpYLWtuRUQ5RVN2ckJValdMVWVCbU5EYzRXa1dVN1o5WjZXWU5IQWgzbFlJelNIY2hQRnJFZGxWVTVncmVjVks1ZTdaakJua3ZIdmJTSlJMN1Z3aFFEZVlsaWJ1Q21qeU1WSVdMcURiTnZ1Um9ERFZmSlVyRmNKUGtzemt4UzVTamxjNEdOQjZFa29xYVNuRWc?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-31"
+    },
     {
      "title": "Clemson students studied on this small Caribbean island. Under a new agreement, they could return.",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVEw5eVd0b084QUtveEsteHlQX3E3V0ZIcG1oZi1JVFR4dTZYdG1Wbmg1ZkdRa1lqX2toWHVqd2g0VlNhdUFVZk56SGRPYnIzNFo0R3FUQzFiQmNRWHlxZ3RMdDVSa1BfWGhYd3BkMkpOaEVQZThOSDlnZm1ZZ3NZNFJZWnRwX3V3UzZpempWa0JKcnZwcWpTQ1Z2Vkt3TkJzQlBWQjc4dm5yamZHb251RjktT19PU0ZUbDVtZUtmYzl0WE9WNEdUaVdsT1loQlk?oc=5",
@@ -33,12 +40,6 @@
      "date": "2026-12-29"
     },
     {
-     "title": "UWI Cave Hill may take in Barbados’s Cuba students – minister",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3RDRnl4QkROZ01DWXNJb2FKLWZ6bHM5RC1sREdvT0pCZDZUWVdpTmZzbWR3Y1dtNXRTbm1nWXdVYmx2SDBnako1enBQel9FY1RzZzIxVHA0eDViRGJ2N1FCVF9hbmFCSkVBOTNSRGlQOVhzU0xtOWYtaTRnTXdtMG9SUzNWVUNSU2luNHNyX0p0RlFBaElwTmJMaw?oc=5",
-     "source": "Barbados Today",
-     "date": "2026-12-29"
-    },
-    {
      "title": "Jamaican Students Worried About Academic Future Should They Leave Cuba",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVFwM0RQSDV3dF9UUVdTSUJ4QzFqXzdSNFZfZS16cWRuem5rZi1TeERsM09mdEw3YVZpUFd4dUFLd1l5MUd0WDdjVHQ4Rk1kT184SEoxWS1Vby10OVRNQ2ZrUW9wWGtJR3AyRkE0SzJJNVNiY2x6cl9wVy1uRW45QS1VZHc0Ym5JUFJMR29Sc1hrSFV4TXZXakRGdWJkMFU1X18xcXZfaUR4bDExU2x0LQ?oc=5",
      "source": "Radio Jamaica News Online",
@@ -48,6 +49,12 @@
      "title": "Retired academic advises CARICOM to lean on international law to de-escalate Cuba/US situation",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmFiZ0ZqM1VoYWs5Q01jXzRIQ2pUWTZta0UxMWxZNDJvNU9jNERYTDlEbDgtVUZ3T3dMUmZvR0hsWWI2cmF1anZuYnRtSllqVm1QeWdZN3JmR0UwV1h6SDlVQkVHS3dMaWVndEtibWhWd1l5REFVajltRTRIZjN0Z1RLNFhjTHRkeWVlRDRsUDBDSGFLVUhiZUFoekNWT1Q0aVo0NzZ2MUtXQkx1bko2bmxaYzdTa3BkWjBFZkRVdkdRUTA?oc=5",
      "source": "nationwideradiojm.com",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "UWI Cave Hill may take in Barbados’s Cuba students – minister",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3RDRnl4QkROZ01DWXNJb2FKLWZ6bHM5RC1sREdvT0pCZDZUWVdpTmZzbWR3Y1dtNXRTbm1nWXdVYmx2SDBnako1enBQel9FY1RzZzIxVHA0eDViRGJ2N1FCVF9hbmFCSkVBOTNSRGlQOVhzU0xtOWYtaTRnTXdtMG9SUzNWVUNSU2luNHNyX0p0RlFBaElwTmJMaw?oc=5",
+     "source": "Barbados Today",
      "date": "2026-12-29"
     },
     {
@@ -63,16 +70,10 @@
      "date": "2026-12-28"
     },
     {
-     "title": "TTFA, UWI sign four-year MOU",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSjJpQzVfNUpXbEFVRlBvNVZSM05faURBRG9WQzYtdUZsTW9Pd0V5ekstM01JaDc3RFpMSEtWMFlxV3BkQWV4MTBuWDRJVEpLbnJvcWdic0Jja1Y0MFVyQ3gzbElEMkd5TVMzOU5nWXZ6Sm8yS3FlbzFnQnVjWVkwUDg2RWVHWVNySEE?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "UWI researchers honoured for pioneering early childhood programme",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVJ0dzBwUFdreEJpYlpaejdUX1dOUHpFWE5qamd4eEt2UnRUUlRhdlFtajNfdnNWWnVyeGNzUFJzb09pQVNCbXQ5blFqNWludVVJZDIxNTlLRUpEd0hwQklpWnZZeW5sNE94LWxqRU4wRS1JZUgwYndtYklaT193YzJMcHNXUE11YkhzZ0lvb1J0b1IyUndGZFJMUW5SR3RGSlR3LUJRRFVCZ29LYU1N?oc=5",
-     "source": "Jamaica Gleaner",
-     "date": "2026-12-26"
+     "title": "Some Jamaican Students In Cuba Concerned About Prospects For Completing Their Studies",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTBrM3lRTG5aRE1HVUVOb3A3eEhCaUFzanBqSHIxa1NCWFdKQlo5TlZHdE0wS3kwaldieDZTSmVxdkRnaUVDd3VfMWNtS0pRdmtaN2VaZkhmdWd1LVg1cVRQelRURWNOd0FjRG5IaEdZV0k2Yzk1UkN1Zm1Sa2pBUHFrcE5rVkNNRXFGRUFKLVpGeHAyaV92dlpEbTYwdURyNjdzQUl5MTg2cmF6RF92clI2bENieTZFRTZyRUUtZWZnM1FI?oc=5",
+     "source": "Radio Jamaica News Online",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -100,7 +101,7 @@
     {
      "title": "Jamaica’s Promise – The Integrity Corner in Schools Pt. 2",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3VUUU5TVFVKV05FVllQV1lCNWw0OER6S1dOY3lNOHNSWTZ5NVpIRTkyaWxOQ2ZSUFh4aVhYNWRuQ1lVaXBrUm1CUHFwRjBtbFlYc0ZfR0V6NjZFR0FyYWU2dDhvQXg5R2hOTUhoenRXOVZ2STRMcEpCYllWUkJFcVNXbW9RUUpPSXdYcVZkNk13Zw?oc=5",
-     "source": "Jamaica Information Service",
+     "source": "Jamaica Information Service (JIS)",
      "date": "2026-12-29"
     },
     {
@@ -144,33 +145,40 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MR3MwcW9acldKOE13aHV4UXZsTVFqU0xaZ1JkNWk5RjQxQWF2ejQ5Sm1SOUVsYnY5cGFXSHRDX2p6UnE4SkVfOGRINldVNVFNbDZsbFc0VDdlUjZrV21QeG56VkJEbndUUnhJYl9YdV9qTno5UGc?oc=5",
      "source": "Trinidad Guardian",
      "date": "2026-12-27"
-    },
-    {
-     "title": "SEA and our prestige school obsession",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHNPM1BmRXBFZEZzQUdtQ0s3LV9xQWNZbGplNGNZRHVSakVid2ZYZmVROXlFR1BsTkFXbXBzUThqbVFiN0Etc3lkZ3RFaWJQcHJURWxoam5XTWIyM2ZLQm5qVms5MXJDbFNHNWJSR3k1bllFQS1TNm9kVWNhOWc2QUtMcGNrWGxnaXhHTUFEY3NZS29yRll5VHpR?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-26"
-    },
-    {
-     "title": "What we ask of our teachers",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkU4RlJJWElXaW5QeUYxZl9vdUhIVEpHZjM2MktmTmVCbFcteTNlMnZHZlNqa3l0UXZYQ1JvUDNZNl9wNDFnV19wV3ZzNFNrenhyRVpZNlJILTlyNkwyeW9PNEk0WWFscWRJVkpNbEQ5MDFNZ3psSVlObGN0NW5WLTQ0SmJQLUpQU1BlRA?oc=5",
-     "source": "Trinidad Guardian",
-     "date": "2026-12-25"
     }
    ]
   },
   {
    "name": "TVET and skills",
-   "items": []
+   "items": [
+    {
+     "title": "1,576 prisoners benefit from rehabilitation and skills training in 2026",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3F0dW5yOEVDVktNZkpzTGhJU05LZHZTWHpROE5WaHpjVkFmVk5xcFRtR21RNjNQbjQ4RE5OUVBGYjI2SXh1blNsMUdXNDJ2OGV2ZzhISHVpSDFJMXZFMzkyX3NHVG1fbkZKUzlVTHRTcFdwamJxWHNROU1GQnh5R0NkUmo2MVhHY0tUNlp1dm5PYWdTeWYzWmRlTGhsVGdQV2h1cGF6d3FycnBHRHJ3?oc=5",
+     "source": "Guyana Chronicle",
+     "date": "2026-12-31"
+    }
+   ]
   },
   {
    "name": "Global higher education",
    "items": [
     {
-     "title": "Australia introduces new student visa rule for International students changing Universities from July 2027",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2lKcVEwMnVBVjdwcWlweTNsN2tEY3BRcHFtNmZSdkUxcHBsdF9wR2dadGFxY21rcXlxbGxJYlg1aDZhbjF5blR4TEE0Y3N4cVlVTzd1UmhlNWQ5NGhNVG9sZ2lSMEJoUmlFMTRtMGQ3aFhWc0Y0SFZ6NnJTQktfT0h2NHVlTFItQllDR0VqdmFXRWQ0dEVfbUdNNDRNYVhJdFZaRTdqTVAtaXhaSmRMWGh4ZzJDbFpqeFRvN2Fuam9nYmZVbzdjYVVHZmo1V2VESkd6ekJDQ0FUQW9scXdkdWRWN0p4a0ZaU19PU2tFaE5ldw?oc=5",
-     "source": "India Today",
+     "title": "Five ways to grow campus plant collections into living laboratories",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFY0Qk1QM1hUMHJZc0FmLS05dDVtQThaTHl3RWViczBXT1RPRXdPdG1iZmZwNWgweTRDcm9ZV2Zjc2s0bVlNbzg4R1ZmaXhUWm9tdzJEZ3lnaWhLVS1xZTR0bTNZanRORW04SWYzSjZuazBlSEtfV2NSd0FXRkluSzRpd2Q5MUVTcWs0bDJYdkhqcUJFbTlLMGFBS09HVVVqdllMbGhn?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjlFOV9INmljN3hOSWF5R010Y0ktOTNEYldSdDJyZE9ldHZaRVB6NkNuUUdNU3lYdXpKV0pmbGVkcUJ3LU1ObkdXRUJTSHlwbGtPM2V3Vl9nbmFMUmFKNmUzZHZwX3pfNlpNY080aFV6dzVjNU5tMnZrOU15dXBEU1BQRl82Q2pBZ3EwMzJGcUN3eG5WdW5qek5hTU9JSXl4aHBmMmZCWFhFYXE0UUlhODhLZDZqVkU?oc=5",
+     "source": "African Arguments",
      "date": "2026-12-30"
+    },
+    {
+     "title": "City University of Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaW5SV2JyNlpsV2dSSjY2U3llaTFPYTQ4VzVmMmxrdFpCOWZ0V1I5X1lqUUhadTVJLWhNTV83dWRfeDB6MW1iSjVuV3RnWVB3VEM1dDZPV015YXduM2JJTFlfdUI1dE5RYzBHdjN2QUZkbkE2ZTloMEI4OENwX3NfaEg2NGtieXEtU2cyRktMRWgwdw?oc=5",
+     "source": "Times Higher Education",
+     "date": "2026-12-29"
     },
     {
      "title": "How integrated thinking can rebuild public trust in higher education",
@@ -185,12 +193,6 @@
      "date": "2026-12-28"
     },
     {
-     "title": "Times Higher Education’s most-read articles of 2026",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWlHTXh2X1BKUU80aXk0QmZPRDhIdnVxamVXNnk2RUhudkJRMXhkbXNza2xaQkxmNVRmSFpFalFfODE2RFZIdG1DSW84VjJFYmVGSFpPaFlxakx0MjctTnREZWpJVmdobG5yRzBVdGRyQlBXMHQya2N3SVV1YlQ5TW52b2wweC01N1R2YnBhc09jM28?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-26"
-    },
-    {
      "title": "Universities hope for more stability as NZ coalition talks drag on",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMDRPYkZPQVJoT1pLN0VpcWRHdGpJZTFxS0lVbWs5RHJ2TVhQUWo1OXVEelU0TUp5aGwyaVV6TTJKVzRSLTg3QUZTQ3VBWS1WdmxIU01CYkozOXp2eE1rdkc4b254eGNGOWZ2WHhzLVd5S2JfckhONWxveGd2TlRPNTduRVpmcUdtMjZ6QXAzUHRFaUZkRWN1VE9xeTdKUXc?oc=5",
      "source": "Times Higher Education",
@@ -202,16 +204,16 @@
    "name": "AI in education",
    "items": [
     {
+     "title": "International Day of Education 2027: The Right to Education Throughout Life in the Age of AI",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1LZnJYRjlwbGc1eTA3aVY1Y2Y4VENFbDNlWHE1VDF0UFc2eGhoOUJ1NmItNWk5cjFPUUhZWnhPMVgzQzdEQVYyamowMmFCTTVOWGVuakFHcHJzWktWb0xoVEJreDkzVkRyOTZKazZsM01wVjA0VGk1YmZDNWxHeEY3S1V5UWxQSFdHYnpwU1R0dWxJNEhadWJXamE5c2RUR0I3U0dlb1l2bkxIYnFr?oc=5",
+     "source": "UNESCO Institute for Lifelong Learning",
+     "date": "2026-12-31"
+    },
+    {
      "title": "ETIH’s EdTech predictions for 2027: From AI rules to the tools schools keep",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUtwcmNRR1BKbzVQLWlmbnFUU0VKcnJJTzlJSkU2Y014OHdCb2VwVEdBeGg0SDBQc1BvZGZBalVkMlRMajJYRnptWE9LYU9TeHRIa1lLUVU5ME5DY3RDeDBTeXBKcTlQZkFUTmx0WFBHZWhxVGx3cVpjYktQRFNlaV9PWVVWbWo2V1R2QVd3WEZoY1lrc3VzWmY2QTNYOUdmRUpJTTExdEdya2QxYl9ZYQ?oc=5",
      "source": "EdTech Innovation Hub",
      "date": "2026-12-28"
-    },
-    {
-     "title": "Uzbekistan Embraces AI in Vocational Education to Prepare Rural Youth for the Digital Economy",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOGRWb2lqdzFHazBMSkhqd3Z2YlBUQ004S0IzUXhoSXoxME9tU0RaVVVwYTU4N1RvMWVyS0ZSUHVxUlh6V0dHdkFlTlh6eEJQRkZCZUkteXdDMjRFLUlWcWE4RmYyejI5WWp5SV9DUXJleUZZa0plcHNPeVNrV2RnRzhIaUtpUEdKQWdrM2I2RTk3aUN1TVdhWFkwMUtxa0tNbE8zQ2p0enZyTGZjMkEtcEFTYnJWR0F5NkVOVWRKcDNTaGtjTm16MG1rQ3dqWkxjclhkMVV5aDdfV0hI0gHiAUFVX3lxTE45bGtGaHBJRE81UlhQVmlRVWhhRDlwM2NhLWtnQkhUZ1lXMWNoaHMyanhnSVBWV1NHX0dnNC1uejhQTHhackxoek84WldacUFCSnVoSU8zSnBZNUc0eFlsTFpfLThkMjFNUUNQQ3JGRV92MWNVUkRqWGhEcEF2ajZGSW50ZnpoUlhQS2FGYkxWVU1yaGo2T3hFMklOcHEwOG41eGxaZF9nVWxiZUVuMTZOb3MzYXBCUFdPN2pINGxKNm5weThDRUdWM3F0MS1ZSEFXUFZUeWVxQ3JYMk1XckdQR0E?oc=5",
-     "source": "Devdiscourse",
-     "date": "2026-12-26"
     }
    ]
   },
