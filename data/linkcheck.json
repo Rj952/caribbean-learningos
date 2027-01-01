@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T18:02:08.910Z",
- "total": 801,
- "ok": 774,
- "fixed": 25,
+ "checked": "2027-01-01T18:22:43.616Z",
+ "total": 807,
+ "ok": 781,
+ "fixed": 24,
  "dead": 2,
  "links": {
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Barbados.pdf": {
@@ -17,10 +17,6 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20240626185543/https://www.gov.gd/index.php/cpea"
   },
-  "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20230314095300/http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Dominica.pdf"
-  },
   "http://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf": {
    "status": 404,
    "archive": "https://web.archive.org/web/20260610153407/https://www.ibe.unesco.org/fileadmin/user_upload/Publications/WDE/2010/pdf-versions/Grenada.pdf"
@@ -29,13 +25,13 @@
    "status": 404,
    "archive": "https://web.archive.org/web/20250805043329/https://ecc.gov.jm/html/wp-content/uploads/simple-file-list/Scope-and-Sequence/Age-4/Age-4-Term-1-Scope-and-Sequence-Checklist.pdf"
   },
-  "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/": {
-   "status": 404,
-   "archive": "https://web.archive.org/web/20220521064545/https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/"
-  },
   "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-professional-fellowships-information-for-candidates/": {
    "status": 404,
    "archive": "https://web.archive.org/web/20260517115103/https://cscuk.fcdo.gov.uk/scholarships/commonwealth-professional-fellowships-information-for-candidates/"
+  },
+  "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/": {
+   "status": 404,
+   "archive": "https://web.archive.org/web/20220521064545/https://cscuk.fcdo.gov.uk/scholarships/commonwealth-distance-learning-scholarships/"
   },
   "https://www.nature.com/nature-index/country-outputs/Jamaica": {
    "status": 404,
@@ -61,17 +57,17 @@
    "status": 410,
    "archive": "https://web.archive.org/web/20250707175047/https://blog.nationalarchives.gov.uk/life-and-work-in-jamaica-in-1938-like-seeds-falling-on-a-stony-ground/"
   },
-  "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/": {
+  "https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865": {
    "status": 410,
-   "archive": "https://web.archive.org/web/20260515111139/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/"
+   "archive": "https://web.archive.org/web/20250713210238/https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865/"
   },
   "https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture": {
    "status": 410,
    "archive": "https://web.archive.org/web/20250520072728/https://blog.nationalarchives.gov.uk/a-new-system-of-slavery-the-british-west-indies-and-the-origins-of-indian-indenture/"
   },
-  "https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865": {
+  "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/": {
    "status": 410,
-   "archive": "https://web.archive.org/web/20250713210238/https://blog.nationalarchives.gov.uk/the-morant-bay-rebellion-october-1865/"
+   "archive": "https://web.archive.org/web/20260515111139/https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/"
   },
   "https://www.nationalarchives.gov.uk/caribbeanhistory/default.htm": {
    "status": 410,
