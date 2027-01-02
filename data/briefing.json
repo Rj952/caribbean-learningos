@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T18:17:34.356Z",
- "edition": "2027-01-01",
- "nextUpdate": "2027-01-02",
+ "updated": "2027-01-02T16:56:39.479Z",
+ "edition": "2027-01-02",
+ "nextUpdate": "2027-01-03",
  "digest": [
-  "35 education stories from the past 5 days across 5 areas.",
-  "Caribbean higher education: 10 stories; latest from Shockya.",
-  "Caribbean schools: 15 stories; latest from Jamaica Gleaner.",
+  "40 education stories from the past 5 days across 5 areas.",
+  "Caribbean higher education: 9 stories; latest from Shockya.",
+  "Caribbean schools: 15 stories; latest from Antigua News.",
   "TVET and skills: 1 stories; latest from Guyana Chronicle.",
-  "Global higher education: 7 stories; latest from Times Higher Education.",
-  "AI in education: 2 stories; latest from UNESCO Institute for Lifelong Learning."
+  "Global higher education: 6 stories; latest from Times Higher Education.",
+  "AI in education: 9 stories; latest from The New Indian Express."
  ],
  "source": "Headlines from the GDELT open news index and publishers' own RSS feeds. Title, source, date and link only; read the full story at the source.",
  "sections": [
@@ -52,10 +52,10 @@
      "date": "2026-12-30"
     },
     {
-     "title": "Barbados’ Aniya Nurse earns full San Diego State scholarship",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkRWbVducnRuWVRxRlAyeUNlazI4V0JVLUlpbVFEM0gyMGtueDRkQkNSLU53dEVmbVZLVGhSTkM5WmE5UThpZ0Q2RkQ2eW9VUnZfN0hDX0pvM1o2Wkd6bW9BNDREWnhhazBIY3VQQzI3SFRlYXZqYVRObkstZVJyNWNxVHhKeE5lZGJrWg?oc=5",
-     "source": "Trackalerts.com",
-     "date": "2026-12-29"
+     "title": "University inauguration",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFJBdlVrNlVMdXZsWjlXc1hJdDRBSk9XR1d6VEVzLW0wU25TRWZuSlpKSF83WF9qZGdoZGJEOWt6Z2RmMnNfbEZZYXFURWdEemh6Y2pZbkNEY0lkYlB3OGFubVlkR1B3bGlZSVlVZFdyS01YSDlDYmFMaTMtQmFpaXlwXzBLeHNxZ1JOOVg1c2NVbzBMZzY3VENVU0E3UjdHbVQwNFhkODIyR01uMUtEamxoRm9lVGQzR3c?oc=5",
+     "source": "tribune242.com",
+     "date": "2026-12-30"
     },
     {
      "title": "Jamaican Students Worried About Academic Future Should They Leave Cuba",
@@ -68,18 +68,18 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3RDRnl4QkROZ01DWXNJb2FKLWZ6bHM5RC1sREdvT0pCZDZUWVdpTmZzbWR3Y1dtNXRTbm1nWXdVYmx2SDBnako1enBQel9FY1RzZzIxVHA0eDViRGJ2N1FCVF9hbmFCSkVBOTNSRGlQOVhzU0xtOWYtaTRnTXdtMG9SUzNWVUNSU2luNHNyX0p0RlFBaElwTmJMaw?oc=5",
      "source": "Barbados Today",
      "date": "2026-12-29"
-    },
-    {
-     "title": "Guyana – Universities Make Mark In Global System",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoNHZqcFRPQkZURGlxaFoxeUtGY242azRFU3VOQ1JfcWNkaFhQblMwVi1oQ2hlVDJZWXV3V0p5dnhIUTNpZFFvZmppNWNkVGZMR1ZtRmNaenNiaFlydGpXel9UN3BhRGs5d2tZbXYyaEU4QXRFY29HZjA3TQ?oc=5",
-     "source": "NY Carib News",
-     "date": "2026-12-28"
     }
    ]
   },
   {
    "name": "Caribbean schools",
    "items": [
+    {
+     "title": "Jamaica plans to bring retired teachers back to teach conflict resolution",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGliaXE5OEI3TE8wMGJDeVZCa1FVWlFyR2V0djVxZEdRYzZXNF91UklsWlZabThTemF5ZXNCemRVejFBYjg0VDhQdVdGOGwtbGJWcXJyUEhvNFlESFZEM1VncWtTeU9sRlpCYnZVMC1pS0NlYk95VGdzOVlhWDBuVnFXQ1c0SE8ydFlUZg?oc=5",
+     "source": "Antigua News",
+     "date": "2027-01-02"
+    },
     {
      "title": "NSSC urges safe school reopening amid ongoing hurricane repairs",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUUd1VlBEbTJTdDNGRmgxZHdoU2x3eEdfMGg3NU85eFpjclJCMTBOLVViZTM4Y1VxdWhWTkRRMFNKMkU1WS1IdjlIV2t3WkMxcjZnYjcwRkJTamllbnZIamlLaHNKSjVyeEZFMlNnN2FUS01FLTRDSTZrTW9TcDRLT28xYVQxT01NOHlWVHltbV9IYnZUd2ZLbU5FRjNsSjZqMGNxZUxmTHJMRFFGWWZhMTFB?oc=5",
@@ -95,7 +95,7 @@
     {
      "title": "Church Teachers’ College Hosts Special Education Conference January 8",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFEwdnBuam11VE9DTUVlT251Q1pCWkd2NThVaG8zeTA3cFE2TEVHRnBKVF9sd3J3OWZwYkxiN18xTjQtZjExM0R6SFZuUEdIbGxBRk9iX2R1c0h5bXk5ejlsZkNXQzF4MlN4ZlQ0eWk2d3lhc2JuN0VKVEZqV3NROUpFaUNySFQ3NFY5QWdkUnVpZw?oc=5",
-     "source": "Jamaica Information Service (JIS)",
+     "source": "Jamaica Information Service",
      "date": "2026-12-31"
     },
     {
@@ -141,12 +141,6 @@
      "date": "2026-12-29"
     },
     {
-     "title": "Jamaica’s Promise – The Integrity Corner in Schools Pt. 2",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3VUUU5TVFVKV05FVllQV1lCNWw0OER6S1dOY3lNOHNSWTZ5NVpIRTkyaWxOQ2ZSUFh4aVhYNWRuQ1lVaXBrUm1CUHFwRjBtbFlYc0ZfR0V6NjZFR0FyYWU2dDhvQXg5R2hOTUhoenRXOVZ2STRMcEpCYllWUkJFcVNXbW9RUUpPSXdYcVZkNk13Zw?oc=5",
-     "source": "Jamaica Information Service (JIS)",
-     "date": "2026-12-29"
-    },
-    {
      "title": "This Jamaican Teen Just Made History With a Top Caribbean CSEC Achievement",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFd3VmlqOEkxTFVZbFpxWk1neFI3cWZkcFVpUUJ0aC11V3g4alMwSV9IUW1FOXYzTVNIaHJYRFdwdXFxU21OUl9RNXh5eUw1NHpiVHd4aUdvVEtpeWtyX0FFNmFQNVVteWl1TEw1LXNUX3B2WXBpVjFEN0dmN0dDM1hEdXZDNWVYVHo4Q3Fodi01R3Z2ZURWMnAzdlVEQQ?oc=5",
      "source": "Jamaicans.com",
@@ -165,9 +159,9 @@
      "date": "2026-12-29"
     },
     {
-     "title": "Education Ministry steps up targeted push to close learning gaps",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZjWGhzLWJHZXV3VUptVUJKZDdEd1VEUEFyVHNQekd4Tzl0c0RETFE2bWMtMTQzUWhHLVBVZmJtYjVXWjlERWZ6Qnk1NXJyRDNQSDhjOGo1Qy1iVmp0S1RzYVRKN0tDcFV0ZURzNk1CMFl5SmNybUxWcERPOVVZX28wdXl6TE9GMWtsREp6Q1NadGRKdllMdmRQRDNsdjVHRk00UFFLd25na00?oc=5",
-     "source": "Jamaica Gleaner",
+     "title": "BUT demands results from education reform",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlVneG1XMmxXUlBMdENQa2FJT1NRZWs1RjVXUFpaYmpBS1dwLU5SYXlvaDZQMUs3STEtRnFMVzJlVkc0bFh3eDVUVDRfY0c1LU1XUU1KZnBBZklteHFRb2VnMGM0SVRmRnJ5ZDhTdV9mVXl5dzhRZ2ZHQTlqRHVYMk1tcEw?oc=5",
+     "source": "Barbados Today",
      "date": "2026-12-28"
     }
    ]
@@ -187,46 +181,40 @@
    "name": "Global higher education",
    "items": [
     {
+     "title": "Student diversity: socio-economic background",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWxGRHlUX2dOdDlrWWplM1g5VkUyQXJZOERXV092Y1czU1VTYXpxUXFqeFp5NTg4eDZEYVgtRERLLWNfUF94aEVoU1ZfZlRieE9EdXdsLVhnbUYzR1JLbHZDMDNydW5XNjhkVEFkZ0QxZ2pXRnNyUEFGV1lKcGxnTWJwVjRFS1lYN1NiMXJlMEQ?oc=5",
+     "source": "Times Higher Education",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Students",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6WVRRUE9rNUVNTHUyTHVVYnVyRlhiNU9zSGN6TFc3QlZTZGg0bzlDbElIaG5vOElRTzFYNXZyUjNRbkoxczJ1WVVqSnBEalVwNm52bU1fRzR0dG9kR0w1OXIxUlhXQ2tXWXMxTVdn?oc=5",
+     "source": "Times Higher Education",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Page 53 of 53 - Teaching and learning advice | THE Campus Learn, Share, Connect",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0Zaekw1MDdNUjRGTndESDZUdExrWWJQUU5DWlE0Y1VrMXRrUU1pSjlZdXk5YnFxVU80UDBKQkpCSFB3NlJ5dWdULWprekIwZzFmQlF5QmxfTXEyRXVKNHpaRzRLVzFTbWhOSVJPWFNlMjFnR0RLQmZwLTJROERLNmVXMUo5VUV1TnJmQQ?oc=5",
+     "source": "Times Higher Education",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Universities Directory - SEARCH",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnRmME1xNUNKUnVqb0tmRGxBV2dnYlVmN0E1WmpKaTc3aEkwREFzemdpbFZYNGtjTGdnc0l6WXUzOUM4U1ZUUU1jMW5aMm9LM0tDQi1QN3pWVVJwWUNfWWVXMkJQWUluYV9tdUlaQlZPNy1wT0ttMldLUW1ZeDZNY29LaklkcFQwVVpWVExwVjRlUHA1Snc?oc=5",
+     "source": "Times Higher Education",
+     "date": "2027-01-01"
+    },
+    {
      "title": "Five ways to grow campus plant collections into living laboratories",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFY0Qk1QM1hUMHJZc0FmLS05dDVtQThaTHl3RWViczBXT1RPRXdPdG1iZmZwNWgweTRDcm9ZV2Zjc2s0bVlNbzg4R1ZmaXhUWm9tdzJEZ3lnaWhLVS1xZTR0bTNZanRORW04SWYzSjZuazBlSEtfV2NSd0FXRkluSzRpd2Q5MUVTcWs0bDJYdkhqcUJFbTlLMGFBS09HVVVqdllMbGhn?oc=5",
      "source": "Times Higher Education",
      "date": "2026-12-31"
     },
     {
-     "title": "Australia introduces new student visa rule for International students changing Universities from July 2027",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2lKcVEwMnVBVjdwcWlweTNsN2tEY3BRcHFtNmZSdkUxcHBsdF9wR2dadGFxY21rcXlxbGxJYlg1aDZhbjF5blR4TEE0Y3N4cVlVTzd1UmhlNWQ5NGhNVG9sZ2lSMEJoUmlFMTRtMGQ3aFhWc0Y0SFZ6NnJTQktfT0h2NHVlTFItQllDR0VqdmFXRWQ0dEVfbUdNNDRNYVhJdFZaRTdqTVAtaXhaSmRMWGh4ZzJDbFpqeFRvN2Fuam9nYmZVbzdjYVVHZmo1V2VESkd6ekJDQ0FUQW9scXdkdWRWN0p4a0ZaU19PU2tFaE5ldw?oc=5",
-     "source": "India Today",
-     "date": "2026-12-30"
-    },
-    {
      "title": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjlFOV9INmljN3hOSWF5R010Y0ktOTNEYldSdDJyZE9ldHZaRVB6NkNuUUdNU3lYdXpKV0pmbGVkcUJ3LU1ObkdXRUJTSHlwbGtPM2V3Vl9nbmFMUmFKNmUzZHZwX3pfNlpNY080aFV6dzVjNU5tMnZrOU15dXBEU1BQRl82Q2pBZ3EwMzJGcUN3eG5WdW5qek5hTU9JSXl4aHBmMmZCWFhFYXE0UUlhODhLZDZqVkU?oc=5",
      "source": "African Arguments",
      "date": "2026-12-30"
-    },
-    {
-     "title": "Kokand University",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVRTV0pkNUtyTGkzdXl6dkdtUldUdDdONk5qSGZub3RQeTZ3X2RiUG1hS1VZTnlUOFozOHdCUlNOaTl5R0RxUXJITGpwZE0yTTNYa3BaX0UxT3p2MzRHQzhvOThNQlFCRnJBN3U2T0p0T29wZUN2TU8ya2ZlYXJGVnJGT083bVk?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "How integrated thinking can rebuild public trust in higher education",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpVSmhvTVJ4VkU5Nk5ycVBRRHUtWkxTRWtzT3NlbHlyZUpyLVNxMGhTNVVuNGRXZWhXUS1DZ1Q4UUhNVUdLRWZZZkRZdlBXY0lsRkNYRGI0ZEFMWlVtRnNEMmMzal9YTGZxNHgxQ2RIek54VXBCMlNPSjQ2NFlDYXdWaVZVOWFZcVdOZWFHY25GaFJqZW5Od0g3VHB6WGtZQjZOUHNYWEJMSnF5WHc?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Universitas PGRI Adi Buana Surabaya",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYW9tVlJFQVRNUkktanNrcWhyVmlRQ2JhWHVDMHNscFROa3M4Tm1IWXVpZGU0eWNYN0wyX2xHajlxUTlDWmwzaHR6ckJ5bG5hZG9pa0tWaEgzTFBRRERVM3hILTA1eGdXSDJ6UFpZWDQ0aUNhLVM0d2hFMW5oOGVRMTNDVmZHbWdrUnZtM0laQTI5ZDRtUWpibHREMDlhMWc?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Has AI moved the starting line for universities? Vietnam’s VinUniversity is betting it has",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNjZoblljR0JUN2RUMlcyTzJCMWx0RUJUNlhsWk90SHFzdDc2S1F2WDgwZWZjblVYbUhScEsyYmxjbHRzaVl6TGhCVUNqcWRnOHZxdHRnV3ZKNmoteW9OOG5JM1hULVUwYVp3UmlQSlVnZkdXNWREN0R5R1p4dV9ZMG5pMUY0OVlyQTRyaGUwM0lmM2Q5WkZuZVVJNktjOHlSekNvc0x2ckRwTmdmTk9sa3JJWkFHVkJlTm1kaVhtMzBPenUyWnE5aU42ZjhpVGp3VWpmT0psUTBSWG1aV2hLVDVmVDAxbThVSjNHYm51ZGJLazZQWC1JVlBnME9Ddw?oc=5",
-     "source": "Times Higher Education",
-     "date": "2026-12-28"
     }
    ]
   },
@@ -234,16 +222,58 @@
    "name": "AI in education",
    "items": [
     {
+     "title": "India’s education reforms need stronger implementation, focus on AI, skills and learning outcomes",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTDdxQzRrQkwycmJ4MFY5ekFIazJ6QXZGUXFjVGtkQXZZMWdCaGZPc19Fa3lONk16bzZpNU1jWjhGWFV3dWNOVENWbE1kU2FENV91akhpeGxCek9yRXF3bGd4ZVkyLXRQTDRXX1Z3RjhVUnVtZmpoNmgtZFhSMnhIV1VOYUZzMFJKdEZtZVRWdHZleDhvZU5KWlJyZnktY1R6ZFFyYzdaZUdvMG14cldtVmV6NlozOEhhWnpFSXFPaUxqR29qMXFxUUtHVUV1czFRV1k0SHBKaUdKa2R3QUdTN0I4SmxqWUVQdjFzVtIB-gFBVV95cUxQTGNORnhZVUJjQ19Rcm9LVlYzX1NXeFVra0UxN1RpdlJGUGVub0w0MHI1bDF2eHp1STJQNXBRU1gxRC1hXzNWcFotRGpOTzBZZ1o2bm5IRWloek5OcWctRFV5a1UwMnpSSDBlRXEwZWoxdkZSYzF5aXFMQTl1ck5uR1o1eU1KZmxBaDFYbkgwZzZZaFNyY3hOTTFrX3ozUDhCdGNYakZrSU1GSkl3ZWt0NjFuTS1VNGx4akpjeWM0SDhDTkhmU0tlWUxWbU5zOHBVeFd5XzlXUWlXTUVLLUl6UUQtMHo1MkhMU2xvTVMzNFJOcmdoU01VM1ln?oc=5",
+     "source": "The New Indian Express",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Human beings are the weakest link - Ghanaian researcher examines how far people trust AI in cybersecurity – Ghanamma . com",
+     "url": "https://www.ghanamma.com/2027/01/02/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity-3/",
+     "source": "ghanamma.com",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Human beings are the weakest link - Ghanaian researcher examines how far people trust AI in cybersecurity – Ghanamma . com",
+     "url": "https://www.ghanamma.com/2027/01/02/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity-2/",
+     "source": "ghanamma.com",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Human beings are the weakest link - Ghanaian researcher examines how far people trust AI in cybersecurity – Ghanamma . com",
+     "url": "https://www.ghanamma.com/2027/01/02/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
+     "source": "ghanamma.com",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "HPS Ramanthapur Hosts Regional Workshop on Computational Thinking and Artificial Intelligence - India Education | Latest Education News | Global Educational News",
+     "url": "https://indiaeducationdiary.in/hps-ramanthapur-hosts-regional-workshop-on-computational-thinking-and-artificial-intelligence/",
+     "source": "indiaeducationdiary.in",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "IIT Alumni Council Moves to Team Leadership and Plans AI - Enabled Education at Scale",
+     "url": "https://www.tribuneindia.com/news/business/iit-alumni-council-moves-to-team-leadership-and-plans-ai-enabled-education-at-scale/",
+     "source": "tribuneindia.com",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "IIT Alumni Council Moves to Team Leadership and Plans AI - Enabled Education at Scale",
+     "url": "https://news.webindia123.com/news/Articles/Business/20270102/4539664.html",
+     "source": "news.webindia123.com",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Japan’s AI-education reforms risk leaving current university students behind",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtmbVpMOTRpQlhYYkZtT09vdVcyengyak03bS12ckNGWmpmWVFBZ0xPUXpUeXlSVGhQYUNZcTJUcmVNQ1JpdWJtZ2w1cjYwQ2ZqaF9OSkQzM2xRQ2xnNFRVcWV6Z1NBUjVsMDlRQVRxcDJDYVRISFQ2cklWYUJjeTc3c3BQQTRFcUtNeVZzbURNME1hTE5ZRkE5SlN1QXdUbUVzOWJCbHlWdEI1TEYza1VDWQ?oc=5",
+     "source": "East Asia Forum",
+     "date": "2027-01-01"
+    },
+    {
      "title": "International Day of Education 2027: The Right to Education Throughout Life in the Age of AI",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1LZnJYRjlwbGc1eTA3aVY1Y2Y4VENFbDNlWHE1VDF0UFc2eGhoOUJ1NmItNWk5cjFPUUhZWnhPMVgzQzdEQVYyamowMmFCTTVOWGVuakFHcHJzWktWb0xoVEJreDkzVkRyOTZKazZsM01wVjA0VGk1YmZDNWxHeEY3S1V5UWxQSFdHYnpwU1R0dWxJNEhadWJXamE5c2RUR0I3U0dlb1l2bkxIYnFr?oc=5",
      "source": "UNESCO Institute for Lifelong Learning",
      "date": "2026-12-31"
-    },
-    {
-     "title": "ETIH’s EdTech predictions for 2027: From AI rules to the tools schools keep",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUtwcmNRR1BKbzVQLWlmbnFUU0VKcnJJTzlJSkU2Y014OHdCb2VwVEdBeGg0SDBQc1BvZGZBalVkMlRMajJYRnptWE9LYU9TeHRIa1lLUVU5ME5DY3RDeDBTeXBKcTlQZkFUTmx0WFBHZWhxVGx3cVpjYktQRFNlaV9PWVVWbWo2V1R2QVd3WEZoY1lrc3VzWmY2QTNYOUdmRUpJTTExdEdya2QxYl9ZYQ?oc=5",
-     "source": "EdTech Innovation Hub",
-     "date": "2026-12-28"
     }
    ]
   },

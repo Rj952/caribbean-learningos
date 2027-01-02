@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:17:34.356Z",
+ "updated": "2027-01-02T16:56:39.479Z",
  "news": {
   "uwi": [
    {
@@ -37,10 +37,24 @@
   ],
   "ub-bs": [
    {
+    "title": "College of the Bahamas - Returners (Detailed view)",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmZFZUl5amhHNVZVVDZEZmtjSUQwc0VYb3NUTlNucXM4c3I5MW12QzdjX05TNDF3WTMwOS1ZTktMRzNhZUNhdU16STdYbS1USTItXzZRdlBPaXRHdUtwOU5NSGJPVHdLZ2Q0TDk0Rjg1UTFSbGdrRnJrYUwyWFI2eVlJS3FUYkZTS2s5WQ?oc=5",
+    "source": "Transfermarkt",
+    "date": "2027-01-01"
+   },
+   {
     "title": "College of the Bahamas",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDloTWJqQmYtalVQR2g4Tk1OVnFDeHVoX0lBSGVsOHB1T0NkSzlXSXB3aHZUd29PTVlKTjRjR1FiMldVT2NWMXNiSW5hdDNFZFU1eVVla09SVHN4MlBhWGNieGxUbTlNNno0TkswY0NPSE1nUS1NNkJ4M2NvYTRrQ05hcFp0eDlLd25xZUNGYWV0MTVXRXRWa29tdTE5YTNXUDk3aWlaaWlqRHBZQTlV?oc=5",
     "source": "Transfermarkt",
     "date": "2026-12-29"
+   }
+  ],
+  "upr-pr": [
+   {
+    "title": "#223 University of Puerto Rico, Mayaguez",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdXFBNEJjcEZtUzNtNGNpZFg5ekp2OEc4RjltOHVnQjNzNGdUZEZydVhJVTM0RmpkYWJ5Zy1FQTlXemFqcFJmTzM3dVNTdlFyV2tNbUE2ZUxnRW9uRjRaaENscEpNMmZPUmZDckVWeHNzWFh5aGc?oc=5",
+    "source": "Forbes",
+    "date": "2027-01-01"
    }
   ]
  }
